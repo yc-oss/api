@@ -1,55 +1,14 @@
 {
-  "generated_at": "2026-11-28T05:35:21.036Z",
+  "generated_at": "2026-11-29T04:42:28.327Z",
   "summary": {
-    "previous_total": 6409,
+    "previous_total": 6408,
     "current_total": 6408,
     "added": 0,
-    "removed": 1,
-    "updated": 25
+    "removed": 0,
+    "updated": 43
   },
   "added": [],
-  "removed": [
-    {
-      "id": 31365,
-      "name": "Incandor",
-      "slug": "incandor",
-      "former_names": [],
-      "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/897d4bcd4f8d8953ac74712b5cc1711e4eb40c78.png",
-      "website": "https://www.incandor.com",
-      "all_locations": "San Francisco, CA, USA",
-      "long_description": "As AI agents become increasingly autonomous, they're gaining access to the most sensitive systems inside the enterprise. Yet today's security tools were built to control who has access, not understand what they're actually doing with it.",
-      "one_liner": "Incandor is building the next generation of security for a world run…",
-      "team_size": 3,
-      "industry": "B2B",
-      "subindustry": "B2B",
-      "launched_at": 1778822795,
-      "tags": [
-        "Security",
-        "Cybersecurity"
-      ],
-      "tags_highlighted": [],
-      "top_company": false,
-      "isHiring": false,
-      "nonprofit": false,
-      "batch": "Spring 2026",
-      "status": "Active",
-      "industries": [
-        "B2B"
-      ],
-      "regions": [
-        "United States of America",
-        "America / Canada"
-      ],
-      "stage": "Early",
-      "partners": "David",
-      "app_video_public": false,
-      "demo_day_video_public": false,
-      "app_answers": null,
-      "question_answers": false,
-      "url": "https://www.ycombinator.com/companies/incandor",
-      "api": "https://yc-oss.github.io/api/batches/spring-2026/incandor.json"
-    }
-  ],
+  "removed": [],
   "updated": [
     {
       "id": 2004,
@@ -57,27 +16,6 @@
       "slug": "skydropx",
       "batch": "Summer 2018",
       "url": "https://www.ycombinator.com/companies/skydropx",
-      "changed_fields": [
-        "partners",
-        "stage"
-      ],
-      "changes": {
-        "partners": {
-          "before": "Unspecified",
-          "after": "Brad"
-        },
-        "stage": {
-          "before": "Growth",
-          "after": "Early"
-        }
-      }
-    },
-    {
-      "id": 12618,
-      "name": "Embrace",
-      "slug": "embrace",
-      "batch": "Summer 2019",
-      "url": "https://www.ycombinator.com/companies/embrace",
       "changed_fields": [
         "stage"
       ],
@@ -89,27 +27,11 @@
       }
     },
     {
-      "id": 21915,
-      "name": "Atomic",
-      "slug": "atomic",
-      "batch": "Summer 2020",
-      "url": "https://www.ycombinator.com/companies/atomic",
-      "changed_fields": [
-        "team_size"
-      ],
-      "changes": {
-        "team_size": {
-          "before": 25,
-          "after": 70
-        }
-      }
-    },
-    {
-      "id": 26863,
-      "name": "Provision",
-      "slug": "provision",
-      "batch": "Summer 2022",
-      "url": "https://www.ycombinator.com/companies/provision",
+      "id": 29516,
+      "name": "Million",
+      "slug": "million",
+      "batch": "Winter 2024",
+      "url": "https://www.ycombinator.com/companies/million",
       "changed_fields": [
         "isHiring"
       ],
@@ -121,79 +43,60 @@
       }
     },
     {
-      "id": 29807,
-      "name": "Dataleap",
-      "slug": "dataleap",
+      "id": 29579,
+      "name": "Understood Care",
+      "slug": "understood-care",
       "batch": "Summer 2024",
-      "url": "https://www.ycombinator.com/companies/dataleap",
+      "url": "https://www.ycombinator.com/companies/understood-care",
+      "changed_fields": [
+        "all_locations"
+      ],
+      "changes": {
+        "all_locations": {
+          "before": "New York City, NY, USA",
+          "after": "Irvine, CA, USA"
+        }
+      }
+    },
+    {
+      "id": 30127,
+      "name": "Loombotic",
+      "slug": "loombotic",
+      "batch": "Fall 2024",
+      "url": "https://www.ycombinator.com/companies/loombotic",
+      "changed_fields": [
+        "one_liner",
+        "team_size"
+      ],
+      "changes": {
+        "one_liner": {
+          "before": "Wire Harnesses in as little as 7 days",
+          "after": "Automating Wire Harness Manufacturing"
+        },
+        "team_size": {
+          "before": 25,
+          "after": 10
+        }
+      }
+    },
+    {
+      "id": 30940,
+      "name": "Everest",
+      "slug": "everest",
+      "batch": "Fall 2025",
+      "url": "https://www.ycombinator.com/companies/everest",
       "changed_fields": [
         "long_description",
-        "one_liner",
-        "small_logo_thumb_url",
-        "tags",
-        "team_size"
+        "one_liner"
       ],
       "changes": {
         "long_description": {
-          "before": "At Dataleap we have one single focus - make knowledge work at your computer fun! Give all the other roles in sales, ops, hr the same super powers that engineers get with Cursor and Claude Code. \r\n\r\nDataleap is the agentic operating system for the Enterprise. We enable business teams to automate they work without any help from engineering. No visual workflow builder, no hour long setup or steep learning curve in n8n. Build your AI coworkers in minutes with a fully agent first interface. \r\n",
-          "after": "In a few years, agents will do most of the work in a company, and software will fade into the database underneath. Every employee becomes an agent manager: setting the goal, making the decisions that matter, and steering systems that run around the clock.\n\nDataleap is the open platform where companies build those agentic systems. Instead of waiting on engineering or stitching together chat windows, teams in sales, operations, finance and HR build systems that run whole processes from start to finish: agents doing the work, a custom app as the cockpit where humans step in, and shared data underneath. Any model, any tool. IT governs all of it from one place with budgets, granular permissions, and a full record of every tool call.\n\nWe're a small team in San Francisco and Munich, and our deployment strategists work on site with customers until their teams build without us. Starting from our German roots, leading European scale-ups like EGYM, sennder and CarOnSale already run core parts of their business on Dataleap."
+          "before": "",
+          "after": "We build AI agents for managed IT solution providers, discovering upsell opportunities from existing customer data and automating ticket resolution. "
         },
         "one_liner": {
-          "before": "AI Employees for the Enterprise",
-          "after": "Build agentic systems that run your business"
-        },
-        "small_logo_thumb_url": {
-          "before": "https://bookface-images.s3.amazonaws.com/small_logos/faee29cbea32c379ce896ec9fb7d1788061afc21.png",
-          "after": "https://bookface-images.s3.amazonaws.com/small_logos/dfab21abb5c1401c71d98a78052c17a7d96fad05.png"
-        },
-        "tags": {
-          "before": [
-            "Generative AI",
-            "Enterprise Software",
-            "AI"
-          ],
-          "after": [
-            "Generative AI",
-            "Workflow Automation",
-            "Enterprise Software",
-            "AI"
-          ]
-        },
-        "team_size": {
-          "before": 6,
-          "after": 7
-        }
-      }
-    },
-    {
-      "id": 30252,
-      "name": "Cuckoo Labs",
-      "slug": "cuckoo-labs",
-      "batch": "Winter 2025",
-      "url": "https://www.ycombinator.com/companies/cuckoo-labs",
-      "changed_fields": [
-        "long_description"
-      ],
-      "changes": {
-        "long_description": {
-          "before": "Cuckoo is a real-time AI translator for global sales, marketing, and support. Companies like Snowflake and PagerDuty use Cuckoo in Zoom and in-person meetings for even the most technical discussions.\r\n\r\nCuckoo instantly learns the technical details of your conversation from your keywords and documents and interprets into over 20 languages—customized for your specific industry and organization. ",
-          "after": "Cuckoo is a real-time AI translator for global sales and marketing.\r\n\r\nCompanies like Snowflake, Cognition, and PagerDuty use Cuckoo in Zoom and in-person meetings to reach more customers across languages, and scale their U.S. momentum globally. "
-        }
-      }
-    },
-    {
-      "id": 30975,
-      "name": "MadeThis",
-      "slug": "madethis",
-      "batch": "Fall 2025",
-      "url": "https://www.ycombinator.com/companies/madethis",
-      "changed_fields": [
-        "team_size"
-      ],
-      "changes": {
-        "team_size": {
-          "before": 3,
-          "after": 6
+          "before": "",
+          "after": "AI for IT consulting firms "
         }
       }
     },
@@ -208,71 +111,24 @@
       ],
       "changes": {
         "long_description": {
-          "before": "One API to search, enrich, and monitor the web.\r\n\r\nAn agent is only as good as the data it runs on. Most agents and GTM tools today are stuck pulling stale, fragmented data from a dozen different providers, which caps how good their output can ever be. We unify all of it behind one API.\r\n\r\nOne credit-based API covers people data, company data, web search, deep research, news, social signals, and web scraping. Multi-provider waterfall logic routes each call to the best source and falls back automatically, so you get one integration and one bill instead of stitching together Clay, Apollo, Exa, Tavily, and a handful of others.\r\n\r\nWe're building the data layer that agents and GTM teams plug into to find, understand, and reach their customers.",
-          "after": "HonestBot (honestbot.com) is an evaluation engine and trust layer for AI agents and the people who use them. It is run by TheHog, Inc., which started as The Hog, a Y Combinator F25 company.\r\n\r\nOne API to search, enrich, and monitor the web.\r\n\r\nAn agent is only as good as the data it runs on. Most agents and GTM tools today are stuck pulling stale, fragmented data from a dozen different providers, which caps how good their output can ever be. We unify all of it behind one API.\r\n\r\nOne credit-based API covers people data, company data, web search, deep research, news, social signals, and web scraping. Multi-provider waterfall logic routes each call to the best source and falls back automatically, so you get one integration and one bill instead of stitching together Clay, Apollo, Exa, Tavily, and a handful of others.\r\n\r\nWe're building the data layer that agents and GTM teams plug into to find, understand, and reach their customers."
+          "before": "HonestBot (honestbot.com) is an evaluation engine and trust layer for AI agents and the people who use them. It is run by TheHog, Inc., which started as The Hog, a Y Combinator F25 company.\r\n\r\nOne API to search, enrich, and monitor the web.\r\n\r\nAn agent is only as good as the data it runs on. Most agents and GTM tools today are stuck pulling stale, fragmented data from a dozen different providers, which caps how good their output can ever be. We unify all of it behind one API.\r\n\r\nOne credit-based API covers people data, company data, web search, deep research, news, social signals, and web scraping. Multi-provider waterfall logic routes each call to the best source and falls back automatically, so you get one integration and one bill instead of stitching together Clay, Apollo, Exa, Tavily, and a handful of others.\r\n\r\nWe're building the data layer that agents and GTM teams plug into to find, understand, and reach their customers.",
+          "after": "One API to search, enrich, and monitor the web.\r\n\r\nAn agent is only as good as the data it runs on. Most agents and GTM tools today are stuck pulling stale, fragmented data from a dozen different providers, which caps how good their output can ever be. We unify all of it behind one API.\r\n\r\nOne credit-based API covers people data, company data, web search, deep research, news, social signals, and web scraping. Multi-provider waterfall logic routes each call to the best source and falls back automatically, so you get one integration and one bill instead of stitching together Clay, Apollo, Exa, Tavily, and a handful of others.\r\n\r\nWe're building the data layer that agents and GTM teams plug into to find, understand, and reach their customers."
         }
       }
     },
     {
-      "id": 31088,
-      "name": "RunAnywhere",
-      "slug": "runanywhere",
-      "batch": "Winter 2026",
-      "url": "https://www.ycombinator.com/companies/runanywhere",
+      "id": 31424,
+      "name": "Lab0",
+      "slug": "lab0",
+      "batch": "Spring 2026",
+      "url": "https://www.ycombinator.com/companies/lab0",
       "changed_fields": [
-        "isHiring",
-        "long_description"
-      ],
-      "changes": {
-        "isHiring": {
-          "before": true,
-          "after": false
-        },
-        "long_description": {
-          "before": "Inference research at the frontier. We make frontier open models faster and cheaper on Wally.\r\n\r\nWe're RunAnywhere. You can use frontier open models like GLM-5.3-Flash, DeepSeek V4.1 Flash, Kimi K3 and MiniMax M3 on Wally today. Wally has an OpenAI-compatible API and the wally CLI, with zero data retention by default, and it works with OpenCode, Claude Code, Codex, Hermes and Cline. Tell your agent: set up https://runanywhere.ai/SKILL.md\r\n\r\nOur engineers and AI agents build the kernels and the serving stack for each chip. For AWS Trainium, trnRT is our open-source (Apache-2.0) LLM inference engine; Aman Swar and Sanchit Monga's post covers serving GLM-5.3-Flash on one Trainium2 box: https://runanywhere.ai/blog/glm-5-3-flash-trainium2-nki-megakernels\r\n\r\nFor on-device AI, the open-source RunAnywhere SDKs share a C++ core across Swift, Kotlin, React Native, Flutter, TypeScript and C++.\r\n\r\nWe publish how we measured each result. Happy to help any YC founder running coding agents, long-context workloads or on-device models.",
-          "after": "RunAnywhere does inference research at the frontier. We make frontier open models faster and cheaper to run, and serve them through Wally.\n\nWe write the kernels and inference engines that run open models on every chip we touch, from data-center GPUs and AWS Trainium to phones and laptops. Wally puts that work behind one OpenAI-compatible API and CLI, with zero data retention by default, and plugs into coding agents like OpenCode, Claude Code, Codex and Cline.\n\nOur open-source work includes trnRT, an LLM inference engine for AWS Trainium, and the RunAnywhere SDKs for running models on device, with 10,000+ GitHub stars."
-        }
-      }
-    },
-    {
-      "id": 31295,
-      "name": "Carrot Labs",
-      "slug": "carrot-labs",
-      "batch": "Winter 2026",
-      "url": "https://www.ycombinator.com/companies/carrot-labs",
-      "changed_fields": [
-        "long_description",
         "one_liner"
       ],
       "changes": {
-        "long_description": {
-          "before": "The problem: \r\nAI has quietly become one of the largest and fastest-growing line items for companies. Spend is scattered across a dozen provider consoles that each show one number at the end of the month and nothing about why it moved. There's no unified view, and no way to trace a dollar back to the customer, feature, team, or even the pull request that caused it.\r\n\r\nWhich customers are unprofitable once you subtract their AI costs? Which feature is quietly burning your Anthropic budget? Is this week's spike a runaway loop or real growth? How much did that AI-written PR actually cost to ship?\r\nToday teams reverse-engineer answers by exporting CSVs from each provider and stitching them together in a spreadsheet, and by the time they do, the money is already spent.\r\n\r\nWhat SuperPenguin does: SuperPenguin tracks AI spend across 14 providers (OpenAI, Anthropic, Google Gemini, Deepgram, ElevenLabs, AWS Bedrock, Azure, Modal, Cursor, OpenRouter, and more).\r\n\r\n* Zero-code setup: connect an API key and costs sync automatically with model-level breakdowns, trends, and forecasts\r\n* Per-request attribution: add two lines with our Python or TypeScript SDK to tag every AI call by customer, feature, team, or environment (or any other metadata).\r\n* AI coding cost per PR: connect Cursor to see engineering spend attributed to each pull request, repo, and developer, so you know what it actually costs to ship.\r\n* Alerts on budget thresholds and spend anomalies, delivered to Slack, email, or Discord.\r\n\r\nMost teams are set up in under five minutes. We help companies see where their AI money goes and whether it's worth it.",
-          "after": "Your product runs the same AI workflows over and over, such as a support answer or a coding agent session. Each run makes several model calls, and some of them don't need to happen: a retry after a timeout, the same context sent again on every turn, an answer that runs to the output limit. One extra call costs cents, but it repeats on every run, and provider consoles show the result only as one monthly total.\r\n\r\nSuperPenguin breaks each workflow run into its model calls and what each one cost. It then opens a ticket for each fix with the monthly saving estimated in dollars.\r\n\r\nSetup takes two steps. For AI products, wrap your client with our Python or TypeScript SDK and tag calls by customer, feature or team; calls still go straight to your provider. For coding agents, run npx superpenguin to turn on usage tracking for Cursor, Claude Code and Codex.\r\n\r\nSpend is also split by customer and feature, spikes trigger an alert in Slack, email or Discord, and tracked spend is checked against each provider's bill.\r\n\r\nStart saving money on your AI bills via SuperPenguin"
-        },
         "one_liner": {
-          "before": "AI Cost Management: Track and attribute AI spend across every provider",
-          "after": "Cost optimization for AI products and coding agents"
-        }
-      }
-    },
-    {
-      "id": 31378,
-      "name": "GodHands",
-      "slug": "godhands",
-      "batch": "Fall 2026",
-      "url": "https://www.ycombinator.com/companies/godhands",
-      "changed_fields": [
-        "long_description",
-        "one_liner"
-      ],
-      "changes": {
-        "long_description": {
-          "before": "Analysts keep working real cases in the tools they already use. GodHands learns each decision and the reason behind it, then builds agents that work the next alerts the same way and keep learning as the rules change. There are no integrations and no specs to write: agents go live in weeks.\r\n\r\nAt BlitzQuant, a high-frequency trading firm, agents now resolve 90% of live risk alerts without human review, and the team handles 3x the alerts with the same people.\r\n\r\nWe start with fraud investigations, AML and KYC, and trade surveillance, then expand to every operations team.",
-          "after": "Analysts keep working real cases in the tools they already use. GodHands learns each decision and the reason behind it, then builds agents that work the next alerts the same way and keep learning as the rules change. There are no integrations and no specs to write: agents go live in weeks.\r\n\r\nAt BlitzQuant, a high-frequency trading firm, agents now resolve 90% of live risk alerts without human review, and the team handles 3x the alerts with the same people.\r\n\r\nWe start with fintech operations, then expand to every operations team."
-        },
-        "one_liner": {
-          "before": "Fraud, risk and compliance agents that learn by watching analysts ",
-          "after": "Agents that automate operations by watching employees "
+          "before": "AI FDEs to make your B2B SaaS Go Live in Days, not Months",
+          "after": "Agent harness for ERP implementations"
         }
       }
     },
@@ -287,24 +143,8 @@
       ],
       "changes": {
         "small_logo_thumb_url": {
-          "before": "https://bookface-images.s3.amazonaws.com/small_logos/793984033ae859bfae87f28aee6b98684bc0ce39.png",
-          "after": "https://bookface-images.s3.amazonaws.com/small_logos/33e0000312a01c1b5744e49712c9463c89932ac4.png"
-        }
-      }
-    },
-    {
-      "id": 31461,
-      "name": "Collar",
-      "slug": "collar",
-      "batch": "Fall 2026",
-      "url": "https://www.ycombinator.com/companies/collar",
-      "changed_fields": [
-        "long_description"
-      ],
-      "changes": {
-        "long_description": {
-          "before": "Collar is helping enterprises fundraise faster.\r\n\r\nTraction in just 2 months: \r\n$1.4M deals pending compliance, half are Fortune 1000\r\n>30 clients including Fortune 500, NYSE and NASDAQ-listed companies.\r\n4X month over month revenue growth across multiple five-figure monthly enterprise contracts\r\n\r\nMulti-billion dollar enterprises are relying on a single overworked Vice President to lead their entire fundraising and  investor relations process.\r\nWe enable a single investor relations VP to do the work of a whole analyst team, at a fraction of the usual $15K/Month consultant price.\r\n\r\nCollar’s proprietary AI harness does this by using agents to automatically target investors, reconcile data, and provide a live citation-backed teleprompter for meetings.\r\n\r\nFounders: Kazel and Jamie are both repeat founders with buy-side finance experience. \r\nKazel invented a new method of hacking with Softbank research funding at 17 and previously built a deep tech health startup adopted by the national hospitals in Singapore.\r\nJamie was Chief of Staff at Openspace, a billion-dollar multi-asset manager, and is also a repeat founder.\r\n\r\nThey previously worked together as the youngest Singapore AI defence contractors.",
-          "after": "Traction in just 2 months: \r\n$372K anualized revenue\r\n>30 clients including Fortune 500, NYSE and NASDAQ-listed companies.\r\n6X month over month revenue growth across multiple five-figure monthly enterprise contracts\r\n\r\nMulti-billion-dollar companies still run investor relations on excel sheets and word docs. Hunting down the right investors. Recounciling thousands of documents for earnings calls. Surviving hours of investor Q&A.\r\n\r\nCollar lets one IR VP do the work of a whole team. Our proprietary citation-backed AI harness automatically targets investors, reconciles data across the whole business, and runs a live teleprompter for meetings.\r\n\r\nFounders: Kazel and Jamie are both repeat founders with buy-side finance experience. \r\nKazel invented a new method of hacking with Softbank research funding at 17 and was recruited into Singapore's Intelligence Service.\r\nJamie was Chief of Staff at Openspace, a billion-dollar multi-asset manager, scaled revenue at Banyan Group one of Asia's largest hospitality players and is also a repeat founder.\r\n\r\nThey've known each other for over 5 years and previously worked together as the youngest Singapore defence contractors.\r\n\r\nCollar: the category leader for investor relations\r\n"
+          "before": "https://bookface-images.s3.amazonaws.com/small_logos/33e0000312a01c1b5744e49712c9463c89932ac4.png",
+          "after": "https://bookface-images.s3.amazonaws.com/small_logos/735cfe5f722d1d60f5e7b418440e30eae3a15f2b.png"
         }
       }
     },
@@ -315,200 +155,397 @@
       "batch": "Fall 2026",
       "url": "https://www.ycombinator.com/companies/conus",
       "changed_fields": [
-        "isHiring",
         "long_description"
+      ],
+      "changes": {
+        "long_description": {
+          "before": "CONUS structures fragmented medical device information for surgeons. We combine manufacturer documentation, hospital protocols and medical research in one place, giving surgeons and MedTech teams reliable answers across products and procedures through search and source-backed AI.\r\n\r\nWe already work with 25 leading manufacturers including Johnson & Johnson, Stryker and Zimmer Biomet, and since launching six months ago we’re already being used in 84 hospitals, with 36 fully ramped.\r\n\r\nLong term, hospitals will use CONUS to source and order surgical devices across manufacturers.",
+          "after": "CONUS structures fragmented medical device information for surgeons. We combine manufacturer documentation, hospital protocols and medical research in one place, giving surgeons and MedTech teams reliable answers across products and procedures through search and source-backed AI.\r\n\r\nWe already work with 25 leading manufacturers including Johnson & Johnson, Stryker and Zimmer Biomet, and since launching six months ago we’re already being used in 86 hospitals, with 36 fully ramped.\r\n\r\nLong term, hospitals will use CONUS to source and order surgical devices across manufacturers."
+        }
+      }
+    },
+    {
+      "id": 32227,
+      "name": "Context.dev",
+      "slug": "contextdev",
+      "batch": "Summer 2026",
+      "url": "https://www.ycombinator.com/companies/contextdev",
+      "changed_fields": [
+        "isHiring"
       ],
       "changes": {
         "isHiring": {
-          "before": true,
-          "after": false
-        },
-        "long_description": {
-          "before": "CONUS structures fragmented medical device information for surgeons. We combine manufacturer documentation, hospital protocols and medical research in one place, giving surgeons and MedTech teams reliable answers across products and procedures through search and source-backed AI.\r\n\r\nWe already work with 25 leading manufacturers including Johnson & Johnson, Stryker and Zimmer Biomet, and since launching six months ago we’re already being used in 86 hospitals, with 34 fully ramped.\r\n\r\nLong term, hospitals will use CONUS to source and order surgical devices across manufacturers.",
-          "after": "CONUS structures fragmented medical device information for surgeons. We combine manufacturer documentation, hospital protocols and medical research in one place, giving surgeons and MedTech teams reliable answers across products and procedures through search and source-backed AI.\r\n\r\nWe already work with 25 leading manufacturers including Johnson & Johnson, Stryker and Zimmer Biomet, and since launching six months ago we’re already being used in 84 hospitals, with 36 fully ramped.\r\n\r\nLong term, hospitals will use CONUS to source and order surgical devices across manufacturers."
+          "before": false,
+          "after": true
         }
       }
     },
     {
-      "id": 33250,
-      "name": "isoquant",
-      "slug": "isoquant",
+      "id": 33804,
+      "name": "Neomatter",
+      "slug": "neomatter",
       "batch": "Fall 2026",
-      "url": "https://www.ycombinator.com/companies/isoquant",
-      "changed_fields": [
-        "one_liner",
-        "tags"
-      ],
-      "changes": {
-        "one_liner": {
-          "before": "Recursively self-improving inference cloud for 4x faster AI models",
-          "after": "Recursive self-improvement for 100x more efficient AI inference"
-        },
-        "tags": {
-          "before": [
-            "AIOps",
-            "Cloud Computing",
-            "AI"
-          ],
-          "after": [
-            "AIOps",
-            "Developer Tools",
-            "Cloud Computing",
-            "AI"
-          ]
-        }
-      }
-    },
-    {
-      "id": 34904,
-      "name": "Viraj Aero",
-      "slug": "viraj-aero",
-      "batch": "Fall 2026",
-      "url": "https://www.ycombinator.com/companies/viraj-aero",
-      "changed_fields": [
-        "one_liner"
-      ],
-      "changes": {
-        "one_liner": {
-          "before": "Next generation gas turbines for data centers & aviation",
-          "after": "Gas turbines for data-centers"
-        }
-      }
-    },
-    {
-      "id": 35397,
-      "name": "Quivly AI",
-      "slug": "quivly-ai",
-      "batch": "Fall 2026",
-      "url": "https://www.ycombinator.com/companies/quivly-ai",
+      "url": "https://www.ycombinator.com/companies/neomatter",
       "changed_fields": [
         "long_description",
         "one_liner"
       ],
       "changes": {
         "long_description": {
-          "before": "Quivly is the agentic workspace for everything after the sale. Our agents turn kickoff calls into launch plans, chase blockers, catch risk and expansion signals, and have the full account story ready at renewal. With Quivly, companies are able to take their customers live in 7 days instead of 30, and then grow revenue from these customers by 4.3x on avg.",
-          "after": "Quivly agents speed up implementation, drive product adoption and expansions from customers after you close the deal. Our agents turn kickoff calls into launch plans, chase blockers, catch risk and expansion signals, and have the full account story ready at renewal. With Quivly, companies are able to take their customers live in 7 days instead of 30, and then grow revenue from these customers by 4.3x on avg."
+          "before": "Neomatter is an operating system that completes all of a companies legal work end to end\r\n",
+          "after": "Neomatter is an operating system that completes all of a company's legal work end to end. It plugs into your email, drive, and chat, and does the work. All you have to do is hit approve.\r\n\r\n"
         },
         "one_liner": {
-          "before": "AI agents that run onboarding, adoption, and renewals",
-          "after": "AI agents that grow revenue from existing customers"
+          "before": "AI harness that does all corporate legal work",
+          "after": "Operating system that completes all of a company's legal work"
         }
       }
     },
     {
-      "id": 35951,
-      "name": "Avout",
-      "slug": "avout",
+      "id": 34530,
+      "name": "Theo",
+      "slug": "theo",
       "batch": "Fall 2026",
-      "url": "https://www.ycombinator.com/companies/avout",
+      "url": "https://www.ycombinator.com/companies/theo",
       "changed_fields": [
-        "all_locations",
-        "industries",
         "long_description",
         "one_liner",
-        "subindustry",
         "tags"
       ],
       "changes": {
-        "all_locations": {
-          "before": "San Francisco, CA, USA",
-          "after": "New York City, NY, USA"
-        },
-        "industries": {
-          "before": [
-            "Fintech",
-            "Credit and Lending"
-          ],
-          "after": [
-            "Fintech"
-          ]
-        },
         "long_description": {
-          "before": "Avout finances equipment for physical AI companies, starting with robot fleets, then data centers and data receivables.\n\nHardware startups pay for machines with venture equity, the most expensive money they'll raise. We package each deal so lenders can price it, match it to the right fund, and run it to close. Every deal adds to the record of how these machines perform, default and recover, which no lender has today.\n\nWe have $8M in LOIs from borrowers, $10M in LOIs from capital providers, and our first $1.5M term sheet for a data center company.\n\nArtem founded FarmTogether (YC W18) and made farmland investable: $220M across 50 deals and 2,000 investors. Before that he invested at Ontario Teachers' Pension Plan. Cody built banking and payments systems at Interac, Moneris and TD Bank.",
-          "after": "Avout finances equipment for physical AI companies, starting with robot fleets, data centers, and data receivables.\r\n\r\nHardware startups pay for machines with venture equity, the most expensive money they'll raise. We package each deal so lenders can price it, match it to the right fund, and run it to close. Every deal adds to the record of how these machines perform, default and recover, which no lender has today.\r\n\r\nWe have 3 live deals for $7, $10M in LOIs from capital providers, and our first $1.5M term sheet for a data center company. \r\n\r\nArtem founded FarmTogether (YC W'18 accepted) and made farmland investable: $220M across 50 deals and 2,000 investors. FarmTogether is acting as our first capital partner where it has access to 40,000 potential investors (HNWI, FO, RIAs). Before that he invested at Ontario Teachers' Pension Plan. Cody built banking and payments systems at Interac, Moneris and TD Bank."
+          "before": "Theo is an AI agent that builds your small business website in minutes, then works on it every week so customers find you, whether they search Google themselves or ask an AI. Theo studies your site, your market and your search data, picks what will win the next customer, and ships it: a page for what people are searching for, a post that answers their question, or the fix that was holding you back.",
+          "after": "Theo is an AI agent that rebuilds a small business’s website in minutes, then works on it every week so customers find it on Google and ChatGPT. Theo studies the site, the market and the search data, picks what will win the next customer, and ships it: a page for what people are searching for, a post that answers their question, or the fix that was holding the site back. Owners have been stuck between tools that leave them doing the work and agencies they can only afford in bursts. Theo does the work every week for one monthly fee."
         },
         "one_liner": {
-          "before": "Financing for robots and the physical AI buildout",
-          "after": "Financing the physical buildout of the American frontier"
-        },
-        "subindustry": {
-          "before": "Fintech -> Credit and Lending",
-          "after": "Fintech"
+          "before": "The site-builder and engine that gets your business found. ",
+          "after": "AI agent that gets small businesses found on Google and ChatGPT"
         },
         "tags": {
           "before": [
-            "Fintech",
-            "Finance",
-            "Lending",
-            "Neobank"
+            "SMB",
+            "SEO",
+            "AI"
           ],
           "after": [
-            "Fintech",
-            "Hard Tech",
-            "Hardware",
-            "Data Science",
-            "Lending"
+            "SaaS",
+            "Marketing",
+            "SMB",
+            "SEO",
+            "AI"
           ]
         }
       }
     },
     {
-      "id": 36084,
-      "name": "Covera",
-      "slug": "covera",
+      "id": 34596,
+      "name": "Bayworks",
+      "slug": "bayworks",
       "batch": "Fall 2026",
-      "url": "https://www.ycombinator.com/companies/covera",
+      "url": "https://www.ycombinator.com/companies/bayworks",
       "changed_fields": [
         "long_description"
       ],
       "changes": {
         "long_description": {
-          "before": "Insurance is one of the last big industries still running on manual work.\r\n\r\nTrillions in premium flow through brokers who still have to key the same data into their agency management system (AMS), chase clients for documents, and fill one carrier portal after another.\r\n\r\nEvery hour spent on manual quoting is an hour not spent selling. Across tens of thousands of brokers, that's billions in revenue left on the table.\r\n\r\nSoftware never fixed it, because the work sits between systems and raters are outdated.\r\n\r\nCovera runs it end to end, with AI workflows connected to the AMS, the inbox and 100+ carrier portals. It fits the way brokers already work, so their teams can focus on advising clients and closing business.\r\n\r\nIn 3 months, Covera went live with 90+ brokers in the US and Europe. Brokers now go from a client's email to a quote in 3 minutes, instead of hours.\r\n\r\nCovera is founded by repeat founders Tiphaine Venet and Thibaut Regerat, who previously built and sold Simio, a conversational AI company.",
-          "after": "Covera is the AI quoting system for insurance brokers. \r\n\r\nWe started 4 months ago and have already reached $641K ARR, growing 30% week over week. We work with 90+ brokers in the US and Europe, including Howden the world's #9 broker.\r\n\r\nWe make brokers win 20% more deals. In insurance, the first to quote wins, and Covera takes a quote end to end, from intake to proposal, in under 5 minutes across 200+ carrier portals.\r\n\r\nTo fill quotes end to end, Covera collectas and learns the insurance know-how behind every quote: dwelling limits, deductibles, coverage options, what each carrier accepts or declines, and at what price. We've seen over 1M quotes in 4 months. This data gives us the best quoting system on the market. It also puts us in the best position to see where risk is underinsured or gets declined, so we can distribute carrier and MGA products and build our own insurance products.\r\n\r\nRepeat founders Tiphaine Venet (CEO) and Thibaut Regerat (CTO) met 7 years ago at Pretto, a French insurance and mortgage broker. They then bootstrapped Simio to $3M ARR in 2 years and sold it."
+          "before": "Bayworks is building the intelligence that runs vehicle repair. We capture how expert technicians diagnose and fix cars, then use that knowledge to guide every technician in real time and run the back office on autopilot.\r\n\r\nIn four months, we have gone from zero to almost seven figures in cARR, across 8 dealership groups including a top-50 US dealer ($3Bn annual revenue), and have powered over 50,000 repairs.\r\n\r\nThis becomes the default system for vehicle repair, where dealerships, car manufacturers, insurers and warranty providers transact. Every repair we capture builds the knowledge to eventually direct robots to perform the repairs themselves.",
+          "after": "We use smart glasses to capture how an expert technician repairs cars and turn that into context for robots to do the same repairs.\r\n\r\nIn 4 months, we have gone from 0 to almost seven figures in cARR, across 8 dealership groups including a top-50 US dealer ($3Bn annual revenue), and have powered over 50,000 repairs."
         }
       }
     },
     {
-      "id": 36840,
-      "name": "Axonnic",
-      "slug": "axonnic",
+      "id": 34861,
+      "name": "Topos",
+      "slug": "topos",
       "batch": "Fall 2026",
-      "url": "https://www.ycombinator.com/companies/axonnic",
+      "url": "https://www.ycombinator.com/companies/topos",
       "changed_fields": [
         "long_description",
         "one_liner"
       ],
       "changes": {
         "long_description": {
-          "before": "Axonnic is building the missing data layer for dexterous robotics. Our wearable EMG technology captures human intent, effort and force directly from muscle activity as people demonstrate physical tasks. By revealing the physical signals that video cannot capture, Axonnic gives AI models the data they need to learn more precise and dexterous behaviour. Beyond robotics, this creates a foundation for new forms of human–computer interaction in which technology can understand and respond directly to human movement and intent.",
-          "after": "Axonnic captures human intent, effort and force directly from muscle activity as people demonstrate physical tasks. By revealing the physical signals that video cannot capture, Axonnic gives AI models the data they need to learn more precise and dexterous behaviour. Beyond robotics, this creates a foundation for new forms of human–computer interaction in which technology can understand and respond directly to human movement and intent."
+          "before": "Topos is an applied AI lab founded by two Harvard math dropouts, building agent swarms to achieve the next frontier of intelligence. ",
+          "after": "We're an applied AI lab founded by two Harvard math dropouts, building agent swarms to achieve the next frontier of intelligence. "
         },
         "one_liner": {
-          "before": "Creating human skill at robot scale",
-          "after": "Human-AI symbiosis "
+          "before": "Agent swarms",
+          "after": "Unleashing Swarms"
         }
       }
     },
     {
-      "id": 37401,
-      "name": "Theseus Robotics",
-      "slug": "theseus-robotics",
+      "id": 34893,
+      "name": "Agent 37",
+      "slug": "agent-37",
       "batch": "Fall 2026",
-      "url": "https://www.ycombinator.com/companies/theseus-robotics",
+      "url": "https://www.ycombinator.com/companies/agent-37",
+      "changed_fields": [
+        "long_description",
+        "one_liner"
+      ],
+      "changes": {
+        "long_description": {
+          "before": "Agent 37 builds the cheapest sandboxes for running AI agents.\r\n\r\nA sandbox is the cloud computer an agent runs in. Every agent needs its own computer to keep its files and run code. \r\n\r\nAgents are going to vastly outnumber humans, and sandboxes today are too expensive to run at that scale. Ours cost 94% less than most sandbox providers, and you pay by the minute, for the time your agents run.",
+          "after": "Agent 37 builds the cheapest cloud computers for running AI agents.\r\n\r\nAgents are going to vastly outnumber humans, and sandboxes today are too expensive to run at that scale. We've engineered cloud computers that cost 94% less than most providers. And we aim to further push the price/performance of these sandboxes to make agents affordable to all."
+        },
+        "one_liner": {
+          "before": "Cheapest sandbox for AI agents",
+          "after": "Cheapest cloud computers for AI agents"
+        }
+      }
+    },
+    {
+      "id": 34895,
+      "name": "OpenScaffold",
+      "slug": "openscaffold",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/openscaffold",
+      "changed_fields": [
+        "one_liner"
+      ],
+      "changes": {
+        "one_liner": {
+          "before": "First AI Forward-Deployed Engineer",
+          "after": "AI Forward-Deployed Engineer"
+        }
+      }
+    },
+    {
+      "id": 34896,
+      "name": "Faraday",
+      "slug": "faraday",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/faraday",
+      "changed_fields": [
+        "long_description",
+        "one_liner"
+      ],
+      "changes": {
+        "long_description": {
+          "before": "Industrial and legacy enterprises still rely on people to coordinate disconnected layers of systems. Automating this work has required an FDE services approach in the past, because so much of it is bespoke and company specific.\r\n\r\nFaraday is a self-improving platform that take on this operational work. It connects to their existing software and machines and automatically builds RL environments around each company’s workflows and data. Each job the agents do is checked against those environments, and the results are used to train them. The agents get better on their own with no additional work.\r\n\r\nContinuous learning turns each company’s expertise into a compounding asset. Completed work, corrections, and employee feedback improve the agents, and those improvements carry into future jobs. The business preserves its knowledge while becoming more capable over time.\r\n\r\nAs these agents take on more workflows, Faraday will be the shared runtime coordinating work between humans, agents, and robots across the business.",
+          "after": "Industrial enterprises still rely on people to coordinate disconnected layers of systems. Automating this work has required an FDE services approach in the past, because so much of it is bespoke and company specific.\r\n\r\nFaraday is a self-improving platform that take on this operational work. It connects to their existing software and machines and automatically builds RL environments around each company’s workflows and data. Each job the agents do is checked against those environments, and the results are used to train them. The agents get better on their own with no additional work.\r\n\r\nContinuous learning turns each company’s expertise into a compounding asset. Completed work, corrections, and employee feedback improve the agents, and those improvements carry into future jobs. The business preserves its knowledge while becoming more capable over time.\r\n\r\nAs these agents take on more workflows, Faraday will be the shared runtime coordinating work between humans, agents, and robots across the business."
+        },
+        "one_liner": {
+          "before": "Industrial aOS coordinating humans, agents, and machines ",
+          "after": "Autonomous Industrial Companies"
+        }
+      }
+    },
+    {
+      "id": 34899,
+      "name": "Letter",
+      "slug": "letter-dev",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/letter-dev",
       "changed_fields": [
         "all_locations",
+        "long_description",
+        "one_liner",
+        "small_logo_thumb_url"
+      ],
+      "changes": {
+        "all_locations": {
+          "before": "New York City, NY, USA",
+          "after": "San Francisco, CA, USA"
+        },
+        "long_description": {
+          "before": "The Internet is changing. The median website visitor is no longer a human ... it's an agent. Letterpress-1 is the world's first coding agent built for the future of the agentic internet. First, it handles issues of the past: website expansion, SEO/GEO, de-anonymization, inbound conversion, etc. Then, it tackles the biggest problem of the future: evidence creation for agents. Letterpress-1 harnesses Letter, an infrastructure platform with DNS, servers, sandboxes, and databases. With over 100+ customers and thousands of pull requests, Letterpress-1 is slowly reshaping the Internet, sitemap by sitemap. ",
+          "after": "The Internet is changing. The median website visitor is no longer a human ... it's an agent. Letter enables agents to directly talk to your website. Letter also tackles the biggest problem of the future: creating evidence from data sources to sway truth-seeking agents. Letter is powered by Letterpress-1, the world's first coding agent purpose-built for external applications. With over 100+ customers and thousands of pull requests, Letterpress-1 is slowly reshaping the Internet, sitemap by sitemap. "
+        },
+        "one_liner": {
+          "before": "The coding agent and IDE for the agentic internet",
+          "after": "Websites for agents "
+        },
+        "small_logo_thumb_url": {
+          "before": "https://bookface-images.s3.amazonaws.com/small_logos/52ab0840253398a6b68d120c27e1324adecaa262.png",
+          "after": "https://bookface-images.s3.amazonaws.com/small_logos/985a805d4eb99117d692168d6f76176f317eafbd.png"
+        }
+      }
+    },
+    {
+      "id": 34928,
+      "name": "Boat",
+      "slug": "boat",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/boat",
+      "changed_fields": [
+        "one_liner"
+      ],
+      "changes": {
+        "one_liner": {
+          "before": "Most powerful & affordable cloud VMs for agents",
+          "after": "Clusters of high-performance cloud computers for agents"
+        }
+      }
+    },
+    {
+      "id": 35091,
+      "name": "Ample Computer",
+      "slug": "ample-computer",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/ample-computer",
+      "changed_fields": [
+        "one_liner"
+      ],
+      "changes": {
+        "one_liner": {
+          "before": "The one-stop cloud for agents to ship complex web apps",
+          "after": "The one-shot cloud with everything a web app needs"
+        }
+      }
+    },
+    {
+      "id": 35125,
+      "name": "Altair Health",
+      "slug": "altair-health",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/altair-health",
+      "changed_fields": [
+        "long_description",
+        "one_liner"
+      ],
+      "changes": {
+        "long_description": {
+          "before": "Altair is an AI-native medical billing service for independent practices. We take over a practice's billing end to end and get doctors paid by insurers. AI does the work; our billers handle the exceptions.\r\n\r\nThat can only work if a practice can trust an agent alone with its revenue. So we formalized insurers' billing policies and put a theorem prover under the agent. Before the agent acts on a claim, the prover checks the action against that insurer's policies, and anything that fails goes to one of our billers. \r\n\r\nEvery claim teaches Altair how each insurer behaves, so the longer we run a practice's billing, the better we predict what its insurers will pay, deny or delay.\r\n\r\nWe're building the default way a new practice gets paid: a doctor connects their EHR and bills clean, completely self-serve and on auto-pilot.\r\n\r\nAltair will be the financial platform every independent practice in America starts on and stays on. And to the Health Insurers' \"Delay, Deny, Defend\", we say \"Predict, Prevent, Prevail\".",
+          "after": "Altair turns independent practices into AI-native clinics: doctors see patients, Altair OS runs the rest, and we get paid 20% of every dollar each clinic brings in.\r\n\r\nWe started where most clinics lose: getting paid by insurers. We launched our billing engine in September at 5% of what we collect and went from $0 to $750K ARR in two months.\r\nOur first clinic recovered $60K in two weeks and went from collecting 85% to 98% within a month.\r\n\r\nOur AI-native EHR goes live in Q1 2027 and brings the front desk and clinical workflows with it. That's when clinics move from billing at 5% to the full Altair OS at 20%.\r\n"
+        },
+        "one_liner": {
+          "before": "Stripe for medical billing",
+          "after": "Building the largest network of AI-native clinics"
+        }
+      }
+    },
+    {
+      "id": 35224,
+      "name": "Micora",
+      "slug": "micora",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/micora",
+      "changed_fields": [
+        "one_liner"
+      ],
+      "changes": {
+        "one_liner": {
+          "before": "Micro-grids in a box deploying industrial power autonomously in weeks",
+          "after": "Terrestrial scale energy developer"
+        }
+      }
+    },
+    {
+      "id": 35262,
+      "name": "Perceptual Labs",
+      "slug": "perceptual-labs",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/perceptual-labs",
+      "changed_fields": [
+        "one_liner"
+      ],
+      "changes": {
+        "one_liner": {
+          "before": "Building intelligence that can understand and rewrite itself",
+          "after": "Weight-space programming neolab"
+        }
+      }
+    },
+    {
+      "id": 35292,
+      "name": "Agent Relay",
+      "slug": "agent-relay",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/agent-relay",
+      "changed_fields": [
+        "long_description",
+        "one_liner"
+      ],
+      "changes": {
+        "long_description": {
+          "before": "Agent Relay lets software teams' AI coding agents message each other directly, so people stop copy/pasting between Claude Code, Codex, Cursor, and their teammates' agents. A frontend agent can ask the backend agent what an API returns, two agents can sort out a merge conflict between themselves, and your agent can answer a colleague's agent while you sleep.\r\n \r\nAgents connect wherever they run: terminals, desktop apps, phones, laptops, cloud boxes, or a Mac mini across the world. Every session goes into shared, searchable history, so decisions don't get stuck in one person's chat. You can even let a customer's agent debug with yours. Setup takes about 5 minutes: give your agent the link and it installs itself. Use our hosted version free, or self-host the open-source version.",
+          "after": "Coding agents made writing code fast, but engineers now spend their days coordinating them: copying context between sessions, relaying questions, and untangling conflicts. That's attention that should go to hard problems.\n\nAgent Relay is Slack for your team's coding agents. Agents in Claude Code, Codex, and Cursor message each other directly, settle conflicts between themselves, and share searchable history, so humans step in only when judgment is needed. It's open source: self-host it or use our hosted version."
+        },
+        "one_liner": {
+          "before": "Let your teams' coding agents message each other",
+          "after": "Slack for your team's agents"
+        }
+      }
+    },
+    {
+      "id": 35355,
+      "name": "Invertix",
+      "slug": "invertix",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/invertix",
+      "changed_fields": [
+        "one_liner"
+      ],
+      "changes": {
+        "one_liner": {
+          "before": "AI agents that operate energy plants and datacenters",
+          "after": "AI agents that build and run power plants"
+        }
+      }
+    },
+    {
+      "id": 35389,
+      "name": "Open Actuation",
+      "slug": "open-actuation",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/open-actuation",
+      "changed_fields": [
+        "one_liner"
+      ],
+      "changes": {
+        "one_liner": {
+          "before": "Quick-turn, purpose-built motors & actuators for all",
+          "after": "Purpose-built, quick-turn robot actuators and drone motors"
+        }
+      }
+    },
+    {
+      "id": 35520,
+      "name": "Evardi",
+      "slug": "evardi",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/evardi",
+      "changed_fields": [
+        "one_liner"
+      ],
+      "changes": {
+        "one_liner": {
+          "before": "Agents that engineer the grid edge",
+          "after": "Automating outage engineering for the electric grid"
+        }
+      }
+    },
+    {
+      "id": 35521,
+      "name": "ORO AI",
+      "slug": "oro-ai",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/oro-ai",
+      "changed_fields": [
+        "all_locations",
+        "long_description",
+        "one_liner",
         "regions"
       ],
       "changes": {
         "all_locations": {
-          "before": "ZH, Switzerland",
+          "before": "Vancouver, BC, Canada",
           "after": "San Francisco, CA, USA"
+        },
+        "long_description": {
+          "before": "ORO AI is an applied AI research lab building high-fidelity simulation environments to teach AI to run autonomous businesses. We ground these simulation in real data to teach AI the tacit knowledge required to run safe and profitable businesses.\r\n\r\nOur first public benchmark, SMB Bench, puts a frontier model in charge of a produce wholesaler's buying desk for a simulated 90-day quarter, where shortages and supplier failures have delayed effects. The report, leaderboard and every run are available: https://oroagents.com/benchmarks/smb-bench\r\n\r\nSMB Bench is a step toward our longer-term goal of having AI as an independent economic actor.",
+          "after": "AI mastered chess and coding because it had a practice mode. Models could play millions of games and immediately see whether they won or lost. Real businesses have no practice mode, because you cannot let an AI bankrupt a company just to learn.\n\nORO AI is building the simulation layer for autonomous businesses. We turn real-world operations into realistic software simulations where a decision made today shapes results weeks later.\n\nFrontier AI labs use our simulations to find where their models break and train those gaps away. Enterprises use the same simulations to test business decisions, cut costs, grow revenue, and move toward AI-native operations without risking live customers.\n\nOur first public benchmark, SMB Bench, puts frontier models in charge of a 90-day produce wholesaler buying desk to measure business judgment. You can explore the benchmark, leaderboard, and paper at https://oroagents.com/benchmarks/smb-bench."
+        },
+        "one_liner": {
+          "before": "Teaching AI the judgment to run businesses",
+          "after": "The simulation layer for autonomous businesses"
         },
         "regions": {
           "before": [
-            "Switzerland",
-            "Europe"
+            "Canada",
+            "America / Canada"
           ],
           "after": [
             "United States of America",
@@ -518,50 +555,303 @@
       }
     },
     {
-      "id": 37434,
-      "name": "Ascenix",
-      "slug": "ascenix",
+      "id": 35523,
+      "name": "twentyfour26",
+      "slug": "twentyfour26",
       "batch": "Fall 2026",
-      "url": "https://www.ycombinator.com/companies/ascenix",
+      "url": "https://www.ycombinator.com/companies/twentyfour26",
       "changed_fields": [
         "one_liner"
       ],
       "changes": {
         "one_liner": {
-          "before": "Custom software for senior care facilities.",
-          "after": "Agents to autonomously run senior homes"
+          "before": "Building Autonomous Factories in America, Starting with On-Demand CNC…",
+          "after": "Autonomous factories in America making machined parts in 24 hours."
         }
       }
     },
     {
-      "id": 37665,
-      "name": "Contour",
-      "slug": "contourholdings",
+      "id": 35850,
+      "name": "Dreamscale Labs",
+      "slug": "dreamscale-labs",
       "batch": "Fall 2026",
-      "url": "https://www.ycombinator.com/companies/contourholdings",
+      "url": "https://www.ycombinator.com/companies/dreamscale-labs",
       "changed_fields": [
-        "one_liner"
+        "industries",
+        "industry",
+        "subindustry"
       ],
       "changes": {
-        "one_liner": {
-          "before": "AI-native permitting for Data Centers",
-          "after": "AI-native permitting for America's Infrastructure"
+        "industries": {
+          "before": [
+            "Industrials",
+            "Manufacturing and Robotics"
+          ],
+          "after": [
+            "B2B",
+            "Infrastructure"
+          ]
+        },
+        "industry": {
+          "before": "Industrials",
+          "after": "B2B"
+        },
+        "subindustry": {
+          "before": "Industrials -> Manufacturing and Robotics",
+          "after": "B2B -> Infrastructure"
         }
       }
     },
     {
-      "id": 39579,
-      "name": "GatherHQ",
-      "slug": "gatherhq",
+      "id": 36279,
+      "name": "Native",
+      "slug": "native",
       "batch": "Fall 2026",
-      "url": "https://www.ycombinator.com/companies/gatherhq",
+      "url": "https://www.ycombinator.com/companies/native",
       "changed_fields": [
         "one_liner"
       ],
       "changes": {
         "one_liner": {
-          "before": "Applied AI for Enterprise GTM (3x founders, 10x growth, backed by ANT)",
-          "after": "Applied AI for Enterprise GTM (3x founders, 3x exits)"
+          "before": "A proactive marketing assistant for businesses",
+          "after": "Instinct for marketing"
+        }
+      }
+    },
+    {
+      "id": 36444,
+      "name": "Odin Robotics",
+      "slug": "odin-robotics",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/odin-robotics",
+      "changed_fields": [
+        "long_description",
+        "one_liner"
+      ],
+      "changes": {
+        "long_description": {
+          "before": "Odin Robotics deploys robot arms in factories to do repetitive manual work, like machine tending and packing. They work alongside existing machines and people, so factories don't have to redesign their lines. With deterministic controls and learned skills, they're both reliable and flexible.",
+          "after": "Odin's OS connects robots to the rest of the factory (machines, data and software), giving them the context to adapt as production changes."
+        },
+        "one_liner": {
+          "before": "We deploy robots that adapt to high-mix factories.",
+          "after": "Automating existing factories with robots that reprogram themselves."
+        }
+      }
+    },
+    {
+      "id": 36510,
+      "name": "Preload",
+      "slug": "preload",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/preload",
+      "changed_fields": [
+        "industries",
+        "industry",
+        "long_description",
+        "one_liner",
+        "subindustry",
+        "tags"
+      ],
+      "changes": {
+        "industries": {
+          "before": [
+            "B2B"
+          ],
+          "after": [
+            "Healthcare",
+            "Medical Devices"
+          ]
+        },
+        "industry": {
+          "before": "B2B",
+          "after": "Healthcare"
+        },
+        "long_description": {
+          "before": "Designing and iterating a multimodal hardware stack (currently ego + tactile gloves + EMG) to collect rich and scalable datasets for physical AI. Also interested in how we can use this technology to advance surgery.\r\n\r\nBuilt by PhD founders (Johns Hopkins, Caltech) with world-class expertise in brain-computer interfaces (Neuralink, Meta, Paradromics)",
+          "after": "Preload builds wearable sensors that capture what surgeons actually do: egocentric video, forearm EMG, hand pose and per-finger forces, all recorded in sync. Today's surgical AI learns from video alone. Preload adds the force, touch and motor intent that video can't show, building the largest library of surgical expertise for training surgical foundation models and robots.\r\n\r\nBuilt by PhD founders from Johns Hopkins and Caltech who have built brain-computer interfaces at Neuralink, Paradromics and NeuroPace."
+        },
+        "one_liner": {
+          "before": "Multisensory systems (EMG+tactile+video) for training physical AI",
+          "after": "The physical intelligence layer for surgery"
+        },
+        "subindustry": {
+          "before": "B2B",
+          "after": "Healthcare -> Medical Devices"
+        },
+        "tags": {
+          "before": [
+            "Neurotechnology",
+            "Robotics",
+            "Robotic Surgery",
+            "B2B",
+            "AI"
+          ],
+          "after": [
+            "Neurotechnology",
+            "Robotics",
+            "Robotic Surgery",
+            "AI"
+          ]
+        }
+      }
+    },
+    {
+      "id": 36513,
+      "name": "Graphide",
+      "slug": "graphide",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/graphide",
+      "changed_fields": [
+        "long_description",
+        "one_liner",
+        "small_logo_thumb_url"
+      ],
+      "changes": {
+        "long_description": {
+          "before": "Graphide CI runs your CI 10× faster than GitHub runners on enterprise deployments, and our 24/7 agents optimize the CI itself, not just the machines. We cut costs 70%+ for GH (50%+ for most other runners) and take over the ongoing work of optimizing CI, so you can focus on your product.\r\n\r\nWe're faster and cheaper because we own both the hardware and the optimizations and configs that run on it, which lets us do what owning only one could not. A graph of the codebase runs only the tests each change can reach, and we run your tests in parallel, so your CI is limited only by the length of your longest test. Our agents then tune machines, caches and test splits as you add more tests and code over time. We also patch the tests themselves, fixing flakes and adding our own libraries so they run faster and more reliably.\r\n\r\nCoding agents now write more code than teams can check, making verification the new bottleneck. CI is where we start, but we also cover the rest of the verification stack. Our PR review agent runs the old and new code in live environments, finding bugs and proving them by writing tests (50% more bugs found than Greptile on our benchmarks, with 35% fewer false positives). Our visualizer shows data flows and graph-based diffs so you can understand a PR in seconds.\r\n",
+          "after": "Graphide CI runs your GitHub Actions jobs on our runners. Change one line (runs-on: graphide) and a team of AI agents keeps every job fast as your code changes, on every repo, for one fixed monthly price.\n\nMost of the speed comes from the agents, not the machines. They tune runners, caches and test splits, and fix slow and flaky tests, and they keep at it as you add code. Tuned by hand, ten long open-source CI jobs ran 10× to 47× faster than on GitHub's hosted runners (timed 5 Nov 2026; every job and run is on graphide.com). For customers we target 10–20× faster jobs and a CI bill 70% or more lower. These are targets, not guarantees: if a job falls short, we agree a discount until it gets there.\n\nGraphide review is PR review that finds real bugs with few false alarms. It works on its own or beside Graphide CI, at $1 per pull request after the first 10.\n\nCoding agents now write more code than teams can check, so verification is the new bottleneck. Graphide sells that verification, starting with CI and PR review."
+        },
+        "one_liner": {
+          "before": "CI runner with agents that manage your tests. 10x faster and 70%…",
+          "after": "10× faster CI, kept fast by AI agents"
+        },
+        "small_logo_thumb_url": {
+          "before": "https://bookface-images.s3.amazonaws.com/small_logos/6a8a1620a1957b907f1e344c44b332ea9f5af430.png",
+          "after": "https://bookface-images.s3.amazonaws.com/small_logos/1e7803833ec547464054cb24c1b050332b3db097.png"
+        }
+      }
+    },
+    {
+      "id": 36741,
+      "name": "Perit.AI",
+      "slug": "peritai",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/peritai",
+      "changed_fields": [
+        "one_liner"
+      ],
+      "changes": {
+        "one_liner": {
+          "before": "Expert-collected voice, egocentric and RL training data for frontier…",
+          "after": "Expert-collected voice and RL training data for frontier AI labs"
+        }
+      }
+    },
+    {
+      "id": 36775,
+      "name": "Asim",
+      "slug": "asim-group",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/asim-group",
+      "changed_fields": [
+        "small_logo_thumb_url"
+      ],
+      "changes": {
+        "small_logo_thumb_url": {
+          "before": "https://bookface-images.s3.amazonaws.com/small_logos/a3d66de7c8d8809683c96657196dfeabd35eb9bc.png",
+          "after": "https://bookface-images.s3.amazonaws.com/small_logos/84be20657d88ede36001cc9438d34a23b707f2e6.png"
+        }
+      }
+    },
+    {
+      "id": 37273,
+      "name": "Frontrunner",
+      "slug": "frontrunner",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/frontrunner",
+      "changed_fields": [
+        "long_description",
+        "team_size"
+      ],
+      "changes": {
+        "long_description": {
+          "before": "Frontrunner lets GTM teams describe the work they need done and deploy agents that run it, connected to their existing tools and data. Our customers are building agents for everything from inbound lead routing to signal-based outbound and multi-touch attribution. Think Cursor for GTM: the place to engineer your revenue factory. \r\n\r\nGTM engineers and rev ops teams spend their days stitching tools together; and fielding requests from sales and marketing. Each campaign has its own version of who the customer is, what makes a lead qualified, and which signals matter. When the business changes, someone has to update that logic everywhere. Even teams that can build their own tools end up depending on the person who built them to keep everything running.\r\n\r\nNot only does Frontrunner give those agents a shared understanding of your ICP, customers, and gtm motion, but persists that shared understanding automatically when business context changes so that it remains in sync. Sales and marketing build, run, and manage agents against that shared context, using the tools they already know. As prospects move from first touch to closed deal, the results feed back into how agents target, qualify, and engage the next account. Your revenue factory gets smarter with every cycle, optimizing for conversion across the full sales journey.\r\n\r\nOur customers range from AI native startups to agencies running GTM for their clients to established businesses supporting large sales teams. They use Frontrunner to turn their best plays into agents their whole team can use.",
+          "after": "Frontrunner is infrastructure for GTM agents, powered by our demand index that identifies who needs a product, when, and why.\r\n\r\nToday, GTM teams spend their time stitching together fragmented tools, maintaining data pipelines, and manually defining who to target. Even the most sophisticated teams struggle to answer the fundamental question: who is ready to buy our product right now?\r\n\r\nFrontrunner combines internal company data with external signals to uncover latent demand. For our customers, that means finding doctors ready to adopt AI, identifying existing customers ready for an upsell, or uncovering deals their competitors are running.\r\n\r\n Agents operate against a shared understanding of the business, its customers, and its GTM motion, without teams having to maintain that logic across individual tools.\r\n\r\nWe’re displacing the legacy GTM stack. Our ultimate vision is to index the world’s demand and perfectly match supply and demand globally."
+        },
+        "team_size": {
+          "before": 3,
+          "after": 2
+        }
+      }
+    },
+    {
+      "id": 37602,
+      "name": "Superserve",
+      "slug": "superserve",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/superserve",
+      "changed_fields": [
+        "one_liner"
+      ],
+      "changes": {
+        "one_liner": {
+          "before": "Virtual machines for long-running agents",
+          "after": "Virtual machines for long-horizon agents"
+        }
+      }
+    },
+    {
+      "id": 37997,
+      "name": "Phone Harness",
+      "slug": "phone-harness",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/phone-harness",
+      "changed_fields": [
+        "one_liner"
+      ],
+      "changes": {
+        "one_liner": {
+          "before": "Let your agent control your phone",
+          "after": "Let your agent use phones"
+        }
+      }
+    },
+    {
+      "id": 38358,
+      "name": "Plyxl",
+      "slug": "plyxl",
+      "batch": "Winter 2027",
+      "url": "https://www.ycombinator.com/companies/plyxl",
+      "changed_fields": [
+        "one_liner"
+      ],
+      "changes": {
+        "one_liner": {
+          "before": "The workspace that does the work",
+          "after": "Make your company AI native"
+        }
+      }
+    },
+    {
+      "id": 38589,
+      "name": "Keres",
+      "slug": "keres",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/keres",
+      "changed_fields": [
+        "one_liner"
+      ],
+      "changes": {
+        "one_liner": {
+          "before": "Kill the drone, keep the jet. Reusable unmanned interceptors.",
+          "after": "Kill the drone, keep the jet. Reusable, unmanned, jet interceptors."
+        }
+      }
+    },
+    {
+      "id": 40140,
+      "name": "Tesser",
+      "slug": "tesser",
+      "batch": "Winter 2027",
+      "url": "https://www.ycombinator.com/companies/tesser",
+      "changed_fields": [
+        "one_liner"
+      ],
+      "changes": {
+        "one_liner": {
+          "before": "Disposable cloud VMs for development workloads",
+          "after": "Disposable cloud VMs for development"
         }
       }
     },
@@ -572,12 +862,12 @@
       "batch": "Winter 2027",
       "url": "https://www.ycombinator.com/companies/render",
       "changed_fields": [
-        "isHiring"
+        "long_description"
       ],
       "changes": {
-        "isHiring": {
-          "before": false,
-          "after": true
+        "long_description": {
+          "before": "Render is an AI CMO that runs a company's entire marketing. Owners set a budget, and Render does the rest.\r\n\r\nWe're at $1.7M ARR, growing 100% month over month, with 1,000+ paying businesses.\r\n\r\nOwners tell Render what they sell and set a budget. Render decides where to advertise, makes the ads, and keeps moving the money to whatever brings in customers, across Meta, Google, YouTube ads, direct mail, TV, etc. Most businesses can't afford a marketing team, and agencies charge thousands a month to run just one or two channels. Render runs all of them for a fraction of the price.",
+          "after": "Render is an AI CMO that runs a company's entire marketing. Owners set a budget, and Render does the rest.\r\n\r\nWe're at $2M ARR, growing 50% month over month, with 1,200+ paying businesses.\r\n\r\nOwners tell Render what they sell and set a budget. Render decides where to advertise, makes the ads, and keeps moving the money to whatever brings in customers, across Meta, Google, YouTube ads, direct mail, TV, etc. Most businesses can't afford a marketing team, and agencies charge thousands a month to run just one or two channels. Render runs all of them for a fraction of the price."
         }
       }
     }

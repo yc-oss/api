@@ -6636,7 +6636,7 @@
     "website": "https://micora.com",
     "all_locations": "San Francisco, CA, USA",
     "long_description": "Micora re-designed the process of building solar farms to optimize speed to power generation and portability. The product suite combines a palletized solar block, a containerized energy storage system, and low-cost autonomous robots that deploy a solar farm on-site in days to weeks – and pack it back up when needed. \r\n",
-    "one_liner": "Micro-grids in a box deploying industrial power autonomously in weeks",
+    "one_liner": "Terrestrial scale energy developer",
     "team_size": 3,
     "industry": "Industrials",
     "subindustry": "Industrials -> Energy",
@@ -6721,7 +6721,7 @@
     "website": "https://openactuation.com",
     "all_locations": "Los Angeles, CA, USA",
     "long_description": "We design and manufacture high-mix drone motors and robotic actuators in LA.\r\n\r\nDJI, Apple, and Ford don't settle for OTS components. Likewise, the teams that win the Western robotics market will build seamless machines from tightly integrated software and hardware. \r\n\r\nOpen Actuation designs motors and actuators around your robot's unique form factor and mission - then we rapidly bring them to life with proprietary software and tooling geared for high-mix machining and assembly. We've designed and built motors for top drone OEMs and can assemble thousands of motors per month at our first factory in LA.\r\n\r\nWe're doing for motion components what 3D printing has done for structural components. This enables hardware teams to build and iterate at the speed of software so they can create elegant, reliable, ROI-positive robots and win massive markets.",
-    "one_liner": "Quick-turn, purpose-built motors & actuators for all",
+    "one_liner": "Purpose-built, quick-turn robot actuators and drone motors",
     "team_size": 2,
     "industry": "Industrials",
     "subindustry": "Industrials -> Manufacturing and Robotics",
@@ -6944,8 +6944,8 @@
     "long_description": "Dreamscale Labs is building the fastest cloud inference platform for robotics. As complex physical AI models become difficult to fit on expensive on-robot GPUs, we let users offload inference to the cloud and serve them with real-time latency. So far, we've hit 40-50% lower latency than existing neoclouds.\r\n",
     "one_liner": "Cloud inference for robotics",
     "team_size": 4,
-    "industry": "Industrials",
-    "subindustry": "Industrials -> Manufacturing and Robotics",
+    "industry": "B2B",
+    "subindustry": "B2B -> Infrastructure",
     "launched_at": 1788577910,
     "tags": [
       "Robotics",
@@ -6959,8 +6959,8 @@
     "batch": "Fall 2026",
     "status": "Active",
     "industries": [
-      "Industrials",
-      "Manufacturing and Robotics"
+      "B2B",
+      "Infrastructure"
     ],
     "regions": [
       "United States of America",
@@ -7025,8 +7025,8 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/3df37a1fb66526c47cc75fbebe1f480c83847131.png",
     "website": "https://odin-robotics.com",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "Odin Robotics deploys robot arms in factories to do repetitive manual work, like machine tending and packing. They work alongside existing machines and people, so factories don't have to redesign their lines. With deterministic controls and learned skills, they're both reliable and flexible.",
-    "one_liner": "We deploy robots that adapt to high-mix factories.",
+    "long_description": "Odin's OS connects robots to the rest of the factory (machines, data and software), giving them the context to adapt as production changes.",
+    "one_liner": "Automating existing factories with robots that reprogram themselves.",
     "team_size": 2,
     "industry": "Industrials",
     "subindustry": "Industrials -> Manufacturing and Robotics",
@@ -7069,17 +7069,16 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/6b263628afee781ad6a54e9c6db03225c28f419f.png",
     "website": "https://preload.ai",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "Designing and iterating a multimodal hardware stack (currently ego + tactile gloves + EMG) to collect rich and scalable datasets for physical AI. Also interested in how we can use this technology to advance surgery.\r\n\r\nBuilt by PhD founders (Johns Hopkins, Caltech) with world-class expertise in brain-computer interfaces (Neuralink, Meta, Paradromics)",
-    "one_liner": "Multisensory systems (EMG+tactile+video) for training physical AI",
+    "long_description": "Preload builds wearable sensors that capture what surgeons actually do: egocentric video, forearm EMG, hand pose and per-finger forces, all recorded in sync. Today's surgical AI learns from video alone. Preload adds the force, touch and motor intent that video can't show, building the largest library of surgical expertise for training surgical foundation models and robots.\r\n\r\nBuilt by PhD founders from Johns Hopkins and Caltech who have built brain-computer interfaces at Neuralink, Paradromics and NeuroPace.",
+    "one_liner": "The physical intelligence layer for surgery",
     "team_size": 3,
-    "industry": "B2B",
-    "subindustry": "B2B",
+    "industry": "Healthcare",
+    "subindustry": "Healthcare -> Medical Devices",
     "launched_at": 1791309539,
     "tags": [
       "Neurotechnology",
       "Robotics",
       "Robotic Surgery",
-      "B2B",
       "AI"
     ],
     "tags_highlighted": [],
@@ -7089,7 +7088,8 @@
     "batch": "Fall 2026",
     "status": "Active",
     "industries": [
-      "B2B"
+      "Healthcare",
+      "Medical Devices"
     ],
     "regions": [
       "United States of America",
@@ -7155,7 +7155,7 @@
     "name": "Asim",
     "slug": "asim-group",
     "former_names": [],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/a3d66de7c8d8809683c96657196dfeabd35eb9bc.png",
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/84be20657d88ede36001cc9438d34a23b707f2e6.png",
     "website": "https://www.asim-group.com",
     "all_locations": "San Francisco, CA, USA",
     "long_description": "Asim is building standardized benchmarks for physical intelligence, helping robotics companies understand their robots’ capabilities and safety limits before deployment.\r\nWe test real robots under changing physical conditions, varying shape, weight, friction and material, to identify where performance breaks down and give engineers actionable feedback.\r\n\r\nOur four founders include three PhD researchers, two specializing in robotics, with backgrounds at Sony and NASA JPL and two RoboCup@Home championship wins.\r\n\r\nOur ambition is to become the standard robotics teams use to measure progress and assess readiness for deployment.",
