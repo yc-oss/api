@@ -4520,50 +4520,6 @@
     "api": "https://yc-oss.github.io/api/batches/spring-2025/postlet.json"
   },
   {
-    "id": 30513,
-    "name": "Eloquent AI",
-    "slug": "eloquent-ai",
-    "former_names": [],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/af87e3855cde7932b789b7149e717ec9f587f704.png",
-    "website": "https://www.eloquentai.co/",
-    "all_locations": "San Francisco, CA, USA",
-    "long_description": "We automate complex, regulated operations in financial services—no APIs, no engineering required.\r\nWe hit $500K ARR in just four weeks because customers deploy instantly.\r\nOur AI Operator learns by observing existing workflows and SOPs, securely controlling browser and desktop applications to automate up to 96% of tasks.\r\n",
-    "one_liner": "The AI Operator for Financial Services",
-    "team_size": 5,
-    "industry": "B2B",
-    "subindustry": "B2B",
-    "launched_at": 1743955975,
-    "tags": [
-      "Fintech",
-      "B2B",
-      "Enterprise",
-      "AI"
-    ],
-    "tags_highlighted": [],
-    "top_company": false,
-    "isHiring": true,
-    "nonprofit": false,
-    "batch": "Spring 2025",
-    "status": "Active",
-    "industries": [
-      "B2B"
-    ],
-    "regions": [
-      "United States of America",
-      "America / Canada",
-      "Remote",
-      "Partly Remote"
-    ],
-    "stage": "Early",
-    "partners": "Tom",
-    "app_video_public": false,
-    "demo_day_video_public": false,
-    "app_answers": null,
-    "question_answers": false,
-    "url": "https://www.ycombinator.com/companies/eloquent-ai",
-    "api": "https://yc-oss.github.io/api/batches/spring-2025/eloquent-ai.json"
-  },
-  {
     "id": 30596,
     "name": "Adaptional",
     "slug": "adaptional",
@@ -5255,7 +5211,7 @@
       "United States of America",
       "America / Canada"
     ],
-    "stage": "Early",
+    "stage": "Growth",
     "partners": "David",
     "app_video_public": false,
     "demo_day_video_public": false,
@@ -5263,6 +5219,53 @@
     "question_answers": false,
     "url": "https://www.ycombinator.com/companies/se3-labs",
     "api": "https://yc-oss.github.io/api/batches/fall-2026/se3-labs.json"
+  },
+  {
+    "id": 35126,
+    "name": "Armorer Labs",
+    "slug": "armorer-labs",
+    "former_names": [
+      "Armorer Labs",
+      "Odin Robotics"
+    ],
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/9fd9c58c48b1017644c81d6d495140aab28b5782.png",
+    "website": "https://armorerlabs.com",
+    "all_locations": "San Francisco, CA, USA",
+    "long_description": "Armorer secures the AI agents companies build for themselves, wherever one bad agent action can move money or expose customer data. Armorer keeps attacking your applications the way real attackers do, fixes what it finds and enforces those fixes at runtime. Your team approves every change.\r\n\r\n\"The problem I have with most security solutions is they come along and give me another problem to go and fix. You've actually solved the problem.\" Gaetan Licci, Director of Engineering, Just Eat Takeaway.com\r\n\r\nArmorer has completed a SOC 2 audit. Armorer is partnering with the Center for Internet Security (CIS) to define a new standard for securing AI agents. In our tests, Armorer's proprietary detection models lead on six public benchmarks (Jayavibhav, deepset, S-Labs, xTRam1, jackhhao and Gretel PII), while being 88x faster than JEV.\r\n\r\nDaniel Begimher (CEO), former Head of Global AppSec at AWS, led development of AWS Security Incident Response's AI investigative agent through its public launch. He created ASH, an open-source code scanner with 200K+ monthly clones, and is first author of SIR-Bench, a novel approach for evaluating AI agents for security. Cristian Leo (CTO), former AI Security Science Lead at AWS, is first author of ThreatForest, which they presented at Black Hat USA 2026. Armorer is backed by YC and Paul Vixie, former AWS VP and Internet Hall of Fame inductee.",
+    "one_liner": "AI agent security for regulated industries",
+    "team_size": 2,
+    "industry": "B2B",
+    "subindustry": "B2B -> Security",
+    "launched_at": 1792423718,
+    "tags": [
+      "DevSecOps",
+      "Cybersecurity",
+      "Enterprise",
+      "Defense",
+      "AI"
+    ],
+    "tags_highlighted": [],
+    "top_company": false,
+    "isHiring": false,
+    "nonprofit": false,
+    "batch": "Fall 2026",
+    "status": "Active",
+    "industries": [
+      "B2B",
+      "Security"
+    ],
+    "regions": [
+      "United States of America",
+      "America / Canada"
+    ],
+    "stage": "Early",
+    "partners": "Kulveer",
+    "app_video_public": false,
+    "demo_day_video_public": false,
+    "app_answers": null,
+    "question_answers": false,
+    "url": "https://www.ycombinator.com/companies/armorer-labs",
+    "api": "https://yc-oss.github.io/api/batches/fall-2026/armorer-labs.json"
   },
   {
     "id": 35191,
@@ -5453,7 +5456,7 @@
     "website": "https://0.security",
     "all_locations": "San Francisco, CA, USA",
     "long_description": "0.security helps software companies, large enterprises and critical infrastructure providers find & fix security risks. With our open-source software infrastructure, enterprises can build & deploy AI security agents in their own environments with full control over their data and operations.\r\n\r\nWe just passed 1.5k GitHub stars, including engineers at Spotify, Palo Alto Networks, Microsoft, Google, Wiz, Red Hat, Mistral AI, and Dan Guido (CEO Trail of Bits). Our agents have found & fixed 30+ previously unknown vulnerabilities (0-days) in the Linux kernel, which runs on 3B+ devices, and 500+ CVEs including in government code from multiple countries. We work with critical infrastructure providers, large enterprise and are partnered with EY and defense organizations\r\n\r\nMost AI security tools are cloud-based black boxes that enterprises can’t safely deploy across sensitive infrastructure. We solve this with open-source, self-hosted agents. Engineers adopt us for free, and enterprises pay to deploy and manage agents across their environments.\r\n\r\nGlobal cybersecurity spending is projected to exceed $300 billion in 2026. We start with critical infrastructure providers, then expand across enterprise security workflows.\r\n\r\nBoth founders have built companies, won startup awards, and competed at the highest national level in sports. Doruk led Cyber & Autonomous Systems for the Swiss Mars Rover Team and co-founded Soothe Studios. Fabian co-founded the institutional quant fund Mellivora Capital and helped grow Crypto Finance (acq. by Deutsche Börse Group) from 10 to 100+ employees. Doruk is a former Swiss table tennis champion & trainer; Fabian is a former Swiss trampoline gymnastics champion.",
-    "one_liner": "Sovereign AI security agents for enterprise",
+    "one_liner": "Open-source AI security agents for enterprise",
     "team_size": 2,
     "industry": "B2B",
     "subindustry": "B2B -> Security",

@@ -729,7 +729,7 @@
     ],
     "tags_highlighted": [],
     "top_company": false,
-    "isHiring": true,
+    "isHiring": false,
     "nonprofit": false,
     "batch": "Fall 2025",
     "status": "Active",
@@ -799,6 +799,50 @@
     "api": "https://yc-oss.github.io/api/batches/summer-2025/albacore-inc.json"
   },
   {
+    "id": 30781,
+    "name": "Duranium",
+    "slug": "duranium",
+    "former_names": [],
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/99fff96a7fb66bcc337e5595bee8c8f3cc5459d3.png",
+    "website": "https://www.duranium.co/",
+    "all_locations": "San Francisco, CA, USA",
+    "long_description": "Duranium is building the next great American light-metals company, modernizing how magnesium and aluminum are made and integrating the entire value chain from domestic feedstocks to primary magnesium and aluminum, specialty alloys, and, over time, finished components.\r\n\r\nWe are advancing a known metallurgical pathway for both magnesium and aluminum: converting metal oxides into chlorides, then producing metal through molten-salt electrolysis. \r\n\r\nOur Oakland team went from an empty warehouse to a pilot facility producing independently verified 99.9%-pure magnesium in five months.\r\n\r\nWe’re now scaling magnesium production, establishing our own specialty-alloy capabilities, and developing a more energy-efficient aluminum process, with the longer-term goal of bypassing conventional refining and processing domestic ores directly.\r\n\r\nBy controlling feedstock purity, metal processing, alloy chemistry, and final manufacturing, we can tailor products to customer needs, use real-world performance to continuously improve our materials and processes, and capture more value at every stage.",
+    "one_liner": "Building the next great American light-metals company (Mg + Al)",
+    "team_size": 14,
+    "industry": "Industrials",
+    "subindustry": "Industrials -> Manufacturing and Robotics",
+    "launched_at": 1757191317,
+    "tags": [
+      "Hard Tech",
+      "Manufacturing",
+      "Climate",
+      "Advanced Materials",
+      "Defense"
+    ],
+    "tags_highlighted": [],
+    "top_company": false,
+    "isHiring": false,
+    "nonprofit": false,
+    "batch": "Summer 2025",
+    "status": "Active",
+    "industries": [
+      "Industrials",
+      "Manufacturing and Robotics"
+    ],
+    "regions": [
+      "United States of America",
+      "America / Canada"
+    ],
+    "stage": "Early",
+    "partners": "Tyler",
+    "app_video_public": false,
+    "demo_day_video_public": false,
+    "app_answers": null,
+    "question_answers": false,
+    "url": "https://www.ycombinator.com/companies/duranium",
+    "api": "https://yc-oss.github.io/api/batches/summer-2025/duranium.json"
+  },
+  {
     "id": 30881,
     "name": "Wardstone",
     "slug": "wardstone",
@@ -849,7 +893,7 @@
       "Bucinator"
     ],
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/4443807fceed8c4c07d359095cd0ddfa3435352b.png",
-    "website": "https://lakonia.us.com",
+    "website": null,
     "all_locations": "San Francisco, CA, USA",
     "long_description": "Lakonia is building an AI-powered command and control platform for law enforcement and the military. Our AI transcribes radio communications, analyzes them, and then synthesizes information for commanders/dispatchers and operators to act on.",
     "one_liner": "Delivering AI-powered situational awareness in tactical environments.",
@@ -1642,6 +1686,53 @@
     "api": "https://yc-oss.github.io/api/batches/fall-2026/central-blue.json"
   },
   {
+    "id": 35126,
+    "name": "Armorer Labs",
+    "slug": "armorer-labs",
+    "former_names": [
+      "Armorer Labs",
+      "Odin Robotics"
+    ],
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/9fd9c58c48b1017644c81d6d495140aab28b5782.png",
+    "website": "https://armorerlabs.com",
+    "all_locations": "San Francisco, CA, USA",
+    "long_description": "Armorer secures the AI agents companies build for themselves, wherever one bad agent action can move money or expose customer data. Armorer keeps attacking your applications the way real attackers do, fixes what it finds and enforces those fixes at runtime. Your team approves every change.\r\n\r\n\"The problem I have with most security solutions is they come along and give me another problem to go and fix. You've actually solved the problem.\" Gaetan Licci, Director of Engineering, Just Eat Takeaway.com\r\n\r\nArmorer has completed a SOC 2 audit. Armorer is partnering with the Center for Internet Security (CIS) to define a new standard for securing AI agents. In our tests, Armorer's proprietary detection models lead on six public benchmarks (Jayavibhav, deepset, S-Labs, xTRam1, jackhhao and Gretel PII), while being 88x faster than JEV.\r\n\r\nDaniel Begimher (CEO), former Head of Global AppSec at AWS, led development of AWS Security Incident Response's AI investigative agent through its public launch. He created ASH, an open-source code scanner with 200K+ monthly clones, and is first author of SIR-Bench, a novel approach for evaluating AI agents for security. Cristian Leo (CTO), former AI Security Science Lead at AWS, is first author of ThreatForest, which they presented at Black Hat USA 2026. Armorer is backed by YC and Paul Vixie, former AWS VP and Internet Hall of Fame inductee.",
+    "one_liner": "AI agent security for regulated industries",
+    "team_size": 2,
+    "industry": "B2B",
+    "subindustry": "B2B -> Security",
+    "launched_at": 1792423718,
+    "tags": [
+      "DevSecOps",
+      "Cybersecurity",
+      "Enterprise",
+      "Defense",
+      "AI"
+    ],
+    "tags_highlighted": [],
+    "top_company": false,
+    "isHiring": false,
+    "nonprofit": false,
+    "batch": "Fall 2026",
+    "status": "Active",
+    "industries": [
+      "B2B",
+      "Security"
+    ],
+    "regions": [
+      "United States of America",
+      "America / Canada"
+    ],
+    "stage": "Early",
+    "partners": "Kulveer",
+    "app_video_public": false,
+    "demo_day_video_public": false,
+    "app_answers": null,
+    "question_answers": false,
+    "url": "https://www.ycombinator.com/companies/armorer-labs",
+    "api": "https://yc-oss.github.io/api/batches/fall-2026/armorer-labs.json"
+  },
+  {
     "id": 35457,
     "name": "Kairox Systems",
     "slug": "kairox-systems",
@@ -1744,7 +1835,7 @@
     "website": "https://0.security",
     "all_locations": "San Francisco, CA, USA",
     "long_description": "0.security helps software companies, large enterprises and critical infrastructure providers find & fix security risks. With our open-source software infrastructure, enterprises can build & deploy AI security agents in their own environments with full control over their data and operations.\r\n\r\nWe just passed 1.5k GitHub stars, including engineers at Spotify, Palo Alto Networks, Microsoft, Google, Wiz, Red Hat, Mistral AI, and Dan Guido (CEO Trail of Bits). Our agents have found & fixed 30+ previously unknown vulnerabilities (0-days) in the Linux kernel, which runs on 3B+ devices, and 500+ CVEs including in government code from multiple countries. We work with critical infrastructure providers, large enterprise and are partnered with EY and defense organizations\r\n\r\nMost AI security tools are cloud-based black boxes that enterprises can’t safely deploy across sensitive infrastructure. We solve this with open-source, self-hosted agents. Engineers adopt us for free, and enterprises pay to deploy and manage agents across their environments.\r\n\r\nGlobal cybersecurity spending is projected to exceed $300 billion in 2026. We start with critical infrastructure providers, then expand across enterprise security workflows.\r\n\r\nBoth founders have built companies, won startup awards, and competed at the highest national level in sports. Doruk led Cyber & Autonomous Systems for the Swiss Mars Rover Team and co-founded Soothe Studios. Fabian co-founded the institutional quant fund Mellivora Capital and helped grow Crypto Finance (acq. by Deutsche Börse Group) from 10 to 100+ employees. Doruk is a former Swiss table tennis champion & trainer; Fabian is a former Swiss trampoline gymnastics champion.",
-    "one_liner": "Sovereign AI security agents for enterprise",
+    "one_liner": "Open-source AI security agents for enterprise",
     "team_size": 2,
     "industry": "B2B",
     "subindustry": "B2B -> Security",
@@ -1863,6 +1954,50 @@
     "question_answers": true,
     "url": "https://www.ycombinator.com/companies/foreshadow-industries",
     "api": "https://yc-oss.github.io/api/batches/fall-2026/foreshadow-industries.json"
+  },
+  {
+    "id": 37797,
+    "name": "STASIS",
+    "slug": "stasis",
+    "former_names": [],
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/670dd0e2fb9cb21d4541907259f19468dcbf4a1f.png",
+    "website": "https://www.wearstasis.com/",
+    "all_locations": "San Francisco, CA, USA",
+    "long_description": "STASIS is building the WHOOP for your eyes and brain: smart glasses that track eye movements and temple blood flow to measure cognitive performance, visual fatigue, and sleep like no other wearable. Starting with pilots with pro teams across MLB, NFL, NHL, demoed to the U.S. military for intent of 100k+ units, and then going to consumers. Bryan Johnson is our first beta-tester and our two launch posts have gotten 5M views in 48 hrs, selling out our first batch of preorders. \r\n\r\nYour eyes are the only place where the brain is directly visible. How your eyes move, blink, and focus are among the earliest signals of fatigue, cognitive load, poor sleep, myopia, dry eyes, concussion, and neurological decline. But today, those signals only get measured in a clinic, for a few minutes, once every year or two. STASIS puts that measurement into smart glasses. Our six sensors capture eye movements continuously, and our models, trained on 550B+ datapoints of the eye turn them into cognitive load, visual health, and sleep scores with 92%+ accuracy.\r\n\r\nSoham (CEO) spent three years at Mayo Clinic's Neurology-AI research team building models to track Alzhiemer's from eye movements. Neil (CTO) holds four IoT patents and IEEE publications. Both studied at UC Berkeley and previously cofounded a GlaucoNova Labs, ultrasound-embedded smart glasses for eye-pressure monitoring, raising $50k in grants.",
+    "one_liner": "Smart glasses reading the brain via eye movements",
+    "team_size": 2,
+    "industry": "Consumer",
+    "subindustry": "Consumer -> Consumer Electronics",
+    "launched_at": 1792723639,
+    "tags": [
+      "Hard Tech",
+      "Neurotechnology",
+      "Digital Health",
+      "Defense",
+      "AI"
+    ],
+    "tags_highlighted": [],
+    "top_company": false,
+    "isHiring": false,
+    "nonprofit": false,
+    "batch": "Fall 2026",
+    "status": "Active",
+    "industries": [
+      "Consumer",
+      "Consumer Electronics"
+    ],
+    "regions": [
+      "United States of America",
+      "America / Canada"
+    ],
+    "stage": "Early",
+    "partners": "Kulveer",
+    "app_video_public": false,
+    "demo_day_video_public": false,
+    "app_answers": null,
+    "question_answers": false,
+    "url": "https://www.ycombinator.com/companies/stasis",
+    "api": "https://yc-oss.github.io/api/batches/fall-2026/stasis.json"
   },
   {
     "id": 38589,
