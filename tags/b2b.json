@@ -6433,17 +6433,19 @@
   },
   {
     "id": 12659,
-    "name": "Hatchways",
-    "slug": "hatchways",
-    "former_names": [],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/55a1d205a4314f3f88f9fbc01e898edd5701e951.png",
-    "website": "http://www.hatchways.io",
+    "name": "Bento",
+    "slug": "onbento",
+    "former_names": [
+      "Hatchways"
+    ],
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/2d34abb238cfe6ec46a11f0616cf4d15b2cc59b2.png",
+    "website": "https://www.onbento.com/",
     "all_locations": "Toronto, ON, Canada",
-    "long_description": "Easily customize GitHub-based technical assessments, where candidates can complete tasks like reviewing code, submitting a pull request, or improving a system’s design. Hatchways helps you build a state-of-the-art practical interview process that is customized to your role while saving you engineering interview load along the way.",
-    "one_liner": "We make engineering interviewing look more like real work.",
-    "team_size": 8,
-    "industry": "B2B",
-    "subindustry": "B2B -> Recruiting and Talent",
+    "long_description": "Bento is an AI platform 200K+ creators use to automate their sales and business operations. ",
+    "one_liner": "Where creators go to land brand deals. ",
+    "team_size": 6,
+    "industry": "Consumer",
+    "subindustry": "Consumer -> Job and Career Services",
     "launched_at": 1556763610,
     "tags": [
       "B2B",
@@ -6459,8 +6461,8 @@
     "batch": "Summer 2019",
     "status": "Active",
     "industries": [
-      "B2B",
-      "Recruiting and Talent"
+      "Consumer",
+      "Job and Career Services"
     ],
     "regions": [
       "Canada",
@@ -6469,13 +6471,13 @@
       "Partly Remote"
     ],
     "stage": "Early",
-    "partners": "Unspecified",
+    "partners": "Thomson",
     "app_video_public": false,
     "demo_day_video_public": false,
     "app_answers": null,
     "question_answers": false,
-    "url": "https://www.ycombinator.com/companies/hatchways",
-    "api": "https://yc-oss.github.io/api/batches/summer-2019/hatchways.json"
+    "url": "https://www.ycombinator.com/companies/onbento",
+    "api": "https://yc-oss.github.io/api/batches/summer-2019/onbento.json"
   },
   {
     "id": 12661,
@@ -20700,7 +20702,7 @@
     ],
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/a54413dcb3bda96eb7f8d5f729b2f2827a3dd276.png",
     "website": "https://www.axross.co/",
-    "all_locations": "Singapore, Singapore; Jakarta, Jakarta, Indonesia",
+    "all_locations": "Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia; Jakarta, Jakarta, Indonesia",
     "long_description": "At Axross, we specialize in delivering AI-driven HVAC control systems designed to enhance energy efficiency and reduce operational costs for manufacturers. Our solutions are tailored to meet the stringent requirements of industries, where maintaining precise environmental conditions is critical.\r\n\r\nWith a team of experts in AI, data science, and industrial systems, Axross is committed to providing reliable, scalable solutions that help manufacturers achieve their energy efficiency goals and support sustainable practices.",
     "one_liner": "AI-driven HVAC control system for improved energy performance",
     "team_size": 10,
@@ -20723,7 +20725,7 @@
       "Engineering, Product and Design"
     ],
     "regions": [
-      "Singapore",
+      "Malaysia",
       "Indonesia",
       "Southeast Asia",
       "Remote",
@@ -26194,17 +26196,17 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/5fda9dc0196ef666a5a460e8ffbc29dddfc27396.png",
     "website": "https://midplane.ai/",
     "all_locations": "Berlin, Berlin, Germany; Remote",
-    "long_description": "Companies are connecting AI coding agents like Cursor and Claude directly to their databases — where one wrong command can delete data or leak customer records. Midplane sits in between and controls what each agent is allowed to do: it blocks dangerous queries, hides sensitive data, and keeps a record of everything the agent touches. It’s open source, and runs either as a hosted service or on your own servers.",
-    "one_liner": "The safety layer between AI agents and your database",
+    "long_description": "Midplane is the data access layer for AI agents. Your team asks Claude, ChatGPT or Cursor “what was MRR last month?” and gets a trusted answer, read live from your Postgres or MySQL database with one definition for every metric. Queries run read-only as the person asking, limited to the tables and masked columns they may see, and every query is logged. No more exports pasted into a chat.",
+    "one_liner": "Every AI agent gets trusted answers from your databases.",
     "team_size": 2,
     "industry": "B2B",
-    "subindustry": "B2B -> Engineering, Product and Design",
+    "subindustry": "B2B -> Analytics",
     "launched_at": 1658837091,
     "tags": [
-      "Generative AI",
       "B2B",
       "Productivity",
       "Data Engineering",
+      "Data Visualization",
       "AI"
     ],
     "tags_highlighted": [],
@@ -26215,7 +26217,7 @@
     "status": "Active",
     "industries": [
       "B2B",
-      "Engineering, Product and Design"
+      "Analytics"
     ],
     "regions": [
       "Germany",
@@ -26518,9 +26520,9 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/2a2858087cb4a0409dfdf9550fd470d4f1798ec6.png",
     "website": "https://juicebox.ai/",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "Juicebox is on a mission to help teams win the talent war.\r\n\r\nIn the age of AI, human ingenuity is the ultimate scarce resource. Recruiting is a zero-sum game where you either compete or lose.\r\n\r\nTeams at Ramp, Notion, and leading AI labs use Juicebox to power their hiring, alongside 5,000+ customers from early-stage startups to Fortune 500 companies.\r\n\r\nWe’re on the path to $100M in ARR with 20%+ monthly growth, powering thousands of searches every day and making Juicebox one of the fastest-growing AI SaaS companies in the world. In 2026, Juicebox was named to Forbes’ Next Billion-Dollar Startups list and LinkedIn’s Top Startups list.\r\n\r\nJuicebox has raised $116M in funding, including a $30M Series A led by Sequoia Capital and an $80M Series B led by DST Global. NFDG lead out seed round, and additional investors include Y Combinator, Coatue, BOND, Lux Capital, Verified Capital, and Committed Capital.",
+    "long_description": "Juicebox is on a mission to help teams win the talent war.\r\n\r\nIn the age of AI, human ingenuity is the ultimate scarce resource. Recruiting is a zero-sum game where you either compete or lose.\r\n\r\nTeams at Ramp, Notion, and leading AI labs use Juicebox to power their hiring, alongside 5,000+ customers from early-stage startups to Fortune 500 companies.\r\n\r\nWe’re on the path to $100M in ARR with 20%+ monthly growth, powering thousands of searches every day and making Juicebox one of the fastest-growing AI SaaS companies in the world. In 2026, Juicebox was named to Forbes’ Next Billion-Dollar Startups list and LinkedIn’s Top Startups list.\r\n\r\nJuicebox has raised $116M in funding, including a $30M Series A led by Sequoia Capital and an $80M Series B led by DST Global. NFDG lead out seed round, and additional investors include Y Combinator, Coatue, BOND, Lux Capital, Verified Capital, and Committed Capital.\r\n\r\nWe're hiring in SF, NYC, and London! \r\n\r\nJoin us: https://juicebox.ai/careers",
     "one_liner": "AI Agents for Recruiting",
-    "team_size": 100,
+    "team_size": 130,
     "industry": "B2B",
     "subindustry": "B2B -> Recruiting and Talent",
     "launched_at": 1659905940,
@@ -28291,7 +28293,7 @@
     "website": "",
     "all_locations": "Pune, MH, India",
     "long_description": "",
-    "one_liner": "World Models for Precision Manufacturing",
+    "one_liner": "Process Optimization AI for Precision Manufacturing",
     "team_size": 2,
     "industry": "B2B",
     "subindustry": "B2B -> Engineering, Product and Design",
@@ -37214,7 +37216,7 @@
     "isHiring": false,
     "nonprofit": false,
     "batch": "Winter 2024",
-    "status": "Active",
+    "status": "Inactive",
     "industries": [
       "B2B"
     ],
@@ -38159,7 +38161,7 @@
     "all_locations": "New York City, NY, USA",
     "long_description": "Forge manages international logistics for business around the world. We’re an AI native freight forwarder, customs broker, and tariff expert.\r\n\r\nWe’re growing rapidly and support small mom and pop business to the Fortune 1000s, including companies like Allegiant Airlines, Malbon Golf, and R.E.M. beauty.\r\n\r\nForge has raised capital from world class investors including Google, Y-Combinator, and Gradient Ventures.",
     "one_liner": "AI native freight forwarder and customs broker",
-    "team_size": 7,
+    "team_size": 10,
     "industry": "B2B",
     "subindustry": "B2B -> Supply Chain and Logistics",
     "launched_at": 1705516248,
@@ -41497,7 +41499,7 @@
     ],
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/8071a4dd821b17c48fe53b21be58c8dd37534c31.png",
     "website": "https://vespper.com/?utm_source=ycombinator.com",
-    "all_locations": "San Francisco, CA, USA; Remote",
+    "all_locations": "Tel Aviv-Yafo, Tel Aviv District, Israel; Remote",
     "long_description": "The best DOCX MCP for agents. \r\nread and edit docx without having you agents deal with XML. Save on cost, enjoy improved performance.\r\nPerfect for regulatory, compliance and legal agent builders dealing with documentation",
     "one_liner": "The best DOCX MCP for agents to edit microsoft word documents",
     "team_size": 2,
@@ -41522,8 +41524,8 @@
       "Productivity"
     ],
     "regions": [
-      "United States of America",
-      "America / Canada",
+      "Israel",
+      "Middle East and North Africa",
       "Remote",
       "Fully Remote"
     ],
@@ -43244,9 +43246,9 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/3ee72e2d0f729f9fecd56cec594e37086a27cff9.png",
     "website": "https://infinite.net",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "Infinite is a stablecoin payment processor. We offer businesses turnkey APIs and SDKs to instantly move money anywhere in the world at a fraction of the cost of traditional solutions.",
-    "one_liner": "Global B2B Stablecoin Processor",
-    "team_size": 4,
+    "long_description": "Infinite combines AI-native compliance and payments to help global businesses open bank accounts and move money faster for themselves and their customers.",
+    "one_liner": "AI-native payments & compliance for global business",
+    "team_size": 8,
     "industry": "Fintech",
     "subindustry": "Fintech -> Payments",
     "launched_at": 1739870082,
@@ -43268,7 +43270,9 @@
     ],
     "regions": [
       "United States of America",
-      "America / Canada"
+      "America / Canada",
+      "Remote",
+      "Partly Remote"
     ],
     "stage": "Early",
     "partners": "Brad",
@@ -44377,7 +44381,7 @@
     ],
     "tags_highlighted": [],
     "top_company": false,
-    "isHiring": true,
+    "isHiring": false,
     "nonprofit": false,
     "batch": "Spring 2025",
     "status": "Active",
@@ -45257,15 +45261,14 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/1c746a958222a919c90dfff3a0cd3a949fa81bcc.png",
     "website": "https://withasync.com",
     "all_locations": "New York City, NY, USA",
-    "long_description": "Async builds AI agents that run businesses.",
-    "one_liner": "AI agents that run businesses",
+    "long_description": "",
+    "one_liner": "",
     "team_size": 2,
     "industry": "B2B",
     "subindustry": "B2B",
     "launched_at": 1750879126,
     "tags": [
-      "B2B",
-      "AI"
+      "B2B"
     ],
     "tags_highlighted": [],
     "top_company": false,
@@ -48755,7 +48758,7 @@
     "website": "https://www.withsherpa.ai/",
     "all_locations": "San Francisco, CA, USA",
     "long_description": "Sherpa lets marketing teams run their website from Claude, ChatGPT or any AI agent, with the guardrails of a CMS. We give your agent 200+ tools to build, publish and test, move your site off Webflow, Framer or WordPress into custom code you own, then it improves itself every week with analytics, A/B testing, SEO and more.",
-    "one_liner": "Make websites improve themselves.",
+    "one_liner": "Marketing websites agents can run",
     "team_size": 2,
     "industry": "B2B",
     "subindustry": "B2B",
@@ -50648,7 +50651,7 @@
     "top_company": false,
     "isHiring": false,
     "nonprofit": false,
-    "batch": "Fall 2026",
+    "batch": "Winter 2027",
     "status": "Active",
     "industries": [
       "Fintech",
@@ -50665,7 +50668,7 @@
     "app_answers": null,
     "question_answers": false,
     "url": "https://www.ycombinator.com/companies/risklytics",
-    "api": "https://yc-oss.github.io/api/batches/fall-2026/risklytics.json"
+    "api": "https://yc-oss.github.io/api/batches/winter-2027/risklytics.json"
   },
   {
     "id": 32682,
@@ -51626,8 +51629,8 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/e30db37d0cbb762632d614afb3918a8e0b4131cb.png",
     "website": "https://saccade.health",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "Alzheimer's testing today is bottlenecked around the onset of symptoms, when the damage is already done. Current treatments, including the FDA-approved drugs released in 2024, don't reverse the disease; they only slow it down. Earlier detection means earlier intervention.\r\n\r\nEye movement changes linked to Alzheimer's surface sooner than any other biomarker, up to 15 years before symptoms appear.\r\n\r\nWe deliver a 15-minute VR assessment delivered to patients in longevity clinics:\r\n• Tasks: patients perform visual tasks designed by neurologists to trigger a distinct oculomotor response in people with Alzheimer's or on its path\r\n• Hardware: our patent-pending attachment connects to any VR headset on the market and captures these eye movement patterns.\r\n• Analysis: the patterns are compared against our ML model to produce a risk analysis.\r\n\r\nOnce classified, patients can access new interventions, such as the FDA-approved drugs. They're also referred to longevity practices, neurology practices or both, depending on their stage of decline.\r\n\r\nTesting for the earliest biomarkers allows the earliest possible intervention. In some cases, that slows the disease enough that patients outlive the onset of symptoms and never face memory loss in their lifetime.",
-    "one_liner": "World's Earliest Test for Alzheimer's Biomarkers",
+    "long_description": "Alzheimer's gets caught too late. By the time symptoms show up, the damage is already done. The new FDA-approved drugs slow it down, but they don't stop it. So the whole game is catching it earlier.\r\n\r\nThe first biomarkers that show up are in the eyes. Eye movement patterns shift before anything shows up in blood or on a scan, in some cases up to 15 years before symptoms. We built a 15-minute VR test around this. The tasks were designed with neurologists over two years, our patent-pending attachment captures eye movement at 350+ fps on any VR headset, and our computer vision model reads the patterns.\r\n\r\n# diagnostic test (in clinical study)\r\nThis isn't on the market yet. We're proving out the thesis with an IRB-approved study of 2,000 Alzheimer's patients, led by our Stanford Medicine neurologist. It's the largest study of its kind on correlating eye movement with cognitive decline. We compare our scores against amyloid PET, the gold standard, to show a 15-minute test can estimate what a $5,000 scan tells you. That data goes into our FDA Class II submission, and we launch the diagnostic once it's cleared.\r\n\r\n# wellness beta (live today)\r\nWhile the study runs, we're starting in the wellness space with a separate, non-diagnostic way to measure your brain health through eye movement. We sell it through longevity practices. Each assessment pairs the VR test with a blood panel, wearable data and a neurologist session. We launched the beta two weeks ago and are at $62K ARR with no marketing spend.\r\n\r\nCustomers get a real read on how their brain is performing and what to do about it. We get something you can't buy anywhere: a dataset of eye movements from people who don't have Alzheimer's. Sleep, caffeine, stress, ADHD meds and nutrient deficiencies all move eye movement scores in healthy people too. Measuring them alongside the test shows us what those covariates look like in a non-Alzheimer's control group, so the future diagnostic can tell them apart from the real signal once it's FDA-cleared.\r\n\r\n# Why both?\r\nThe wellness product pays for the data, and that data helps reduce the false positives and false negatives of the diagnostic test. If we catch Alzheimer's early enough, some people will never live long enough to see the symptoms.",
+    "one_liner": "Building the Earliest Test for Alzheimer's Biomarkers",
     "team_size": 2,
     "industry": "Healthcare",
     "subindustry": "Healthcare -> Consumer Health and Wellness",
@@ -51715,8 +51718,8 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/f7d38b3eee0095a6968f8c9f98029c1e58d352d1.png",
     "website": "https://openscaffold.ai",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "OpenScaffold is the first AI Forward-Deployed Engineer.\n\nEvery new customer deployment means weeks of discovery, data cleanup, integrations, and custom business logic. OpenScaffold does that work autonomously. It builds a custom scaffold for each deployment from customer discovery, business objectives, and past deployments, and every deployment makes the next one faster.",
-    "one_liner": "AI Forward-Deployed Engineer",
+    "long_description": "OpenScaffold is the first end-to-end AI Engineer for Enterprises.\r\n\r\nOpenScaffold turns customer conversations and business goals into working software. It cleans up data, connects systems, and builds around each customer’s business rules, using what it learned on past deployments to deliver the next one faster.",
+    "one_liner": "AI Engineer for Enterprises",
     "team_size": 2,
     "industry": "B2B",
     "subindustry": "B2B",
@@ -51802,8 +51805,8 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/f64a699ef7ce7501af64a3b0efc5dfecb5d71fd5.png",
     "website": "https://appliedkinetics.ai",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "Applied Kinetics is an AI-native, end-to-end manufacturer for data center and energy developers. We supply the transformers, switchgear, generators, cooling systems, and other critical equipment needed to bring new power and compute capacity online. Every unit is built to project specifications, and we manage the process from technical requirements through production and delivery. We shorten lead times and accelerate projects forward, removing the physical bottlenecks holding back the next generation of technological progress.",
-    "one_liner": "AI-native manufacturing for data center and energy projects",
+    "long_description": "Applied Kinetics is an AI-native, end-to-end manufacturer for data center developers. We manufacture transformers, switchgear, and cooling systems to bring new power and compute capacity online. Every unit is built to project specifications, and we manage the process from technical requirements through production and delivery. We shorten lead times and accelerate projects forward, removing the physical bottlenecks holding back the next generation of technological progress.",
+    "one_liner": "AI-native manufacturing for data centers",
     "team_size": 2,
     "industry": "Industrials",
     "subindustry": "Industrials -> Manufacturing and Robotics",
@@ -51847,7 +51850,7 @@
     "website": "https://ample.computer/",
     "all_locations": "San Francisco, CA, USA",
     "long_description": "Vibecoding has made creating software easy, but launching a real app still means wiring up 5-10 separate cloud services, which stops most new builders. Ample is the one-stop cloud for agents to ship complex web apps. \r\n\r\nAdd Ample to Claude or ChatGPT, tell your agent to \"deploy on Ample\", and get a live URL in seconds. Ample reads your codebase, works out what infrastructure it needs, and sets up compute, database, storage, CDN, domain and email, with payments, text and analytics next. We then monitor, patch and scale your app so you never have to migrate it.\r\n\r\nRavi and Ishan led product and infrastructure engineering for the Shopify App Store, a platform of 25,000 apps used by 5 million merchants and processing $1B in GMV a year. We're doing for software what Shopify did for e-commerce, so that anyone with a computer or even a phone can deploy, share and sell ambitious software from any AI platform.",
-    "one_liner": "The one-shot cloud built for agents to deploy complex web apps",
+    "one_liner": "The one-stop cloud built for agents to deploy ambitious web apps",
     "team_size": 2,
     "industry": "B2B",
     "subindustry": "B2B -> Infrastructure",
@@ -52459,7 +52462,7 @@
     "website": "https://www.pomerado.ai",
     "all_locations": "San Francisco, CA, USA",
     "long_description": "Pomerado turns any website into an API / MCP in minutes. Connect your agents to legacy portals, consumer websites, and internal tools. \r\n\r\nWhy Pomerado:\r\n    • 7x faster than browser agents on customer workflows\r\n    • 100x cheaper than browser agents\r\n    • Self healing, deterministic APIs\r\n    • Universal website coverage\r\n    • Hosting, authentication, and permissions handled\r\n\r\nCustomers can use us to:\r\n    • automate back office workflows on legacy systems (ERP, EHR, CRM)\r\n    • speed up customer integrations for forward deployments\r\n    • connect enterprise assistants to internal tools\r\n    • supercharge personal assistants with fast and reliable browser use\r\n\r\nWe’re ex-McKinsey and Scale AI. We drove enterprise agent deployments at F500s and orgs like the Mayo Clinic. We saw how legacy systems block agent development and AI transformations; Pomerado turns those systems into AI-native components automatically.",
-    "one_liner": "Turn any website into an MCP for your agents, in minutes",
+    "one_liner": "Turn any website into a deterministic API for your agents, in minutes",
     "team_size": 2,
     "industry": "B2B",
     "subindustry": "B2B -> Infrastructure",
@@ -52590,7 +52593,7 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/2fd6bbfbf61a8a5516c053fc7c21fbacc61c0337.png",
     "website": "https://graphide.com",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "Graphide makes CI fast for engineering teams shipping with coding agents. Agents now write a pull request in five minutes, then sit idle for hours waiting on test suites. Teams move onto Graphide by changing one line.\r\n\r\nWe launched four weeks ago and reached $9,450 MRR, doubling every week. One customer moved off Blacksmith and cut test runs from 38 minutes to 4 minutes while reducing their $10K monthly CI bill by over 80 percent.\r\n\r\nOther CI providers sell a static box, which means paying for 63 idle cores during checkout and install. Graphide bills a quarter of your peak cap by the second and bursts 4× across microVMs and child VMs on demand. On top of the runner, Graphide pre mounts warm local caches, splits slow suites across parallel lanes, and proves repo level speedups against unpatched baselines so pass and fail verdicts stay identical. Across twelve open source benchmarks published on graphide.com, jobs ran 10× to 45× faster than GitHub.\r\n\r\nCoding agents write the code now. Graphide builds the infrastructure that verifies it.",
+    "long_description": "Graphide makes CI fast for engineering teams shipping with coding agents. Agents now write a pull request in five minutes, then sit idle for hours waiting on test suites. Teams move onto Graphide by changing one line.\r\n\r\nWe launched four weeks ago and reached $9,450 MRR, doubling every week. One customer moved off Blacksmith and cut test runs from 38 minutes to 4 minutes while reducing their $10K monthly CI bill down to 1.5k\r\n\r\nOther CI providers sell a static machine, Graphide intelligently splits, routes, and caches tests in order to get speedups a static runner cannot. Across twelve open source benchmarks published on graphide.com, jobs ran 10× to 45× faster than GitHub.\r\n\r\nCoding agents write the code now. Graphide builds the infrastructure that verifies it.",
     "one_liner": "Test runners 10x faster than GitHub, built for agents",
     "team_size": 2,
     "industry": "B2B",
@@ -52851,7 +52854,7 @@
     "website": "https://elithia.com",
     "all_locations": "San Francisco, CA, USA",
     "long_description": "US workers' compensation paid out $64.1 billion in 2023. Personal injury, malpractice, and other insurance claims add billions more. Behind every one of these claims sit thousands of pages of medical records, and a clinician spends hours or days reading them to reconstruct what happened to the patient.\r\n\r\nElithia is building agents to do this work.\r\n\r\nOur agents reconstruct patient histories, reason across conflicting evidence, and produce defensible analyses, with every finding cited to the original record.\r\n\r\nWe've sold to physician expert witnesses and medical-legal firms, turning thousands of pages into court-ready chronologies an expert can verify in minutes. Next: TPAs and insurers, where the same review sits behind every injury claim.",
-    "one_liner": "AI-native agency for the best expert witness reports",
+    "one_liner": "AI-native expert witness reports",
     "team_size": 1,
     "industry": "B2B",
     "subindustry": "B2B -> Legal",

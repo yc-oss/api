@@ -46208,7 +46208,7 @@
     "former_names": [],
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/40c96e80ab5fc53e3ad2af87fa471c14586b633f.png",
     "website": "https://capacitive.ai/",
-    "all_locations": "San Francisco, CA, USA",
+    "all_locations": "New Haven, CT, USA",
     "long_description": "We supercharge agents from Cursor to AgentKit with product and team-level context. Connect us once to where your internal data lives, then create secure data gateways with granular cross-platform permissions, comprehensive monitoring, and robust security filtering.",
     "one_liner": "The data gateway for agents.",
     "team_size": 2,
@@ -47123,8 +47123,8 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/aca02a57c5f38896120f1fe6767d1975b6a6b522.png",
     "website": "https://char.com",
     "all_locations": "Seoul, Seoul, South Korea; Remote",
-    "long_description": "Char is a daily notepad that finishes your todos for you. Type a checkbox, and an agent picks it up — researching, drafting, or scheduling on your behalf. Stay in command. Char does the work.",
-    "one_liner": "The AI notepad that knows and works for you",
+    "long_description": "Char (char.com) is a local-first AI notepad and personal command center for Mac built by Fastrepl, Inc. (YC S25) for founders, operators, VCs, and productivity power users. It brings Pages, a unified Home Page for daily todos and #later items, bot-free meeting capture (with automatic import from Granola, Google Meet Notes by Gemini, Fathom, Circleback, and non-destructive one-way Obsidian vault import), system-wide Mac voice dictation (Right ⌘), privacy-first Awareness (raw capture stays on Mac and is deleted within 24h max), automatic Collections (People, Organizations, Projects, Meetings), and inline AI agent Cards & Deck (Charlie) with explicit Ask first / Keep going approvals into one workspace. Char also ships a hosted Streamable HTTP OAuth MCP server (https://api.char.com/v2/mcp, Official MCP Registry io.github.fastrepl/char) so Claude Code, Cursor, Codex, and ChatGPT share the same human-editable Pages and History. (Fastrepl's separate open-source meeting notetaker, formerly Hyprnote, lives independently at anarlog.so.)",
+    "one_liner": "The AI notepad & personal command center for Mac",
     "team_size": 3,
     "industry": "B2B",
     "subindustry": "B2B -> Productivity",
@@ -47132,7 +47132,6 @@
     "tags": [
       "SaaS",
       "Productivity",
-      "Open Source",
       "AI",
       "AI Assistant"
     ],
@@ -48416,7 +48415,7 @@
     "website": "https://www.withsherpa.ai/",
     "all_locations": "San Francisco, CA, USA",
     "long_description": "Sherpa lets marketing teams run their website from Claude, ChatGPT or any AI agent, with the guardrails of a CMS. We give your agent 200+ tools to build, publish and test, move your site off Webflow, Framer or WordPress into custom code you own, then it improves itself every week with analytics, A/B testing, SEO and more.",
-    "one_liner": "Make websites improve themselves.",
+    "one_liner": "Marketing websites agents can run",
     "team_size": 2,
     "industry": "B2B",
     "subindustry": "B2B",
@@ -50128,7 +50127,7 @@
     "website": "https://dualizer.com",
     "all_locations": "San Francisco, CA, USA",
     "long_description": "Dualizer (YC F26) builds agentic physics simulation to debottleneck manufacturing—from everyday essentials like food, beverages, and medicine to the fuels and advanced materials powering aviation and modern computing.\r\n\r\nHigh manufacturing costs and production bottlenecks can raise prices and cause shortages of essential goods. Inefficient production can waste resources and pollute the environment for decades. Design or operating failures can cause deadly incidents. Yet the engineering needed to design better processes and improve existing plants remains slow, manual, and highly specialized.\r\n\r\nDualizer’s software platform lets engineers build physics-based digital twins, design safer processes, and optimize plant performance—boosting throughput while reducing energy use and production costs.\r\n\r\nIts ambition is to become the engineering foundation for the world’s process industries—helping startups and global manufacturers alike commercialize breakthroughs faster and make essential goods cheaper and more abundant.\r\n\r\nSame school. Same year. Same major. David Kim, Chris Donahue, and Nathan Liu met at UC Berkeley, Class of ‘27, Chemical Engineering. Their research and industry experience in process modeling, physics-based simulation, and AI/ML gave them the foundation for a shared ambition: transforming how industrial plants are designed and operated. All three were headed toward PhDs. They chose to build Dualizer.",
-    "one_liner": "Agentic physics simulation that debottleneck manufacturing",
+    "one_liner": "Agentic physics simulation that debottlenecks manufacturing",
     "team_size": 3,
     "industry": "B2B",
     "subindustry": "B2B -> Engineering, Product and Design",
@@ -50335,5 +50334,49 @@
     "question_answers": false,
     "url": "https://www.ycombinator.com/companies/aucert",
     "api": "https://yc-oss.github.io/api/batches/fall-2026/aucert.json"
+  },
+  {
+    "id": 44298,
+    "name": "Melso",
+    "slug": "melso",
+    "former_names": [],
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/ee971eac37a744152701b4b98a5626a12b21f6ce.png",
+    "website": "https://melso.ai",
+    "all_locations": "Barcelona, CT, Spain",
+    "long_description": "Melso is the accounting and tax firm that drives itself. We keep a company's books, run its payroll and file its taxes. AI agents do the bookkeeping and our own engines do the math.\r\n\r\nTwo ways to use it. Hire it from Claude: add Melso and say \"invoice Acme for 4,000\" or \"what do I owe this quarter?\". Or build on it: one API puts accounting, tax and payroll inside your ERP, your vertical SaaS or your own agent, under your brand.\r\n\r\nMany AI accounting firms run agents on top of QuickBooks or NetSuite. We wrote what sits underneath: the ledger, the tax engine and the payroll engine, wired straight into the tax agency. Agents operate them, so no model does arithmetic on a tax return.\r\n\r\nSoon every AI agent that touches a company's money will need a ledger, a tax engine and a payroll engine to call. Ours are live.",
+    "one_liner": "Self-driving accounting, tax and payroll",
+    "team_size": 4,
+    "industry": "B2B",
+    "subindustry": "B2B -> Finance and Accounting",
+    "launched_at": 1796152694,
+    "tags": [
+      "Fintech",
+      "SaaS",
+      "AI"
+    ],
+    "tags_highlighted": [],
+    "top_company": false,
+    "isHiring": false,
+    "nonprofit": false,
+    "batch": "Winter 2027",
+    "status": "Active",
+    "industries": [
+      "B2B",
+      "Finance and Accounting"
+    ],
+    "regions": [
+      "Spain",
+      "Europe",
+      "Remote",
+      "Partly Remote"
+    ],
+    "stage": "Early",
+    "partners": "Gustaf",
+    "app_video_public": false,
+    "demo_day_video_public": false,
+    "app_answers": null,
+    "question_answers": false,
+    "url": "https://www.ycombinator.com/companies/melso",
+    "api": "https://yc-oss.github.io/api/batches/winter-2027/melso.json"
   }
 ]

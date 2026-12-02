@@ -216,17 +216,19 @@
   },
   {
     "id": 12659,
-    "name": "Hatchways",
-    "slug": "hatchways",
-    "former_names": [],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/55a1d205a4314f3f88f9fbc01e898edd5701e951.png",
-    "website": "http://www.hatchways.io",
+    "name": "Bento",
+    "slug": "onbento",
+    "former_names": [
+      "Hatchways"
+    ],
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/2d34abb238cfe6ec46a11f0616cf4d15b2cc59b2.png",
+    "website": "https://www.onbento.com/",
     "all_locations": "Toronto, ON, Canada",
-    "long_description": "Easily customize GitHub-based technical assessments, where candidates can complete tasks like reviewing code, submitting a pull request, or improving a system’s design. Hatchways helps you build a state-of-the-art practical interview process that is customized to your role while saving you engineering interview load along the way.",
-    "one_liner": "We make engineering interviewing look more like real work.",
-    "team_size": 8,
-    "industry": "B2B",
-    "subindustry": "B2B -> Recruiting and Talent",
+    "long_description": "Bento is an AI platform 200K+ creators use to automate their sales and business operations. ",
+    "one_liner": "Where creators go to land brand deals. ",
+    "team_size": 6,
+    "industry": "Consumer",
+    "subindustry": "Consumer -> Job and Career Services",
     "launched_at": 1556763610,
     "tags": [
       "B2B",
@@ -242,8 +244,8 @@
     "batch": "Summer 2019",
     "status": "Active",
     "industries": [
-      "B2B",
-      "Recruiting and Talent"
+      "Consumer",
+      "Job and Career Services"
     ],
     "regions": [
       "Canada",
@@ -252,13 +254,13 @@
       "Partly Remote"
     ],
     "stage": "Early",
-    "partners": "Unspecified",
+    "partners": "Thomson",
     "app_video_public": false,
     "demo_day_video_public": false,
     "app_answers": null,
     "question_answers": false,
-    "url": "https://www.ycombinator.com/companies/hatchways",
-    "api": "https://yc-oss.github.io/api/batches/summer-2019/hatchways.json"
+    "url": "https://www.ycombinator.com/companies/onbento",
+    "api": "https://yc-oss.github.io/api/batches/summer-2019/onbento.json"
   },
   {
     "id": 13502,
@@ -3649,7 +3651,7 @@
     "website": "https://www.pomerado.ai",
     "all_locations": "San Francisco, CA, USA",
     "long_description": "Pomerado turns any website into an API / MCP in minutes. Connect your agents to legacy portals, consumer websites, and internal tools. \r\n\r\nWhy Pomerado:\r\n    • 7x faster than browser agents on customer workflows\r\n    • 100x cheaper than browser agents\r\n    • Self healing, deterministic APIs\r\n    • Universal website coverage\r\n    • Hosting, authentication, and permissions handled\r\n\r\nCustomers can use us to:\r\n    • automate back office workflows on legacy systems (ERP, EHR, CRM)\r\n    • speed up customer integrations for forward deployments\r\n    • connect enterprise assistants to internal tools\r\n    • supercharge personal assistants with fast and reliable browser use\r\n\r\nWe’re ex-McKinsey and Scale AI. We drove enterprise agent deployments at F500s and orgs like the Mayo Clinic. We saw how legacy systems block agent development and AI transformations; Pomerado turns those systems into AI-native components automatically.",
-    "one_liner": "Turn any website into an MCP for your agents, in minutes",
+    "one_liner": "Turn any website into a deterministic API for your agents, in minutes",
     "team_size": 2,
     "industry": "B2B",
     "subindustry": "B2B -> Infrastructure",

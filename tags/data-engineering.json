@@ -2796,17 +2796,17 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/5fda9dc0196ef666a5a460e8ffbc29dddfc27396.png",
     "website": "https://midplane.ai/",
     "all_locations": "Berlin, Berlin, Germany; Remote",
-    "long_description": "Companies are connecting AI coding agents like Cursor and Claude directly to their databases — where one wrong command can delete data or leak customer records. Midplane sits in between and controls what each agent is allowed to do: it blocks dangerous queries, hides sensitive data, and keeps a record of everything the agent touches. It’s open source, and runs either as a hosted service or on your own servers.",
-    "one_liner": "The safety layer between AI agents and your database",
+    "long_description": "Midplane is the data access layer for AI agents. Your team asks Claude, ChatGPT or Cursor “what was MRR last month?” and gets a trusted answer, read live from your Postgres or MySQL database with one definition for every metric. Queries run read-only as the person asking, limited to the tables and masked columns they may see, and every query is logged. No more exports pasted into a chat.",
+    "one_liner": "Every AI agent gets trusted answers from your databases.",
     "team_size": 2,
     "industry": "B2B",
-    "subindustry": "B2B -> Engineering, Product and Design",
+    "subindustry": "B2B -> Analytics",
     "launched_at": 1658837091,
     "tags": [
-      "Generative AI",
       "B2B",
       "Productivity",
       "Data Engineering",
+      "Data Visualization",
       "AI"
     ],
     "tags_highlighted": [],
@@ -2817,7 +2817,7 @@
     "status": "Active",
     "industries": [
       "B2B",
-      "Engineering, Product and Design"
+      "Analytics"
     ],
     "regions": [
       "Germany",
@@ -4015,7 +4015,7 @@
     ],
     "tags_highlighted": [],
     "top_company": false,
-    "isHiring": true,
+    "isHiring": false,
     "nonprofit": false,
     "batch": "Fall 2024",
     "status": "Active",
@@ -4722,7 +4722,7 @@
       "Alkera AI",
       "Inc."
     ],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/eecc1a49c35b3a26973c35ce53d1c3f862a058cb.png",
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/47d99a7eaf882a3aa0e5f1af637e8516a862e100.png",
     "website": "https://alkera.ai",
     "all_locations": "San Francisco, CA, USA",
     "long_description": "Alkera is the AI platform for enterprise data teams, especially in regulated industries where trust isn't optional, with governed agents that handle data engineering, analytics, and data science across a company's entire data stack. Our agents connect to every data tool and application a company runs, from legacy to modern, trace end-to-end lineage across all of them, and operate under strict permissions with full observability into everything they touch, while automatically maintaining a shared team context that includes a knowledge base and semantic layer. Our research division backs the product and services with proprietary techniques, including training models on each company's own data, so enterprises own AI efficiently tuned to their data work.",
