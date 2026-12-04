@@ -2278,7 +2278,7 @@
     ],
     "tags_highlighted": [],
     "top_company": false,
-    "isHiring": true,
+    "isHiring": false,
     "nonprofit": false,
     "batch": "Winter 2022",
     "status": "Active",
@@ -2959,51 +2959,6 @@
     "question_answers": true,
     "url": "https://www.ycombinator.com/companies/1stcollab",
     "api": "https://yc-oss.github.io/api/batches/winter-2023/1stcollab.json"
-  },
-  {
-    "id": 28072,
-    "name": "Hyperdesk",
-    "slug": "hyperdesk",
-    "former_names": [
-      "Holacasa",
-      "Helios"
-    ],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/ba744fd34833ae425b2e5eead3763e6d10c264fc.png",
-    "website": "https://www.hyperdesk.com/",
-    "all_locations": "San Francisco, CA, USA",
-    "long_description": "Reduce your CAC running purpose-built performance marketing agents for your brand.",
-    "one_liner": "Improve performance marketing with your agents.",
-    "team_size": 3,
-    "industry": "B2B",
-    "subindustry": "B2B",
-    "launched_at": 1671041398,
-    "tags": [
-      "SaaS",
-      "B2B",
-      "Marketing",
-      "AI"
-    ],
-    "tags_highlighted": [],
-    "top_company": false,
-    "isHiring": true,
-    "nonprofit": false,
-    "batch": "Winter 2023",
-    "status": "Active",
-    "industries": [
-      "B2B"
-    ],
-    "regions": [
-      "United States of America",
-      "America / Canada"
-    ],
-    "stage": "Early",
-    "partners": "Gustaf",
-    "app_video_public": false,
-    "demo_day_video_public": false,
-    "app_answers": null,
-    "question_answers": false,
-    "url": "https://www.ycombinator.com/companies/hyperdesk",
-    "api": "https://yc-oss.github.io/api/batches/winter-2023/hyperdesk.json"
   },
   {
     "id": 28178,
@@ -3959,6 +3914,58 @@
     "api": "https://yc-oss.github.io/api/batches/summer-2024/gauge.json"
   },
   {
+    "id": 29695,
+    "name": "Dench.com",
+    "slug": "dench-com",
+    "former_names": [
+      "Merse",
+      "Merse Originals, Inc.",
+      "Merse",
+      "Dench.com",
+      "Dench"
+    ],
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/ef306ea6f1d72c351b58047f5bd3c1644904cbd2.png",
+    "website": "https://dench.com",
+    "all_locations": "San Francisco, CA, USA",
+    "long_description": "Dench — Your company’s AI revenue engine\r\n\r\nFind your next customers, run LinkedIn and email outreach, send gifts, and keep deals moving—with AI and hands-on help from our team.\r\n\r\nDench brings prospecting, outreach, sales, and customer intelligence into one workspace. We work closely with you to build campaigns, sequences, and custom playbooks around your product and market.\r\n\r\n---\r\n\r\nDench Starter\r\n\r\n- AI CRM: Bring customer conversations across Slack, email, and LinkedIn into one account view.\r\n- Sales Intelligence (Opportunity / Deal Pipeline)\r\n- Customer Intelligence (from Onboarding → Trialing → Active → At Risk → Churned, tracked with Posthog & Stripe activity)\r\n- Dench Meeting Notetaker / Granola integration\r\n\r\n---\r\n\r\nDench Grow\r\n\r\n- Includes Dench Starter\r\n- Clay-like lead finding and signal based prospecting\r\n- Waterfall enrichment of emails and phone numbers\r\n- Run automated LinkedIn and email campaigns with follow-up sequences.\r\n\r\n---\r\n\r\nHere’s what you get:\r\n\r\nDench Grow — Find and qualify accounts in your target market. Research prospects, build lead lists, and run LinkedIn and email campaigns with follow-up sequences.\r\n\r\nDench CRM — Keep contacts, companies, conversations, and deals together. Build a CRM around how your team sells, or connect Dench to your existing CRM.\r\n\r\nDench Sales Intelligence — Record sales meetings, draft replies and follow-ups with AI, and track opportunities through your deals pipeline.\r\n\r\nDench Customer Intelligence — Bring customer conversations across Slack, email, and LinkedIn into one account view. Connect Stripe and PostHog to understand billing and product usage, spot accounts that need attention, and prepare your next conversation.\r\n\r\nWe help with the setup, too: defining your target accounts, building your campaigns, and developing playbooks that fit your business.\r\n\r\n---\r\n\r\nDench is built for:\r\n\r\nFounders running sales themselves who need help finding prospects, following up, and managing their pipeline.\r\nB2B startups building a repeatable outbound motion across LinkedIn and email.\r\n\r\nLean sales teams that want research, outreach, meeting context, and deal tracking connected.\r\n\r\nCustomer success teams that need a shared view of customer conversations, billing, and product activity.\r\n\r\n---\r\n\r\nDench grew out of DenchClaw, our open-source CRM and agent workspace, which Garry Tan posted about and which reached the Hacker News front page. Today, we’re focused on helping companies find customers, build pipeline, and grow revenue.",
+    "one_liner": "Find your next customers, run outreach, send gifts, keep deals moving",
+    "team_size": 6,
+    "industry": "B2B",
+    "subindustry": "B2B -> Productivity",
+    "launched_at": 1720334032,
+    "tags": [
+      "Customer Success",
+      "Sales",
+      "Marketing",
+      "CRM",
+      "AI"
+    ],
+    "tags_highlighted": [],
+    "top_company": false,
+    "isHiring": true,
+    "nonprofit": false,
+    "batch": "Summer 2024",
+    "status": "Active",
+    "industries": [
+      "B2B",
+      "Productivity"
+    ],
+    "regions": [
+      "United States of America",
+      "America / Canada",
+      "Remote",
+      "Partly Remote"
+    ],
+    "stage": "Early",
+    "partners": "Aaron",
+    "app_video_public": false,
+    "demo_day_video_public": false,
+    "app_answers": null,
+    "question_answers": false,
+    "url": "https://www.ycombinator.com/companies/dench-com",
+    "api": "https://yc-oss.github.io/api/batches/summer-2024/dench-com.json"
+  },
+  {
     "id": 29830,
     "name": "Typa",
     "slug": "typa",
@@ -4061,7 +4068,7 @@
     "all_locations": "San Francisco, CA, USA",
     "long_description": "Luthor replaces fragmented compliance workflows with a single system that reviews, enforces, and logs every piece of marketing content the moment it’s created.\r\n\r\nGenerative AI has made content production effortless. Manual compliance review has not kept up. This gap is now the largest and fastest-growing source of risk in the enterprise.\r\n\r\nLuthor closes that gap completely. Every claim is checked against your policies, your regulations, and your approved sources before it goes live. Marketing teams move faster. Compliance teams gain complete confidence, with every message verified and fully auditable.\r\n\r\nTrusted by asset managers, RIAs, lenders, banks, and credit unions to operate at AI-era volume while meeting SEC, FINRA, FTC, UDAAP, and more.\r\n\r\nLuthor eliminates the gap between what companies say and what they can stand behind.",
     "one_liner": "Real-time governance for enterprise communications",
-    "team_size": 3,
+    "team_size": 6,
     "industry": "B2B",
     "subindustry": "B2B",
     "launched_at": 1730139932,
@@ -4732,7 +4739,7 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/970910171a94d4462949dcdc9bf32a46422e39bc.png",
     "website": "https://useimagine.ai",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "Imagine AI is a research and software company reverse engineering modern B2B growth, starting with LinkedIn.\r\n\r\nAs companies get more automated, more of B2B growth will happen between agents, and the companies that connect will compound each other's output. We're building the connective layer between them. We start with content because it's still the fastest way to build B2B relationships at scale.\r\n\r\nToday our content agent decides what your team should post based on data from 1M+ people (who posts what, who engages, where they work and how they're connected). It drafts the posts and graphics, schedules them for your execs and company page, and maps engagement back to your pipeline.\r\n\r\nRippling, MarqVision, Slash, Corgi and Fondo use Imagine AI. Customers have generated $40M in revenue, 100M impressions and 14,341 MQLs.\r\n\r\nFree public benchmark of how 1,000+ B2B companies and their execs perform on LinkedIn: https://benchmark.useimagine.ai",
+    "long_description": "Imagine AI is a research and software company reverse engineering modern B2B growth, starting with LinkedIn.\r\n\r\nAs companies get more automated, more of B2B growth will happen between agents, and the companies that connect will compound each other's output. We're building the connective layer between them. We start with content because it's still the fastest way to build B2B relationships at scale.\r\n\r\nToday our content agent decides what your team should post based on data from 1M+ people (who posts what, who engages, where they work and how they're connected). It drafts the posts and graphics, schedules them for your execs and company page, and maps engagement back to your pipeline.\r\n\r\nRippling, MarqVision, Slash, Corgi and Fondo use Imagine AI. Customers have generated $40M+ in revenue pipeline, 100M+ impressions and 14K+ MQLs.\r\n\r\nFree public benchmark of how 1,000+ B2B companies and their execs perform on LinkedIn: https://benchmark.useimagine.ai",
     "one_liner": "We reverse engineer B2B growth, starting with LinkedIn.",
     "team_size": 5,
     "industry": "B2B",
@@ -5379,6 +5386,46 @@
     "question_answers": false,
     "url": "https://www.ycombinator.com/companies/nitroduck",
     "api": "https://yc-oss.github.io/api/batches/fall-2026/nitroduck.json"
+  },
+  {
+    "id": 35391,
+    "name": "Mogura",
+    "slug": "mogura",
+    "former_names": [],
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/5b46db3a8d47cd2db188b49d8ece7776e39c30a1.png",
+    "website": "https://mogura.ai/",
+    "all_locations": "San Francisco, CA, USA",
+    "long_description": "Mogura is an answer engine optimization (AEO) company. More people now ask ChatGPT, Claude and Gemini what to buy, and the answer often leaves a brand out or gets it wrong. We measure what those assistants say about you, find out why, and fix it.\r\n\r\nWe also run Mogura Labs, where we build Biz, an AI agent that runs small businesses on its own. It's how we learn what agents actually do when nobody is steering them.",
+    "one_liner": "Get your product discovered and chosen by AI agents",
+    "team_size": 0,
+    "industry": "B2B",
+    "subindustry": "B2B",
+    "launched_at": 1796263616,
+    "tags": [
+      "B2B",
+      "Marketing"
+    ],
+    "tags_highlighted": [],
+    "top_company": false,
+    "isHiring": false,
+    "nonprofit": false,
+    "batch": "Fall 2026",
+    "status": "Active",
+    "industries": [
+      "B2B"
+    ],
+    "regions": [
+      "United States of America",
+      "America / Canada"
+    ],
+    "stage": "Early",
+    "partners": "Christopher",
+    "app_video_public": false,
+    "demo_day_video_public": false,
+    "app_answers": null,
+    "question_answers": false,
+    "url": "https://www.ycombinator.com/companies/mogura",
+    "api": "https://yc-oss.github.io/api/batches/fall-2026/mogura.json"
   },
   {
     "id": 36088,

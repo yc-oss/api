@@ -9597,7 +9597,7 @@
     "tags": [],
     "tags_highlighted": [],
     "top_company": false,
-    "isHiring": false,
+    "isHiring": true,
     "nonprofit": false,
     "batch": "Winter 2021",
     "status": "Active",
@@ -15100,7 +15100,7 @@
     "isHiring": false,
     "nonprofit": false,
     "batch": "Winter 2023",
-    "status": "Active",
+    "status": "Acquired",
     "industries": [
       "B2B",
       "Engineering, Product and Design"
@@ -17702,9 +17702,9 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/9efd3b7815df44b6aca06023be3c607e3a345ee5.png",
     "website": "https://codeant.ai/",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "CodeAnt AI attacks your systems the way a real adversary would, then it walks back into your code and helps you build the defenses exactly where the attack got through.\r\n\r\nContinuous attack. Continuous defense. One self-learning platform.\r\n\r\nTrigger a free pentest No engagement fee. Pay only if we find high or critical issues; low and medium issues are free.",
-    "one_liner": "Autonomous offensive and defensive cybersecurity platform",
-    "team_size": 25,
+    "long_description": "CodeAnt AI is an all-in-one AI security platform for code, cloud and network. Penetration testing is its largest product line and where most customers start: AI agents attack web apps, APIs, cloud and internal networks the way a real attacker would and prove which findings lead to real data exposure. CodeAnt then traces each breach path back to the code, cloud resource or system that caused it, so the fix lands at the root cause.\r\n\r\nThe vision is continuous cyber defense from the outside in: one platform that links what attackers see from outside to the code, cloud and internal systems inside, so every weakness comes with its root cause and a path to fix it.\r\n\r\n12,000+ pentests run completed. 200+ CVEs disclosed, including CVE-2026-29000 in pac4j-jwt (CVSS 10.0), CVE-2026-28292 in simple-git (CVSS 9.8), CVE-2026-82489 in openIMIS (CVSS 9.8) and an independent find of Xen XSA-523, an 11-year-old guest-to-host escape. 2,000+ organizations use CodeAnt AI code review. \r\n\r\nRun a free pentest at codeant.ai.",
+    "one_liner": "All-in-one AI security platform: pentesting, code, cloud and network",
+    "team_size": 30,
     "industry": "B2B",
     "subindustry": "B2B -> Engineering, Product and Design",
     "launched_at": 1700644508,
@@ -19443,7 +19443,7 @@
     "isHiring": false,
     "nonprofit": false,
     "batch": "Summer 2024",
-    "status": "Active",
+    "status": "Inactive",
     "industries": [
       "B2B",
       "Engineering, Product and Design"
@@ -20680,9 +20680,9 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/632fea3abffd6f4ca17133e97e8ebb9eb1a9f356.png",
     "website": "https://capy.ai",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "Orchestrate an army of coding agents from one dashboard. Ship entire sprints in parallel.",
-    "one_liner": "The IDE for the parallel age",
-    "team_size": 6,
+    "long_description": "Capy is a platform for orchestrating swarms of coding agents across cloud VMs and your team's machines.\r\n\r\nEngineering teams at companies like Exa, Firecrawl, Warp, and Town use Capy to ship tens of thousands of pull requests to production every month. Agents coordinate in parallel to write code, run tests in real browsers and cloud phones, fix failing CI, and review PRs with Capy Review.\r\n\r\nMultiplayer across web, desktop, mobile, Slack, Linear, and GitHub. Bring your own models, API keys, existing subscriptions, or custom inference with zero markup. SOC 2 Type II certified.",
+    "one_liner": "Agent swarms for your engineering team",
+    "team_size": 7,
     "industry": "B2B",
     "subindustry": "B2B -> Engineering, Product and Design",
     "launched_at": 1730261485,
@@ -20702,7 +20702,9 @@
     ],
     "regions": [
       "United States of America",
-      "America / Canada"
+      "America / Canada",
+      "Remote",
+      "Partly Remote"
     ],
     "stage": "Early",
     "partners": "David",
@@ -21290,9 +21292,9 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/983cb16d6906fc1a691557bf84b21313870ce3d0.png",
     "website": "https://weaveos.com",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "Weave builds AI to understand engineering work from prompt to production. We show how much faster AI is making your team, how that impacts quality, and what it's costing. \r\n\r\nWeave then takes that data to route all of your tasks to the most cost efficient model without compromising speed or quality.\r\n\r\nWeave is used by over 500+ orgs from startups to public companies like Robinhood, Posthog and Telnyx.",
-    "one_liner": "AI to understand and then route engineering work",
-    "team_size": 16,
+    "long_description": "Weave builds AI to understand engineering work from prompt to production. We show how much faster AI is making your team, how that impacts quality, and what it's costing. \r\n\r\nWeave then optimizes your AI spend by using a coding agent router that picks the right model for the right task at every turn. You can get frontier level performance at half the cost.\r\n\r\nWeave is enterprise ready and used by over 1000+ orgs from startups to public companies like Robinhood, Posthog and Monday.com.",
+    "one_liner": "Weave builds models to observe and route token spend for engineering.",
+    "team_size": 20,
     "industry": "B2B",
     "subindustry": "B2B -> Engineering, Product and Design",
     "launched_at": 1738683202,
@@ -21988,6 +21990,56 @@
     "question_answers": false,
     "url": "https://www.ycombinator.com/companies/artifact-2",
     "api": "https://yc-oss.github.io/api/batches/winter-2025/artifact-2.json"
+  },
+  {
+    "id": 30362,
+    "name": "Ambral",
+    "slug": "ambral",
+    "former_names": [
+      "Helium",
+      "Halidom",
+      "Helium",
+      "Ambral AI",
+      "Ambral",
+      "ambral"
+    ],
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/c1261383b7f5f7d5fcba63a49453bf6d9148fcfc.png",
+    "website": "https://www.ambral.com/",
+    "all_locations": "New York City, NY, USA",
+    "long_description": "Your AI agents should work better and cost less. Ambral finds where they fail in production, optimizes their performance, then moves each task to the fastest, cheapest model that meets your quality bar. Where it pays off, we train specialist models on your own work.\r\n\r\nIt takes one line of code to connect, and multi-billion dollar enterprises have used Ambral to reduce inference costs by over 70% while improving their performance.\r\n\r\nTeam: \r\nSam (CEO): 2x founder. Led AI at Everly Health and early PM at Wonder (now valued at $9bn). \r\n\r\nJack (CTO): Ex-SpaceX Flight Software Special Projects.",
+    "one_liner": "Evaluate, fine-tune, and serve AI models on your workloads.",
+    "team_size": 5,
+    "industry": "B2B",
+    "subindustry": "B2B -> Engineering, Product and Design",
+    "launched_at": 1753910833,
+    "tags": [
+      "Developer Tools",
+      "Machine Learning",
+      "Open Source",
+      "AI"
+    ],
+    "tags_highlighted": [],
+    "top_company": false,
+    "isHiring": true,
+    "nonprofit": false,
+    "batch": "Summer 2025",
+    "status": "Active",
+    "industries": [
+      "B2B",
+      "Engineering, Product and Design"
+    ],
+    "regions": [
+      "United States of America",
+      "America / Canada"
+    ],
+    "stage": "Early",
+    "partners": "Harj",
+    "app_video_public": false,
+    "demo_day_video_public": false,
+    "app_answers": null,
+    "question_answers": false,
+    "url": "https://www.ycombinator.com/companies/ambral",
+    "api": "https://yc-oss.github.io/api/batches/summer-2025/ambral.json"
   },
   {
     "id": 30400,
@@ -23291,7 +23343,7 @@
       "United States of America",
       "America / Canada"
     ],
-    "stage": "Early",
+    "stage": "Growth",
     "partners": "Jared",
     "app_video_public": false,
     "demo_day_video_public": false,

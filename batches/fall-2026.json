@@ -95,8 +95,8 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/e588f98ac537da3d55ea3c2b43b0bd505524c7f8.png",
     "website": "https://www.librabots.com/",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "Libra Robotics is building the deployment operating system for robots, turning customer requirements into deployable robotic solutions - from hardware configuration to executable software. Its proprietary platform enables new robotic tasks to be deployed in days instead of months. Libra’s vision is to become the Palantir for robotics, providing the software foundation for deploying and operating intelligent robots at scale.",
-    "one_liner": "Robot Deployment OS",
+    "long_description": "Libra Robotics is building the deployment engine for robots, turning customer requirements into deployable robotic solutions - from hardware configuration to executable software. Its proprietary platform enables new robotic tasks to be deployed in days instead of months. Libra’s vision is to become the Palantir for robotics, providing the software foundation for deploying and operating intelligent robots at scale.",
+    "one_liner": "Robot Deployment Engine",
     "team_size": 2,
     "industry": "Industrials",
     "subindustry": "Industrials -> Manufacturing and Robotics",
@@ -480,18 +480,19 @@
   },
   {
     "id": 31458,
-    "name": "Folsom AI",
-    "slug": "folsom-ai",
+    "name": "Reason",
+    "slug": "reason",
     "former_names": [
       "EasyClaw",
       "Ara",
-      "Reason Machines"
+      "Reason Machines",
+      "Folsom AI"
     ],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/4c35f227e90639fab12e75d9c7fc67a215c3fd64.png",
-    "website": "https://folsom.ai",
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/80ac9348b9d9b90ddf5f16dfc542f3dd101c2985.png",
+    "website": "https://reason.bot",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "Folsom runs autonomous cloud agents with a frontier harness on cost per task.\r\n\r\nIt delivers the same performance with 30-80% lower costs than other harnesses. By operating with a harness outside the sandbox, it acts seamlessly across cloud computers and local devices.\r\n\r\nFolsom runs work from start to finish: from an issue to a finished pull request, on a schedule, or from a Slack alert. It is available as a Mac app, on the web, from the CLI, in Slack, and through a REST API, with about 100 integrations and shareable skills. Bring your own keys and subscriptions, and work rolls over to the next one when limits are hit.",
-    "one_liner": "Folsom is world's most effective agent on cost per task",
+    "long_description": "Reason runs autonomous cloud agents with a frontier harness on cost per task.\r\n\r\nIt delivers the same performance with 30-80% lower costs than other harnesses. By operating with a harness outside the sandbox, it acts seamlessly across cloud computers and local devices.\r\n\r\nReason runs work from start to finish: from an issue to a finished pull request, on a schedule, or from a Slack alert. It is available as a Mac app, on the web, from the CLI, in Slack, and through a REST API, with about 100 integrations and shareable skills. Bring your own keys and subscriptions, and work rolls over to the next one when limits are hit.",
+    "one_liner": "Reason is world's most effective agent on cost per task",
     "team_size": 2,
     "industry": "B2B",
     "subindustry": "B2B -> Productivity",
@@ -521,8 +522,8 @@
     "demo_day_video_public": false,
     "app_answers": null,
     "question_answers": false,
-    "url": "https://www.ycombinator.com/companies/folsom-ai",
-    "api": "https://yc-oss.github.io/api/batches/fall-2026/folsom-ai.json"
+    "url": "https://www.ycombinator.com/companies/reason",
+    "api": "https://yc-oss.github.io/api/batches/fall-2026/reason.json"
   },
   {
     "id": 31461,
@@ -4364,6 +4365,46 @@
     "api": "https://yc-oss.github.io/api/batches/fall-2026/open-actuation.json"
   },
   {
+    "id": 35391,
+    "name": "Mogura",
+    "slug": "mogura",
+    "former_names": [],
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/5b46db3a8d47cd2db188b49d8ece7776e39c30a1.png",
+    "website": "https://mogura.ai/",
+    "all_locations": "San Francisco, CA, USA",
+    "long_description": "Mogura is an answer engine optimization (AEO) company. More people now ask ChatGPT, Claude and Gemini what to buy, and the answer often leaves a brand out or gets it wrong. We measure what those assistants say about you, find out why, and fix it.\r\n\r\nWe also run Mogura Labs, where we build Biz, an AI agent that runs small businesses on its own. It's how we learn what agents actually do when nobody is steering them.",
+    "one_liner": "Get your product discovered and chosen by AI agents",
+    "team_size": 0,
+    "industry": "B2B",
+    "subindustry": "B2B",
+    "launched_at": 1796263616,
+    "tags": [
+      "B2B",
+      "Marketing"
+    ],
+    "tags_highlighted": [],
+    "top_company": false,
+    "isHiring": false,
+    "nonprofit": false,
+    "batch": "Fall 2026",
+    "status": "Active",
+    "industries": [
+      "B2B"
+    ],
+    "regions": [
+      "United States of America",
+      "America / Canada"
+    ],
+    "stage": "Early",
+    "partners": "Christopher",
+    "app_video_public": false,
+    "demo_day_video_public": false,
+    "app_answers": null,
+    "question_answers": false,
+    "url": "https://www.ycombinator.com/companies/mogura",
+    "api": "https://yc-oss.github.io/api/batches/fall-2026/mogura.json"
+  },
+  {
     "id": 35392,
     "name": "Dydema",
     "slug": "dydema",
@@ -5374,7 +5415,7 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/15a7e2a5caa04595d7620cd8161f3b2cffd00a51.png",
     "website": "https://primordiant.com",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "Every instance of intelligence occurring in nature is embodied. Scientific intelligence is no different. We are building autonomous labs staffed by general-purpose robot scientists: systems that unite scientific reasoning and physical action to iterate toward discovery by observing, hypothesizing and experimenting.",
+    "long_description": "We are building autonomous labs staffed by general-purpose robot scientists: systems that unite scientific reasoning and physical action to iterate toward discovery by observing, hypothesizing and experimenting.",
     "one_liner": "Autonomous labs run by AI and robot scientists, available as an API.",
     "team_size": 3,
     "industry": "Industrials",
@@ -7667,7 +7708,7 @@
     ],
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/6bb3c1b091b775faf5b88bf2fdc28cd10b50bb08.png",
     "website": "https://routerplus.com",
-    "all_locations": "Bengaluru, KA, India",
+    "all_locations": "San Francisco, CA, USA",
     "long_description": "RouterPlus is a marketplace for AI inference. We find the right AI model for a team's product, then get it served at the team's scale, at the best price.\r\n\r\nMost teams that run AI in production pay for a top model on every task, when a cheaper model can do most of the work. The same model can also cost twice as much depending on which provider runs it, and many providers fail at peak traffic.\r\n\r\nRouterPlus tests models on a team's own traffic and recommends one. Providers then compete for the workload. We check that the chosen provider can hold the team's real peak, and we keep a second provider ready as a backup. Teams call the model through one API.\r\n\r\nOur largest customer runs 3 million agent conversations a day on RouterPlus.",
     "one_liner": "Marketplace for AI inference: the right model at the best price",
     "team_size": 3,
@@ -7690,8 +7731,8 @@
       "B2B"
     ],
     "regions": [
-      "India",
-      "South Asia"
+      "United States of America",
+      "America / Canada"
     ],
     "stage": "Early",
     "partners": "Christopher",
@@ -9011,7 +9052,7 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/ae0831175e2bfda4e79ecd1dfe31db6e94502492.png",
     "website": "https://contourholdings.ai/",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "Contour acquires the permitting and compliance firms behind America’s critical infrastructure, and runs them on AI.\r\n",
+    "long_description": "Contour acquires the permitting and compliance firms behind America’s critical infrastructure, and runs them on AI.\r\n\r\nPermitting is a huge bottleneck of America’s buildout. Data center construction is exploding, and the power infrastructure behind it is growing faster than ever to support it. But no project can go live or stay live without a stack of approved permits and compliance.\r\n\r\nThe companies in this $29B industry can’t be replaced, these firms are built on decades of trust with regulators. Contour acquires them and runs them on our AI platform. ",
     "one_liner": "AI-native permitting for America's Infrastructure",
     "team_size": 4,
     "industry": "Industrials",
@@ -10252,10 +10293,11 @@
   },
   {
     "id": 39216,
-    "name": "ChampionEffect Inc.",
-    "slug": "championeffect-inc",
+    "name": "ChampionEffect",
+    "slug": "championeffect",
     "former_names": [
-      "ChampionEffect"
+      "ChampionEffect",
+      "ChampionEffect Inc."
     ],
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/2386602bfda42032649bbf371ee6b886ac1fd56d.png",
     "website": "https://championeffect.com",
@@ -10290,8 +10332,8 @@
     "demo_day_video_public": false,
     "app_answers": null,
     "question_answers": false,
-    "url": "https://www.ycombinator.com/companies/championeffect-inc",
-    "api": "https://yc-oss.github.io/api/batches/fall-2026/championeffect-inc.json"
+    "url": "https://www.ycombinator.com/companies/championeffect",
+    "api": "https://yc-oss.github.io/api/batches/fall-2026/championeffect.json"
   },
   {
     "id": 39579,

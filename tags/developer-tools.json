@@ -8390,13 +8390,14 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/04ac699768ee01bea09ec4c32c01f02b31efebd7.png",
     "website": "https://pipekit.io",
     "all_locations": "Remote",
-    "long_description": "Our app manages Argo Workflows for data teams, enabling complex data &\r\n CI pipelines in half the time while saving companies hundreds of thousands of dollars annually. We maintain Argo Workflows, an open-source pipeline framework for Kubernetes that’s used in production by Bloomberg, Intuit, Adobe, New Relic, NVIDIA, and many other open-source early adopters. ",
-    "one_liner": "Pipekit scales data & CI pipelines for enterprises",
+    "long_description": "Our app manages Argo Workflows for data teams, enabling complex data & AI pipelines in half the time while saving companies hundreds of thousands of dollars annually. We maintain Argo Workflows, an open-source pipeline framework for Kubernetes that’s used in production by Bloomberg, Intuit, Adobe, New Relic, NVIDIA, and many other open-source early adopters. ",
+    "one_liner": "Pipekit scales data & AI pipelines for enterprises",
     "team_size": 9,
     "industry": "B2B",
     "subindustry": "B2B -> Infrastructure",
     "launched_at": 1630089531,
     "tags": [
+      "AIOps",
       "Developer Tools",
       "Open Source",
       "Data Engineering",
@@ -14725,7 +14726,7 @@
     "isHiring": false,
     "nonprofit": false,
     "batch": "Winter 2023",
-    "status": "Active",
+    "status": "Acquired",
     "industries": [
       "B2B",
       "Engineering, Product and Design"
@@ -15877,7 +15878,7 @@
     ],
     "tags_highlighted": [],
     "top_company": false,
-    "isHiring": true,
+    "isHiring": false,
     "nonprofit": false,
     "batch": "Summer 2023",
     "status": "Active",
@@ -20558,6 +20559,56 @@
     "api": "https://yc-oss.github.io/api/batches/winter-2025/artil.json"
   },
   {
+    "id": 30362,
+    "name": "Ambral",
+    "slug": "ambral",
+    "former_names": [
+      "Helium",
+      "Halidom",
+      "Helium",
+      "Ambral AI",
+      "Ambral",
+      "ambral"
+    ],
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/c1261383b7f5f7d5fcba63a49453bf6d9148fcfc.png",
+    "website": "https://www.ambral.com/",
+    "all_locations": "New York City, NY, USA",
+    "long_description": "Your AI agents should work better and cost less. Ambral finds where they fail in production, optimizes their performance, then moves each task to the fastest, cheapest model that meets your quality bar. Where it pays off, we train specialist models on your own work.\r\n\r\nIt takes one line of code to connect, and multi-billion dollar enterprises have used Ambral to reduce inference costs by over 70% while improving their performance.\r\n\r\nTeam: \r\nSam (CEO): 2x founder. Led AI at Everly Health and early PM at Wonder (now valued at $9bn). \r\n\r\nJack (CTO): Ex-SpaceX Flight Software Special Projects.",
+    "one_liner": "Evaluate, fine-tune, and serve AI models on your workloads.",
+    "team_size": 5,
+    "industry": "B2B",
+    "subindustry": "B2B -> Engineering, Product and Design",
+    "launched_at": 1753910833,
+    "tags": [
+      "Developer Tools",
+      "Machine Learning",
+      "Open Source",
+      "AI"
+    ],
+    "tags_highlighted": [],
+    "top_company": false,
+    "isHiring": true,
+    "nonprofit": false,
+    "batch": "Summer 2025",
+    "status": "Active",
+    "industries": [
+      "B2B",
+      "Engineering, Product and Design"
+    ],
+    "regions": [
+      "United States of America",
+      "America / Canada"
+    ],
+    "stage": "Early",
+    "partners": "Harj",
+    "app_video_public": false,
+    "demo_day_video_public": false,
+    "app_answers": null,
+    "question_answers": false,
+    "url": "https://www.ycombinator.com/companies/ambral",
+    "api": "https://yc-oss.github.io/api/batches/summer-2025/ambral.json"
+  },
+  {
     "id": 30363,
     "name": "BlindPay",
     "slug": "blindpay",
@@ -24028,18 +24079,19 @@
   },
   {
     "id": 31458,
-    "name": "Folsom AI",
-    "slug": "folsom-ai",
+    "name": "Reason",
+    "slug": "reason",
     "former_names": [
       "EasyClaw",
       "Ara",
-      "Reason Machines"
+      "Reason Machines",
+      "Folsom AI"
     ],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/4c35f227e90639fab12e75d9c7fc67a215c3fd64.png",
-    "website": "https://folsom.ai",
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/80ac9348b9d9b90ddf5f16dfc542f3dd101c2985.png",
+    "website": "https://reason.bot",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "Folsom runs autonomous cloud agents with a frontier harness on cost per task.\r\n\r\nIt delivers the same performance with 30-80% lower costs than other harnesses. By operating with a harness outside the sandbox, it acts seamlessly across cloud computers and local devices.\r\n\r\nFolsom runs work from start to finish: from an issue to a finished pull request, on a schedule, or from a Slack alert. It is available as a Mac app, on the web, from the CLI, in Slack, and through a REST API, with about 100 integrations and shareable skills. Bring your own keys and subscriptions, and work rolls over to the next one when limits are hit.",
-    "one_liner": "Folsom is world's most effective agent on cost per task",
+    "long_description": "Reason runs autonomous cloud agents with a frontier harness on cost per task.\r\n\r\nIt delivers the same performance with 30-80% lower costs than other harnesses. By operating with a harness outside the sandbox, it acts seamlessly across cloud computers and local devices.\r\n\r\nReason runs work from start to finish: from an issue to a finished pull request, on a schedule, or from a Slack alert. It is available as a Mac app, on the web, from the CLI, in Slack, and through a REST API, with about 100 integrations and shareable skills. Bring your own keys and subscriptions, and work rolls over to the next one when limits are hit.",
+    "one_liner": "Reason is world's most effective agent on cost per task",
     "team_size": 2,
     "industry": "B2B",
     "subindustry": "B2B -> Productivity",
@@ -24069,8 +24121,8 @@
     "demo_day_video_public": false,
     "app_answers": null,
     "question_answers": false,
-    "url": "https://www.ycombinator.com/companies/folsom-ai",
-    "api": "https://yc-oss.github.io/api/batches/fall-2026/folsom-ai.json"
+    "url": "https://www.ycombinator.com/companies/reason",
+    "api": "https://yc-oss.github.io/api/batches/fall-2026/reason.json"
   },
   {
     "id": 31480,
@@ -26067,7 +26119,7 @@
     ],
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/6bb3c1b091b775faf5b88bf2fdc28cd10b50bb08.png",
     "website": "https://routerplus.com",
-    "all_locations": "Bengaluru, KA, India",
+    "all_locations": "San Francisco, CA, USA",
     "long_description": "RouterPlus is a marketplace for AI inference. We find the right AI model for a team's product, then get it served at the team's scale, at the best price.\r\n\r\nMost teams that run AI in production pay for a top model on every task, when a cheaper model can do most of the work. The same model can also cost twice as much depending on which provider runs it, and many providers fail at peak traffic.\r\n\r\nRouterPlus tests models on a team's own traffic and recommends one. Providers then compete for the workload. We check that the chosen provider can hold the team's real peak, and we keep a second provider ready as a backup. Teams call the model through one API.\r\n\r\nOur largest customer runs 3 million agent conversations a day on RouterPlus.",
     "one_liner": "Marketplace for AI inference: the right model at the best price",
     "team_size": 3,
@@ -26090,8 +26142,8 @@
       "B2B"
     ],
     "regions": [
-      "India",
-      "South Asia"
+      "United States of America",
+      "America / Canada"
     ],
     "stage": "Early",
     "partners": "Christopher",
