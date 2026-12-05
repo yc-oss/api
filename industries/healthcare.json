@@ -11599,7 +11599,7 @@
     "website": "https://postera.ai/",
     "all_locations": "Boston, MA, USA",
     "long_description": "PostEra is building a modern 21st century biopharma. We're using our advances in machine learning to accelerate Medicinal Chemistry and bring more cures to patients. PostEra advances small molecule programs through partnerships with biopharma while also advancing its own internal pipeline. We've raised $26M from top investors and closed $1Bn in AI partnerships, signing multi-year agreements with Amgen, Pfizer and the NIH. PostEra also launched and led the world's largest open-science drug discovery effort; COVID Moonshot.",
-    "one_liner": "Medicinal Chemistry powered by Machine Learning",
+    "one_liner": "PostEra is building an AI-first biotech. We use Proton, our AI…",
     "team_size": 40,
     "industry": "Healthcare",
     "subindustry": "Healthcare -> Drug Discovery and Delivery",
@@ -16234,9 +16234,9 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/6ab459fbbd7388fc0c0bce2a0543bcf07bd6fdc4.png",
     "website": "http://www.bluumbio.com",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "Our mission\r\n\r\n-To ensure current and future generations have access to clean soil, water & air.\r\n\r\n-To protect and restore earth's beautiful and diverse ecosystems.\r\n\r\n-To undo the harm of industrial activity on the planet and ensure future industrial activities are more sustainable.\r\n\r\nOur research\r\n\r\n-We develop new bio-based solutions that break down and remove toxic chemicals from the environment.  We also develop bioreactor based solutions which remove toxins from industrial production pipelines, ensuring contaminants are never released into the environment.\r\n\r\n-To do this, we've partnered with Nature. Specifically, we have harnessed the power of one of Nature's smallest but most powerful technologies: enzymes. Enzymes are everywhere. They break down the food in your stomach, remove dirt from your clothes, and make our beer. At BluumBio, we look for enzymes found in bacteria, algae, plants and other living organisms that naturally degrade toxic chemicals. We then make these enzymes work better in the lab and come up with develop new applications for these technologies.",
+    "long_description": "Our mission\r\n\r\n-To ensure current and future generations have access to clean soil, water & air.\r\n\r\n-To protect and restore earth's beautiful and diverse ecosystems.\r\n\r\n-To undo the harm of industrial activity on the planet and ensure future industrial activities are more sustainable.\r\n\r\nOur research\r\n\r\n-We develop new bio-based solutions that break down and remove toxic chemicals from the environment.  We also develop bioreactor based solutions which remove toxins from industrial production pipelines, ensuring contaminants are never released into the environment.\r\n\r\n-To do this, we've partnered with Nature. Specifically, we have harnessed the power of one of Nature's smallest but most powerful technologies: enzymes. Enzymes are everywhere. They break down the food in your stomach, remove dirt from your clothes, and make our beer. At BluumBio, we look for enzymes found in bacteria, algae, plants and other living organisms that naturally degrade toxic chemicals. ",
     "one_liner": "We make bacteria and plants that clean up pollution.",
-    "team_size": 4,
+    "team_size": 5,
     "industry": "Healthcare",
     "subindustry": "Healthcare -> Industrial Bio",
     "launched_at": 1626190862,
@@ -16246,7 +16246,7 @@
     ],
     "tags_highlighted": [],
     "top_company": false,
-    "isHiring": false,
+    "isHiring": true,
     "nonprofit": false,
     "batch": "Summer 2021",
     "status": "Active",
@@ -16256,7 +16256,9 @@
     ],
     "regions": [
       "United States of America",
-      "America / Canada"
+      "America / Canada",
+      "Remote",
+      "Partly Remote"
     ],
     "stage": "Early",
     "partners": "Jared",
@@ -21504,7 +21506,7 @@
     ],
     "tags_highlighted": [],
     "top_company": false,
-    "isHiring": true,
+    "isHiring": false,
     "nonprofit": false,
     "batch": "Winter 2023",
     "status": "Active",
@@ -22921,7 +22923,7 @@
     ],
     "tags_highlighted": [],
     "top_company": false,
-    "isHiring": false,
+    "isHiring": true,
     "nonprofit": false,
     "batch": "Summer 2023",
     "status": "Active",
@@ -27041,6 +27043,51 @@
     "api": "https://yc-oss.github.io/api/batches/spring-2025/frekil.json"
   },
   {
+    "id": 30406,
+    "name": "BitBoard",
+    "slug": "bitboard",
+    "former_names": [
+      "Realm"
+    ],
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/74d921a27f5f4254a29834c03d8bfeb6cd8b878c.png",
+    "website": "https://bitboard.work",
+    "all_locations": "San Francisco, CA, USA",
+    "long_description": "BitBoard builds AI agents for healthcare operations.",
+    "one_liner": "AI agents for healthcare operations.",
+    "team_size": 2,
+    "industry": "Healthcare",
+    "subindustry": "Healthcare -> Healthcare IT",
+    "launched_at": 1746992332,
+    "tags": [
+      "Healthcare",
+      "Healthcare IT",
+      "Operations",
+      "AI"
+    ],
+    "tags_highlighted": [],
+    "top_company": false,
+    "isHiring": false,
+    "nonprofit": false,
+    "batch": "Spring 2025",
+    "status": "Active",
+    "industries": [
+      "Healthcare",
+      "Healthcare IT"
+    ],
+    "regions": [
+      "United States of America",
+      "America / Canada"
+    ],
+    "stage": "Early",
+    "partners": "David",
+    "app_video_public": false,
+    "demo_day_video_public": false,
+    "app_answers": null,
+    "question_answers": false,
+    "url": "https://www.ycombinator.com/companies/bitboard",
+    "api": "https://yc-oss.github.io/api/batches/spring-2025/bitboard.json"
+  },
+  {
     "id": 30421,
     "name": "Synthio Labs",
     "slug": "synthio-labs",
@@ -29451,9 +29498,7 @@
     ],
     "regions": [
       "United States of America",
-      "America / Canada",
-      "Remote",
-      "Partly Remote"
+      "America / Canada"
     ],
     "stage": "Early",
     "partners": "Nicolas",
@@ -29681,7 +29726,7 @@
     "all_locations": "San Francisco, CA, USA",
     "long_description": "Harbor is building an AI-native contract research organization (CRO) for clinical trials. We started with an AI-native system of record for clinical trial data (electronic data capture system), grew the software business to seven trials and ~$187k in contracted software revenue over the next twelve months, then expanded into full-service trial execution and signed our first CRO contract worth $1.93M over three years.\r\n\r\nClinical trials consume 45% of all new drug and device development spend. While some of that goes to software, sites, and patients, the largest line items are services: project management, monitoring, data management, site coordination, source verification, query resolution, record reconciliation, and analysis.\r\n\r\nToday, drug and device companies outsource clinical operations to legacy CROs and their massive teams, which is why the CRO market is $82B annually. Harbor delivers the regulated services companies buy from legacy CROs, but built around our AI-native system of record from day one. Our software already automates the core data workflows: study build, data capture, query generation, monitoring, signing, and database lock. Because we own the system of record, we can expand into the surrounding service workflows: site contracting and billing, subject engagement and retention, statistics, reporting, and more.\r\n\r\nWe built Harbor because we lived through the problem. Albert spent four years in clinical trials and regulatory strategy at a medical device startup, taking an unproven wearable from first-in-human trials to FDA authorization. Nate brings the technical depth, having built scalable software at Google and Ramp and served as employee #1 at a previous YC startup.",
     "one_liner": "AI-native CRO for clinical trial operations",
-    "team_size": 4,
+    "team_size": 5,
     "industry": "Healthcare",
     "subindustry": "Healthcare",
     "launched_at": 1773340757,

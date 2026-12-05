@@ -30082,50 +30082,6 @@
     "api": "https://yc-oss.github.io/api/batches/winter-2022/arintra.json"
   },
   {
-    "id": 25743,
-    "name": "Trackingplan",
-    "slug": "trackingplan",
-    "former_names": [],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/7b1ef39c22b700cf5d44570c7f6569b245f3ee28.png",
-    "website": "https://trackingplan.com",
-    "all_locations": "Barcelona, CT, Spain; CT, Spain; Remote",
-    "long_description": "Trackingplan automatically discovers and monitors all the information your applications and websites are collecting, ensuring that you can trust your BI, analytics, marketing, and sales tools. \r\n\r\nYou can think of us as Segment Protocols but totally transparent, where developers can keep using Google Analytics, Amplitude, Hubspot, Intercom, Braze, etc. as they are used to. \r\n\r\nInstalled in minutes in using your Tag Manager or adding just one line of code to your web or apps, we model all the data being sent to third parties. Since Trackingplan understands what each piece of data means, it identifies patterns, detects anomalies, and automatically connects the dots to create value from data that was hidden in plain sight:\r\n\r\n- An always up-to-date single source of truth and data governance tool. To discover, understand and document your data and improve communication across teams.\r\n- Automated notifications when something breaks or changes. To make sure that integrations are always well implemented: Schema errors, traffic anomalies, rogue events... \r\n- Easy to understand, customizable, cross-service alerts. To detect trends, insights, and problems without using complex, engineer-oriented solutions.",
-    "one_liner": "Automated QA for your Digital Analytics",
-    "team_size": 17,
-    "industry": "B2B",
-    "subindustry": "B2B -> Analytics",
-    "launched_at": 1641391102,
-    "tags": [
-      "SaaS",
-      "Analytics",
-      "Data Engineering"
-    ],
-    "tags_highlighted": [],
-    "top_company": false,
-    "isHiring": false,
-    "nonprofit": false,
-    "batch": "Winter 2022",
-    "status": "Active",
-    "industries": [
-      "B2B",
-      "Analytics"
-    ],
-    "regions": [
-      "Spain",
-      "Europe",
-      "Remote",
-      "Fully Remote"
-    ],
-    "stage": "Early",
-    "partners": "Unspecified",
-    "app_video_public": false,
-    "demo_day_video_public": true,
-    "app_answers": null,
-    "question_answers": false,
-    "url": "https://www.ycombinator.com/companies/trackingplan",
-    "api": "https://yc-oss.github.io/api/batches/winter-2022/trackingplan.json"
-  },
-  {
     "id": 25754,
     "name": "Cash Flow Portal",
     "slug": "cash-flow-portal",
@@ -35206,7 +35162,7 @@
     ],
     "tags_highlighted": [],
     "top_company": false,
-    "isHiring": true,
+    "isHiring": false,
     "nonprofit": false,
     "batch": "Winter 2023",
     "status": "Active",
@@ -37859,13 +37815,13 @@
     "one_liner": "The ATS for humans and agents.",
     "team_size": 3,
     "industry": "B2B",
-    "subindustry": "B2B",
+    "subindustry": "B2B -> Human Resources",
     "launched_at": 1671041398,
     "tags": [
       "SaaS",
       "B2B",
-      "HR Tech",
-      "AI"
+      "Recruiting",
+      "HR Tech"
     ],
     "tags_highlighted": [],
     "top_company": false,
@@ -37874,7 +37830,8 @@
     "batch": "Winter 2023",
     "status": "Active",
     "industries": [
-      "B2B"
+      "B2B",
+      "Human Resources"
     ],
     "regions": [
       "United States of America",
@@ -39983,7 +39940,7 @@
     ],
     "tags_highlighted": [],
     "top_company": false,
-    "isHiring": false,
+    "isHiring": true,
     "nonprofit": false,
     "batch": "Summer 2023",
     "status": "Active",
@@ -48721,8 +48678,8 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/ba85eb3919f954ce9bf661f9b9ee195327c93ceb.png",
     "website": "https://maxxwell.dev",
     "all_locations": "Boston, MA, USA",
-    "long_description": "We build Maxxwell, a desktop app for people who run several coding agents at once.\r\n\r\nPast two or three sessions, you become the bottleneck. Every session asks you something, most of it small, and you spend the day answering instead of deciding. It is also hard to tell which sessions are making progress, which are stuck on something trivial, and which have quietly started building the wrong thing.\r\n\r\nMaxxwell puts every session in one window and marks each one working, idle, or waiting on you. On top of that sits an orchestrator, a real coding-agent session of its own that reads the others and reports back. You talk to it instead of to twelve terminals. It tells you what landed, what it decided for you, and what actually needs your call.\r\n\r\nEvery worker is your own tool, unmodified. Claude Code, Codex and Cursor Agent run in real terminal sessions you can attach to and take over at any point",
-    "one_liner": "The IDE for Tokenmaxxers",
+    "long_description": "We build Maxxwell, a desktop app for developers who run more than one coding agent.\n\nPast two or three sessions, you become the bottleneck. Every session asks you something, most of it small, and you spend the day answering instead of deciding. It is also hard to tell which sessions are making progress, which are stuck on something trivial, and which have quietly started building the wrong thing.\n\nMaxxwell is for running your Claude Code and Codex sessions side by side on your own machine. No Maxxwell account is needed. Free. You pay your model provider directly.\n\nIt is early access. The latest build is at maxxwell.dev.",
+    "one_liner": "A desktop app for running Claude Code and Codex side by side",
     "team_size": 2,
     "industry": "B2B",
     "subindustry": "B2B -> Engineering, Product and Design",
@@ -49869,7 +49826,7 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/eb3360232518f9f10f99304c3165d5fec5b2b437.png",
     "website": "https://www.asakana.co/",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "Founded by an ex-seafood distributor and ex-McKinsey, and an 8-year Google AI engineer who built Gemini's web agents.\r\nRestaurants send orders to food distributors by email, text, and WeChat. Someone at the distributor retypes them into the ERP. Asakana does that entry instead. Live at our first customer, saving 95% of order entry time per order. Its $4B parent group is now rolling Asakana out across its companies. cMRR growing 41% WoW.",
+    "long_description": "Founded by an ex-seafood distributor and ex-McKinsey, and an 8-year Google AI engineer who built Gemini's web agents.\r\nRestaurants send orders to food distributors by email, text, and WeChat. Someone at the distributor retypes them into the ERP. Asakana does that entry instead. Live at one of our customers, saving 95% of order entry time per order. Its $4B parent group is now rolling Asakana out across its companies, and a top 20 US food distributor signed its first of 15 branches.",
     "one_liner": "Back-office automation for food distributors, no behavior change",
     "team_size": 4,
     "industry": "B2B",

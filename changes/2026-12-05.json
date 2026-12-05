@@ -1,0 +1,595 @@
+{
+  "generated_at": "2026-12-05T05:18:16.906Z",
+  "summary": {
+    "previous_total": 6415,
+    "current_total": 6415,
+    "added": 0,
+    "removed": 0,
+    "updated": 25
+  },
+  "added": [],
+  "removed": [],
+  "updated": [
+    {
+      "id": 808,
+      "name": "eBrandvalue",
+      "slug": "ebrandvalue",
+      "batch": "Winter 2015",
+      "url": "https://www.ycombinator.com/companies/ebrandvalue",
+      "changed_fields": [
+        "small_logo_thumb_url"
+      ],
+      "changes": {
+        "small_logo_thumb_url": {
+          "before": "https://bookface-images.s3.amazonaws.com/small_logos/b7687a266acc1565f2404a9e6053b41025b988e9.png",
+          "after": "https://bookface-images.s3.amazonaws.com/small_logos/41a94a4168bf63b028bc2035d751975b246395e8.png"
+        }
+      }
+    },
+    {
+      "id": 12661,
+      "name": "Rutter",
+      "slug": "rutter",
+      "batch": "Summer 2019",
+      "url": "https://www.ycombinator.com/companies/rutter",
+      "changed_fields": [
+        "isHiring",
+        "stage",
+        "status"
+      ],
+      "changes": {
+        "isHiring": {
+          "before": true,
+          "after": false
+        },
+        "stage": {
+          "before": "Growth",
+          "after": "Early"
+        },
+        "status": {
+          "before": "Active",
+          "after": "Acquired"
+        }
+      }
+    },
+    {
+      "id": 13332,
+      "name": "PostEra",
+      "slug": "postera",
+      "batch": "Winter 2020",
+      "url": "https://www.ycombinator.com/companies/postera",
+      "changed_fields": [
+        "one_liner"
+      ],
+      "changes": {
+        "one_liner": {
+          "before": "Medicinal Chemistry powered by Machine Learning",
+          "after": "PostEra is building an AI-first biotech. We use Proton, our AI…"
+        }
+      }
+    },
+    {
+      "id": 24082,
+      "name": "BLUUMBIO",
+      "slug": "bluumbio",
+      "batch": "Summer 2021",
+      "url": "https://www.ycombinator.com/companies/bluumbio",
+      "changed_fields": [
+        "isHiring",
+        "long_description",
+        "regions",
+        "team_size"
+      ],
+      "changes": {
+        "isHiring": {
+          "before": false,
+          "after": true
+        },
+        "long_description": {
+          "before": "Our mission\r\n\r\n-To ensure current and future generations have access to clean soil, water & air.\r\n\r\n-To protect and restore earth's beautiful and diverse ecosystems.\r\n\r\n-To undo the harm of industrial activity on the planet and ensure future industrial activities are more sustainable.\r\n\r\nOur research\r\n\r\n-We develop new bio-based solutions that break down and remove toxic chemicals from the environment.  We also develop bioreactor based solutions which remove toxins from industrial production pipelines, ensuring contaminants are never released into the environment.\r\n\r\n-To do this, we've partnered with Nature. Specifically, we have harnessed the power of one of Nature's smallest but most powerful technologies: enzymes. Enzymes are everywhere. They break down the food in your stomach, remove dirt from your clothes, and make our beer. At BluumBio, we look for enzymes found in bacteria, algae, plants and other living organisms that naturally degrade toxic chemicals. We then make these enzymes work better in the lab and come up with develop new applications for these technologies.",
+          "after": "Our mission\r\n\r\n-To ensure current and future generations have access to clean soil, water & air.\r\n\r\n-To protect and restore earth's beautiful and diverse ecosystems.\r\n\r\n-To undo the harm of industrial activity on the planet and ensure future industrial activities are more sustainable.\r\n\r\nOur research\r\n\r\n-We develop new bio-based solutions that break down and remove toxic chemicals from the environment.  We also develop bioreactor based solutions which remove toxins from industrial production pipelines, ensuring contaminants are never released into the environment.\r\n\r\n-To do this, we've partnered with Nature. Specifically, we have harnessed the power of one of Nature's smallest but most powerful technologies: enzymes. Enzymes are everywhere. They break down the food in your stomach, remove dirt from your clothes, and make our beer. At BluumBio, we look for enzymes found in bacteria, algae, plants and other living organisms that naturally degrade toxic chemicals. "
+        },
+        "regions": {
+          "before": [
+            "United States of America",
+            "America / Canada"
+          ],
+          "after": [
+            "United States of America",
+            "America / Canada",
+            "Remote",
+            "Partly Remote"
+          ]
+        },
+        "team_size": {
+          "before": 4,
+          "after": 5
+        }
+      }
+    },
+    {
+      "id": 24893,
+      "name": "Exa",
+      "slug": "exa",
+      "batch": "Summer 2021",
+      "url": "https://www.ycombinator.com/companies/exa",
+      "changed_fields": [
+        "stage"
+      ],
+      "changes": {
+        "stage": {
+          "before": "Growth",
+          "after": "Early"
+        }
+      }
+    },
+    {
+      "id": 25537,
+      "name": "Cerebrium",
+      "slug": "cerebrium",
+      "batch": "Winter 2022",
+      "url": "https://www.ycombinator.com/companies/cerebrium",
+      "changed_fields": [
+        "status"
+      ],
+      "changes": {
+        "status": {
+          "before": "Active",
+          "after": "Acquired"
+        }
+      }
+    },
+    {
+      "id": 25743,
+      "name": "Trackingplan",
+      "slug": "trackingplan",
+      "batch": "Winter 2022",
+      "url": "https://www.ycombinator.com/companies/trackingplan",
+      "changed_fields": [
+        "all_locations",
+        "long_description",
+        "one_liner",
+        "small_logo_thumb_url",
+        "tags",
+        "website"
+      ],
+      "changes": {
+        "all_locations": {
+          "before": "Barcelona, CT, Spain; CT, Spain; Remote",
+          "after": "CT, Spain; Remote"
+        },
+        "long_description": {
+          "before": "Trackingplan automatically discovers and monitors all the information your applications and websites are collecting, ensuring that you can trust your BI, analytics, marketing, and sales tools. \r\n\r\nYou can think of us as Segment Protocols but totally transparent, where developers can keep using Google Analytics, Amplitude, Hubspot, Intercom, Braze, etc. as they are used to. \r\n\r\nInstalled in minutes in using your Tag Manager or adding just one line of code to your web or apps, we model all the data being sent to third parties. Since Trackingplan understands what each piece of data means, it identifies patterns, detects anomalies, and automatically connects the dots to create value from data that was hidden in plain sight:\r\n\r\n- An always up-to-date single source of truth and data governance tool. To discover, understand and document your data and improve communication across teams.\r\n- Automated notifications when something breaks or changes. To make sure that integrations are always well implemented: Schema errors, traffic anomalies, rogue events... \r\n- Easy to understand, customizable, cross-service alerts. To detect trends, insights, and problems without using complex, engineer-oriented solutions.",
+          "after": "The industry is automating the production of answers without fixing the data underneath, but an agent can't reliably operate a system it can't observe.\r\n\r\nTrackingplan is the AI agent for Digital Analytics & Performance. Unlike AIs built to answer, it is built to know what's actually happening before it gives you a response.\r\n\r\nIt sits where the truth of a number is decided: the hit, the dataLayer, the pixel, the CAPI payload, the consent state, the GTM release. So when you ask why conversions dropped on Tuesday, it can tell you the purchase event was renamed in a release instead of making up a story about seasonality. When the error is in Google Tag Manager, it prepares and tests the fix, and you publish it.\r\n\r\nTrackingplan sees the data that websites, apps and server-side endpoints send to 170+ analytics and ad providers, learns each company's tracking from real traffic in 48 hours and then checks it every hour. Digital analytics, paid media, compliance and agency teams ask it questions, give it tasks and run automations, in Slack, Teams, email or a webhook, or from Claude, ChatGPT or Cursor through MCP.\r\n\r\n- Find out the moment your tracking breaks, and why. Trackingplan checks your data every hour, so a broken event or a missing parameter doesn't sit unnoticed for weeks.\r\n- Get answers you can verify. Every answer comes with the evidence behind it: the hits, the vendor and the release involved. The agent names a cause only when two independent pieces of evidence agree.\r\n- Stop checking pixels by hand. No spreadsheet or documentation project to maintain: Trackingplan learns your schema from real traffic and keeps your tracking plan up to date on its own.\r\n- Protect your ad spend. Broken conversions, duplicate events and CAPI issues are caught before they teach your campaigns the wrong lesson.\r\n- Catch PII leaks and consent breaches before they reach legal. Findings arrive with the hits, the vendor, the market and the regulation involved, so the fix is a tag change, not an investigation.\r\n- Serve more clients without more headcount. Agencies get audits and reports with an evidence link behind every number, as a PDF or a read-only link.\r\n\r\nTruth is not negotiable. Plans from $99 a month. Try it free for 9 days. No credit card."
+        },
+        "one_liner": {
+          "before": "Automated QA for your Digital Analytics",
+          "after": "The AI agent for Digital Analytics & Performance"
+        },
+        "small_logo_thumb_url": {
+          "before": "https://bookface-images.s3.amazonaws.com/small_logos/7b1ef39c22b700cf5d44570c7f6569b245f3ee28.png",
+          "after": "https://bookface-images.s3.amazonaws.com/small_logos/f92d9d5adef5aa5a1de9e29b5b6e263fcf5469c3.png"
+        },
+        "tags": {
+          "before": [
+            "SaaS",
+            "Analytics",
+            "Data Engineering"
+          ],
+          "after": [
+            "Analytics",
+            "Compliance",
+            "Marketing",
+            "Advertising",
+            "AI"
+          ]
+        },
+        "website": {
+          "before": "https://trackingplan.com",
+          "after": "https://www.trackingplan.com"
+        }
+      }
+    },
+    {
+      "id": 27164,
+      "name": "autone",
+      "slug": "autone",
+      "batch": "Summer 2022",
+      "url": "https://www.ycombinator.com/companies/autone",
+      "changed_fields": [
+        "stage",
+        "status"
+      ],
+      "changes": {
+        "stage": {
+          "before": "Growth",
+          "after": "Early"
+        },
+        "status": {
+          "before": "Active",
+          "after": "Acquired"
+        }
+      }
+    },
+    {
+      "id": 27671,
+      "name": "Miracle",
+      "slug": "miracle",
+      "batch": "Winter 2023",
+      "url": "https://www.ycombinator.com/companies/miracle",
+      "changed_fields": [
+        "isHiring"
+      ],
+      "changes": {
+        "isHiring": {
+          "before": true,
+          "after": false
+        }
+      }
+    },
+    {
+      "id": 28072,
+      "name": "Hyperdesk",
+      "slug": "hyperdesk",
+      "batch": "Winter 2023",
+      "url": "https://www.ycombinator.com/companies/hyperdesk",
+      "changed_fields": [
+        "industries",
+        "subindustry",
+        "tags"
+      ],
+      "changes": {
+        "industries": {
+          "before": [
+            "B2B"
+          ],
+          "after": [
+            "B2B",
+            "Human Resources"
+          ]
+        },
+        "subindustry": {
+          "before": "B2B",
+          "after": "B2B -> Human Resources"
+        },
+        "tags": {
+          "before": [
+            "SaaS",
+            "B2B",
+            "HR Tech",
+            "AI"
+          ],
+          "after": [
+            "SaaS",
+            "B2B",
+            "Recruiting",
+            "HR Tech"
+          ]
+        }
+      }
+    },
+    {
+      "id": 28087,
+      "name": "Rivet",
+      "slug": "rivet",
+      "batch": "Winter 2023",
+      "url": "https://www.ycombinator.com/companies/rivet",
+      "changed_fields": [
+        "long_description"
+      ],
+      "changes": {
+        "long_description": {
+          "before": "A fast, high-density and scalable orchestrator for every workload an agent needs.\r\nOpen-source and self-hostable.\r\n\r\nOpen source and self-hostable alternative to Durable Objects",
+          "after": "Rivet Actors give agents durable execution, persistent state, and untrusted code execution in your own backend. Open-source and self-hostable.\r\n\r\nRivet is often used as an open-source alternative to Cloudflare Durable Objects."
+        }
+      }
+    },
+    {
+      "id": 28824,
+      "name": "Lio (formerly askLio)",
+      "slug": "lio",
+      "batch": "Summer 2023",
+      "url": "https://www.ycombinator.com/companies/lio",
+      "changed_fields": [
+        "stage"
+      ],
+      "changes": {
+        "stage": {
+          "before": "Growth",
+          "after": "Early"
+        }
+      }
+    },
+    {
+      "id": 28890,
+      "name": "Decoda Health",
+      "slug": "decoda-health",
+      "batch": "Summer 2023",
+      "url": "https://www.ycombinator.com/companies/decoda-health",
+      "changed_fields": [
+        "isHiring"
+      ],
+      "changes": {
+        "isHiring": {
+          "before": false,
+          "after": true
+        }
+      }
+    },
+    {
+      "id": 29522,
+      "name": "Marr Labs",
+      "slug": "marr-labs",
+      "batch": "Winter 2024",
+      "url": "https://www.ycombinator.com/companies/marr-labs",
+      "changed_fields": [
+        "status"
+      ],
+      "changes": {
+        "status": {
+          "before": "Active",
+          "after": "Acquired"
+        }
+      }
+    },
+    {
+      "id": 29586,
+      "name": "Glasskube",
+      "slug": "glasskube",
+      "batch": "Summer 2024",
+      "url": "https://www.ycombinator.com/companies/glasskube",
+      "changed_fields": [
+        "team_size"
+      ],
+      "changes": {
+        "team_size": {
+          "before": 3,
+          "after": 4
+        }
+      }
+    },
+    {
+      "id": 30406,
+      "name": "BitBoard",
+      "slug": "bitboard",
+      "batch": "Spring 2025",
+      "url": "https://www.ycombinator.com/companies/bitboard",
+      "changed_fields": [
+        "industries",
+        "industry",
+        "long_description",
+        "one_liner",
+        "subindustry",
+        "tags"
+      ],
+      "changes": {
+        "industries": {
+          "before": [
+            "B2B",
+            "Analytics"
+          ],
+          "after": [
+            "Healthcare",
+            "Healthcare IT"
+          ]
+        },
+        "industry": {
+          "before": "B2B",
+          "after": "Healthcare"
+        },
+        "long_description": {
+          "before": "Data analysis with AI agents is great until you realize you want to set up a recurring report or collaborate with your team. We built an agent-first workbook so you don’t have to roll your own dashboards or fumble around in a rigid BI tool.\r\n\r\nConnect your agent of choice to BitBoard and it can generate connected charts, SQL, code, and commentary in a notebook-style UI you can share with your team.",
+          "after": "BitBoard builds AI agents for healthcare operations."
+        },
+        "one_liner": {
+          "before": "Let your agent build dashboards and reporting.",
+          "after": "AI agents for healthcare operations."
+        },
+        "subindustry": {
+          "before": "B2B -> Analytics",
+          "after": "Healthcare -> Healthcare IT"
+        },
+        "tags": {
+          "before": [
+            "B2B",
+            "Analytics",
+            "Data Visualization",
+            "AI"
+          ],
+          "after": [
+            "Healthcare",
+            "Healthcare IT",
+            "Operations",
+            "AI"
+          ]
+        }
+      }
+    },
+    {
+      "id": 30545,
+      "name": "StarSling",
+      "slug": "starsling",
+      "batch": "Spring 2025",
+      "url": "https://www.ycombinator.com/companies/starsling",
+      "changed_fields": [
+        "one_liner"
+      ],
+      "changes": {
+        "one_liner": {
+          "before": "Agent-native GitHub Actions runners",
+          "after": "Self-improving CI"
+        }
+      }
+    },
+    {
+      "id": 30691,
+      "name": "Embedder",
+      "slug": "embedder",
+      "batch": "Summer 2025",
+      "url": "https://www.ycombinator.com/companies/embedder",
+      "changed_fields": [
+        "long_description"
+      ],
+      "changes": {
+        "long_description": {
+          "before": "Embedder is building an autonomous firmware engineer. It reads your datasheets, flashes and tests on your own boards, and won't stop until the firmware passes on real hardware.\r\n\r\n",
+          "after": "Embedder is an AI research lab building an engineering platform to autonomously design, build and verify embedded systems.\r\n"
+        }
+      }
+    },
+    {
+      "id": 31260,
+      "name": "Copperlane",
+      "slug": "copperlane",
+      "batch": "Winter 2026",
+      "url": "https://www.ycombinator.com/companies/copperlane",
+      "changed_fields": [
+        "small_logo_thumb_url",
+        "tags",
+        "team_size"
+      ],
+      "changes": {
+        "small_logo_thumb_url": {
+          "before": "https://bookface-images.s3.amazonaws.com/small_logos/f6c74fb63a006045b5124e1949931ca658a4aafd.png",
+          "after": "https://bookface-images.s3.amazonaws.com/small_logos/0ae7cb47cf482b475cfbdace70f9b4bccc53fc4e.png"
+        },
+        "tags": {
+          "before": [],
+          "after": [
+            "Fintech",
+            "Lending",
+            "AI Assistant"
+          ]
+        },
+        "team_size": {
+          "before": 3,
+          "after": 4
+        }
+      }
+    },
+    {
+      "id": 31418,
+      "name": "Taiga",
+      "slug": "taiga",
+      "batch": "Spring 2026",
+      "url": "https://www.ycombinator.com/companies/taiga",
+      "changed_fields": [
+        "regions"
+      ],
+      "changes": {
+        "regions": {
+          "before": [
+            "United States of America",
+            "America / Canada",
+            "Remote",
+            "Partly Remote"
+          ],
+          "after": [
+            "United States of America",
+            "America / Canada"
+          ]
+        }
+      }
+    },
+    {
+      "id": 31445,
+      "name": "Harbor",
+      "slug": "runharbor",
+      "batch": "Spring 2026",
+      "url": "https://www.ycombinator.com/companies/runharbor",
+      "changed_fields": [
+        "team_size"
+      ],
+      "changes": {
+        "team_size": {
+          "before": 4,
+          "after": 5
+        }
+      }
+    },
+    {
+      "id": 31570,
+      "name": "Rindler",
+      "slug": "rindler",
+      "batch": "Summer 2026",
+      "url": "https://www.ycombinator.com/companies/rindler",
+      "changed_fields": [
+        "long_description",
+        "one_liner"
+      ],
+      "changes": {
+        "long_description": {
+          "before": "We build Maxxwell, a desktop app for people who run several coding agents at once.\r\n\r\nPast two or three sessions, you become the bottleneck. Every session asks you something, most of it small, and you spend the day answering instead of deciding. It is also hard to tell which sessions are making progress, which are stuck on something trivial, and which have quietly started building the wrong thing.\r\n\r\nMaxxwell puts every session in one window and marks each one working, idle, or waiting on you. On top of that sits an orchestrator, a real coding-agent session of its own that reads the others and reports back. You talk to it instead of to twelve terminals. It tells you what landed, what it decided for you, and what actually needs your call.\r\n\r\nEvery worker is your own tool, unmodified. Claude Code, Codex and Cursor Agent run in real terminal sessions you can attach to and take over at any point",
+          "after": "We build Maxxwell, a desktop app for developers who run more than one coding agent.\n\nPast two or three sessions, you become the bottleneck. Every session asks you something, most of it small, and you spend the day answering instead of deciding. It is also hard to tell which sessions are making progress, which are stuck on something trivial, and which have quietly started building the wrong thing.\n\nMaxxwell is for running your Claude Code and Codex sessions side by side on your own machine. No Maxxwell account is needed. Free. You pay your model provider directly.\n\nIt is early access. The latest build is at maxxwell.dev."
+        },
+        "one_liner": {
+          "before": "The IDE for Tokenmaxxers",
+          "after": "A desktop app for running Claude Code and Codex side by side"
+        }
+      }
+    },
+    {
+      "id": 33806,
+      "name": "Experiential Labs",
+      "slug": "experiential-labs",
+      "batch": "Summer 2026",
+      "url": "https://www.ycombinator.com/companies/experiential-labs",
+      "changed_fields": [
+        "isHiring"
+      ],
+      "changes": {
+        "isHiring": {
+          "before": false,
+          "after": true
+        }
+      }
+    },
+    {
+      "id": 35261,
+      "name": "Asakana",
+      "slug": "asakana",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/asakana",
+      "changed_fields": [
+        "long_description"
+      ],
+      "changes": {
+        "long_description": {
+          "before": "Founded by an ex-seafood distributor and ex-McKinsey, and an 8-year Google AI engineer who built Gemini's web agents.\r\nRestaurants send orders to food distributors by email, text, and WeChat. Someone at the distributor retypes them into the ERP. Asakana does that entry instead. Live at our first customer, saving 95% of order entry time per order. Its $4B parent group is now rolling Asakana out across its companies. cMRR growing 41% WoW.",
+          "after": "Founded by an ex-seafood distributor and ex-McKinsey, and an 8-year Google AI engineer who built Gemini's web agents.\r\nRestaurants send orders to food distributors by email, text, and WeChat. Someone at the distributor retypes them into the ERP. Asakana does that entry instead. Live at one of our customers, saving 95% of order entry time per order. Its $4B parent group is now rolling Asakana out across its companies, and a top 20 US food distributor signed its first of 15 branches."
+        }
+      }
+    },
+    {
+      "id": 37237,
+      "name": "Elithia",
+      "slug": "elithia",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/elithia",
+      "changed_fields": [
+        "industries",
+        "long_description",
+        "subindustry"
+      ],
+      "changes": {
+        "industries": {
+          "before": [
+            "B2B",
+            "Legal"
+          ],
+          "after": [
+            "B2B"
+          ]
+        },
+        "long_description": {
+          "before": "US workers' compensation paid out $64.1 billion in 2023. Personal injury, malpractice, and other insurance claims add billions more. Behind every one of these claims sit thousands of pages of medical records, and a clinician spends hours or days reading them to reconstruct what happened to the patient.\r\n\r\nElithia is building agents to do this work.\r\n\r\nOur agents reconstruct patient histories, reason across conflicting evidence, and produce defensible analyses, with every finding cited to the original record.\r\n\r\nWe've sold to physician expert witnesses and medical-legal firms, turning thousands of pages into court-ready chronologies an expert can verify in minutes. Next: TPAs and insurers, where the same review sits behind every injury claim.",
+          "after": "Every time a car crash, workplace accident, or injury brings in lawyers or insurers, a doctor has to write a detailed medical expert opinion. Each one costs about $5,000, and it happens nearly 3,000 times a day. That is a $5B wedge hiding in plain sight.\r\n\r\nElithia is building the AI-native expert opinion service for medical judgement that holds up in court.\r\n\r\n"
+        },
+        "subindustry": {
+          "before": "B2B -> Legal",
+          "after": "B2B"
+        }
+      }
+    }
+  ]
+}

@@ -6505,10 +6505,10 @@
     ],
     "tags_highlighted": [],
     "top_company": false,
-    "isHiring": true,
+    "isHiring": false,
     "nonprofit": false,
     "batch": "Summer 2019",
-    "status": "Active",
+    "status": "Acquired",
     "industries": [
       "B2B",
       "Engineering, Product and Design"
@@ -6519,7 +6519,7 @@
       "Remote",
       "Partly Remote"
     ],
-    "stage": "Growth",
+    "stage": "Early",
     "partners": "Unspecified",
     "app_video_public": false,
     "demo_day_video_public": false,
@@ -29034,7 +29034,7 @@
     ],
     "tags_highlighted": [],
     "top_company": false,
-    "isHiring": true,
+    "isHiring": false,
     "nonprofit": false,
     "batch": "Winter 2023",
     "status": "Active",
@@ -32240,13 +32240,13 @@
     "one_liner": "The ATS for humans and agents.",
     "team_size": 3,
     "industry": "B2B",
-    "subindustry": "B2B",
+    "subindustry": "B2B -> Human Resources",
     "launched_at": 1671041398,
     "tags": [
       "SaaS",
       "B2B",
-      "HR Tech",
-      "AI"
+      "Recruiting",
+      "HR Tech"
     ],
     "tags_highlighted": [],
     "top_company": false,
@@ -32255,7 +32255,8 @@
     "batch": "Winter 2023",
     "status": "Active",
     "industries": [
-      "B2B"
+      "B2B",
+      "Human Resources"
     ],
     "regions": [
       "United States of America",
@@ -32419,7 +32420,7 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/78acdf0f2271926c4c6856385a0b7846a8135bd7.png",
     "website": "https://rivet.dev",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "A fast, high-density and scalable orchestrator for every workload an agent needs.\r\nOpen-source and self-hostable.\r\n\r\nOpen source and self-hostable alternative to Durable Objects",
+    "long_description": "Rivet Actors give agents durable execution, persistent state, and untrusted code execution in your own backend. Open-source and self-hostable.\r\n\r\nRivet is often used as an open-source alternative to Cloudflare Durable Objects.",
     "one_liner": "The orchestrator for agentic workloads.",
     "team_size": 7,
     "industry": "B2B",
@@ -43733,51 +43734,6 @@
     "api": "https://yc-oss.github.io/api/batches/spring-2025/frekil.json"
   },
   {
-    "id": 30406,
-    "name": "BitBoard",
-    "slug": "bitboard",
-    "former_names": [
-      "Realm"
-    ],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/74d921a27f5f4254a29834c03d8bfeb6cd8b878c.png",
-    "website": "https://bitboard.work",
-    "all_locations": "San Francisco, CA, USA",
-    "long_description": "Data analysis with AI agents is great until you realize you want to set up a recurring report or collaborate with your team. We built an agent-first workbook so you don’t have to roll your own dashboards or fumble around in a rigid BI tool.\r\n\r\nConnect your agent of choice to BitBoard and it can generate connected charts, SQL, code, and commentary in a notebook-style UI you can share with your team.",
-    "one_liner": "Let your agent build dashboards and reporting.",
-    "team_size": 2,
-    "industry": "B2B",
-    "subindustry": "B2B -> Analytics",
-    "launched_at": 1746992332,
-    "tags": [
-      "B2B",
-      "Analytics",
-      "Data Visualization",
-      "AI"
-    ],
-    "tags_highlighted": [],
-    "top_company": false,
-    "isHiring": false,
-    "nonprofit": false,
-    "batch": "Spring 2025",
-    "status": "Active",
-    "industries": [
-      "B2B",
-      "Analytics"
-    ],
-    "regions": [
-      "United States of America",
-      "America / Canada"
-    ],
-    "stage": "Early",
-    "partners": "David",
-    "app_video_public": false,
-    "demo_day_video_public": false,
-    "app_answers": null,
-    "question_answers": false,
-    "url": "https://www.ycombinator.com/companies/bitboard",
-    "api": "https://yc-oss.github.io/api/batches/spring-2025/bitboard.json"
-  },
-  {
     "id": 30441,
     "name": "Postlet",
     "slug": "postlet",
@@ -44647,7 +44603,7 @@
     "website": "https://starsling.dev",
     "all_locations": "San Francisco, CA, USA",
     "long_description": "Drop-in Ubuntu runners plus AI agents that open optimization PRs for your workflows. StarSling Runners continuously improve your CI to make it up to 10x faster and 13x cheaper.",
-    "one_liner": "Agent-native GitHub Actions runners",
+    "one_liner": "Self-improving CI",
     "team_size": 3,
     "industry": "B2B",
     "subindustry": "B2B -> Engineering, Product and Design",
@@ -45522,7 +45478,7 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/be01ab7ec03dfffcf2a6f87ab306a19bf22fe64b.png",
     "website": "https://www.embedder.com",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "Embedder is building an autonomous firmware engineer. It reads your datasheets, flashes and tests on your own boards, and won't stop until the firmware passes on real hardware.\r\n\r\n",
+    "long_description": "Embedder is an AI research lab building an engineering platform to autonomously design, build and verify embedded systems.\r\n",
     "one_liner": "Autonomous Firmware Engineer",
     "team_size": 6,
     "industry": "B2B",
@@ -52895,11 +52851,11 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/20436ab063ed4eb9cfc3c31dc2982dbc3d245463.png",
     "website": "https://elithia.com",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "US workers' compensation paid out $64.1 billion in 2023. Personal injury, malpractice, and other insurance claims add billions more. Behind every one of these claims sit thousands of pages of medical records, and a clinician spends hours or days reading them to reconstruct what happened to the patient.\r\n\r\nElithia is building agents to do this work.\r\n\r\nOur agents reconstruct patient histories, reason across conflicting evidence, and produce defensible analyses, with every finding cited to the original record.\r\n\r\nWe've sold to physician expert witnesses and medical-legal firms, turning thousands of pages into court-ready chronologies an expert can verify in minutes. Next: TPAs and insurers, where the same review sits behind every injury claim.",
+    "long_description": "Every time a car crash, workplace accident, or injury brings in lawyers or insurers, a doctor has to write a detailed medical expert opinion. Each one costs about $5,000, and it happens nearly 3,000 times a day. That is a $5B wedge hiding in plain sight.\r\n\r\nElithia is building the AI-native expert opinion service for medical judgement that holds up in court.\r\n\r\n",
     "one_liner": "AI-native expert witness reports",
     "team_size": 1,
     "industry": "B2B",
-    "subindustry": "B2B -> Legal",
+    "subindustry": "B2B",
     "launched_at": 1794174834,
     "tags": [
       "Health Tech",
@@ -52915,8 +52871,7 @@
     "batch": "Fall 2026",
     "status": "Active",
     "industries": [
-      "B2B",
-      "Legal"
+      "B2B"
     ],
     "regions": [
       "United States of America",

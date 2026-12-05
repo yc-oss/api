@@ -1473,7 +1473,7 @@
     "name": "eBrandvalue",
     "slug": "ebrandvalue",
     "former_names": [],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/b7687a266acc1565f2404a9e6053b41025b988e9.png",
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/41a94a4168bf63b028bc2035d751975b246395e8.png",
     "website": "https://www.ebrandvalue.com/",
     "all_locations": "San Francisco, CA, USA; Mountain View, CA, USA",
     "long_description": "eBrandValue, Inc. is a Mountain View, CA-based company that acts as a BI platform for brands and leverages social data to forecast sales and provide competitive intelligence. Its unique proprietary algorithm essentially captures consumer behaviour and brand affinities using social data to identify the most effective profile changing events.    \r\n\r\neBrandValue has become a de facto forecaster of sales in many industries by accurately predicting and reporting the real-time sales, ROI, brand performance and market share-impact of brands in comparison to all of their competitors. These predictions are confirmed by Nielsen’s ScanTrack, which once again emphasises the catalytic impact of next-stage intelligent social media analysis to sales strategy.  \r\n\r\neBrandValue enables brands to measure the efficacy and ROI of their events and campaigns, and to track and analyse influencers within their industry. It also provides Meme-Based Netnographic Segmentation which reveals the dimensions that define a brand and encapsulate the nature of social media postings in the sector, thus allowing brands to track their positioning vis-à-vis competition in real-time.  \r\n\r\neBrandValue recently graduated from Y Combinator’s Winter’15 batch, and received press coverage at VentureBeat. Additionally, eBrandValue was also showcased as part of the Start Up Academy during Cannes Lions as one of the ten globally selected startups that are currently disrupting the marketing/agency business. ",
@@ -4675,19 +4675,21 @@
     "name": "Trackingplan",
     "slug": "trackingplan",
     "former_names": [],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/7b1ef39c22b700cf5d44570c7f6569b245f3ee28.png",
-    "website": "https://trackingplan.com",
-    "all_locations": "Barcelona, CT, Spain; CT, Spain; Remote",
-    "long_description": "Trackingplan automatically discovers and monitors all the information your applications and websites are collecting, ensuring that you can trust your BI, analytics, marketing, and sales tools. \r\n\r\nYou can think of us as Segment Protocols but totally transparent, where developers can keep using Google Analytics, Amplitude, Hubspot, Intercom, Braze, etc. as they are used to. \r\n\r\nInstalled in minutes in using your Tag Manager or adding just one line of code to your web or apps, we model all the data being sent to third parties. Since Trackingplan understands what each piece of data means, it identifies patterns, detects anomalies, and automatically connects the dots to create value from data that was hidden in plain sight:\r\n\r\n- An always up-to-date single source of truth and data governance tool. To discover, understand and document your data and improve communication across teams.\r\n- Automated notifications when something breaks or changes. To make sure that integrations are always well implemented: Schema errors, traffic anomalies, rogue events... \r\n- Easy to understand, customizable, cross-service alerts. To detect trends, insights, and problems without using complex, engineer-oriented solutions.",
-    "one_liner": "Automated QA for your Digital Analytics",
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/f92d9d5adef5aa5a1de9e29b5b6e263fcf5469c3.png",
+    "website": "https://www.trackingplan.com",
+    "all_locations": "CT, Spain; Remote",
+    "long_description": "The industry is automating the production of answers without fixing the data underneath, but an agent can't reliably operate a system it can't observe.\r\n\r\nTrackingplan is the AI agent for Digital Analytics & Performance. Unlike AIs built to answer, it is built to know what's actually happening before it gives you a response.\r\n\r\nIt sits where the truth of a number is decided: the hit, the dataLayer, the pixel, the CAPI payload, the consent state, the GTM release. So when you ask why conversions dropped on Tuesday, it can tell you the purchase event was renamed in a release instead of making up a story about seasonality. When the error is in Google Tag Manager, it prepares and tests the fix, and you publish it.\r\n\r\nTrackingplan sees the data that websites, apps and server-side endpoints send to 170+ analytics and ad providers, learns each company's tracking from real traffic in 48 hours and then checks it every hour. Digital analytics, paid media, compliance and agency teams ask it questions, give it tasks and run automations, in Slack, Teams, email or a webhook, or from Claude, ChatGPT or Cursor through MCP.\r\n\r\n- Find out the moment your tracking breaks, and why. Trackingplan checks your data every hour, so a broken event or a missing parameter doesn't sit unnoticed for weeks.\r\n- Get answers you can verify. Every answer comes with the evidence behind it: the hits, the vendor and the release involved. The agent names a cause only when two independent pieces of evidence agree.\r\n- Stop checking pixels by hand. No spreadsheet or documentation project to maintain: Trackingplan learns your schema from real traffic and keeps your tracking plan up to date on its own.\r\n- Protect your ad spend. Broken conversions, duplicate events and CAPI issues are caught before they teach your campaigns the wrong lesson.\r\n- Catch PII leaks and consent breaches before they reach legal. Findings arrive with the hits, the vendor, the market and the regulation involved, so the fix is a tag change, not an investigation.\r\n- Serve more clients without more headcount. Agencies get audits and reports with an evidence link behind every number, as a PDF or a read-only link.\r\n\r\nTruth is not negotiable. Plans from $99 a month. Try it free for 9 days. No credit card.",
+    "one_liner": "The AI agent for Digital Analytics & Performance",
     "team_size": 17,
     "industry": "B2B",
     "subindustry": "B2B -> Analytics",
     "launched_at": 1641391102,
     "tags": [
-      "SaaS",
       "Analytics",
-      "Data Engineering"
+      "Compliance",
+      "Marketing",
+      "Advertising",
+      "AI"
     ],
     "tags_highlighted": [],
     "top_company": false,
@@ -7616,51 +7618,6 @@
     "question_answers": false,
     "url": "https://www.ycombinator.com/companies/nao-labs",
     "api": "https://yc-oss.github.io/api/batches/spring-2025/nao-labs.json"
-  },
-  {
-    "id": 30406,
-    "name": "BitBoard",
-    "slug": "bitboard",
-    "former_names": [
-      "Realm"
-    ],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/74d921a27f5f4254a29834c03d8bfeb6cd8b878c.png",
-    "website": "https://bitboard.work",
-    "all_locations": "San Francisco, CA, USA",
-    "long_description": "Data analysis with AI agents is great until you realize you want to set up a recurring report or collaborate with your team. We built an agent-first workbook so you don’t have to roll your own dashboards or fumble around in a rigid BI tool.\r\n\r\nConnect your agent of choice to BitBoard and it can generate connected charts, SQL, code, and commentary in a notebook-style UI you can share with your team.",
-    "one_liner": "Let your agent build dashboards and reporting.",
-    "team_size": 2,
-    "industry": "B2B",
-    "subindustry": "B2B -> Analytics",
-    "launched_at": 1746992332,
-    "tags": [
-      "B2B",
-      "Analytics",
-      "Data Visualization",
-      "AI"
-    ],
-    "tags_highlighted": [],
-    "top_company": false,
-    "isHiring": false,
-    "nonprofit": false,
-    "batch": "Spring 2025",
-    "status": "Active",
-    "industries": [
-      "B2B",
-      "Analytics"
-    ],
-    "regions": [
-      "United States of America",
-      "America / Canada"
-    ],
-    "stage": "Early",
-    "partners": "David",
-    "app_video_public": false,
-    "demo_day_video_public": false,
-    "app_answers": null,
-    "question_answers": false,
-    "url": "https://www.ycombinator.com/companies/bitboard",
-    "api": "https://yc-oss.github.io/api/batches/spring-2025/bitboard.json"
   },
   {
     "id": 30497,
