@@ -5241,7 +5241,7 @@
     ],
     "tags_highlighted": [],
     "top_company": false,
-    "isHiring": true,
+    "isHiring": false,
     "nonprofit": false,
     "batch": "Spring 2026",
     "status": "Active",
@@ -6895,9 +6895,11 @@
   },
   {
     "id": 35455,
-    "name": "Deploy",
-    "slug": "deploy",
-    "former_names": [],
+    "name": "Deploy Robotics",
+    "slug": "deploy-robotics",
+    "former_names": [
+      "Deploy"
+    ],
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/6d01c6f3a4b9cb73c5468cd6441f7c93909edb6a.png",
     "website": "https://deployrobotics.co/",
     "all_locations": "San Francisco, CA, USA",
@@ -6934,8 +6936,8 @@
     "demo_day_video_public": false,
     "app_answers": null,
     "question_answers": false,
-    "url": "https://www.ycombinator.com/companies/deploy",
-    "api": "https://yc-oss.github.io/api/batches/fall-2026/deploy.json"
+    "url": "https://www.ycombinator.com/companies/deploy-robotics",
+    "api": "https://yc-oss.github.io/api/batches/fall-2026/deploy-robotics.json"
   },
   {
     "id": 35522,
@@ -6990,7 +6992,7 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/15a7e2a5caa04595d7620cd8161f3b2cffd00a51.png",
     "website": "https://primordiant.com",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "We are building autonomous labs staffed by general-purpose robot scientists: systems that unite scientific reasoning and physical action to iterate toward discovery by observing, hypothesizing and experimenting.",
+    "long_description": "Primordiant builds and runs autonomous laboratories staffed by general-purpose robot scientists: systems that unite scientific reasoning and physical action to iterate toward discovery by observing, hypothesizing and experimenting.",
     "one_liner": "Autonomous labs run by AI and robot scientists, available as an API.",
     "team_size": 3,
     "industry": "Industrials",

@@ -2759,11 +2759,13 @@
     "all_locations": "San Francisco, CA, USA",
     "long_description": "Cumulus Labs lets engineering teams ship AI in production without needing a dedicated ML platform team. Right now, companies building AI products are forced to stitch together separate vendors for routing, observability, evaluation, fine-tuning, and inference. This fragmented approach is brittle, expensive, and is a common reason enterprises fail with AI.  \r\n\r\nWe replace that entire stack with a single unified platform. Developers can keep their existing code while instantly upgrading to a unified platform that handles routing, semantic caching, continuous shadow evaluation, simulated data, and one-click fine-tuning. \r\n\r\nBehind the platform is Ion, our proprietary inference engine running on a custom NVIDIA Grace GPU fleet. Ion uses in-house custom GPU kernels to deliver 30 to 50 percent more throughput than standard vLLM or SGLang, giving our customers SOTA inference economics.",
     "one_liner": "The Fastest Multimodal Inference OS",
-    "team_size": 2,
+    "team_size": 3,
     "industry": "B2B",
     "subindustry": "B2B -> Infrastructure",
     "launched_at": 1768427687,
-    "tags": [],
+    "tags": [
+      "AI"
+    ],
     "tags_highlighted": [],
     "top_company": false,
     "isHiring": false,
@@ -6638,11 +6640,11 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/4b6d23e94e331354b9f326725df83ff557b97c1a.png",
     "website": "https://thetokencompany.com",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "Compression middleware that removes context bloat in milliseconds, lowering costs and improving end-to-end latency.\r\n\r\nCompression is especially effective across natural language workloads. In a blind LLM arena case study with one of our customers, compressed requests increased user preference, lowered costs, and lifted purchase volume by 5%.",
-    "one_liner": "Compression middleware that improves LLM outputs",
-    "team_size": 3,
+    "long_description": "",
+    "one_liner": "Continual Learning",
+    "team_size": 4,
     "industry": "B2B",
-    "subindustry": "B2B -> Infrastructure",
+    "subindustry": "B2B",
     "launched_at": 1772525778,
     "tags": [],
     "tags_highlighted": [],
@@ -6652,14 +6654,11 @@
     "batch": "Winter 2026",
     "status": "Active",
     "industries": [
-      "B2B",
-      "Infrastructure"
+      "B2B"
     ],
     "regions": [
       "United States of America",
-      "America / Canada",
-      "Remote",
-      "Partly Remote"
+      "America / Canada"
     ],
     "stage": "Early",
     "partners": "Jared",
@@ -7207,13 +7206,17 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/af2182548989fa235c8008d9a0adbb85f447cb83.png",
     "website": "https://usepolymorph.com/",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "Team has extensive startup, AI, and math backgrounds: \r\n- founding engineer at a unicorn\r\n- ML infrastructure @ Scale AI (inference), AWS Bedrock (fine-tuning)\r\n- ads engineering @ Meta & Twitch\r\n- IMO & IOI medalists",
-    "one_liner": "Building secure polymorphic apps",
+    "long_description": "Security teams today spend significant engineering resources adapting generic, legacy security SaaS to their environments. Polymorph flips that model with a security platform built from the ground up to adapt to each customer.\r\n\r\nTeam has extensive security, AI, and math backgrounds: \r\n- founding engineer at Semgrep (SAST vendor to Salesforce, Lyft, Trail of Bits)\r\n- top 3 contributor at both Semgrep and Aikido Security's open-source SAST projects\r\n- TL at Opal Security (IGA vendor to Cloudflare, Databricks, Faire)\r\n- ML infrastructure @ Scale AI (inference)\r\n- IMO & IOI medalists",
+    "one_liner": "Self-Deploying Custom Security Tooling and Agent Platform",
     "team_size": 4,
     "industry": "B2B",
-    "subindustry": "B2B",
+    "subindustry": "B2B -> Security",
     "launched_at": 1771290879,
-    "tags": [],
+    "tags": [
+      "Security Orchestration, Automation and Response (SOAR)",
+      "Cybersecurity",
+      "Infrastructure"
+    ],
     "tags_highlighted": [],
     "top_company": false,
     "isHiring": false,
@@ -7221,7 +7224,8 @@
     "batch": "Winter 2026",
     "status": "Active",
     "industries": [
-      "B2B"
+      "B2B",
+      "Security"
     ],
     "regions": [
       "United States of America",

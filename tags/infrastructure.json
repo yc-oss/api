@@ -5291,6 +5291,48 @@
     "api": "https://yc-oss.github.io/api/batches/summer-2026/archal.json"
   },
   {
+    "id": 31275,
+    "name": "Polymorph",
+    "slug": "polymorph",
+    "former_names": [],
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/af2182548989fa235c8008d9a0adbb85f447cb83.png",
+    "website": "https://usepolymorph.com/",
+    "all_locations": "San Francisco, CA, USA",
+    "long_description": "Security teams today spend significant engineering resources adapting generic, legacy security SaaS to their environments. Polymorph flips that model with a security platform built from the ground up to adapt to each customer.\r\n\r\nTeam has extensive security, AI, and math backgrounds: \r\n- founding engineer at Semgrep (SAST vendor to Salesforce, Lyft, Trail of Bits)\r\n- top 3 contributor at both Semgrep and Aikido Security's open-source SAST projects\r\n- TL at Opal Security (IGA vendor to Cloudflare, Databricks, Faire)\r\n- ML infrastructure @ Scale AI (inference)\r\n- IMO & IOI medalists",
+    "one_liner": "Self-Deploying Custom Security Tooling and Agent Platform",
+    "team_size": 4,
+    "industry": "B2B",
+    "subindustry": "B2B -> Security",
+    "launched_at": 1771290879,
+    "tags": [
+      "Security Orchestration, Automation and Response (SOAR)",
+      "Cybersecurity",
+      "Infrastructure"
+    ],
+    "tags_highlighted": [],
+    "top_company": false,
+    "isHiring": false,
+    "nonprofit": false,
+    "batch": "Winter 2026",
+    "status": "Active",
+    "industries": [
+      "B2B",
+      "Security"
+    ],
+    "regions": [
+      "United States of America",
+      "America / Canada"
+    ],
+    "stage": "Early",
+    "partners": "Brad",
+    "app_video_public": false,
+    "demo_day_video_public": false,
+    "app_answers": null,
+    "question_answers": false,
+    "url": "https://www.ycombinator.com/companies/polymorph",
+    "api": "https://yc-oss.github.io/api/batches/winter-2026/polymorph.json"
+  },
+  {
     "id": 31300,
     "name": "Shofo",
     "slug": "shofo",
@@ -5474,6 +5516,50 @@
     "question_answers": false,
     "url": "https://www.ycombinator.com/companies/hub-labs",
     "api": "https://yc-oss.github.io/api/batches/spring-2026/hub-labs.json"
+  },
+  {
+    "id": 31377,
+    "name": "Limrun",
+    "slug": "limrun",
+    "former_names": [],
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/ab10903dc4335cb12beff61e9e9cb75f732ed72a.png",
+    "website": "https://lim.run",
+    "all_locations": "San Francisco, CA, USA",
+    "long_description": "Coding agents in the cloud don't work for majority of teams who require native capabilities; they lack XCode for iOS, Emulator for Android, Unity for game development teams. We are on a mission to cloudify every local development utility so that regardless of where it runs, your agent can compose an ideal set of capabilities on the fly so you don't need to run it on your laptop.\r\n\r\nToday, we provide remote services such as XCode, iOS & Android simulators to enable coding agents running in any sandbox to be able to build and iterate over mobile apps, too.\r\n\r\nReplit, Rork, Momentic, Minitap and more agent companies have built mobile development and testing experiences on Limrun platform. Coconote (Quizlet), SorceJobs (W25) and more companies with mobile apps use Limrun with their cloud agents, merging PRs without having to check out the code locally.",
+    "one_liner": "Extend cloud sandboxes with iOS, Android and more",
+    "team_size": 8,
+    "industry": "B2B",
+    "subindustry": "B2B -> Infrastructure",
+    "launched_at": 1779230895,
+    "tags": [
+      "Cloud Computing",
+      "Infrastructure",
+      "AI"
+    ],
+    "tags_highlighted": [],
+    "top_company": false,
+    "isHiring": true,
+    "nonprofit": false,
+    "batch": "Spring 2026",
+    "status": "Active",
+    "industries": [
+      "B2B",
+      "Infrastructure"
+    ],
+    "regions": [
+      "United States of America",
+      "America / Canada",
+      "Remote",
+      "Partly Remote"
+    ],
+    "stage": "Growth",
+    "partners": "Harj",
+    "app_video_public": false,
+    "demo_day_video_public": false,
+    "app_answers": null,
+    "question_answers": false,
+    "url": "https://www.ycombinator.com/companies/limrun",
+    "api": "https://yc-oss.github.io/api/batches/spring-2026/limrun.json"
   },
   {
     "id": 31389,
@@ -7754,15 +7840,17 @@
   },
   {
     "id": 42090,
-    "name": "Clusy Inc.",
-    "slug": "clusy-inc",
-    "former_names": [],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/edd763b3a7e172669dee673592d69a7970529103.png",
+    "name": "Fluid",
+    "slug": "fluid",
+    "former_names": [
+      "Clusy Inc."
+    ],
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/ef8da1a0e6cefdc351dcdda8b2585115c0d5e908.png",
     "website": "https://fluid.sh/",
     "all_locations": "San Francisco, CA, USA",
     "long_description": "",
-    "one_liner": "Portable, stateful compute for AI training",
-    "team_size": 0,
+    "one_liner": "Portable, stateful compute for AI workloads",
+    "team_size": 3,
     "industry": "B2B",
     "subindustry": "B2B -> Infrastructure",
     "launched_at": 1796013566,
@@ -7790,7 +7878,7 @@
     "demo_day_video_public": false,
     "app_answers": null,
     "question_answers": false,
-    "url": "https://www.ycombinator.com/companies/clusy-inc",
-    "api": "https://yc-oss.github.io/api/batches/winter-2027/clusy-inc.json"
+    "url": "https://www.ycombinator.com/companies/fluid",
+    "api": "https://yc-oss.github.io/api/batches/winter-2027/fluid.json"
   }
 ]

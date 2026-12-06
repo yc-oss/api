@@ -11792,11 +11792,13 @@
     "all_locations": "San Francisco, CA, USA",
     "long_description": "Cumulus Labs lets engineering teams ship AI in production without needing a dedicated ML platform team. Right now, companies building AI products are forced to stitch together separate vendors for routing, observability, evaluation, fine-tuning, and inference. This fragmented approach is brittle, expensive, and is a common reason enterprises fail with AI.  \r\n\r\nWe replace that entire stack with a single unified platform. Developers can keep their existing code while instantly upgrading to a unified platform that handles routing, semantic caching, continuous shadow evaluation, simulated data, and one-click fine-tuning. \r\n\r\nBehind the platform is Ion, our proprietary inference engine running on a custom NVIDIA Grace GPU fleet. Ion uses in-house custom GPU kernels to deliver 30 to 50 percent more throughput than standard vLLM or SGLang, giving our customers SOTA inference economics.",
     "one_liner": "The Fastest Multimodal Inference OS",
-    "team_size": 2,
+    "team_size": 3,
     "industry": "B2B",
     "subindustry": "B2B -> Infrastructure",
     "launched_at": 1768427687,
-    "tags": [],
+    "tags": [
+      "AI"
+    ],
     "tags_highlighted": [],
     "top_company": false,
     "isHiring": false,
@@ -12286,48 +12288,6 @@
     "api": "https://yc-oss.github.io/api/batches/spring-2026/inth.json"
   },
   {
-    "id": 31250,
-    "name": "The Token Company",
-    "slug": "the-token-company",
-    "former_names": [
-      "Otsofy"
-    ],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/4b6d23e94e331354b9f326725df83ff557b97c1a.png",
-    "website": "https://thetokencompany.com",
-    "all_locations": "San Francisco, CA, USA",
-    "long_description": "Compression middleware that removes context bloat in milliseconds, lowering costs and improving end-to-end latency.\r\n\r\nCompression is especially effective across natural language workloads. In a blind LLM arena case study with one of our customers, compressed requests increased user preference, lowered costs, and lifted purchase volume by 5%.",
-    "one_liner": "Compression middleware that improves LLM outputs",
-    "team_size": 3,
-    "industry": "B2B",
-    "subindustry": "B2B -> Infrastructure",
-    "launched_at": 1772525778,
-    "tags": [],
-    "tags_highlighted": [],
-    "top_company": false,
-    "isHiring": false,
-    "nonprofit": false,
-    "batch": "Winter 2026",
-    "status": "Active",
-    "industries": [
-      "B2B",
-      "Infrastructure"
-    ],
-    "regions": [
-      "United States of America",
-      "America / Canada",
-      "Remote",
-      "Partly Remote"
-    ],
-    "stage": "Early",
-    "partners": "Jared",
-    "app_video_public": false,
-    "demo_day_video_public": false,
-    "app_answers": null,
-    "question_answers": true,
-    "url": "https://www.ycombinator.com/companies/the-token-company",
-    "api": "https://yc-oss.github.io/api/batches/winter-2026/the-token-company.json"
-  },
-  {
     "id": 31252,
     "name": "Moda",
     "slug": "moda",
@@ -12713,11 +12673,15 @@
     "all_locations": "San Francisco, CA, USA",
     "long_description": "Coding agents in the cloud don't work for majority of teams who require native capabilities; they lack XCode for iOS, Emulator for Android, Unity for game development teams. We are on a mission to cloudify every local development utility so that regardless of where it runs, your agent can compose an ideal set of capabilities on the fly so you don't need to run it on your laptop.\r\n\r\nToday, we provide remote services such as XCode, iOS & Android simulators to enable coding agents running in any sandbox to be able to build and iterate over mobile apps, too.\r\n\r\nReplit, Rork, Momentic, Minitap and more agent companies have built mobile development and testing experiences on Limrun platform. Coconote (Quizlet), SorceJobs (W25) and more companies with mobile apps use Limrun with their cloud agents, merging PRs without having to check out the code locally.",
     "one_liner": "Extend cloud sandboxes with iOS, Android and more",
-    "team_size": 1,
+    "team_size": 8,
     "industry": "B2B",
     "subindustry": "B2B -> Infrastructure",
     "launched_at": 1779230895,
-    "tags": [],
+    "tags": [
+      "Cloud Computing",
+      "Infrastructure",
+      "AI"
+    ],
     "tags_highlighted": [],
     "top_company": false,
     "isHiring": true,
@@ -15272,15 +15236,17 @@
   },
   {
     "id": 42090,
-    "name": "Clusy Inc.",
-    "slug": "clusy-inc",
-    "former_names": [],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/edd763b3a7e172669dee673592d69a7970529103.png",
+    "name": "Fluid",
+    "slug": "fluid",
+    "former_names": [
+      "Clusy Inc."
+    ],
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/ef8da1a0e6cefdc351dcdda8b2585115c0d5e908.png",
     "website": "https://fluid.sh/",
     "all_locations": "San Francisco, CA, USA",
     "long_description": "",
-    "one_liner": "Portable, stateful compute for AI training",
-    "team_size": 0,
+    "one_liner": "Portable, stateful compute for AI workloads",
+    "team_size": 3,
     "industry": "B2B",
     "subindustry": "B2B -> Infrastructure",
     "launched_at": 1796013566,
@@ -15308,7 +15274,7 @@
     "demo_day_video_public": false,
     "app_answers": null,
     "question_answers": false,
-    "url": "https://www.ycombinator.com/companies/clusy-inc",
-    "api": "https://yc-oss.github.io/api/batches/winter-2027/clusy-inc.json"
+    "url": "https://www.ycombinator.com/companies/fluid",
+    "api": "https://yc-oss.github.io/api/batches/winter-2027/fluid.json"
   }
 ]

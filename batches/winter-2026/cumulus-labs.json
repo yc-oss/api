@@ -10,11 +10,13 @@
   "all_locations": "San Francisco, CA, USA",
   "long_description": "Cumulus Labs lets engineering teams ship AI in production without needing a dedicated ML platform team. Right now, companies building AI products are forced to stitch together separate vendors for routing, observability, evaluation, fine-tuning, and inference. This fragmented approach is brittle, expensive, and is a common reason enterprises fail with AI.  \r\n\r\nWe replace that entire stack with a single unified platform. Developers can keep their existing code while instantly upgrading to a unified platform that handles routing, semantic caching, continuous shadow evaluation, simulated data, and one-click fine-tuning. \r\n\r\nBehind the platform is Ion, our proprietary inference engine running on a custom NVIDIA Grace GPU fleet. Ion uses in-house custom GPU kernels to deliver 30 to 50 percent more throughput than standard vLLM or SGLang, giving our customers SOTA inference economics.",
   "one_liner": "The Fastest Multimodal Inference OS",
-  "team_size": 2,
+  "team_size": 3,
   "industry": "B2B",
   "subindustry": "B2B -> Infrastructure",
   "launched_at": 1768427687,
-  "tags": [],
+  "tags": [
+    "AI"
+  ],
   "tags_highlighted": [],
   "top_company": false,
   "isHiring": false,

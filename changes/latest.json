@@ -1,28 +1,74 @@
 {
-  "generated_at": "2026-12-05T05:18:16.906Z",
+  "generated_at": "2026-12-06T04:56:03.249Z",
   "summary": {
     "previous_total": 6415,
-    "current_total": 6415,
+    "current_total": 6414,
     "added": 0,
-    "removed": 0,
-    "updated": 25
+    "removed": 1,
+    "updated": 22
   },
   "added": [],
-  "removed": [],
+  "removed": [
+    {
+      "id": 29760,
+      "name": "Mage Legal",
+      "slug": "mage-legal",
+      "former_names": [
+        "Modern Realtor",
+        "Modern Realty"
+      ],
+      "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/f4df5aefb249191ba91c6bf450182a3b87c6d5d9.png",
+      "website": "https://magelegal.com",
+      "all_locations": "San Francisco, CA, USA",
+      "long_description": "Comprehensive AI coverage across your entire data room. Surface red and yellow flags, draft memos, compare redlines, and ensure nothing falls through the cracks.",
+      "one_liner": "Automatic AI Legal Diligence",
+      "team_size": 2,
+      "industry": "B2B",
+      "subindustry": "B2B -> Legal",
+      "launched_at": 1721426082,
+      "tags": [
+        "Legal",
+        "LegalTech",
+        "AI"
+      ],
+      "tags_highlighted": [],
+      "top_company": false,
+      "isHiring": true,
+      "nonprofit": false,
+      "batch": "Summer 2024",
+      "status": "Active",
+      "industries": [
+        "B2B",
+        "Legal"
+      ],
+      "regions": [
+        "United States of America",
+        "America / Canada"
+      ],
+      "stage": "Early",
+      "partners": "Nicolas",
+      "app_video_public": false,
+      "demo_day_video_public": false,
+      "app_answers": null,
+      "question_answers": false,
+      "url": "https://www.ycombinator.com/companies/mage-legal",
+      "api": "https://yc-oss.github.io/api/batches/summer-2024/mage-legal.json"
+    }
+  ],
   "updated": [
     {
-      "id": 808,
-      "name": "eBrandvalue",
-      "slug": "ebrandvalue",
-      "batch": "Winter 2015",
-      "url": "https://www.ycombinator.com/companies/ebrandvalue",
+      "id": 12242,
+      "name": "AccioJob",
+      "slug": "acciojob",
+      "batch": "Winter 2019",
+      "url": "https://www.ycombinator.com/companies/acciojob",
       "changed_fields": [
-        "small_logo_thumb_url"
+        "isHiring"
       ],
       "changes": {
-        "small_logo_thumb_url": {
-          "before": "https://bookface-images.s3.amazonaws.com/small_logos/b7687a266acc1565f2404a9e6053b41025b988e9.png",
-          "after": "https://bookface-images.s3.amazonaws.com/small_logos/41a94a4168bf63b028bc2035d751975b246395e8.png"
+        "isHiring": {
+          "before": false,
+          "after": true
         }
       }
     },
@@ -33,77 +79,44 @@
       "batch": "Summer 2019",
       "url": "https://www.ycombinator.com/companies/rutter",
       "changed_fields": [
-        "isHiring",
-        "stage",
-        "status"
+        "stage"
       ],
       "changes": {
-        "isHiring": {
-          "before": true,
-          "after": false
-        },
         "stage": {
-          "before": "Growth",
-          "after": "Early"
-        },
-        "status": {
-          "before": "Active",
-          "after": "Acquired"
+          "before": "Early",
+          "after": "Growth"
         }
       }
     },
     {
-      "id": 13332,
-      "name": "PostEra",
-      "slug": "postera",
+      "id": 13121,
+      "name": "Handoff",
+      "slug": "handoff",
       "batch": "Winter 2020",
-      "url": "https://www.ycombinator.com/companies/postera",
+      "url": "https://www.ycombinator.com/companies/handoff",
       "changed_fields": [
-        "one_liner"
+        "stage"
       ],
       "changes": {
-        "one_liner": {
-          "before": "Medicinal Chemistry powered by Machine Learning",
-          "after": "PostEra is building an AI-first biotech. We use Proton, our AI…"
+        "stage": {
+          "before": "Early",
+          "after": "Growth"
         }
       }
     },
     {
-      "id": 24082,
-      "name": "BLUUMBIO",
-      "slug": "bluumbio",
-      "batch": "Summer 2021",
-      "url": "https://www.ycombinator.com/companies/bluumbio",
+      "id": 22782,
+      "name": "Terapify",
+      "slug": "terapify",
+      "batch": "Winter 2021",
+      "url": "https://www.ycombinator.com/companies/terapify",
       "changed_fields": [
-        "isHiring",
-        "long_description",
-        "regions",
         "team_size"
       ],
       "changes": {
-        "isHiring": {
-          "before": false,
-          "after": true
-        },
-        "long_description": {
-          "before": "Our mission\r\n\r\n-To ensure current and future generations have access to clean soil, water & air.\r\n\r\n-To protect and restore earth's beautiful and diverse ecosystems.\r\n\r\n-To undo the harm of industrial activity on the planet and ensure future industrial activities are more sustainable.\r\n\r\nOur research\r\n\r\n-We develop new bio-based solutions that break down and remove toxic chemicals from the environment.  We also develop bioreactor based solutions which remove toxins from industrial production pipelines, ensuring contaminants are never released into the environment.\r\n\r\n-To do this, we've partnered with Nature. Specifically, we have harnessed the power of one of Nature's smallest but most powerful technologies: enzymes. Enzymes are everywhere. They break down the food in your stomach, remove dirt from your clothes, and make our beer. At BluumBio, we look for enzymes found in bacteria, algae, plants and other living organisms that naturally degrade toxic chemicals. We then make these enzymes work better in the lab and come up with develop new applications for these technologies.",
-          "after": "Our mission\r\n\r\n-To ensure current and future generations have access to clean soil, water & air.\r\n\r\n-To protect and restore earth's beautiful and diverse ecosystems.\r\n\r\n-To undo the harm of industrial activity on the planet and ensure future industrial activities are more sustainable.\r\n\r\nOur research\r\n\r\n-We develop new bio-based solutions that break down and remove toxic chemicals from the environment.  We also develop bioreactor based solutions which remove toxins from industrial production pipelines, ensuring contaminants are never released into the environment.\r\n\r\n-To do this, we've partnered with Nature. Specifically, we have harnessed the power of one of Nature's smallest but most powerful technologies: enzymes. Enzymes are everywhere. They break down the food in your stomach, remove dirt from your clothes, and make our beer. At BluumBio, we look for enzymes found in bacteria, algae, plants and other living organisms that naturally degrade toxic chemicals. "
-        },
-        "regions": {
-          "before": [
-            "United States of America",
-            "America / Canada"
-          ],
-          "after": [
-            "United States of America",
-            "America / Canada",
-            "Remote",
-            "Partly Remote"
-          ]
-        },
         "team_size": {
-          "before": 4,
-          "after": 5
+          "before": 15,
+          "after": 10
         }
       }
     },
@@ -118,75 +131,24 @@
       ],
       "changes": {
         "stage": {
-          "before": "Growth",
-          "after": "Early"
+          "before": "Early",
+          "after": "Growth"
         }
       }
     },
     {
-      "id": 25537,
-      "name": "Cerebrium",
-      "slug": "cerebrium",
+      "id": 26296,
+      "name": "Reality Defender",
+      "slug": "reality-defender",
       "batch": "Winter 2022",
-      "url": "https://www.ycombinator.com/companies/cerebrium",
+      "url": "https://www.ycombinator.com/companies/reality-defender",
       "changed_fields": [
-        "status"
+        "long_description"
       ],
       "changes": {
-        "status": {
-          "before": "Active",
-          "after": "Acquired"
-        }
-      }
-    },
-    {
-      "id": 25743,
-      "name": "Trackingplan",
-      "slug": "trackingplan",
-      "batch": "Winter 2022",
-      "url": "https://www.ycombinator.com/companies/trackingplan",
-      "changed_fields": [
-        "all_locations",
-        "long_description",
-        "one_liner",
-        "small_logo_thumb_url",
-        "tags",
-        "website"
-      ],
-      "changes": {
-        "all_locations": {
-          "before": "Barcelona, CT, Spain; CT, Spain; Remote",
-          "after": "CT, Spain; Remote"
-        },
         "long_description": {
-          "before": "Trackingplan automatically discovers and monitors all the information your applications and websites are collecting, ensuring that you can trust your BI, analytics, marketing, and sales tools. \r\n\r\nYou can think of us as Segment Protocols but totally transparent, where developers can keep using Google Analytics, Amplitude, Hubspot, Intercom, Braze, etc. as they are used to. \r\n\r\nInstalled in minutes in using your Tag Manager or adding just one line of code to your web or apps, we model all the data being sent to third parties. Since Trackingplan understands what each piece of data means, it identifies patterns, detects anomalies, and automatically connects the dots to create value from data that was hidden in plain sight:\r\n\r\n- An always up-to-date single source of truth and data governance tool. To discover, understand and document your data and improve communication across teams.\r\n- Automated notifications when something breaks or changes. To make sure that integrations are always well implemented: Schema errors, traffic anomalies, rogue events... \r\n- Easy to understand, customizable, cross-service alerts. To detect trends, insights, and problems without using complex, engineer-oriented solutions.",
-          "after": "The industry is automating the production of answers without fixing the data underneath, but an agent can't reliably operate a system it can't observe.\r\n\r\nTrackingplan is the AI agent for Digital Analytics & Performance. Unlike AIs built to answer, it is built to know what's actually happening before it gives you a response.\r\n\r\nIt sits where the truth of a number is decided: the hit, the dataLayer, the pixel, the CAPI payload, the consent state, the GTM release. So when you ask why conversions dropped on Tuesday, it can tell you the purchase event was renamed in a release instead of making up a story about seasonality. When the error is in Google Tag Manager, it prepares and tests the fix, and you publish it.\r\n\r\nTrackingplan sees the data that websites, apps and server-side endpoints send to 170+ analytics and ad providers, learns each company's tracking from real traffic in 48 hours and then checks it every hour. Digital analytics, paid media, compliance and agency teams ask it questions, give it tasks and run automations, in Slack, Teams, email or a webhook, or from Claude, ChatGPT or Cursor through MCP.\r\n\r\n- Find out the moment your tracking breaks, and why. Trackingplan checks your data every hour, so a broken event or a missing parameter doesn't sit unnoticed for weeks.\r\n- Get answers you can verify. Every answer comes with the evidence behind it: the hits, the vendor and the release involved. The agent names a cause only when two independent pieces of evidence agree.\r\n- Stop checking pixels by hand. No spreadsheet or documentation project to maintain: Trackingplan learns your schema from real traffic and keeps your tracking plan up to date on its own.\r\n- Protect your ad spend. Broken conversions, duplicate events and CAPI issues are caught before they teach your campaigns the wrong lesson.\r\n- Catch PII leaks and consent breaches before they reach legal. Findings arrive with the hits, the vendor, the market and the regulation involved, so the fix is a tag change, not an investigation.\r\n- Serve more clients without more headcount. Agencies get audits and reports with an evidence link behind every number, as a PDF or a read-only link.\r\n\r\nTruth is not negotiable. Plans from $99 a month. Try it free for 9 days. No credit card."
-        },
-        "one_liner": {
-          "before": "Automated QA for your Digital Analytics",
-          "after": "The AI agent for Digital Analytics & Performance"
-        },
-        "small_logo_thumb_url": {
-          "before": "https://bookface-images.s3.amazonaws.com/small_logos/7b1ef39c22b700cf5d44570c7f6569b245f3ee28.png",
-          "after": "https://bookface-images.s3.amazonaws.com/small_logos/f92d9d5adef5aa5a1de9e29b5b6e263fcf5469c3.png"
-        },
-        "tags": {
-          "before": [
-            "SaaS",
-            "Analytics",
-            "Data Engineering"
-          ],
-          "after": [
-            "Analytics",
-            "Compliance",
-            "Marketing",
-            "Advertising",
-            "AI"
-          ]
-        },
-        "website": {
-          "before": "https://trackingplan.com",
-          "after": "https://www.trackingplan.com"
+          "before": "Reality Defender is the market leader in deepfake detection, protecting enterprises and governments from realtime deepfake and agentic fraud. Sign up for free access at https://www.realitydefender.com/api\r\n\r\nWebsite: www.realitydefender.com\r\nContact: ask@realitydefender.com\r\nYC AMA: https://news.ycombinator.com/item?id=30766050\r\n\r\nAwards:\r\n2025 - Gartner: Recognized as Market Leader in Deepfake Detection\r\n2025 - JPMorgan: Inducted into Hall of Innovation\r\n2025 - World Economic Forum: Named Technology Pioneer\r\n2025 - USA DIU + Japan MOD: 1st Place \"Global Innovation Challenge\"\r\n2024 - RSA Conference: 1st Place “Most Innovative Startup”\r\n2024 - SINET16 Innovator Award\r\n2023 - SXSW 1st Place \"Artificial Intelligence, Voice, & Robotics Technologies\"",
+          "after": "Reality Defender is the market leader in deepfake detection, protecting enterprises and governments from realtime deepfake and agentic fraud. Sign up for free access at https://www.realitydefender.com/api\r\n\r\nWebsite: www.realitydefender.com\r\nContact: ask@realitydefender.com\r\nYC AMA: https://news.ycombinator.com/item?id=30766050\r\n\r\nAwards:\r\n2026 - Gartner Emerging Market Quadrant: Recognized as the top vendor for Deepfake Detection\r\n2025 - Gartner: Recognized as the Market Leader in Deepfake Detection\r\n2025 - JPMorgan: Inducted into Hall of Innovation\r\n2025 - World Economic Forum: Named Technology Pioneer\r\n2025 - USA DIU + Japan MOD: 1st Place \"Global Innovation Challenge\"\r\n2024 - RSA Conference: 1st Place “Most Innovative Startup”\r\n2024 - SINET16 Innovator Award\r\n2023 - SXSW 1st Place \"Artificial Intelligence, Voice, & Robotics Technologies\""
         }
       }
     },
@@ -197,90 +159,12 @@
       "batch": "Summer 2022",
       "url": "https://www.ycombinator.com/companies/autone",
       "changed_fields": [
-        "stage",
-        "status"
+        "stage"
       ],
       "changes": {
         "stage": {
-          "before": "Growth",
-          "after": "Early"
-        },
-        "status": {
-          "before": "Active",
-          "after": "Acquired"
-        }
-      }
-    },
-    {
-      "id": 27671,
-      "name": "Miracle",
-      "slug": "miracle",
-      "batch": "Winter 2023",
-      "url": "https://www.ycombinator.com/companies/miracle",
-      "changed_fields": [
-        "isHiring"
-      ],
-      "changes": {
-        "isHiring": {
-          "before": true,
-          "after": false
-        }
-      }
-    },
-    {
-      "id": 28072,
-      "name": "Hyperdesk",
-      "slug": "hyperdesk",
-      "batch": "Winter 2023",
-      "url": "https://www.ycombinator.com/companies/hyperdesk",
-      "changed_fields": [
-        "industries",
-        "subindustry",
-        "tags"
-      ],
-      "changes": {
-        "industries": {
-          "before": [
-            "B2B"
-          ],
-          "after": [
-            "B2B",
-            "Human Resources"
-          ]
-        },
-        "subindustry": {
-          "before": "B2B",
-          "after": "B2B -> Human Resources"
-        },
-        "tags": {
-          "before": [
-            "SaaS",
-            "B2B",
-            "HR Tech",
-            "AI"
-          ],
-          "after": [
-            "SaaS",
-            "B2B",
-            "Recruiting",
-            "HR Tech"
-          ]
-        }
-      }
-    },
-    {
-      "id": 28087,
-      "name": "Rivet",
-      "slug": "rivet",
-      "batch": "Winter 2023",
-      "url": "https://www.ycombinator.com/companies/rivet",
-      "changed_fields": [
-        "long_description"
-      ],
-      "changes": {
-        "long_description": {
-          "before": "A fast, high-density and scalable orchestrator for every workload an agent needs.\r\nOpen-source and self-hostable.\r\n\r\nOpen source and self-hostable alternative to Durable Objects",
-          "after": "Rivet Actors give agents durable execution, persistent state, and untrusted code execution in your own backend. Open-source and self-hostable.\r\n\r\nRivet is often used as an open-source alternative to Cloudflare Durable Objects."
+          "before": "Early",
+          "after": "Growth"
         }
       }
     },
@@ -295,188 +179,130 @@
       ],
       "changes": {
         "stage": {
-          "before": "Growth",
-          "after": "Early"
+          "before": "Early",
+          "after": "Growth"
         }
       }
     },
     {
-      "id": 28890,
-      "name": "Decoda Health",
-      "slug": "decoda-health",
-      "batch": "Summer 2023",
-      "url": "https://www.ycombinator.com/companies/decoda-health",
-      "changed_fields": [
-        "isHiring"
-      ],
-      "changes": {
-        "isHiring": {
-          "before": false,
-          "after": true
-        }
-      }
-    },
-    {
-      "id": 29522,
-      "name": "Marr Labs",
-      "slug": "marr-labs",
+      "id": 29435,
+      "name": "Terrakotta",
+      "slug": "terrakotta",
       "batch": "Winter 2024",
-      "url": "https://www.ycombinator.com/companies/marr-labs",
+      "url": "https://www.ycombinator.com/companies/terrakotta",
       "changed_fields": [
-        "status"
-      ],
-      "changes": {
-        "status": {
-          "before": "Active",
-          "after": "Acquired"
-        }
-      }
-    },
-    {
-      "id": 29586,
-      "name": "Glasskube",
-      "slug": "glasskube",
-      "batch": "Summer 2024",
-      "url": "https://www.ycombinator.com/companies/glasskube",
-      "changed_fields": [
+        "long_description",
+        "one_liner",
+        "tags",
         "team_size"
       ],
       "changes": {
+        "long_description": {
+          "before": "Terrakotta is a power-dialer that lets sales reps leave AI-generated voicemails.  Our first customers are Commercial Real Estate brokerages that use Terrakotta to clone their brokers voices, dial prospects and when no one answers, leave an A/B tested, personalized voicemail that gets a callback.",
+          "after": "Terrakotta is an AI prospecting platform for commercial real estate brokers, acquisitions teams, and capital markets lenders. Point it at any building and it finds the owner of record, pierces the LLC or trust to the real person, and returns verified contact information. Terrakotta combines the workflow into one AI platform: agent research that emulates manual data gathering from public records, a power dialer with local caller IDs, personalized voicemails, email, SMS, direct mail, and a CRM."
+        },
+        "one_liner": {
+          "before": "AI platform for phone-first sellers",
+          "after": "AI prospecting for commercial real estate"
+        },
+        "tags": {
+          "before": [
+            "Real Estate",
+            "Sales",
+            "Telecommunications",
+            "Home Services",
+            "Conversational AI"
+          ],
+          "after": [
+            "Real Estate",
+            "Sales",
+            "Telecommunications",
+            "Conversational AI",
+            "Databases"
+          ]
+        },
         "team_size": {
-          "before": 3,
-          "after": 4
+          "before": 5,
+          "after": 15
         }
       }
     },
     {
-      "id": 30406,
-      "name": "BitBoard",
-      "slug": "bitboard",
-      "batch": "Spring 2025",
-      "url": "https://www.ycombinator.com/companies/bitboard",
+      "id": 30055,
+      "name": "RiskCube",
+      "slug": "riskcube",
+      "batch": "Fall 2024",
+      "url": "https://www.ycombinator.com/companies/riskcube",
+      "changed_fields": [
+        "long_description",
+        "one_liner"
+      ],
+      "changes": {
+        "long_description": {
+          "before": "RiskCube helps venture-backed startups get the insurance they need to close enterprise deals, and to do it fast.\n\nWhen founders come to us\n\n- A customer contract or MSA requires a certificate of insurance (COI), specific coverage limits, additional insured status, or an AM Best A-rated carrier\n- A SOC 2 or vendor security review asks for cyber insurance or tech E&O\n- A new raise or board seat triggers a D&O requirement\n- Your current policy doesn't meet a customer's requirements\n\nWhat we place: D&O, cyber liability, tech E&O (errors and omissions), general liability, workers' comp, plus health and benefits.\n\nAI liability insurance: AI companies face exposures that standard policies often exclude: hallucination and AI output errors, IP infringement, and wrongful collection of personal data. We structure coverage for AI startups and AI data vendors selling to enterprises and AI labs.\n\nFounded by a licensed insurance broker with experience at WTW (Willis Towers Watson) and Munich Re.",
+          "after": "Startup business insurance, placed fast. RiskCube is an AI-powered insurance brokerage for venture-backed startups and tech companies, quoting D&O, cyber liability and tech E&O from 40+ AM Best A-rated insurers, with a certificate of insurance (COI) in your hands within 24 hours so an enterprise deal never waits on paperwork.\n\nWhen founders come to us\n\n- A customer contract or MSA requires a certificate of insurance (COI), specific coverage limits, additional insured status, or an AM Best A-rated carrier\n- A SOC 2 audit or vendor security review asks for cyber insurance or tech E&O\n- A new raise or board seat triggers a D&O insurance requirement\n- An existing policy doesn't meet a customer's requirements, or renewal pricing has jumped\n\nWhat we place\n\n- D&O insurance: directors and officers liability for funded startups, priced for seed through Series C\n- Cyber liability insurance: breach response, extortion and privacy liability for SaaS and data companies\n- Tech E&O: technology errors and omissions, including professional liability for software and AI products\n- General liability and workers' compensation: the limits enterprise procurement and leases ask for\n- Health and benefits: group medical for startup founders and their first hires\n\nAI liability insurance. AI companies face exposures standard policies often exclude: hallucination and AI output errors, IP infringement, and wrongful collection of personal data. We structure coverage for AI startups, AI agent companies and data vendors selling to enterprises and AI labs.\n\nHow it works. One short intake form; our AI compares policies from 40+ rated insurers side by side; a licensed broker reviews the coverage before you buy; you get your COI and send proof to procurement. One of our first YC customers cut insurance cost by 60%, got higher limits, and was enterprise-ready in four hours.\n\nFounded in 2024 and based in San Francisco. RiskCube is a licensed insurance broker in California (CDI #4467994), founded by a former WTW risk analytics specialist with 600+ cyber and D&O risk analyses."
+        },
+        "one_liner": {
+          "before": "AI insurance broker for startups: D&O, cyber, tech E&O & A-rated COIs",
+          "after": "Startup business insurance: D&O, cyber & tech E&O, A-rated COIs"
+        }
+      }
+    },
+    {
+      "id": 31128,
+      "name": "Cumulus Labs",
+      "slug": "cumulus-labs",
+      "batch": "Winter 2026",
+      "url": "https://www.ycombinator.com/companies/cumulus-labs",
+      "changed_fields": [
+        "tags",
+        "team_size"
+      ],
+      "changes": {
+        "tags": {
+          "before": [],
+          "after": [
+            "AI"
+          ]
+        },
+        "team_size": {
+          "before": 2,
+          "after": 3
+        }
+      }
+    },
+    {
+      "id": 31250,
+      "name": "The Token Company",
+      "slug": "the-token-company",
+      "batch": "Winter 2026",
+      "url": "https://www.ycombinator.com/companies/the-token-company",
       "changed_fields": [
         "industries",
-        "industry",
         "long_description",
         "one_liner",
+        "regions",
         "subindustry",
-        "tags"
+        "team_size"
       ],
       "changes": {
         "industries": {
           "before": [
             "B2B",
-            "Analytics"
+            "Infrastructure"
           ],
           "after": [
-            "Healthcare",
-            "Healthcare IT"
+            "B2B"
           ]
-        },
-        "industry": {
-          "before": "B2B",
-          "after": "Healthcare"
         },
         "long_description": {
-          "before": "Data analysis with AI agents is great until you realize you want to set up a recurring report or collaborate with your team. We built an agent-first workbook so you don’t have to roll your own dashboards or fumble around in a rigid BI tool.\r\n\r\nConnect your agent of choice to BitBoard and it can generate connected charts, SQL, code, and commentary in a notebook-style UI you can share with your team.",
-          "after": "BitBoard builds AI agents for healthcare operations."
+          "before": "Compression middleware that removes context bloat in milliseconds, lowering costs and improving end-to-end latency.\r\n\r\nCompression is especially effective across natural language workloads. In a blind LLM arena case study with one of our customers, compressed requests increased user preference, lowered costs, and lifted purchase volume by 5%.",
+          "after": ""
         },
         "one_liner": {
-          "before": "Let your agent build dashboards and reporting.",
-          "after": "AI agents for healthcare operations."
+          "before": "Compression middleware that improves LLM outputs",
+          "after": "Continual Learning"
         },
-        "subindustry": {
-          "before": "B2B -> Analytics",
-          "after": "Healthcare -> Healthcare IT"
-        },
-        "tags": {
-          "before": [
-            "B2B",
-            "Analytics",
-            "Data Visualization",
-            "AI"
-          ],
-          "after": [
-            "Healthcare",
-            "Healthcare IT",
-            "Operations",
-            "AI"
-          ]
-        }
-      }
-    },
-    {
-      "id": 30545,
-      "name": "StarSling",
-      "slug": "starsling",
-      "batch": "Spring 2025",
-      "url": "https://www.ycombinator.com/companies/starsling",
-      "changed_fields": [
-        "one_liner"
-      ],
-      "changes": {
-        "one_liner": {
-          "before": "Agent-native GitHub Actions runners",
-          "after": "Self-improving CI"
-        }
-      }
-    },
-    {
-      "id": 30691,
-      "name": "Embedder",
-      "slug": "embedder",
-      "batch": "Summer 2025",
-      "url": "https://www.ycombinator.com/companies/embedder",
-      "changed_fields": [
-        "long_description"
-      ],
-      "changes": {
-        "long_description": {
-          "before": "Embedder is building an autonomous firmware engineer. It reads your datasheets, flashes and tests on your own boards, and won't stop until the firmware passes on real hardware.\r\n\r\n",
-          "after": "Embedder is an AI research lab building an engineering platform to autonomously design, build and verify embedded systems.\r\n"
-        }
-      }
-    },
-    {
-      "id": 31260,
-      "name": "Copperlane",
-      "slug": "copperlane",
-      "batch": "Winter 2026",
-      "url": "https://www.ycombinator.com/companies/copperlane",
-      "changed_fields": [
-        "small_logo_thumb_url",
-        "tags",
-        "team_size"
-      ],
-      "changes": {
-        "small_logo_thumb_url": {
-          "before": "https://bookface-images.s3.amazonaws.com/small_logos/f6c74fb63a006045b5124e1949931ca658a4aafd.png",
-          "after": "https://bookface-images.s3.amazonaws.com/small_logos/0ae7cb47cf482b475cfbdace70f9b4bccc53fc4e.png"
-        },
-        "tags": {
-          "before": [],
-          "after": [
-            "Fintech",
-            "Lending",
-            "AI Assistant"
-          ]
-        },
-        "team_size": {
-          "before": 3,
-          "after": 4
-        }
-      }
-    },
-    {
-      "id": 31418,
-      "name": "Taiga",
-      "slug": "taiga",
-      "batch": "Spring 2026",
-      "url": "https://www.ycombinator.com/companies/taiga",
-      "changed_fields": [
-        "regions"
-      ],
-      "changes": {
         "regions": {
           "before": [
             "United States of America",
@@ -488,52 +314,109 @@
             "United States of America",
             "America / Canada"
           ]
+        },
+        "subindustry": {
+          "before": "B2B -> Infrastructure",
+          "after": "B2B"
+        },
+        "team_size": {
+          "before": 3,
+          "after": 4
         }
       }
     },
     {
-      "id": 31445,
-      "name": "Harbor",
-      "slug": "runharbor",
-      "batch": "Spring 2026",
-      "url": "https://www.ycombinator.com/companies/runharbor",
+      "id": 31275,
+      "name": "Polymorph",
+      "slug": "polymorph",
+      "batch": "Winter 2026",
+      "url": "https://www.ycombinator.com/companies/polymorph",
       "changed_fields": [
+        "industries",
+        "long_description",
+        "one_liner",
+        "subindustry",
+        "tags"
+      ],
+      "changes": {
+        "industries": {
+          "before": [
+            "B2B"
+          ],
+          "after": [
+            "B2B",
+            "Security"
+          ]
+        },
+        "long_description": {
+          "before": "Team has extensive startup, AI, and math backgrounds: \r\n- founding engineer at a unicorn\r\n- ML infrastructure @ Scale AI (inference), AWS Bedrock (fine-tuning)\r\n- ads engineering @ Meta & Twitch\r\n- IMO & IOI medalists",
+          "after": "Security teams today spend significant engineering resources adapting generic, legacy security SaaS to their environments. Polymorph flips that model with a security platform built from the ground up to adapt to each customer.\r\n\r\nTeam has extensive security, AI, and math backgrounds: \r\n- founding engineer at Semgrep (SAST vendor to Salesforce, Lyft, Trail of Bits)\r\n- top 3 contributor at both Semgrep and Aikido Security's open-source SAST projects\r\n- TL at Opal Security (IGA vendor to Cloudflare, Databricks, Faire)\r\n- ML infrastructure @ Scale AI (inference)\r\n- IMO & IOI medalists"
+        },
+        "one_liner": {
+          "before": "Building secure polymorphic apps",
+          "after": "Self-Deploying Custom Security Tooling and Agent Platform"
+        },
+        "subindustry": {
+          "before": "B2B",
+          "after": "B2B -> Security"
+        },
+        "tags": {
+          "before": [],
+          "after": [
+            "Security Orchestration, Automation and Response (SOAR)",
+            "Cybersecurity",
+            "Infrastructure"
+          ]
+        }
+      }
+    },
+    {
+      "id": 31369,
+      "name": "InLoop Robotics",
+      "slug": "inloop-robotics",
+      "batch": "Spring 2026",
+      "url": "https://www.ycombinator.com/companies/inloop-robotics",
+      "changed_fields": [
+        "isHiring"
+      ],
+      "changes": {
+        "isHiring": {
+          "before": true,
+          "after": false
+        }
+      }
+    },
+    {
+      "id": 31377,
+      "name": "Limrun",
+      "slug": "limrun",
+      "batch": "Spring 2026",
+      "url": "https://www.ycombinator.com/companies/limrun",
+      "changed_fields": [
+        "tags",
         "team_size"
       ],
       "changes": {
-        "team_size": {
-          "before": 4,
-          "after": 5
-        }
-      }
-    },
-    {
-      "id": 31570,
-      "name": "Rindler",
-      "slug": "rindler",
-      "batch": "Summer 2026",
-      "url": "https://www.ycombinator.com/companies/rindler",
-      "changed_fields": [
-        "long_description",
-        "one_liner"
-      ],
-      "changes": {
-        "long_description": {
-          "before": "We build Maxxwell, a desktop app for people who run several coding agents at once.\r\n\r\nPast two or three sessions, you become the bottleneck. Every session asks you something, most of it small, and you spend the day answering instead of deciding. It is also hard to tell which sessions are making progress, which are stuck on something trivial, and which have quietly started building the wrong thing.\r\n\r\nMaxxwell puts every session in one window and marks each one working, idle, or waiting on you. On top of that sits an orchestrator, a real coding-agent session of its own that reads the others and reports back. You talk to it instead of to twelve terminals. It tells you what landed, what it decided for you, and what actually needs your call.\r\n\r\nEvery worker is your own tool, unmodified. Claude Code, Codex and Cursor Agent run in real terminal sessions you can attach to and take over at any point",
-          "after": "We build Maxxwell, a desktop app for developers who run more than one coding agent.\n\nPast two or three sessions, you become the bottleneck. Every session asks you something, most of it small, and you spend the day answering instead of deciding. It is also hard to tell which sessions are making progress, which are stuck on something trivial, and which have quietly started building the wrong thing.\n\nMaxxwell is for running your Claude Code and Codex sessions side by side on your own machine. No Maxxwell account is needed. Free. You pay your model provider directly.\n\nIt is early access. The latest build is at maxxwell.dev."
+        "tags": {
+          "before": [],
+          "after": [
+            "Cloud Computing",
+            "Infrastructure",
+            "AI"
+          ]
         },
-        "one_liner": {
-          "before": "The IDE for Tokenmaxxers",
-          "after": "A desktop app for running Claude Code and Codex side by side"
+        "team_size": {
+          "before": 1,
+          "after": 8
         }
       }
     },
     {
-      "id": 33806,
-      "name": "Experiential Labs",
-      "slug": "experiential-labs",
+      "id": 33022,
+      "name": "Praxis Robotics",
+      "slug": "praxis-robotics",
       "batch": "Summer 2026",
-      "url": "https://www.ycombinator.com/companies/experiential-labs",
+      "url": "https://www.ycombinator.com/companies/praxis-robotics",
       "changed_fields": [
         "isHiring"
       ],
@@ -545,49 +428,162 @@
       }
     },
     {
-      "id": 35261,
-      "name": "Asakana",
-      "slug": "asakana",
+      "id": 34896,
+      "name": "Faraday",
+      "slug": "faraday",
       "batch": "Fall 2026",
-      "url": "https://www.ycombinator.com/companies/asakana",
+      "url": "https://www.ycombinator.com/companies/faraday",
+      "changed_fields": [
+        "one_liner"
+      ],
+      "changes": {
+        "one_liner": {
+          "before": "Autonomous Industrial Companies",
+          "after": "Autonomous Industrial Backoffices"
+        }
+      }
+    },
+    {
+      "id": 35455,
+      "name": "Deploy Robotics",
+      "slug": "deploy-robotics",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/deploy-robotics",
+      "changed_fields": [
+        "api",
+        "former_names",
+        "name",
+        "slug",
+        "url"
+      ],
+      "changes": {
+        "api": {
+          "before": "https://yc-oss.github.io/api/batches/fall-2026/deploy.json",
+          "after": "https://yc-oss.github.io/api/batches/fall-2026/deploy-robotics.json"
+        },
+        "former_names": {
+          "before": [],
+          "after": [
+            "Deploy"
+          ]
+        },
+        "name": {
+          "before": "Deploy",
+          "after": "Deploy Robotics"
+        },
+        "slug": {
+          "before": "deploy",
+          "after": "deploy-robotics"
+        },
+        "url": {
+          "before": "https://www.ycombinator.com/companies/deploy",
+          "after": "https://www.ycombinator.com/companies/deploy-robotics"
+        }
+      }
+    },
+    {
+      "id": 35652,
+      "name": "Primordiant",
+      "slug": "primordiant",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/primordiant",
       "changed_fields": [
         "long_description"
       ],
       "changes": {
         "long_description": {
-          "before": "Founded by an ex-seafood distributor and ex-McKinsey, and an 8-year Google AI engineer who built Gemini's web agents.\r\nRestaurants send orders to food distributors by email, text, and WeChat. Someone at the distributor retypes them into the ERP. Asakana does that entry instead. Live at our first customer, saving 95% of order entry time per order. Its $4B parent group is now rolling Asakana out across its companies. cMRR growing 41% WoW.",
-          "after": "Founded by an ex-seafood distributor and ex-McKinsey, and an 8-year Google AI engineer who built Gemini's web agents.\r\nRestaurants send orders to food distributors by email, text, and WeChat. Someone at the distributor retypes them into the ERP. Asakana does that entry instead. Live at one of our customers, saving 95% of order entry time per order. Its $4B parent group is now rolling Asakana out across its companies, and a top 20 US food distributor signed its first of 15 branches."
+          "before": "We are building autonomous labs staffed by general-purpose robot scientists: systems that unite scientific reasoning and physical action to iterate toward discovery by observing, hypothesizing and experimenting.",
+          "after": "Primordiant builds and runs autonomous laboratories staffed by general-purpose robot scientists: systems that unite scientific reasoning and physical action to iterate toward discovery by observing, hypothesizing and experimenting."
         }
       }
     },
     {
-      "id": 37237,
-      "name": "Elithia",
-      "slug": "elithia",
+      "id": 36345,
+      "name": "Shire Intelligence",
+      "slug": "shire-intelligence",
       "batch": "Fall 2026",
-      "url": "https://www.ycombinator.com/companies/elithia",
+      "url": "https://www.ycombinator.com/companies/shire-intelligence",
       "changed_fields": [
-        "industries",
-        "long_description",
-        "subindustry"
+        "all_locations"
       ],
       "changes": {
-        "industries": {
-          "before": [
-            "B2B",
-            "Legal"
-          ],
+        "all_locations": {
+          "before": "Myrtle Beach, SC, USA",
+          "after": "San Francisco, CA, USA"
+        }
+      }
+    },
+    {
+      "id": 42087,
+      "name": "DataNode",
+      "slug": "datanode",
+      "batch": "Winter 2027",
+      "url": "https://www.ycombinator.com/companies/datanode",
+      "changed_fields": [
+        "long_description",
+        "one_liner"
+      ],
+      "changes": {
+        "long_description": {
+          "before": "DataNode is building the foundation models for commodity markets. It simulates each step of the physical market, learns how real-world events move prices and risk, and turns them into forecasts that companies can build upon.",
+          "after": "DataNode is building the quantitative foundation model for commodity markets. Trained on simulations of every step of the physical market, it captures how real-world events move prices, so we can assess risk on clients' positions in real time, forecast the impact, and design on-demand hedges for each exposure."
+        },
+        "one_liner": {
+          "before": "Quant models for the physical world",
+          "after": "Quantitative models for physical markets"
+        }
+      }
+    },
+    {
+      "id": 42090,
+      "name": "Fluid",
+      "slug": "fluid",
+      "batch": "Winter 2027",
+      "url": "https://www.ycombinator.com/companies/fluid",
+      "changed_fields": [
+        "api",
+        "former_names",
+        "name",
+        "one_liner",
+        "slug",
+        "small_logo_thumb_url",
+        "team_size",
+        "url"
+      ],
+      "changes": {
+        "api": {
+          "before": "https://yc-oss.github.io/api/batches/winter-2027/clusy-inc.json",
+          "after": "https://yc-oss.github.io/api/batches/winter-2027/fluid.json"
+        },
+        "former_names": {
+          "before": [],
           "after": [
-            "B2B"
+            "Clusy Inc."
           ]
         },
-        "long_description": {
-          "before": "US workers' compensation paid out $64.1 billion in 2023. Personal injury, malpractice, and other insurance claims add billions more. Behind every one of these claims sit thousands of pages of medical records, and a clinician spends hours or days reading them to reconstruct what happened to the patient.\r\n\r\nElithia is building agents to do this work.\r\n\r\nOur agents reconstruct patient histories, reason across conflicting evidence, and produce defensible analyses, with every finding cited to the original record.\r\n\r\nWe've sold to physician expert witnesses and medical-legal firms, turning thousands of pages into court-ready chronologies an expert can verify in minutes. Next: TPAs and insurers, where the same review sits behind every injury claim.",
-          "after": "Every time a car crash, workplace accident, or injury brings in lawyers or insurers, a doctor has to write a detailed medical expert opinion. Each one costs about $5,000, and it happens nearly 3,000 times a day. That is a $5B wedge hiding in plain sight.\r\n\r\nElithia is building the AI-native expert opinion service for medical judgement that holds up in court.\r\n\r\n"
+        "name": {
+          "before": "Clusy Inc.",
+          "after": "Fluid"
         },
-        "subindustry": {
-          "before": "B2B -> Legal",
-          "after": "B2B"
+        "one_liner": {
+          "before": "Portable, stateful compute for AI training",
+          "after": "Portable, stateful compute for AI workloads"
+        },
+        "slug": {
+          "before": "clusy-inc",
+          "after": "fluid"
+        },
+        "small_logo_thumb_url": {
+          "before": "https://bookface-images.s3.amazonaws.com/small_logos/edd763b3a7e172669dee673592d69a7970529103.png",
+          "after": "https://bookface-images.s3.amazonaws.com/small_logos/ef8da1a0e6cefdc351dcdda8b2585115c0d5e908.png"
+        },
+        "team_size": {
+          "before": 0,
+          "after": 3
+        },
+        "url": {
+          "before": "https://www.ycombinator.com/companies/clusy-inc",
+          "after": "https://www.ycombinator.com/companies/fluid"
         }
       }
     }
