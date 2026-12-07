@@ -1,0 +1,559 @@
+{
+  "generated_at": "2026-12-07T05:18:32.744Z",
+  "summary": {
+    "previous_total": 6414,
+    "current_total": 6413,
+    "added": 0,
+    "removed": 1,
+    "updated": 25
+  },
+  "added": [],
+  "removed": [
+    {
+      "id": 28865,
+      "name": "Hegel AI",
+      "slug": "hegel-ai",
+      "former_names": [
+        "Moxi: Model Exchange Infrastructure"
+      ],
+      "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/d4c1505ac12ec772ffd315c1efa3139c51ae9e35.png",
+      "website": "https://hegel-ai.com",
+      "all_locations": "New York City, NY, USA",
+      "long_description": "We build tools for developing applications with generative AI models. Whether you are using LLMs, vector databases, and text-to-image models like Stable Diffusion, our tools help you find the right model, prompt, configuration and consistently monitor their behaviors in production.\r\n\r\n---\r\n\r\n**PromptTools**: the first open-source, developer-focused SDK for experimenting with and evaluating prompts, models, and vector databases. You can try the repo here: https://github.com/hegelai/prompttools. If you're building with LLMs and struggling with evaluation, reach out and we can help.",
+      "one_liner": "Open source tools for developing generative AI applications",
+      "team_size": 2,
+      "industry": "B2B",
+      "subindustry": "B2B -> Infrastructure",
+      "launched_at": 1690471692,
+      "tags": [],
+      "tags_highlighted": [],
+      "top_company": false,
+      "isHiring": false,
+      "nonprofit": false,
+      "batch": "Summer 2023",
+      "status": "Active",
+      "industries": [
+        "B2B",
+        "Infrastructure"
+      ],
+      "regions": [
+        "United States of America",
+        "America / Canada"
+      ],
+      "stage": "Early",
+      "partners": "Harj",
+      "app_video_public": false,
+      "demo_day_video_public": false,
+      "app_answers": null,
+      "question_answers": false,
+      "url": "https://www.ycombinator.com/companies/hegel-ai",
+      "api": "https://yc-oss.github.io/api/batches/summer-2023/hegel-ai.json"
+    }
+  ],
+  "updated": [
+    {
+      "id": 25313,
+      "name": "Hubble Network",
+      "slug": "hubble-network",
+      "batch": "Winter 2022",
+      "url": "https://www.ycombinator.com/companies/hubble-network",
+      "changed_fields": [
+        "small_logo_thumb_url"
+      ],
+      "changes": {
+        "small_logo_thumb_url": {
+          "before": "https://bookface-images.s3.amazonaws.com/small_logos/e08e93bf4770b4f15d9dea2ef02c5f492eb0adb5.png",
+          "after": "https://bookface-images.s3.amazonaws.com/small_logos/aefe4f7726442a9f955d83b27dd66013c7a0b1a5.png"
+        }
+      }
+    },
+    {
+      "id": 26717,
+      "name": "Blitz",
+      "slug": "blitz",
+      "batch": "Summer 2022",
+      "url": "https://www.ycombinator.com/companies/blitz",
+      "changed_fields": [
+        "long_description",
+        "one_liner",
+        "website"
+      ],
+      "changes": {
+        "long_description": {
+          "before": "Blitz is a no-code platform to build internal applications and automate manual tasks. Quickly build a database, integrate your logic, and scale your operations. \r\n\r\nAlternative to Google Sheet and Airtable, Blitz is not limited by a number of lines of records or by an API rate. \r\n\r\nCreate your data model and set up data validation rules. Use our interface builder to create dynamic forms, and quickly onboard customer and partners. Leverage our granular permissions to share data to external users (publicly or privately). Add advanced business logic to your forms and portals, without writing any line of code. The experience is similar to creating spreadsheets, but without their limitations in terms of scalability and security. \r\n\r\nYou can use Blitz to build an onboarding flow, an order management system or some validation workflows for compliance purposes. \r\n\r\nStop using developer resources or rigid SaaS software. Start building your own tools, adapted to your needs, with Blitz. ",
+          "after": "BlitzGraph is a platform to build full apps from the AI agent you already use. Connect it over MCP, describe what you need, and get a hosted app.\n\nAlternative to wiring a database, an auth provider and a hosting service together, BlitzGraph gives your agent all of it in one place.\n\nYour agent creates the data model and the validation rules. It builds the screens, sets up sign-in for your users and sets who can see what. It adds workflows that run on their own. The app is hosted from the first minute.\n\nYou can use BlitzGraph to build a CRM, an inventory tool or a booking system with a waitlist.\n\nIf you can connect an MCP server to Claude or Codex, you can build with BlitzGraph. It is in public beta and has a free tier."
+        },
+        "one_liner": {
+          "before": "Lovable for non-tech users: Build no-code internal and customer apps",
+          "after": "Idea in, app out: build full apps from the AI agent you already use"
+        },
+        "website": {
+          "before": "https://www.blitznocode.com/",
+          "after": "https://blitzgraph.com/"
+        }
+      }
+    },
+    {
+      "id": 27191,
+      "name": "AlgoTest",
+      "slug": "algotest",
+      "batch": "Summer 2022",
+      "url": "https://www.ycombinator.com/companies/algotest",
+      "changed_fields": [
+        "isHiring"
+      ],
+      "changes": {
+        "isHiring": {
+          "before": true,
+          "after": false
+        }
+      }
+    },
+    {
+      "id": 27960,
+      "name": "Radical",
+      "slug": "radical",
+      "batch": "Winter 2023",
+      "url": "https://www.ycombinator.com/companies/radical",
+      "changed_fields": [
+        "isHiring"
+      ],
+      "changes": {
+        "isHiring": {
+          "before": false,
+          "after": true
+        }
+      }
+    },
+    {
+      "id": 29485,
+      "name": "Granza Bio",
+      "slug": "granza-bio",
+      "batch": "Winter 2024",
+      "url": "https://www.ycombinator.com/companies/granza-bio",
+      "changed_fields": [
+        "all_locations",
+        "regions"
+      ],
+      "changes": {
+        "all_locations": {
+          "before": "San Francisco, CA, USA",
+          "after": "Oxford, England, United Kingdom"
+        },
+        "regions": {
+          "before": [
+            "United States of America",
+            "America / Canada"
+          ],
+          "after": [
+            "United Kingdom",
+            "Europe"
+          ]
+        }
+      }
+    },
+    {
+      "id": 30047,
+      "name": "Endstack",
+      "slug": "endstack",
+      "batch": "Fall 2024",
+      "url": "https://www.ycombinator.com/companies/endstack",
+      "changed_fields": [
+        "all_locations"
+      ],
+      "changes": {
+        "all_locations": {
+          "before": "Los Angeles, CA, USA",
+          "after": "San Francisco, CA, USA"
+        }
+      }
+    },
+    {
+      "id": 30227,
+      "name": "Caseflood.ai",
+      "slug": "caseflood-ai",
+      "batch": "Winter 2025",
+      "url": "https://www.ycombinator.com/companies/caseflood-ai",
+      "changed_fields": [
+        "all_locations"
+      ],
+      "changes": {
+        "all_locations": {
+          "before": "Miami, FL, USA",
+          "after": "San Francisco, CA, USA"
+        }
+      }
+    },
+    {
+      "id": 30680,
+      "name": "Riverbank",
+      "slug": "riverbank",
+      "batch": "Summer 2025",
+      "url": "https://www.ycombinator.com/companies/riverbank",
+      "changed_fields": [
+        "all_locations"
+      ],
+      "changes": {
+        "all_locations": {
+          "before": "Boston, MA, USA",
+          "after": "San Francisco, CA, USA"
+        }
+      }
+    },
+    {
+      "id": 30749,
+      "name": "Fernstone",
+      "slug": "fernstone",
+      "batch": "Fall 2025",
+      "url": "https://www.ycombinator.com/companies/fernstone",
+      "changed_fields": [
+        "isHiring"
+      ],
+      "changes": {
+        "isHiring": {
+          "before": true,
+          "after": false
+        }
+      }
+    },
+    {
+      "id": 30818,
+      "name": "Nox Metals",
+      "slug": "nox-metals",
+      "batch": "Summer 2025",
+      "url": "https://www.ycombinator.com/companies/nox-metals",
+      "changed_fields": [
+        "long_description",
+        "stage",
+        "team_size"
+      ],
+      "changes": {
+        "long_description": {
+          "before": "Nox Metals is an AI-powered metals supplier powering modern American manufacturing at scale. We are building automated factories that turn raw metal into production-ready material faster, cheaper, and more reliably than legacy service centers.",
+          "after": "Nox Metals is on a relentless mission to supply every pound of metal in America. "
+        },
+        "stage": {
+          "before": "Growth",
+          "after": "Early"
+        },
+        "team_size": {
+          "before": 73,
+          "after": 85
+        }
+      }
+    },
+    {
+      "id": 30884,
+      "name": "Flick",
+      "slug": "flick",
+      "batch": "Fall 2025",
+      "url": "https://www.ycombinator.com/companies/flick",
+      "changed_fields": [
+        "all_locations"
+      ],
+      "changes": {
+        "all_locations": {
+          "before": "Santa Barbara, CA, USA; Remote",
+          "after": "San Francisco, CA, USA; Remote"
+        }
+      }
+    },
+    {
+      "id": 30936,
+      "name": "Patent Watch",
+      "slug": "patent-watch",
+      "batch": "Fall 2025",
+      "url": "https://www.ycombinator.com/companies/patent-watch",
+      "changed_fields": [
+        "all_locations",
+        "regions"
+      ],
+      "changes": {
+        "all_locations": {
+          "before": "San Francisco, CA, USA",
+          "after": "Bucharest, Romania"
+        },
+        "regions": {
+          "before": [
+            "United States of America",
+            "America / Canada"
+          ],
+          "after": [
+            "Romania",
+            "Europe"
+          ]
+        }
+      }
+    },
+    {
+      "id": 31163,
+      "name": "Opalite Health",
+      "slug": "opalite-health",
+      "batch": "Winter 2026",
+      "url": "https://www.ycombinator.com/companies/opalite-health",
+      "changed_fields": [
+        "isHiring"
+      ],
+      "changes": {
+        "isHiring": {
+          "before": false,
+          "after": true
+        }
+      }
+    },
+    {
+      "id": 31201,
+      "name": "Robby",
+      "slug": "robby",
+      "batch": "Winter 2026",
+      "url": "https://www.ycombinator.com/companies/robby",
+      "changed_fields": [
+        "isHiring"
+      ],
+      "changes": {
+        "isHiring": {
+          "before": true,
+          "after": false
+        }
+      }
+    },
+    {
+      "id": 31414,
+      "name": "Dreach",
+      "slug": "dreach",
+      "batch": "Spring 2026",
+      "url": "https://www.ycombinator.com/companies/dreach",
+      "changed_fields": [
+        "long_description",
+        "one_liner",
+        "tags"
+      ],
+      "changes": {
+        "long_description": {
+          "before": "dreach finds companies about to hire, restructuring, or switching MSP or VMS vendors, then gives you the decision maker's cell to call. your recruiters keep recruiting.",
+          "after": "See which companies are about to hire before the job is posted, and which of your people fit. \r\n\r\nDreach writes the order, texts the screen and preps the submittal, sending only what you set it to. \r\n\r\nYour team makes the calls."
+        },
+        "one_liner": {
+          "before": "staffing firms with dreach know before they hire.",
+          "after": "Match your candidates to companies about to hire"
+        },
+        "tags": {
+          "before": [
+            "B2B",
+            "Recruiting",
+            "Messaging",
+            "Sales Enablement"
+          ],
+          "after": [
+            "B2B",
+            "Recruiting",
+            "Sales Enablement",
+            "CRM"
+          ]
+        }
+      }
+    },
+    {
+      "id": 31436,
+      "name": "Prototyping.io",
+      "slug": "prototypingio",
+      "batch": "Spring 2026",
+      "url": "https://www.ycombinator.com/companies/prototypingio",
+      "changed_fields": [
+        "long_description",
+        "team_size"
+      ],
+      "changes": {
+        "long_description": {
+          "before": "Prototyping.io turns CAD designs into real mechanical parts through an AI-driven manufacturing system. We analyze designs for manufacturability and automate production workflows to deliver high-quality parts faster and at lower cost.\r\n",
+          "after": "Prototyping.io turns CAD designs into real mechanical parts through an AI-driven manufacturing system. We analyze designs for manufacturability and automate production workflows to deliver high-quality parts faster and at lower cost."
+        },
+        "team_size": {
+          "before": 2,
+          "after": 1
+        }
+      }
+    },
+    {
+      "id": 31445,
+      "name": "Harbor",
+      "slug": "runharbor",
+      "batch": "Spring 2026",
+      "url": "https://www.ycombinator.com/companies/runharbor",
+      "changed_fields": [
+        "isHiring"
+      ],
+      "changes": {
+        "isHiring": {
+          "before": true,
+          "after": false
+        }
+      }
+    },
+    {
+      "id": 31455,
+      "name": "tday.com",
+      "slug": "tdaycom",
+      "batch": "Spring 2026",
+      "url": "https://www.ycombinator.com/companies/tdaycom",
+      "changed_fields": [
+        "small_logo_thumb_url"
+      ],
+      "changes": {
+        "small_logo_thumb_url": {
+          "before": "https://bookface-images.s3.amazonaws.com/small_logos/612c81cbcb458b2889995999f344e54e5f6cc30d.png",
+          "after": "https://bookface-images.s3.amazonaws.com/small_logos/11f7488d0548322a82b9ac20d3e104f6d320b6e9.png"
+        }
+      }
+    },
+    {
+      "id": 31524,
+      "name": "AgentPhone",
+      "slug": "agentphone",
+      "batch": "Spring 2026",
+      "url": "https://www.ycombinator.com/companies/agentphone",
+      "changed_fields": [
+        "all_locations"
+      ],
+      "changes": {
+        "all_locations": {
+          "before": "San Francisco, CA, USA",
+          "after": "New York City, NY, USA"
+        }
+      }
+    },
+    {
+      "id": 32847,
+      "name": "Liquid Energy",
+      "slug": "liquid-energy",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/liquid-energy",
+      "changed_fields": [
+        "all_locations",
+        "regions"
+      ],
+      "changes": {
+        "all_locations": {
+          "before": "Waterloo, ON, Canada",
+          "after": "San Francisco, CA, USA"
+        },
+        "regions": {
+          "before": [
+            "Canada",
+            "America / Canada"
+          ],
+          "after": [
+            "United States of America",
+            "America / Canada"
+          ]
+        }
+      }
+    },
+    {
+      "id": 35455,
+      "name": "Deploy Robotics",
+      "slug": "deploy-robotics",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/deploy-robotics",
+      "changed_fields": [
+        "long_description"
+      ],
+      "changes": {
+        "long_description": {
+          "before": "Deploy's core belief is that robots should be useful. Getting a generalist robot to do real work is fundamentally the same problem across industries. We build everything between the model and the task to bring generalist robots to the businesses that actually need them.",
+          "after": "Deploy is the generalist robot deployment company, bringing AI-powered robots into kitting, packing, returns and labeling for enterprise customers. A robot that's 99% accurate still fails 50 times a day at 5,000 tasks. Our RoboJudge catches failures in real time and hands off to remote teleoperators, so production never stops. When billions of robots are out doing useful work, every one of them needs to be deployed and monitored, and that’s what we do at Deploy"
+        }
+      }
+    },
+    {
+      "id": 37238,
+      "name": "Terse",
+      "slug": "useterse",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/useterse",
+      "changed_fields": [
+        "all_locations"
+      ],
+      "changes": {
+        "all_locations": {
+          "before": "New York City, NY, USA",
+          "after": "San Francisco, CA, USA"
+        }
+      }
+    },
+    {
+      "id": 37999,
+      "name": "RATLOG",
+      "slug": "ratlog",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/ratlog",
+      "changed_fields": [
+        "all_locations",
+        "regions"
+      ],
+      "changes": {
+        "all_locations": {
+          "before": "Dresden, SN, Germany",
+          "after": "San Francisco, CA, USA"
+        },
+        "regions": {
+          "before": [
+            "Germany",
+            "Europe"
+          ],
+          "after": [
+            "United States of America",
+            "America / Canada"
+          ]
+        }
+      }
+    },
+    {
+      "id": 42452,
+      "name": "Luminary",
+      "slug": "luminary",
+      "batch": "Winter 2027",
+      "url": "https://www.ycombinator.com/companies/luminary",
+      "changed_fields": [
+        "long_description",
+        "one_liner"
+      ],
+      "changes": {
+        "long_description": {
+          "before": "Luminary is an AI CEO that leads human and agent teams on company-wide missions. We're building the complete infrastructure for a fully AI-native company, starting with a world model of how your business works and building up to an AI CEO that can lead it.\r\n\r\nToday's AI tools are good at automating the work they're handed, but they still wait to be told what to do next. So even with the abundance of AI agents, companies are still bottlenecked by leadership and vision. Someone has to decide what's worth building, rally the right people behind it, and bring it to market.\r\n\r\nLuminary takes on that job. Instead of asking it to build a feature, you hand it part of your business to grow. It then proactively discovers opportunities, plans high-impact missions, and leads your people and its own agent swarms to accomplish them. \r\n\r\nSome examples of audacious missions it can execute:\r\n\r\n- Launch a product: It spots customers building the same workaround, makes the business case, directs coding agents to build it, and rolls it out.\r\n- Enter a new market: It finds an unexpected group of buyers, reworks positioning and pricing around them, and wins the first accounts.\r\n- Rescue a stalled deal: It notices an enterprise deal losing momentum, designs a new strategy with your sales team, and gets it signed.\r\n\r\nUnder the hood, Luminary builds a living world model and follows a leadership constitution that shapes every call. Proprietary evals check every deliverable, and a recursive self-improvement loop turns each mission into institutional wisdom.",
+          "after": "Today, becoming AI-native is a DIY project. You have to configure your own shared memory, skills, automations and local MCP servers. Then someone has to manage it all. With new models and tools shipping every week, keeping up is a full-time job.\r\n\r\nLuminary builds and manages the complete infrastructure to be AI-native:\r\n\r\n- Legibility: Make your company usable by agents by giving them the company understanding and tool access they need.\r\n- Company brain: Build a shared memory of all decisions and feed each task the right insight.\r\n- Skills: Record how to do a job and when to ask for help.\r\n- Swarm orchestration: Easily split long-horizon goals across the coding and vertical agents you already use.\r\n- Evals: Make your taste the bar. Check every result against your hard requirements and the work your team would actually ship.\r\n- Closed loops: Turn recurring work in product, sales and support into loops that run automatically and recursively improve against the north star metric you set.\r\n\r\nThe startups that win will be closed loops that learn to run themselves. With Luminary, founders can spend their time on product-market fit and put everything else on loop."
+        },
+        "one_liner": {
+          "before": "AI CEO that leads human & agent teams on company-wide missions",
+          "after": "The single OS to run an AI-native startup"
+        }
+      }
+    },
+    {
+      "id": 45321,
+      "name": "Infinilearn",
+      "slug": "infinilearn",
+      "batch": "Winter 2027",
+      "url": "https://www.ycombinator.com/companies/infinilearn",
+      "changed_fields": [
+        "all_locations",
+        "regions"
+      ],
+      "changes": {
+        "all_locations": {
+          "before": "",
+          "after": "Los Angeles, CA, USA"
+        },
+        "regions": {
+          "before": [
+            "Unspecified"
+          ],
+          "after": [
+            "United States of America",
+            "America / Canada"
+          ]
+        }
+      }
+    }
+  ]
+}
