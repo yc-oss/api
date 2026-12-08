@@ -1315,7 +1315,7 @@
       "Remote",
       "Partly Remote"
     ],
-    "stage": "Growth",
+    "stage": "Early",
     "partners": "Unspecified",
     "app_video_public": false,
     "demo_day_video_public": false,
@@ -5601,7 +5601,7 @@
       "Toolchest"
     ],
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/2d5821bc4ff8ad8ac82401a9ffd37cd8adb868bc.png",
-    "website": "https://flowdeploy.com",
+    "website": null,
     "all_locations": "San Francisco, CA, USA; Mountain View, CA, USA; Remote",
     "long_description": "FlowDeploy helps bioinformaticians manage their data analysis pipelines. We provide everything they need to try, run, develop, and share their pipelines. That includes integrations with AWS, Snakemake, Nextflow, GitHub, Slack, SSO, and more, as well as a clean API and web app for launching and monitoring pipelines and managing their data.\r\n\r\nFlowDeploy is built for bioinformaticians: it doesn't restrict how pipelines are built and managed, as long as a bioinformatics workflow manager like Nextflow or Snakemake is used. But it does eliminate several footguns like idle spend and accidental data egress, and it reduces the potential for users accidentally sharing credentials.\r\n\r\nFlowDeploy runs the pipelines in either our managed cloud or the customer's cloud – eliminating the need to transfer data externally.\r\n\r\nNon-computational biologists can use FlowDeploy, too: features like pipelines templates decrease the complexity to launch a new pipeline, which reduces user error and decreases the need for advanced cloud training for non-computational users.",
     "one_liner": "Bioinformatics pipelines in the cloud",
@@ -9549,7 +9549,7 @@
     "tags": [],
     "tags_highlighted": [],
     "top_company": false,
-    "isHiring": true,
+    "isHiring": false,
     "nonprofit": false,
     "batch": "Winter 2025",
     "status": "Active",
@@ -10404,7 +10404,7 @@
     "all_locations": "San Francisco, CA, USA",
     "long_description": "Truth Systems provides a compliance agent to govern the use of generative AI. It translates operational policies into intelligent, real-time guardrails that monitor every AI interaction. This empowers companies to proactively block non-compliant actions and align access to AI tools with user competency. By eliminating the risks and operational blind spots associated with uncontrolled AI adoption, our platform enables enterprises to fully leverage the technology's potential without compromising security. \r\n\r\nWe are establishing the new standard for AI governance, building a future where every professional can innovate safely and confidently.",
     "one_liner": "Automatically blocking risky behavior with real-time governance agents",
-    "team_size": 6,
+    "team_size": 12,
     "industry": "B2B",
     "subindustry": "B2B -> Infrastructure",
     "launched_at": 1753229882,
@@ -12155,16 +12155,17 @@
   },
   {
     "id": 31216,
-    "name": "Archal",
-    "slug": "archal",
+    "name": "Sensor.dev",
+    "slug": "sensordev",
     "former_names": [
-      "Archal Labs"
+      "Archal Labs",
+      "Archal"
     ],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/d5457b412312bd26ecc72ccead99d16248cd087a.png",
-    "website": "https://www.archal.ai/",
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/fa2be69e0a4bda8be2e6a1a3878137bb1b86988d.png",
+    "website": "https://sensor.dev",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "Archal provisions sandboxes with the API environments your CI, tests, and evals need. Your coding agent can start the sandbox & environments, connect to your API integrations, run tests, and inspect state changes. Sandboxes and environments are startable within seconds and take milliseconds to reset.",
-    "one_liner": "API sandboxes, built for AI agents",
+    "long_description": "Sensor.dev does AI code and security review for teams that ship fast. It catches bugs and security issues in pull requests before they reach production.",
+    "one_liner": "AI code & security review for teams that ship fast",
     "team_size": 2,
     "industry": "B2B",
     "subindustry": "B2B -> Infrastructure",
@@ -12195,8 +12196,8 @@
     "demo_day_video_public": false,
     "app_answers": null,
     "question_answers": false,
-    "url": "https://www.ycombinator.com/companies/archal",
-    "api": "https://yc-oss.github.io/api/batches/summer-2026/archal.json"
+    "url": "https://www.ycombinator.com/companies/sensordev",
+    "api": "https://yc-oss.github.io/api/batches/summer-2026/sensordev.json"
   },
   {
     "id": 31246,
@@ -12495,51 +12496,6 @@
     "question_answers": false,
     "url": "https://www.ycombinator.com/companies/openvector",
     "api": "https://yc-oss.github.io/api/batches/summer-2026/openvector.json"
-  },
-  {
-    "id": 31327,
-    "name": "Korso",
-    "slug": "korso",
-    "former_names": [
-      "Korso",
-      "afterfive"
-    ],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/fd03c9be7cf358b8834377c00d3855af56d7f064.png",
-    "website": "https://korsoai.com/",
-    "all_locations": "Irvine, CA, USA",
-    "long_description": "reach out to find out more: https://cal.com/korso-founders/15min",
-    "one_liner": "In Development",
-    "team_size": 3,
-    "industry": "B2B",
-    "subindustry": "B2B -> Infrastructure",
-    "launched_at": 1773339255,
-    "tags": [
-      "Developer Tools",
-      "SaaS",
-      "AI"
-    ],
-    "tags_highlighted": [],
-    "top_company": false,
-    "isHiring": false,
-    "nonprofit": false,
-    "batch": "Spring 2026",
-    "status": "Active",
-    "industries": [
-      "B2B",
-      "Infrastructure"
-    ],
-    "regions": [
-      "United States of America",
-      "America / Canada"
-    ],
-    "stage": "Early",
-    "partners": "Andrew",
-    "app_video_public": false,
-    "demo_day_video_public": false,
-    "app_answers": null,
-    "question_answers": false,
-    "url": "https://www.ycombinator.com/companies/korso",
-    "api": "https://yc-oss.github.io/api/batches/spring-2026/korso.json"
   },
   {
     "id": 31329,
@@ -14769,7 +14725,7 @@
     "former_names": [],
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/e0ab38690d05797c7ccebecaf6f40e8c72b69516.png",
     "website": "https://acyclic.dev",
-    "all_locations": "London, England, United Kingdom",
+    "all_locations": "San Francisco, CA, USA",
     "long_description": "We’re building the foundations of agent swarms that can materially accelerate all work: benchmarks to measure model capabilities, models trained to coordinate thousands of agents, RL environments to improve them, and infrastructure that can put a datacenter’s worth of compute behind a single conversation within seconds.\r\n\r\nBoth founders graduated top 10% from Cambridge. Ram is a published ML researcher and Varun worked at the frontier of parallel programming languages and shipped enterprise multi-agent systems at Palantir and Tracelight. We realised that agents were good enough to solve most use cases. So why couldn’t we run thousands of them at once and finish hours of work in minutes?",
     "one_liner": "Benchmarks, RL envs and infra for scaling agent swarms",
     "team_size": 2,
@@ -14794,8 +14750,8 @@
       "Infrastructure"
     ],
     "regions": [
-      "United Kingdom",
-      "Europe"
+      "United States of America",
+      "America / Canada"
     ],
     "stage": "Early",
     "partners": "Aaron",
@@ -15236,5 +15192,46 @@
     "question_answers": false,
     "url": "https://www.ycombinator.com/companies/fluid",
     "api": "https://yc-oss.github.io/api/batches/winter-2027/fluid.json"
+  },
+  {
+    "id": 44563,
+    "name": "Jog",
+    "slug": "jog",
+    "former_names": [],
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/05e03cbffbbc1ccb7c2c0043db69175044eede1e.png",
+    "website": "https://usejog.com",
+    "all_locations": "San Francisco, CA, USA",
+    "long_description": "Jog is a faster, cheaper and more reliable way to run CI. Jog runs your GitHub Actions jobs for 80% less than GitHub, and 70% less than Blacksmith. \r\n\r\nSwitching to Jog is a one-line change. Billed by the second. No subscription and no minimum spend.\r\n\r\nWe have run the CI gamut with more than enough scar tissue to show for it (we spent $50K/month on CI before Jog). Agents are getting better and making the CI problem worse, so we built Jog to solve CI. We’re starting with CI runners that are faster and cheaper than existing solutions. But there’s so much more to do!\r\n\r\nWe’ve grown to hundreds of customers and 7 figures in less than a month. \r\n\r\nIf you’re fighting CI today, try out Jog.",
+    "one_liner": "Jog is a faster, cheaper, and more reliable way to run CI",
+    "team_size": 2,
+    "industry": "B2B",
+    "subindustry": "B2B -> Infrastructure",
+    "launched_at": 1796664359,
+    "tags": [
+      "B2B",
+      "Infrastructure"
+    ],
+    "tags_highlighted": [],
+    "top_company": false,
+    "isHiring": false,
+    "nonprofit": false,
+    "batch": "Winter 2027",
+    "status": "Active",
+    "industries": [
+      "B2B",
+      "Infrastructure"
+    ],
+    "regions": [
+      "United States of America",
+      "America / Canada"
+    ],
+    "stage": "Early",
+    "partners": "Ankit",
+    "app_video_public": false,
+    "demo_day_video_public": false,
+    "app_answers": null,
+    "question_answers": false,
+    "url": "https://www.ycombinator.com/companies/jog",
+    "api": "https://yc-oss.github.io/api/batches/winter-2027/jog.json"
   }
 ]

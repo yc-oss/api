@@ -878,7 +878,7 @@
       "Remote",
       "Partly Remote"
     ],
-    "stage": "Growth",
+    "stage": "Early",
     "partners": "Unspecified",
     "app_video_public": false,
     "demo_day_video_public": false,
@@ -2826,7 +2826,7 @@
     "slug": "hivy",
     "former_names": [],
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/9ac80c2fbef11d5fbf4a6cb2ab737b0446b9a57c.png",
-    "website": "https://hivyapp.com",
+    "website": null,
     "all_locations": "New York City, NY, USA; San Francisco, CA, USA",
     "long_description": "Hivy is a task management tool for office operations teams and helpdesk system for employees. The platform enables office managers to collect employee requests, manage projects, assign tasks and notify employees when their requests have been completed.\r\n\r\nHivy was acquired by Managed by Q in 2017. ",
     "one_liner": "An end-to-end platform for office management. We enable office…",
@@ -9444,7 +9444,7 @@
       "CommandBar"
     ],
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/2bca198859e87cd196f78931db97af3133a90eee.png",
-    "website": "https://command.ai",
+    "website": null,
     "all_locations": "San Francisco, CA, USA",
     "long_description": "At Command AI, we believe in a world where the internet “just works” for every visitor, customer, and user. As the internet has become more powerful and crowded, it has become harder for everyone to use. And the solutions we’ve come up with to date — like irritating chatbots and pestering popups — end up being ignored or even annoying users more than they help.\r\n\r\nWe sell tools to software builders and buyers to help them make their software better for users.\r\n\r\nWe call this as our User Assistance Platform, and it comes in 2 pieces:\r\n- AI Agent — an AI chat agent that can answer users questions, perform actions for them, and even co-browse with them to teach your interface.\r\n\r\n- Nudge Platform — AI-assisted nudges, hints, and messages to guide users in personalized ways that don’t annoy them. We do this by optimally delivering nudges based on in-product behavior not just static rules as well as measuring measuring and the extent to which users “rage close” nudges to avoid pestering them. A replacement for legacy Digital Adoption Platforms\r\n\r\nUser assistance translates into concrete outcomes like improved engagement, feature adoption, conversion, and retention, all while decreasing low-value support tickets.\r\n\r\nWe’re used by teams like HubSpot, HashiCorp, Yotpo, Thryvv, and Freshworks.",
     "one_liner": "AI-powered user assistance platform",
@@ -9473,7 +9473,7 @@
       "Remote",
       "Partly Remote"
     ],
-    "stage": "Growth",
+    "stage": "Early",
     "partners": "Gustaf",
     "app_video_public": false,
     "demo_day_video_public": false,
@@ -12427,6 +12427,55 @@
     "api": "https://yc-oss.github.io/api/batches/winter-2021/joinsub.json"
   },
   {
+    "id": 22706,
+    "name": "Curvenote",
+    "slug": "curvenote",
+    "former_names": [
+      "iooxa",
+      "curvenote"
+    ],
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/56f531ce89455eab6a0bf0b30ef439c5d9cd9b78.png",
+    "website": "https://curvenote.com",
+    "all_locations": "Calgary, AB, Canada; Remote",
+    "long_description": "Curvenote is a scientific content management system (SCMS) for teams that report and share scientific work. Teams build papers, reports and other shareable materials from versioned, reusable components, such as figures, data and code, that stay linked to their evidence. Work can stay private, go to partners or be published openly.\r\n\r\nOn one SCMS, teams bring content in with Foundry and Submit, build articles, reports and interactive figures with Studio and Figure, check work for scientific, legal and IP compliance with Screening and Checks, and track engagement with Analytics. Curvenote Reader adds interactive reading to an existing site.\r\n\r\nCurvenote serves biotech and life sciences companies, R&D teams, research institutes, foundations, publishers and preprint servers. Customers and partners include openRxiv (bioRxiv and medRxiv), the Microscopy Society of America, HHMI, Stanford University, SciPy, TU Delft, UBC and b.next.",
+    "one_liner": "The scientific content management system for R&D teams",
+    "team_size": 8,
+    "industry": "Healthcare",
+    "subindustry": "Healthcare -> Healthcare IT",
+    "launched_at": 1614652792,
+    "tags": [
+      "Documents",
+      "Developer Tools",
+      "SaaS",
+      "B2B",
+      "Biotech"
+    ],
+    "tags_highlighted": [],
+    "top_company": false,
+    "isHiring": false,
+    "nonprofit": false,
+    "batch": "Winter 2021",
+    "status": "Active",
+    "industries": [
+      "Healthcare",
+      "Healthcare IT"
+    ],
+    "regions": [
+      "Canada",
+      "America / Canada",
+      "Remote",
+      "Fully Remote"
+    ],
+    "stage": "Early",
+    "partners": "Nicolas",
+    "app_video_public": false,
+    "demo_day_video_public": false,
+    "app_answers": true,
+    "question_answers": false,
+    "url": "https://www.ycombinator.com/companies/curvenote",
+    "api": "https://yc-oss.github.io/api/batches/winter-2021/curvenote.json"
+  },
+  {
     "id": 22719,
     "name": "Weekday",
     "slug": "weekday",
@@ -13108,57 +13157,6 @@
     "question_answers": false,
     "url": "https://www.ycombinator.com/companies/briohr",
     "api": "https://yc-oss.github.io/api/batches/winter-2021/briohr.json"
-  },
-  {
-    "id": 22882,
-    "name": "FirstSupport.ai",
-    "slug": "firstsupport-ai",
-    "former_names": [
-      "Chatbiz.id",
-      "Chatbiz",
-      "Arbofinance",
-      "Chatbiz"
-    ],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/190c3ac06e53c62124919e1986a344ec51b69fea.png",
-    "website": "https://firstsupport.ai",
-    "all_locations": "Bandung, West Java, Indonesia; Remote",
-    "long_description": "FirstSupport is an AI-powered assistant for customer support. We give AI superpowers to support agents so they can reply quicker, understand multiple languages, get information quickly from knowledge base, summarize ticket in one click, get weekly customer support report, and many more. Available on Zendesk.",
-    "one_liner": "AI Assistant for Customer Support",
-    "team_size": 4,
-    "industry": "B2B",
-    "subindustry": "B2B -> Operations",
-    "launched_at": 1616014979,
-    "tags": [
-      "SaaS",
-      "B2B",
-      "Customer Support",
-      "AI",
-      "AI Assistant"
-    ],
-    "tags_highlighted": [],
-    "top_company": false,
-    "isHiring": false,
-    "nonprofit": false,
-    "batch": "Winter 2021",
-    "status": "Active",
-    "industries": [
-      "B2B",
-      "Operations"
-    ],
-    "regions": [
-      "Indonesia",
-      "Southeast Asia",
-      "Remote",
-      "Fully Remote"
-    ],
-    "stage": "Early",
-    "partners": "Unspecified",
-    "app_video_public": false,
-    "demo_day_video_public": false,
-    "app_answers": null,
-    "question_answers": false,
-    "url": "https://www.ycombinator.com/companies/firstsupport-ai",
-    "api": "https://yc-oss.github.io/api/batches/winter-2021/firstsupport-ai.json"
   },
   {
     "id": 22884,
@@ -14223,18 +14221,17 @@
       "TOP",
       "ontop"
     ],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/5dbb79988f18a52e0b199ca7f510d224c687729f.png",
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/7d3e04a281612b8c346c20d0640d191c68639f5b.png",
     "website": "https://www.getontop.com/",
     "all_locations": "Miami, FL, USA; Remote",
-    "long_description": "Ontop allows companies to hire global workers and gives those workers access to a Global Financial Account.",
-    "one_liner": "Simplifying hiring and payments for the global workforce",
-    "team_size": 186,
-    "industry": "B2B",
-    "subindustry": "B2B",
+    "long_description": "Ontop is the financial infrastructure companies use to hire, manage, and pay talent anywhere in the world, and the global account where that talent receives, moves, and grows its money.",
+    "one_liner": "How global talent gets paid",
+    "team_size": 128,
+    "industry": "Fintech",
+    "subindustry": "Fintech -> Payments",
     "launched_at": 1614618716,
     "tags": [
       "Fintech",
-      "SaaS",
       "B2B",
       "HR Tech"
     ],
@@ -14245,7 +14242,8 @@
     "batch": "Winter 2021",
     "status": "Active",
     "industries": [
-      "B2B"
+      "Fintech",
+      "Payments"
     ],
     "regions": [
       "United States of America",
@@ -14253,7 +14251,7 @@
       "Remote",
       "Fully Remote"
     ],
-    "stage": "Growth",
+    "stage": "Early",
     "partners": "Unspecified",
     "app_video_public": false,
     "demo_day_video_public": false,
@@ -18105,7 +18103,7 @@
     "former_names": [
       "Zoios"
     ],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/45e05e3946f68c57eaa653dc1051cb5546d68eb3.png",
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/6250393afb4551a54598d00d26c2d2a18d615784.png",
     "website": "https://zoios.io",
     "all_locations": "Copenhagen, Denmark",
     "long_description": "Are you looking for a platform that can help you overcome people and culture challenges? \r\n\r\nWe combine human expertise with advanced data analytics to help you achieve the results you dream about. Our platform helps organizations build a great culture, hire the right talent and lead their people.\r\n\r\nThere is no need to be guessing, and worrying all the time. Use Zoios to get real-time actions that will help you create an organization where employees thrive.",
@@ -21533,7 +21531,7 @@
     "former_names": [
       "Passiv"
     ],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/4b0254a9a5db6150bdd38c4f4f6c5e4e98ac8c8e.png",
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/2b885be266500441faed35bf0a42f335c62c60b2.png",
     "website": "https://snaptrade.com/",
     "all_locations": "Fredericton, NB, Canada",
     "long_description": "SnapTrade is an API to connect retail brokerage accounts to any fintech app. We enable API access to real-time account data, historical transactions, and trading. This makes it possible to build new investing experiences with existing brokerage accounts, so users don't need to transfer and it's easier to get started.",
@@ -27814,55 +27812,6 @@
     "api": "https://yc-oss.github.io/api/batches/summer-2022/uplink.json"
   },
   {
-    "id": 27154,
-    "name": "Superbar",
-    "slug": "superbar",
-    "former_names": [
-      "Caddie",
-      "Caddie AI",
-      "Superbar (Formerly Caddie)"
-    ],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/00fd47f91143cc8393a67e9aa539ee075762df08.png",
-    "website": "http://www.superbar.ai",
-    "all_locations": "Toronto, ON, Canada; Remote",
-    "long_description": "Superbar instantly answers questions on your website and drives conversions 24/7. It's like having a top salesperson on every page.\r\n",
-    "one_liner": "Sales AI for your Website",
-    "team_size": 7,
-    "industry": "B2B",
-    "subindustry": "B2B -> Marketing",
-    "launched_at": 1656364678,
-    "tags": [
-      "SaaS",
-      "B2B",
-      "Marketing",
-      "Enterprise"
-    ],
-    "tags_highlighted": [],
-    "top_company": false,
-    "isHiring": false,
-    "nonprofit": false,
-    "batch": "Summer 2022",
-    "status": "Active",
-    "industries": [
-      "B2B",
-      "Marketing"
-    ],
-    "regions": [
-      "Canada",
-      "America / Canada",
-      "Remote",
-      "Fully Remote"
-    ],
-    "stage": "Early",
-    "partners": "Nicolas",
-    "app_video_public": false,
-    "demo_day_video_public": false,
-    "app_answers": null,
-    "question_answers": false,
-    "url": "https://www.ycombinator.com/companies/superbar",
-    "api": "https://yc-oss.github.io/api/batches/summer-2022/superbar.json"
-  },
-  {
     "id": 27155,
     "name": "Sonnet",
     "slug": "sonnet",
@@ -28247,7 +28196,7 @@
     "all_locations": "San Francisco, CA, USA",
     "long_description": "We’re on a mission to leverage AI and voice technology to solve inefficiencies and revenue leakage in our healthcare system. With the rise of EHRs, the manual documentation burden on doctors has never been higher, leading to burnout and fatigue and high attrition rates. Assigning the correct diagnosis and billing codes is crucial for proper reimbursement and patient care, but medical coding is becoming more and more complex each year with growing numbers of codes (over 145,000 now), and doctors are unsupported by current technology to keep up with its ever increasing requirements. $125 billion is left on the table each year by healthcare organizations due to improper documentation and coding. \r\n\r\nKnowtex creates visit notes with up-to-date and accurate reimbursement codes from doctor-patient conversations, allowing the doctor to focus on patient care and preventing revenue leakage for hospital systems through standardized, transparent, and accurate documentation. ",
     "one_liner": "Making doctors 2x more efficient with AI note-taking & charge capture",
-    "team_size": null,
+    "team_size": 35,
     "industry": "Healthcare",
     "subindustry": "Healthcare -> Healthcare IT",
     "launched_at": 1658257873,
@@ -41768,6 +41717,52 @@
     "api": "https://yc-oss.github.io/api/batches/fall-2024/tiny.json"
   },
   {
+    "id": 30076,
+    "name": "Crustdata",
+    "slug": "crustdata",
+    "former_names": [],
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/a645ebfbcdeac20235858ba701359f66323b4b37.png",
+    "website": "https://crustdata.com",
+    "all_locations": "San Francisco, CA, USA",
+    "long_description": "Crustdata provides live company and people data via APIs and full dataset delivery. We make hard to get data easy to use at scale.\r\n\r\nCustomers use us to build their AI agent platforms and applications over our trusted data. We power builders of:\r\n-AI SDRs\r\n-AI sales platofmrs\r\n-AI recruiting platforms\r\n-AI investment/due diligence platforms\r\n-Internal sales or marketing platforms\r\n\r\n\r\nWe serve use cases like: automatic pipeline building, pipeline prioritization, champion watching, company and people triggers for sales and marketing automation, investment deal sourcing\r\n\r\nWe have developed technology that allows us to pipe in live data from over a dozen different data sources and deliver this data instantly to our customers. \r\n\r\nOur goal is index all the important data on the web and deliver it to customers in an easy-to-use way.",
+    "one_liner": "Real-time B2B data via simple APIs",
+    "team_size": 30,
+    "industry": "B2B",
+    "subindustry": "B2B -> Sales",
+    "launched_at": 1729546745,
+    "tags": [
+      "B2B",
+      "Recruiting",
+      "Sales",
+      "API",
+      "Investing"
+    ],
+    "tags_highlighted": [],
+    "top_company": false,
+    "isHiring": true,
+    "nonprofit": false,
+    "batch": "Fall 2024",
+    "status": "Active",
+    "industries": [
+      "B2B",
+      "Sales"
+    ],
+    "regions": [
+      "United States of America",
+      "America / Canada",
+      "Remote",
+      "Partly Remote"
+    ],
+    "stage": "Early",
+    "partners": "Garry",
+    "app_video_public": false,
+    "demo_day_video_public": false,
+    "app_answers": null,
+    "question_answers": false,
+    "url": "https://www.ycombinator.com/companies/crustdata",
+    "api": "https://yc-oss.github.io/api/batches/fall-2024/crustdata.json"
+  },
+  {
     "id": 30077,
     "name": "AutoComputer",
     "slug": "autocomputer",
@@ -44913,7 +44908,7 @@
     "all_locations": "San Francisco, CA, USA",
     "long_description": "Truth Systems provides a compliance agent to govern the use of generative AI. It translates operational policies into intelligent, real-time guardrails that monitor every AI interaction. This empowers companies to proactively block non-compliant actions and align access to AI tools with user competency. By eliminating the risks and operational blind spots associated with uncontrolled AI adoption, our platform enables enterprises to fully leverage the technology's potential without compromising security. \r\n\r\nWe are establishing the new standard for AI governance, building a future where every professional can innovate safely and confidently.",
     "one_liner": "Automatically blocking risky behavior with real-time governance agents",
-    "team_size": 6,
+    "team_size": 12,
     "industry": "B2B",
     "subindustry": "B2B -> Infrastructure",
     "launched_at": 1753229882,
@@ -45478,7 +45473,7 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/be01ab7ec03dfffcf2a6f87ab306a19bf22fe64b.png",
     "website": "https://www.embedder.com",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "Embedder is an AI research lab building an engineering platform to autonomously design, build and verify embedded systems.\r\n",
+    "long_description": "Embedder is an AI platform that autonomously designs, implements and verifies embedded software. Its agents read datasheets, errata, register descriptions and circuit schematics, write firmware, then build, flash and test it on real hardware. Embedder supports microcontrollers and SoCs from every major semiconductor ecosystem. Founded in 2025 and backed by Y Combinator, the company is based in San Francisco and serves customers across North America, Europe and Asia-Pacific. For more information, visit www.embedder.com.",
     "one_liner": "Autonomous Firmware Engineer",
     "team_size": 6,
     "industry": "B2B",
@@ -47289,8 +47284,8 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/37ac409b36b40159c5b6860f03b4e792466ac32c.png",
     "website": "https://leadbay.ai/",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "Leadbay qualifies leads for agentic workflows.\r\n\r\nTeams at L'Oréal, Saint-Gobain, Gerflor USA, Corgi, and Nespresso B2B have 3x'd their addressable market and 10x'd what they defined as \"qualified leads\". Talking to our customers, we used to hear, \"10 minutes on Leadbay beats 6 months with Clay and a GTM agency.\"\r\n\r\nCo-founders are Milan Stankovic (CTO) - PhD to make AI work with limited data, and Ludovic Granger (CEO). \r\n\r\nCreate an account.\r\nA new market is yours.\r\nleadbay.ai.",
-    "one_liner": "Qualified leads for agentic workflows.",
+    "long_description": "One MCP/API to find any information on companies and people.\r\nNow qualified, enriched, and free with Leadbay in Claude or ChatGPT.\r\nOutperforms Exa, Treg, FullEnrich, and Clay in terms of speed, cost, and lead qualification.\r\n\r\nCo-founders are Milan Stankovic (CTO) - PhD to make AI work with limited data, and Ludovic Granger (CEO). \r\n\r\nCreate an account.\r\nA new market is yours.\r\nleadbay.ai.",
+    "one_liner": "Any data and qualification on companies + people",
     "team_size": 8,
     "industry": "B2B",
     "subindustry": "B2B -> Sales",
@@ -47378,7 +47373,7 @@
     "all_locations": "San Francisco, CA, USA",
     "long_description": "Imagine AI is a research and software company reverse engineering modern B2B growth, starting with LinkedIn.\r\n\r\nAs companies get more automated, more of B2B growth will happen between agents, and the companies that connect will compound each other's output. We're building the connective layer between them. We start with content because it's still the fastest way to build B2B relationships at scale.\r\n\r\nToday our content agent decides what your team should post based on data from 1M+ people (who posts what, who engages, where they work and how they're connected). It drafts the posts and graphics, schedules them for your execs and company page, and maps engagement back to your pipeline.\r\n\r\nRippling, MarqVision, Slash, Corgi and Fondo use Imagine AI. Customers have generated $40M+ in revenue pipeline, 100M+ impressions and 14K+ MQLs.\r\n\r\nFree public benchmark of how 1,000+ B2B companies and their execs perform on LinkedIn: https://benchmark.useimagine.ai",
     "one_liner": "We reverse engineer B2B growth, starting with LinkedIn.",
-    "team_size": 5,
+    "team_size": 4,
     "industry": "B2B",
     "subindustry": "B2B -> Sales",
     "launched_at": 1757695309,
@@ -48123,8 +48118,8 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/9c4aa01fc589ba1d208558f7b720c6081f672b08.png",
     "website": "https://paradev.com/",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "Paradev (formerly Superset) is an open-source IDE that helps engineers run 100s of coding agents in parallel.\r\n\r\nOur desktop app is loved by tens of thousands of engineers, and we're scaling out our effort to build a collaborative, cross-platform tool to allow users to code anywhere.",
-    "one_liner": "Building self-improving software",
+    "long_description": "Paradev (formerly Superset) is an open-source (MIT) desktop app for running Claude Code, Codex, OpenCode and other coding agents in parallel. Each task gets its own Git worktree and branch, so agents don't overwrite each other, and you review the diff and open the pull request in the same window.\r\n\r\nRun agents on your own computer, on a remote machine, or in a cloud workspace that keeps working after you close your laptop. Start them on a schedule or from GitHub, Slack and Linear. Check on them, answer them and merge from the iPhone, iPad and Android apps.\r\n\r\nBring the agent subscriptions you already have. Tens of thousands of engineers use it.",
+    "one_liner": "Open-source app for running Claude Code, Codex and other coding…",
     "team_size": 4,
     "industry": "B2B",
     "subindustry": "B2B -> Engineering, Product and Design",
@@ -49151,8 +49146,8 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/bcc2083dd748d9e5e2bb9f15d6cfe10a5fbe93b3.png",
     "website": "https://usecollarai.com",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "Traction in just 2 months: \r\n$372K anualized revenue\r\n>30 clients including Fortune 500, NYSE and NASDAQ-listed companies.\r\n6X month over month revenue growth across multiple five-figure monthly enterprise contracts\r\n\r\nMulti-billion-dollar companies still run investor relations on excel sheets and word docs. Hunting down the right investors. Recounciling thousands of documents for earnings calls. Surviving hours of investor Q&A.\r\n\r\nCollar lets one IR VP do the work of a whole team. Our proprietary citation-backed AI harness automatically targets investors, reconciles data across the whole business, and runs a live teleprompter for meetings.\r\n\r\nFounders: Kazel (CEO) and Jamie (COO) are both repeat founders with buy-side finance experience. \r\nKazel invented a new method of hacking with Softbank research funding at 17 and was recruited into Singapore's Intelligence Service.\r\nJamie was Chief of Staff at Openspace, a billion-dollar multi-asset manager, scaled revenue at Banyan Group one of Asia's largest hospitality players and is also a repeat founder.\r\n\r\nThey've known each other for over 5 years and previously worked together as the youngest Singapore defence contractors.\r\n\r\nCollar: the category leader for investor relations\r\n",
-    "one_liner": "AI-Native Investor Relations",
+    "long_description": "Traction in just 2 months: \r\n$840K ARR across 14 enterprise clients after early access discount period\r\n>30 clients including Fortune 500, NYSE and NASDAQ-listed companies.\r\n6X month over month revenue growth across multiple five-figure monthly enterprise contracts\r\n\r\nInvestor relations is just our wedge in. \r\nWe are building agent-to-agent exchanges to solve all back & forth interactions in enterprises.\r\n\r\nMulti-billion-dollar companies still run investor relations on excel sheets and word docs. Hunting down the right investors. Recounciling thousands of documents for earnings calls. Surviving hours of investor Q&A.\r\n\r\nCollar lets one IR VP do the work of a whole team. Our proprietary citation-backed AI harness automatically targets investors, reconciles data across the whole business, and runs a live teleprompter for meetings.\r\n\r\nFounders: Kazel (CEO) and Jamie (COO) are both repeat founders with buy-side finance experience. \r\nKazel invented a new method of hacking with Softbank research funding at 17 and was recruited into Singapore's Intelligence Service.\r\nJamie was Chief of Staff at OpenSpace, a billion-dollar multi-asset manager, scaled revenue at Banyan Group one of Asia's largest hospitality players and is also a repeat founder.\r\n\r\nThey've known each other for over 5 years and previously worked together as the youngest Singapore defence contractors.\r\n",
+    "one_liner": "Agent-To-Agent Exchange, starting with investor relations",
     "team_size": 4,
     "industry": "B2B",
     "subindustry": "B2B",
@@ -51111,8 +51106,8 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/94f67a762d3f3ae2966b1300c5b2c0c8e7e007de.png",
     "website": "https://trydock.ai",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "Dock is where you hire AI agents for business. Bring an idea, and your agents turn it into a company that runs: they find the customers, do the work and keep it moving, day and night. Building a company used to mean hiring a building full of people first. With Dock, entrepreneurs can start a real business today and run it like a company of a hundred. You decide where it goes. Your agents make it happen.",
-    "one_liner": "AI agents that run your business.",
+    "long_description": "Dock gives every team AI business agents for sales, support, finance, legal and IT. Each agent has a name, a job, its own memory and a schedule. They work in your real tools, hand work to each other and bring your people the decisions. Every person on the team can direct their own agents, and sensitive actions wait for approval. Learn more at trydock.ai/business-agents.",
+    "one_liner": "Hire AI agents for business work.",
     "team_size": 2,
     "industry": "B2B",
     "subindustry": "B2B",
@@ -52417,7 +52412,7 @@
     "all_locations": "San Francisco, CA, USA",
     "long_description": "Customers provide a spec and Resin designs and manufactured validated hardware.  We ship mistake-free boards at a fraction of the usual time.",
     "one_liner": "Resin is an AI-enabled electronics firm",
-    "team_size": 0,
+    "team_size": 2,
     "industry": "B2B",
     "subindustry": "B2B -> Engineering, Product and Design",
     "launched_at": 1791317892,
@@ -52520,7 +52515,7 @@
     ],
     "tags_highlighted": [],
     "top_company": false,
-    "isHiring": false,
+    "isHiring": true,
     "nonprofit": false,
     "batch": "Fall 2026",
     "status": "Active",
@@ -52942,7 +52937,7 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/658417946c5809d1681eb90f9636442c2526cc5c.png",
     "website": "https://larkagents.com",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "Lark helps distributors run leaner inventory and automate purchasing, order entry, and sales updates. Our agents work with their existing systems to forecast demand and recommend what to reorder, how much, and when.\r\n\r\nWe launched eight weeks ago and have grown from $0 to $21K MRR, growing 104% MoM.\r\n\r\nWe’re building toward a complete AI-native operating system for distributors, replacing ERPs with one system for inventory, purchasing, orders, sales, and finance. Teams will tailor Lark to their own workflows, business rules, and approval limits, so they can automate operations while staying in control.",
+    "long_description": "Lark helps distributors run leaner inventory and automate purchasing, order entry, and sales updates. Our agents work with their existing systems to forecast demand and recommend what to reorder, how much, and when.\r\n\r\nWe’re building toward a complete AI-native operating system for distributors, replacing ERPs with one system for inventory, purchasing, orders, sales, and finance. Teams will tailor Lark to their own workflows, business rules, and approval limits, so they can automate operations while staying in control.",
     "one_liner": "AI native operating system for distributors ",
     "team_size": 2,
     "industry": "Industrials",
@@ -53284,5 +53279,46 @@
     "question_answers": false,
     "url": "https://www.ycombinator.com/companies/render",
     "api": "https://yc-oss.github.io/api/batches/winter-2027/render.json"
+  },
+  {
+    "id": 44563,
+    "name": "Jog",
+    "slug": "jog",
+    "former_names": [],
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/05e03cbffbbc1ccb7c2c0043db69175044eede1e.png",
+    "website": "https://usejog.com",
+    "all_locations": "San Francisco, CA, USA",
+    "long_description": "Jog is a faster, cheaper and more reliable way to run CI. Jog runs your GitHub Actions jobs for 80% less than GitHub, and 70% less than Blacksmith. \r\n\r\nSwitching to Jog is a one-line change. Billed by the second. No subscription and no minimum spend.\r\n\r\nWe have run the CI gamut with more than enough scar tissue to show for it (we spent $50K/month on CI before Jog). Agents are getting better and making the CI problem worse, so we built Jog to solve CI. We’re starting with CI runners that are faster and cheaper than existing solutions. But there’s so much more to do!\r\n\r\nWe’ve grown to hundreds of customers and 7 figures in less than a month. \r\n\r\nIf you’re fighting CI today, try out Jog.",
+    "one_liner": "Jog is a faster, cheaper, and more reliable way to run CI",
+    "team_size": 2,
+    "industry": "B2B",
+    "subindustry": "B2B -> Infrastructure",
+    "launched_at": 1796664359,
+    "tags": [
+      "B2B",
+      "Infrastructure"
+    ],
+    "tags_highlighted": [],
+    "top_company": false,
+    "isHiring": false,
+    "nonprofit": false,
+    "batch": "Winter 2027",
+    "status": "Active",
+    "industries": [
+      "B2B",
+      "Infrastructure"
+    ],
+    "regions": [
+      "United States of America",
+      "America / Canada"
+    ],
+    "stage": "Early",
+    "partners": "Ankit",
+    "app_video_public": false,
+    "demo_day_video_public": false,
+    "app_answers": null,
+    "question_answers": false,
+    "url": "https://www.ycombinator.com/companies/jog",
+    "api": "https://yc-oss.github.io/api/batches/winter-2027/jog.json"
   }
 ]

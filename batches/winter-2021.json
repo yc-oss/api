@@ -9,7 +9,7 @@
       "Democracy Builders & Degrees of Freedom"
     ],
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/f98d5999e4507df5f73229bb5fb875b5a30a9818.png",
-    "website": "https://www.DegreesOfFreedom.org",
+    "website": null,
     "all_locations": "New York City, NY, USA",
     "long_description": "Degrees of Freedom offers a high-quality, low-cost degree, by blending virtual and traditional college models. Our students learn on-campus, and online on-line, and in-VR from diverse Ivy League professors and master teachers-- all at the cost of the Pell Grant\r\n",
     "one_liner": "DoF provides a high quality, affordable higher education alternative.",
@@ -99,7 +99,7 @@
     "slug": "gonddo",
     "former_names": [],
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/43e68d56663e5be73d94671a976569d74185f1e0.png",
-    "website": "https://gonddo.com.br/",
+    "website": null,
     "all_locations": "São Paulo, SP, Brazil",
     "long_description": "Gonddo is a B2B wholesale marketplace that digitalizes inventories purchases for independent retailers and brings technology to modernise distribution and trade credit for SMBs in Brazil. With gonddo, retailers can find fresh products, discover new brands and easily connect with wholesalers",
     "one_liner": "Wholesale marketplace for independent retailers buy & manage inventory",
@@ -1807,7 +1807,7 @@
     ],
     "tags_highlighted": [],
     "top_company": false,
-    "isHiring": true,
+    "isHiring": false,
     "nonprofit": false,
     "batch": "Winter 2021",
     "status": "Active",
@@ -2390,16 +2390,18 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/56f531ce89455eab6a0bf0b30ef439c5d9cd9b78.png",
     "website": "https://curvenote.com",
     "all_locations": "Calgary, AB, Canada; Remote",
-    "long_description": "At Curvenote we are building the communication and publishing tools for scientists and engineers. In the future, every scientific report will feature interactive graphs with live data that will make it significantly easier to share and reproduce the work.",
-    "one_liner": "Communication and publishing tools for scientists",
-    "team_size": 3,
+    "long_description": "Curvenote is a scientific content management system (SCMS) for teams that report and share scientific work. Teams build papers, reports and other shareable materials from versioned, reusable components, such as figures, data and code, that stay linked to their evidence. Work can stay private, go to partners or be published openly.\r\n\r\nOn one SCMS, teams bring content in with Foundry and Submit, build articles, reports and interactive figures with Studio and Figure, check work for scientific, legal and IP compliance with Screening and Checks, and track engagement with Analytics. Curvenote Reader adds interactive reading to an existing site.\r\n\r\nCurvenote serves biotech and life sciences companies, R&D teams, research institutes, foundations, publishers and preprint servers. Customers and partners include openRxiv (bioRxiv and medRxiv), the Microscopy Society of America, HHMI, Stanford University, SciPy, TU Delft, UBC and b.next.",
+    "one_liner": "The scientific content management system for R&D teams",
+    "team_size": 8,
     "industry": "Healthcare",
     "subindustry": "Healthcare -> Healthcare IT",
     "launched_at": 1614652792,
     "tags": [
       "Documents",
       "Developer Tools",
-      "SaaS"
+      "SaaS",
+      "B2B",
+      "Biotech"
     ],
     "tags_highlighted": [],
     "top_company": false,
@@ -6321,57 +6323,6 @@
     "api": "https://yc-oss.github.io/api/batches/winter-2021/briohr.json"
   },
   {
-    "id": 22882,
-    "name": "FirstSupport.ai",
-    "slug": "firstsupport-ai",
-    "former_names": [
-      "Chatbiz.id",
-      "Chatbiz",
-      "Arbofinance",
-      "Chatbiz"
-    ],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/190c3ac06e53c62124919e1986a344ec51b69fea.png",
-    "website": "https://firstsupport.ai",
-    "all_locations": "Bandung, West Java, Indonesia; Remote",
-    "long_description": "FirstSupport is an AI-powered assistant for customer support. We give AI superpowers to support agents so they can reply quicker, understand multiple languages, get information quickly from knowledge base, summarize ticket in one click, get weekly customer support report, and many more. Available on Zendesk.",
-    "one_liner": "AI Assistant for Customer Support",
-    "team_size": 4,
-    "industry": "B2B",
-    "subindustry": "B2B -> Operations",
-    "launched_at": 1616014979,
-    "tags": [
-      "SaaS",
-      "B2B",
-      "Customer Support",
-      "AI",
-      "AI Assistant"
-    ],
-    "tags_highlighted": [],
-    "top_company": false,
-    "isHiring": false,
-    "nonprofit": false,
-    "batch": "Winter 2021",
-    "status": "Active",
-    "industries": [
-      "B2B",
-      "Operations"
-    ],
-    "regions": [
-      "Indonesia",
-      "Southeast Asia",
-      "Remote",
-      "Fully Remote"
-    ],
-    "stage": "Early",
-    "partners": "Unspecified",
-    "app_video_public": false,
-    "demo_day_video_public": false,
-    "app_answers": null,
-    "question_answers": false,
-    "url": "https://www.ycombinator.com/companies/firstsupport-ai",
-    "api": "https://yc-oss.github.io/api/batches/winter-2021/firstsupport-ai.json"
-  },
-  {
     "id": 22883,
     "name": "Purpose Finance",
     "slug": "purpose-finance",
@@ -7792,7 +7743,7 @@
       "Middle East and North Africa",
       "America / Canada"
     ],
-    "stage": "Growth",
+    "stage": "Early",
     "partners": "Aaron",
     "app_video_public": false,
     "demo_day_video_public": false,
@@ -10239,18 +10190,17 @@
       "TOP",
       "ontop"
     ],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/5dbb79988f18a52e0b199ca7f510d224c687729f.png",
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/7d3e04a281612b8c346c20d0640d191c68639f5b.png",
     "website": "https://www.getontop.com/",
     "all_locations": "Miami, FL, USA; Remote",
-    "long_description": "Ontop allows companies to hire global workers and gives those workers access to a Global Financial Account.",
-    "one_liner": "Simplifying hiring and payments for the global workforce",
-    "team_size": 186,
-    "industry": "B2B",
-    "subindustry": "B2B",
+    "long_description": "Ontop is the financial infrastructure companies use to hire, manage, and pay talent anywhere in the world, and the global account where that talent receives, moves, and grows its money.",
+    "one_liner": "How global talent gets paid",
+    "team_size": 128,
+    "industry": "Fintech",
+    "subindustry": "Fintech -> Payments",
     "launched_at": 1614618716,
     "tags": [
       "Fintech",
-      "SaaS",
       "B2B",
       "HR Tech"
     ],
@@ -10261,7 +10211,8 @@
     "batch": "Winter 2021",
     "status": "Active",
     "industries": [
-      "B2B"
+      "Fintech",
+      "Payments"
     ],
     "regions": [
       "United States of America",
@@ -10269,7 +10220,7 @@
       "Remote",
       "Fully Remote"
     ],
-    "stage": "Growth",
+    "stage": "Early",
     "partners": "Unspecified",
     "app_video_public": false,
     "demo_day_video_public": false,

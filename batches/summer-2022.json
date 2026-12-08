@@ -6910,7 +6910,7 @@
     "isHiring": false,
     "nonprofit": false,
     "batch": "Summer 2022",
-    "status": "Active",
+    "status": "Acquired",
     "industries": [
       "Real Estate and Construction",
       "Housing and Real Estate"
@@ -8354,27 +8354,29 @@
   },
   {
     "id": 27154,
-    "name": "Superbar",
-    "slug": "superbar",
+    "name": "Lumier",
+    "slug": "lumier",
     "former_names": [
       "Caddie",
       "Caddie AI",
-      "Superbar (Formerly Caddie)"
+      "Superbar (Formerly Caddie)",
+      "Superbar"
     ],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/00fd47f91143cc8393a67e9aa539ee075762df08.png",
-    "website": "http://www.superbar.ai",
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/f6d967826769987c08b5a10402619dcf07df6066.png",
+    "website": "https://www.lumier.ai/?utm_source=ycombinator&utm_medium=referral",
     "all_locations": "Toronto, ON, Canada; Remote",
-    "long_description": "Superbar instantly answers questions on your website and drives conversions 24/7. It's like having a top salesperson on every page.\r\n",
-    "one_liner": "Sales AI for your Website",
-    "team_size": 7,
-    "industry": "B2B",
-    "subindustry": "B2B -> Marketing",
+    "long_description": "Lumier is a fully agentic video studio. Describe the edit you want in chat and it builds it, so anyone can make studio-quality video with no experience, and professionals can go further, faster. Creators sell their templates in a marketplace, and anyone can recreate that work in minutes instead of weeks.",
+    "one_liner": "Fully Agentic Video Studio",
+    "team_size": 6,
+    "industry": "Consumer",
+    "subindustry": "Consumer",
     "launched_at": 1656364678,
     "tags": [
-      "SaaS",
-      "B2B",
+      "Consumer",
+      "Video",
       "Marketing",
-      "Enterprise"
+      "Advertising",
+      "AI"
     ],
     "tags_highlighted": [],
     "top_company": false,
@@ -8383,8 +8385,7 @@
     "batch": "Summer 2022",
     "status": "Active",
     "industries": [
-      "B2B",
-      "Marketing"
+      "Consumer"
     ],
     "regions": [
       "Canada",
@@ -8398,8 +8399,8 @@
     "demo_day_video_public": false,
     "app_answers": null,
     "question_answers": false,
-    "url": "https://www.ycombinator.com/companies/superbar",
-    "api": "https://yc-oss.github.io/api/batches/summer-2022/superbar.json"
+    "url": "https://www.ycombinator.com/companies/lumier",
+    "api": "https://yc-oss.github.io/api/batches/summer-2022/lumier.json"
   },
   {
     "id": 27155,
@@ -9323,7 +9324,7 @@
     "all_locations": "San Francisco, CA, USA",
     "long_description": "We’re on a mission to leverage AI and voice technology to solve inefficiencies and revenue leakage in our healthcare system. With the rise of EHRs, the manual documentation burden on doctors has never been higher, leading to burnout and fatigue and high attrition rates. Assigning the correct diagnosis and billing codes is crucial for proper reimbursement and patient care, but medical coding is becoming more and more complex each year with growing numbers of codes (over 145,000 now), and doctors are unsupported by current technology to keep up with its ever increasing requirements. $125 billion is left on the table each year by healthcare organizations due to improper documentation and coding. \r\n\r\nKnowtex creates visit notes with up-to-date and accurate reimbursement codes from doctor-patient conversations, allowing the doctor to focus on patient care and preventing revenue leakage for hospital systems through standardized, transparent, and accurate documentation. ",
     "one_liner": "Making doctors 2x more efficient with AI note-taking & charge capture",
-    "team_size": null,
+    "team_size": 35,
     "industry": "Healthcare",
     "subindustry": "Healthcare -> Healthcare IT",
     "launched_at": 1658257873,
@@ -10223,7 +10224,7 @@
     "all_locations": "New York City, NY, USA; Remote",
     "long_description": "Coverage Cat, the AI-native insurance broker, fixes your coverage limits and finds cheaper premiums. \r\n\r\nWe provide both AI and human support so you can get fast answers on your policy and quickly get a response from a human agent so you can protect you assets or close on a new home. \r\n\r\nThe AI-first approach drives core search, support and shopping experiences to ensure you get the best prices with the correct coverage. ",
     "one_liner": "Consumer Optimized Insurance",
-    "team_size": 4,
+    "team_size": 5,
     "industry": "Fintech",
     "subindustry": "Fintech -> Insurance",
     "launched_at": 1659454514,

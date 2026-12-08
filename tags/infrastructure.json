@@ -2650,15 +2650,17 @@
   },
   {
     "id": 29649,
-    "name": "Wordware",
-    "slug": "wordware",
-    "former_names": [],
+    "name": "Sauna",
+    "slug": "sauna",
+    "former_names": [
+      "Wordware"
+    ],
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/ff410def03c8c58c3adc7db9615becc8164804e3.png",
-    "website": "https://wordware.ai/",
+    "website": "https://www.sauna.ai/",
     "all_locations": "San Francisco, CA, USA",
     "long_description": "Every tool you use was built as an island, so you became the glue between them. You carry a name from Gmail into the CRM, a time from the CRM into Calendly, a note from Calendly into a doc. AI showed up and mostly became an eleventh window to paste into. \r\n\r\nSauna is a hybrid of AI and software standing on one shared brain. It holds your context and hands you real software built on top of it. You talk to it like a chatbot and use what it builds like an app: software for the path you repeat, AI for the edge that never repeats. Keep it to yourself, or share the brain with your team. \r\n\r\nThe clearest way to see it is a tool doing what its whole category cannot. An ordinary Calendly shows a stranger your free slots. Your Calendly writes the invite email itself, because it knows how the two of you know each other, and it offers a board member the slot over your gym block, because it knows which of your busy hours bend and for whom. \r\n\r\nWordware is the team behind it, 15 people backed by Spark Capital, Felicis, and Y Combinator with a $30M seed, the largest in YC's history. We build from an office in the Presidio, fifty metres from Crissy Field beach, and we work absurdly hard because we can see and feel the outcome every day.",
     "one_liner": "AI agents you can rely on",
-    "team_size": 15,
+    "team_size": 20,
     "industry": "Consumer",
     "subindustry": "Consumer",
     "launched_at": 1715713232,
@@ -2666,7 +2668,8 @@
       "AIOps",
       "Developer Tools",
       "Infrastructure",
-      "AI"
+      "AI",
+      "AI Assistant"
     ],
     "tags_highlighted": [],
     "top_company": false,
@@ -2681,14 +2684,14 @@
       "United States of America",
       "America / Canada"
     ],
-    "stage": "Growth",
+    "stage": "Early",
     "partners": "Nicolas",
     "app_video_public": false,
     "demo_day_video_public": false,
     "app_answers": null,
     "question_answers": false,
-    "url": "https://www.ycombinator.com/companies/wordware",
-    "api": "https://yc-oss.github.io/api/batches/summer-2024/wordware.json"
+    "url": "https://www.ycombinator.com/companies/sauna",
+    "api": "https://yc-oss.github.io/api/batches/summer-2024/sauna.json"
   },
   {
     "id": 29660,
@@ -5247,16 +5250,17 @@
   },
   {
     "id": 31216,
-    "name": "Archal",
-    "slug": "archal",
+    "name": "Sensor.dev",
+    "slug": "sensordev",
     "former_names": [
-      "Archal Labs"
+      "Archal Labs",
+      "Archal"
     ],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/d5457b412312bd26ecc72ccead99d16248cd087a.png",
-    "website": "https://www.archal.ai/",
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/fa2be69e0a4bda8be2e6a1a3878137bb1b86988d.png",
+    "website": "https://sensor.dev",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "Archal provisions sandboxes with the API environments your CI, tests, and evals need. Your coding agent can start the sandbox & environments, connect to your API integrations, run tests, and inspect state changes. Sandboxes and environments are startable within seconds and take milliseconds to reset.",
-    "one_liner": "API sandboxes, built for AI agents",
+    "long_description": "Sensor.dev does AI code and security review for teams that ship fast. It catches bugs and security issues in pull requests before they reach production.",
+    "one_liner": "AI code & security review for teams that ship fast",
     "team_size": 2,
     "industry": "B2B",
     "subindustry": "B2B -> Infrastructure",
@@ -5287,8 +5291,8 @@
     "demo_day_video_public": false,
     "app_answers": null,
     "question_answers": false,
-    "url": "https://www.ycombinator.com/companies/archal",
-    "api": "https://yc-oss.github.io/api/batches/summer-2026/archal.json"
+    "url": "https://www.ycombinator.com/companies/sensordev",
+    "api": "https://yc-oss.github.io/api/batches/summer-2026/sensordev.json"
   },
   {
     "id": 31275,
@@ -7452,7 +7456,7 @@
     "former_names": [],
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/e0ab38690d05797c7ccebecaf6f40e8c72b69516.png",
     "website": "https://acyclic.dev",
-    "all_locations": "London, England, United Kingdom",
+    "all_locations": "San Francisco, CA, USA",
     "long_description": "We’re building the foundations of agent swarms that can materially accelerate all work: benchmarks to measure model capabilities, models trained to coordinate thousands of agents, RL environments to improve them, and infrastructure that can put a datacenter’s worth of compute behind a single conversation within seconds.\r\n\r\nBoth founders graduated top 10% from Cambridge. Ram is a published ML researcher and Varun worked at the frontier of parallel programming languages and shipped enterprise multi-agent systems at Palantir and Tracelight. We realised that agents were good enough to solve most use cases. So why couldn’t we run thousands of them at once and finish hours of work in minutes?",
     "one_liner": "Benchmarks, RL envs and infra for scaling agent swarms",
     "team_size": 2,
@@ -7477,8 +7481,8 @@
       "Infrastructure"
     ],
     "regions": [
-      "United Kingdom",
-      "Europe"
+      "United States of America",
+      "America / Canada"
     ],
     "stage": "Early",
     "partners": "Aaron",
@@ -7880,5 +7884,46 @@
     "question_answers": false,
     "url": "https://www.ycombinator.com/companies/fluid",
     "api": "https://yc-oss.github.io/api/batches/winter-2027/fluid.json"
+  },
+  {
+    "id": 44563,
+    "name": "Jog",
+    "slug": "jog",
+    "former_names": [],
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/05e03cbffbbc1ccb7c2c0043db69175044eede1e.png",
+    "website": "https://usejog.com",
+    "all_locations": "San Francisco, CA, USA",
+    "long_description": "Jog is a faster, cheaper and more reliable way to run CI. Jog runs your GitHub Actions jobs for 80% less than GitHub, and 70% less than Blacksmith. \r\n\r\nSwitching to Jog is a one-line change. Billed by the second. No subscription and no minimum spend.\r\n\r\nWe have run the CI gamut with more than enough scar tissue to show for it (we spent $50K/month on CI before Jog). Agents are getting better and making the CI problem worse, so we built Jog to solve CI. We’re starting with CI runners that are faster and cheaper than existing solutions. But there’s so much more to do!\r\n\r\nWe’ve grown to hundreds of customers and 7 figures in less than a month. \r\n\r\nIf you’re fighting CI today, try out Jog.",
+    "one_liner": "Jog is a faster, cheaper, and more reliable way to run CI",
+    "team_size": 2,
+    "industry": "B2B",
+    "subindustry": "B2B -> Infrastructure",
+    "launched_at": 1796664359,
+    "tags": [
+      "B2B",
+      "Infrastructure"
+    ],
+    "tags_highlighted": [],
+    "top_company": false,
+    "isHiring": false,
+    "nonprofit": false,
+    "batch": "Winter 2027",
+    "status": "Active",
+    "industries": [
+      "B2B",
+      "Infrastructure"
+    ],
+    "regions": [
+      "United States of America",
+      "America / Canada"
+    ],
+    "stage": "Early",
+    "partners": "Ankit",
+    "app_video_public": false,
+    "demo_day_video_public": false,
+    "app_answers": null,
+    "question_answers": false,
+    "url": "https://www.ycombinator.com/companies/jog",
+    "api": "https://yc-oss.github.io/api/batches/winter-2027/jog.json"
   }
 ]

@@ -3573,11 +3573,11 @@
       "Memfault",
       "Inc"
     ],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/69aff41aabfb54d70629bb4411a828953bd10011.png",
-    "website": "https://memfault.com",
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/694a80e7e5b196d31b850f29b7556f3c1328d74f.png",
+    "website": "https://nrfcloud.nordicsemi.com/",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "Memfault is the first IoT reliability platform that empowers teams to build more robust devices with software at scale. We believe that device reliability engineering will transform how developers build and operate IoT and edge devices with more productivity and more collaboration. As IoT applications continue to grow in complexity, it is more important than ever for developers to have Memfault’s performance monitoring, device debugging, and OTA update capabilities built into their fleet of devices for proactive device operations. We built Memfault to enable developers with a more scalable and sustainable process to accelerate go-to-market, de-risk product launches, cut product costs, and deliver overall superior products.",
-    "one_liner": "First IoT reliability platform for debugging, monitoring, OTA updates",
+    "long_description": "Now part of nRF Cloud!\r\n\r\nMemfault is the first IoT reliability platform that empowers teams to build more robust devices with software at scale. We believe that device reliability engineering will transform how developers build and operate IoT and edge devices with more productivity and more collaboration. As IoT applications continue to grow in complexity, it is more important than ever for developers to have Memfault’s performance monitoring, device debugging, and OTA update capabilities built into their fleet of devices for proactive device operations. We built Memfault to enable developers with a more scalable and sustainable process to accelerate go-to-market, de-risk product launches, cut product costs, and deliver overall superior products.",
+    "one_liner": "Understand how your devices really perform once they leave the lab",
     "team_size": 80,
     "industry": "B2B",
     "subindustry": "B2B -> Analytics",
@@ -3603,7 +3603,7 @@
       "Remote",
       "Partly Remote"
     ],
-    "stage": "Growth",
+    "stage": "Early",
     "partners": "Tom",
     "app_video_public": false,
     "demo_day_video_public": false,
@@ -6862,16 +6862,18 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/56f531ce89455eab6a0bf0b30ef439c5d9cd9b78.png",
     "website": "https://curvenote.com",
     "all_locations": "Calgary, AB, Canada; Remote",
-    "long_description": "At Curvenote we are building the communication and publishing tools for scientists and engineers. In the future, every scientific report will feature interactive graphs with live data that will make it significantly easier to share and reproduce the work.",
-    "one_liner": "Communication and publishing tools for scientists",
-    "team_size": 3,
+    "long_description": "Curvenote is a scientific content management system (SCMS) for teams that report and share scientific work. Teams build papers, reports and other shareable materials from versioned, reusable components, such as figures, data and code, that stay linked to their evidence. Work can stay private, go to partners or be published openly.\r\n\r\nOn one SCMS, teams bring content in with Foundry and Submit, build articles, reports and interactive figures with Studio and Figure, check work for scientific, legal and IP compliance with Screening and Checks, and track engagement with Analytics. Curvenote Reader adds interactive reading to an existing site.\r\n\r\nCurvenote serves biotech and life sciences companies, R&D teams, research institutes, foundations, publishers and preprint servers. Customers and partners include openRxiv (bioRxiv and medRxiv), the Microscopy Society of America, HHMI, Stanford University, SciPy, TU Delft, UBC and b.next.",
+    "one_liner": "The scientific content management system for R&D teams",
+    "team_size": 8,
     "industry": "Healthcare",
     "subindustry": "Healthcare -> Healthcare IT",
     "launched_at": 1614652792,
     "tags": [
       "Documents",
       "Developer Tools",
-      "SaaS"
+      "SaaS",
+      "B2B",
+      "Biotech"
     ],
     "tags_highlighted": [],
     "top_company": false,
@@ -9867,7 +9869,7 @@
       "Toolchest"
     ],
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/2d5821bc4ff8ad8ac82401a9ffd37cd8adb868bc.png",
-    "website": "https://flowdeploy.com",
+    "website": null,
     "all_locations": "San Francisco, CA, USA; Mountain View, CA, USA; Remote",
     "long_description": "FlowDeploy helps bioinformaticians manage their data analysis pipelines. We provide everything they need to try, run, develop, and share their pipelines. That includes integrations with AWS, Snakemake, Nextflow, GitHub, Slack, SSO, and more, as well as a clean API and web app for launching and monitoring pipelines and managing their data.\r\n\r\nFlowDeploy is built for bioinformaticians: it doesn't restrict how pipelines are built and managed, as long as a bioinformatics workflow manager like Nextflow or Snakemake is used. But it does eliminate several footguns like idle spend and accidental data egress, and it reduces the potential for users accidentally sharing credentials.\r\n\r\nFlowDeploy runs the pipelines in either our managed cloud or the customer's cloud – eliminating the need to transfer data externally.\r\n\r\nNon-computational biologists can use FlowDeploy, too: features like pipelines templates decrease the complexity to launch a new pipeline, which reduces user error and decreases the need for advanced cloud training for non-computational users.",
     "one_liner": "Bioinformatics pipelines in the cloud",
@@ -10192,7 +10194,7 @@
     "former_names": [
       "Passiv"
     ],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/4b0254a9a5db6150bdd38c4f4f6c5e4e98ac8c8e.png",
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/2b885be266500441faed35bf0a42f335c62c60b2.png",
     "website": "https://snaptrade.com/",
     "all_locations": "Fredericton, NB, Canada",
     "long_description": "SnapTrade is an API to connect retail brokerage accounts to any fintech app. We enable API access to real-time account data, historical transactions, and trading. This makes it possible to build new investing experiences with existing brokerage accounts, so users don't need to transfer and it's easier to get started.",
@@ -18033,15 +18035,17 @@
   },
   {
     "id": 29649,
-    "name": "Wordware",
-    "slug": "wordware",
-    "former_names": [],
+    "name": "Sauna",
+    "slug": "sauna",
+    "former_names": [
+      "Wordware"
+    ],
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/ff410def03c8c58c3adc7db9615becc8164804e3.png",
-    "website": "https://wordware.ai/",
+    "website": "https://www.sauna.ai/",
     "all_locations": "San Francisco, CA, USA",
     "long_description": "Every tool you use was built as an island, so you became the glue between them. You carry a name from Gmail into the CRM, a time from the CRM into Calendly, a note from Calendly into a doc. AI showed up and mostly became an eleventh window to paste into. \r\n\r\nSauna is a hybrid of AI and software standing on one shared brain. It holds your context and hands you real software built on top of it. You talk to it like a chatbot and use what it builds like an app: software for the path you repeat, AI for the edge that never repeats. Keep it to yourself, or share the brain with your team. \r\n\r\nThe clearest way to see it is a tool doing what its whole category cannot. An ordinary Calendly shows a stranger your free slots. Your Calendly writes the invite email itself, because it knows how the two of you know each other, and it offers a board member the slot over your gym block, because it knows which of your busy hours bend and for whom. \r\n\r\nWordware is the team behind it, 15 people backed by Spark Capital, Felicis, and Y Combinator with a $30M seed, the largest in YC's history. We build from an office in the Presidio, fifty metres from Crissy Field beach, and we work absurdly hard because we can see and feel the outcome every day.",
     "one_liner": "AI agents you can rely on",
-    "team_size": 15,
+    "team_size": 20,
     "industry": "Consumer",
     "subindustry": "Consumer",
     "launched_at": 1715713232,
@@ -18049,7 +18053,8 @@
       "AIOps",
       "Developer Tools",
       "Infrastructure",
-      "AI"
+      "AI",
+      "AI Assistant"
     ],
     "tags_highlighted": [],
     "top_company": false,
@@ -18064,14 +18069,14 @@
       "United States of America",
       "America / Canada"
     ],
-    "stage": "Growth",
+    "stage": "Early",
     "partners": "Nicolas",
     "app_video_public": false,
     "demo_day_video_public": false,
     "app_answers": null,
     "question_answers": false,
-    "url": "https://www.ycombinator.com/companies/wordware",
-    "api": "https://yc-oss.github.io/api/batches/summer-2024/wordware.json"
+    "url": "https://www.ycombinator.com/companies/sauna",
+    "api": "https://yc-oss.github.io/api/batches/summer-2024/sauna.json"
   },
   {
     "id": 29653,
@@ -22041,7 +22046,7 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/be01ab7ec03dfffcf2a6f87ab306a19bf22fe64b.png",
     "website": "https://www.embedder.com",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "Embedder is an AI research lab building an engineering platform to autonomously design, build and verify embedded systems.\r\n",
+    "long_description": "Embedder is an AI platform that autonomously designs, implements and verifies embedded software. Its agents read datasheets, errata, register descriptions and circuit schematics, write firmware, then build, flash and test it on real hardware. Embedder supports microcontrollers and SoCs from every major semiconductor ecosystem. Founded in 2025 and backed by Y Combinator, the company is based in San Francisco and serves customers across North America, Europe and Asia-Pacific. For more information, visit www.embedder.com.",
     "one_liner": "Autonomous Firmware Engineer",
     "team_size": 6,
     "industry": "B2B",
@@ -23574,16 +23579,17 @@
   },
   {
     "id": 31216,
-    "name": "Archal",
-    "slug": "archal",
+    "name": "Sensor.dev",
+    "slug": "sensordev",
     "former_names": [
-      "Archal Labs"
+      "Archal Labs",
+      "Archal"
     ],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/d5457b412312bd26ecc72ccead99d16248cd087a.png",
-    "website": "https://www.archal.ai/",
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/fa2be69e0a4bda8be2e6a1a3878137bb1b86988d.png",
+    "website": "https://sensor.dev",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "Archal provisions sandboxes with the API environments your CI, tests, and evals need. Your coding agent can start the sandbox & environments, connect to your API integrations, run tests, and inspect state changes. Sandboxes and environments are startable within seconds and take milliseconds to reset.",
-    "one_liner": "API sandboxes, built for AI agents",
+    "long_description": "Sensor.dev does AI code and security review for teams that ship fast. It catches bugs and security issues in pull requests before they reach production.",
+    "one_liner": "AI code & security review for teams that ship fast",
     "team_size": 2,
     "industry": "B2B",
     "subindustry": "B2B -> Infrastructure",
@@ -23614,8 +23620,8 @@
     "demo_day_video_public": false,
     "app_answers": null,
     "question_answers": false,
-    "url": "https://www.ycombinator.com/companies/archal",
-    "api": "https://yc-oss.github.io/api/batches/summer-2026/archal.json"
+    "url": "https://www.ycombinator.com/companies/sensordev",
+    "api": "https://yc-oss.github.io/api/batches/summer-2026/sensordev.json"
   },
   {
     "id": 31222,
@@ -23627,8 +23633,8 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/9c4aa01fc589ba1d208558f7b720c6081f672b08.png",
     "website": "https://paradev.com/",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "Paradev (formerly Superset) is an open-source IDE that helps engineers run 100s of coding agents in parallel.\r\n\r\nOur desktop app is loved by tens of thousands of engineers, and we're scaling out our effort to build a collaborative, cross-platform tool to allow users to code anywhere.",
-    "one_liner": "Building self-improving software",
+    "long_description": "Paradev (formerly Superset) is an open-source (MIT) desktop app for running Claude Code, Codex, OpenCode and other coding agents in parallel. Each task gets its own Git worktree and branch, so agents don't overwrite each other, and you review the diff and open the pull request in the same window.\r\n\r\nRun agents on your own computer, on a remote machine, or in a cloud workspace that keeps working after you close your laptop. Start them on a schedule or from GitHub, Slack and Linear. Check on them, answer them and merge from the iPhone, iPad and Android apps.\r\n\r\nBring the agent subscriptions you already have. Tens of thousands of engineers use it.",
+    "one_liner": "Open-source app for running Claude Code, Codex and other coding…",
     "team_size": 4,
     "industry": "B2B",
     "subindustry": "B2B -> Engineering, Product and Design",
@@ -23799,51 +23805,6 @@
     "question_answers": false,
     "url": "https://www.ycombinator.com/companies/inth",
     "api": "https://yc-oss.github.io/api/batches/spring-2026/inth.json"
-  },
-  {
-    "id": 31327,
-    "name": "Korso",
-    "slug": "korso",
-    "former_names": [
-      "Korso",
-      "afterfive"
-    ],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/fd03c9be7cf358b8834377c00d3855af56d7f064.png",
-    "website": "https://korsoai.com/",
-    "all_locations": "Irvine, CA, USA",
-    "long_description": "reach out to find out more: https://cal.com/korso-founders/15min",
-    "one_liner": "In Development",
-    "team_size": 3,
-    "industry": "B2B",
-    "subindustry": "B2B -> Infrastructure",
-    "launched_at": 1773339255,
-    "tags": [
-      "Developer Tools",
-      "SaaS",
-      "AI"
-    ],
-    "tags_highlighted": [],
-    "top_company": false,
-    "isHiring": false,
-    "nonprofit": false,
-    "batch": "Spring 2026",
-    "status": "Active",
-    "industries": [
-      "B2B",
-      "Infrastructure"
-    ],
-    "regions": [
-      "United States of America",
-      "America / Canada"
-    ],
-    "stage": "Early",
-    "partners": "Andrew",
-    "app_video_public": false,
-    "demo_day_video_public": false,
-    "app_answers": null,
-    "question_answers": false,
-    "url": "https://www.ycombinator.com/companies/korso",
-    "api": "https://yc-oss.github.io/api/batches/spring-2026/korso.json"
   },
   {
     "id": 31345,
