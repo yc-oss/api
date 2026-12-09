@@ -3603,7 +3603,7 @@
       "Remote",
       "Partly Remote"
     ],
-    "stage": "Early",
+    "stage": "Growth",
     "partners": "Tom",
     "app_video_public": false,
     "demo_day_video_public": false,
@@ -4959,8 +4959,8 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/768c0b0d1a92b7adab11c2cc4c95cefa19ffdf27.png",
     "website": "https://www.signadot.com/",
     "all_locations": "San Francisco, CA, USA; Remote",
-    "long_description": "Signadot is a Kubernetes-native platform that empowers AI coding agents to verify code at scale. Combining fast, scalable ephemeral environments with a validation framework built for complex distributed systems, Signadot ensures high-velocity code generation results in safely merged pull requests.",
-    "one_liner": "Scalable validation infrastructure for AI agents",
+    "long_description": "Signadot is the verification platform for the software factory. It gives every coding agent a production-like environment to verify its code changes against the rest of the system before merge. Each environment runs in the cluster without duplicating the whole stack, so hundreds of changes can be verified in parallel.",
+    "one_liner": "The verification platform for software factories",
     "team_size": 8,
     "industry": "B2B",
     "subindustry": "B2B -> Infrastructure",
@@ -9521,6 +9521,7 @@
       "United States of America",
       "Canada",
       "America / Canada",
+      "America / Canada",
       "Remote",
       "Partly Remote"
     ],
@@ -10076,7 +10077,7 @@
     "isHiring": false,
     "nonprofit": false,
     "batch": "Winter 2022",
-    "status": "Active",
+    "status": "Acquired",
     "industries": [
       "B2B",
       "Analytics"
@@ -10897,7 +10898,7 @@
     ],
     "tags_highlighted": [],
     "top_company": false,
-    "isHiring": true,
+    "isHiring": false,
     "nonprofit": false,
     "batch": "Winter 2022",
     "status": "Active",
@@ -14447,7 +14448,7 @@
     ],
     "tags_highlighted": [],
     "top_company": false,
-    "isHiring": true,
+    "isHiring": false,
     "nonprofit": false,
     "batch": "Winter 2023",
     "status": "Active",
@@ -16857,6 +16858,51 @@
     "api": "https://yc-oss.github.io/api/batches/winter-2024/polished.json"
   },
   {
+    "id": 29333,
+    "name": "LemonSlice",
+    "slug": "lemonslice",
+    "former_names": [
+      "Infinity AI",
+      "Lemon Slice"
+    ],
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/05eb67ac8202d3dd3c90fdda089940b58b254645.png",
+    "website": "https://www.lemonslice.com",
+    "all_locations": "San Francisco, CA, USA",
+    "long_description": "LemonSlice is a frontier AI research and product lab building the future of interactive video. Our interactive avatar models allow you to turn a single photo into a real-time video call like FaceTime.  \r\n",
+    "one_liner": "Give your voice agents a face",
+    "team_size": 8,
+    "industry": "B2B",
+    "subindustry": "B2B",
+    "launched_at": 1709320242,
+    "tags": [
+      "Developer Tools",
+      "Generative AI",
+      "Video",
+      "AI"
+    ],
+    "tags_highlighted": [],
+    "top_company": false,
+    "isHiring": false,
+    "nonprofit": false,
+    "batch": "Winter 2024",
+    "status": "Active",
+    "industries": [
+      "B2B"
+    ],
+    "regions": [
+      "United States of America",
+      "America / Canada"
+    ],
+    "stage": "Early",
+    "partners": "Jared",
+    "app_video_public": false,
+    "demo_day_video_public": false,
+    "app_answers": null,
+    "question_answers": false,
+    "url": "https://www.ycombinator.com/companies/lemonslice",
+    "api": "https://yc-oss.github.io/api/batches/winter-2024/lemonslice.json"
+  },
+  {
     "id": 29334,
     "name": "Decipher AI",
     "slug": "decipher-ai",
@@ -18069,7 +18115,7 @@
       "United States of America",
       "America / Canada"
     ],
-    "stage": "Early",
+    "stage": "Growth",
     "partners": "Nicolas",
     "app_video_public": false,
     "demo_day_video_public": false,
@@ -19591,10 +19637,10 @@
     "subindustry": "B2B -> Engineering, Product and Design",
     "launched_at": 1731609344,
     "tags": [
+      "AIOps",
       "Developer Tools",
-      "Productivity",
-      "Data Engineering",
-      "Automation",
+      "Collaboration",
+      "No-code",
       "AI"
     ],
     "tags_highlighted": [],
@@ -21600,7 +21646,7 @@
     "all_locations": "San Francisco, CA, USA",
     "long_description": "Dedalus Labs builds persistent compute for AI agents. Our flagship product, Dedalus Machines, gives agents isolated computers where they can run software, keep files and state, and do useful work over time.\r\n\r\nWe build across virtualization, distributed storage, networking, scheduling, and orchestration. Our goal is to make persistent compute dependable and straightforward to use through APIs and developer tools, so developers can build agents that work with real software and maintain a working environment across sessions.",
     "one_liner": "Persistent computers for AI agents",
-    "team_size": 8,
+    "team_size": 6,
     "industry": "B2B",
     "subindustry": "B2B -> Infrastructure",
     "launched_at": 1756399069,
@@ -22879,11 +22925,11 @@
       "Inspector",
       "Sol"
     ],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/dbe7084af8a106e89b75c980e855e0e9ac2aaedf.png",
-    "website": "https://www.radiusbrowser.com",
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/d11338a776cf1f1ae3c4d2b3992f4c81149ee901.png",
+    "website": "https://radius.computer/",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "Radius is a browser where developers can orchestrate agents from their tabs. Ship 100x from a single place where agents can see, navigate, and act on your workspace.",
-    "one_liner": "Code and browse in the same place",
+    "long_description": "Radius brings your apps, projects, and AI agents together in one app for macOS. Work across the web in a built-in Chromium browser and use Claude Code, Codex, or Cursor Agent alongside your tabs, terminals, and projects.",
+    "one_liner": "The super-app for work",
     "team_size": 2,
     "industry": "B2B",
     "subindustry": "B2B -> Engineering, Product and Design",
@@ -23634,7 +23680,7 @@
     "website": "https://paradev.com/",
     "all_locations": "San Francisco, CA, USA",
     "long_description": "Paradev (formerly Superset) is an open-source (MIT) desktop app for running Claude Code, Codex, OpenCode and other coding agents in parallel. Each task gets its own Git worktree and branch, so agents don't overwrite each other, and you review the diff and open the pull request in the same window.\r\n\r\nRun agents on your own computer, on a remote machine, or in a cloud workspace that keeps working after you close your laptop. Start them on a schedule or from GitHub, Slack and Linear. Check on them, answer them and merge from the iPhone, iPad and Android apps.\r\n\r\nBring the agent subscriptions you already have. Tens of thousands of engineers use it.",
-    "one_liner": "Open-source app for running Claude Code, Codex and other coding…",
+    "one_liner": "Run an army of coding agents",
     "team_size": 4,
     "industry": "B2B",
     "subindustry": "B2B -> Engineering, Product and Design",
@@ -24322,7 +24368,7 @@
     "website": "https://hoplite.sh",
     "all_locations": "San Francisco, CA, USA",
     "long_description": "",
-    "one_liner": "Effortlessly deploy cloud software factories.",
+    "one_liner": "Deploy a swarm of coding agents on the cloud",
     "team_size": 2,
     "industry": "B2B",
     "subindustry": "B2B -> Engineering, Product and Design",
@@ -25018,6 +25064,48 @@
     "question_answers": false,
     "url": "https://www.ycombinator.com/companies/isoquant",
     "api": "https://yc-oss.github.io/api/batches/fall-2026/isoquant.json"
+  },
+  {
+    "id": 33507,
+    "name": "Sisyphus Labs",
+    "slug": "sisyphus-labs",
+    "former_names": [],
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/29d898ded39cb627b002cd47aca595680de5c4e4.png",
+    "website": "https://sisyphuslabs.ai",
+    "all_locations": "Seoul, Seoul, South Korea",
+    "long_description": "",
+    "one_liner": "Dori, the super-agent that works like you",
+    "team_size": 1,
+    "industry": "B2B",
+    "subindustry": "B2B -> Engineering, Product and Design",
+    "launched_at": 1796369147,
+    "tags": [
+      "Developer Tools",
+      "Open Source",
+      "AI Assistant"
+    ],
+    "tags_highlighted": [],
+    "top_company": false,
+    "isHiring": false,
+    "nonprofit": false,
+    "batch": "Winter 2027",
+    "status": "Active",
+    "industries": [
+      "B2B",
+      "Engineering, Product and Design"
+    ],
+    "regions": [
+      "South Korea",
+      "East Asia"
+    ],
+    "stage": "Early",
+    "partners": "Ankit",
+    "app_video_public": false,
+    "demo_day_video_public": false,
+    "app_answers": null,
+    "question_answers": false,
+    "url": "https://www.ycombinator.com/companies/sisyphus-labs",
+    "api": "https://yc-oss.github.io/api/batches/winter-2027/sisyphus-labs.json"
   },
   {
     "id": 33573,

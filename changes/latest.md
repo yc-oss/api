@@ -1,372 +1,366 @@
-# YC company changes for 2026-12-08
+# YC company changes for 2026-12-09
 
 - Previous total: 6413
-- Current total: 6413
-- Added: 1
+- Current total: 6414
+- Added: 2
 - Removed: 1
-- Updated: 70
+- Updated: 75
 
 ## Added companies
 
-- [Jog](https://www.ycombinator.com/companies/jog) (Winter 2027 — Jog is a faster, cheaper, and more reliable way to run CI)
+- [Uno Wallet](https://www.ycombinator.com/companies/uno-wallet) (Spring 2026 — The AI mobile wallet that replaces Apple Pay)
+- [Sisyphus Labs](https://www.ycombinator.com/companies/sisyphus-labs) (Winter 2027 — Dori, the super-agent that works like you)
 
 ## Removed companies
 
-- [FirstSupport.ai](https://www.ycombinator.com/companies/firstsupport-ai) (Winter 2021 — AI Assistant for Customer Support)
+- [Definite](https://www.ycombinator.com/companies/definite) (Winter 2027 — Connect operational data with finance to see what drives the numbers.)
 
 ## Updated companies
 
-### [Siasto](https://www.ycombinator.com/companies/siasto)
+### [Talkable](https://www.ycombinator.com/companies/talkable)
 
-- `website`: http://siasto.com → null
+- `isHiring`: true → false
 
-### [Pribbit](https://www.ycombinator.com/companies/pribbit)
+### [Mino Games](https://www.ycombinator.com/companies/mino-games)
 
-- `website`: http://pribbit.com → null
-
-### [Simmery](https://www.ycombinator.com/companies/simmery)
-
-- `website`: http://simmery.com → null
+- `regions`: ["United States of America","Canada","America / Canada"] → ["United States of America","Canada","America / Canada","America / Canada"]
 
 ### [Fivetran](https://www.ycombinator.com/companies/fivetran)
 
+- `stage`: Early → Growth
+
+### [True Link](https://www.ycombinator.com/companies/true-link)
+
 - `stage`: Growth → Early
-
-### [TrueVault](https://www.ycombinator.com/companies/truevault)
-
-- `isHiring`: false → true
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/c4844003ef0e3780afce60f8b70be30813fdad5b.png → https://bookface-images.s3.amazonaws.com/small_logos/1024532f2871c9a12ec82551cfdc4411022390c7.png
-
-### [3dot](https://www.ycombinator.com/companies/3dot)
-
-- `website`: http://3dot.com → null
 
 ### [GrubMarket](https://www.ycombinator.com/companies/grubmarket)
 
+- `stage`: Early → Growth
+
+### [PickTrace](https://www.ycombinator.com/companies/picktrace)
+
 - `stage`: Growth → Early
 
-### [Hivy](https://www.ycombinator.com/companies/hivy)
+### [Deako](https://www.ycombinator.com/companies/deako)
 
-- `website`: https://hivyapp.com → null
+- `stage`: Growth → Early
+- `status`: Active → Acquired
 
-### [SourceBeacon](https://www.ycombinator.com/companies/sourcebeacon)
+### [Opentrons](https://www.ycombinator.com/companies/opentrons)
 
-- `website`: https://www.sourcebeacon.com → null
+- `stage`: Growth → Early
 
-### [Slite](https://www.ycombinator.com/companies/slite)
+### [CocuSocial](https://www.ycombinator.com/companies/cocusocial)
 
-- `all_locations`: Berlin, Berlin, Germany; Remote → Paris, Île-de-France, France; Remote
-- `regions`: ["Germany","Europe","Remote","Fully Remote"] → ["France","Europe","Remote","Fully Remote"]
+- `regions`: ["Canada","United States of America","America / Canada","Remote","Fully Remote"] → ["Canada","United States of America","America / Canada","America / Canada","Remote","Fully Remote"]
 
-### [Shiok Meats](https://www.ycombinator.com/companies/shiok-meats)
+### [Paladin](https://www.ycombinator.com/companies/paladin)
 
-- `website`: http://www.shiokmeats.com → null
+- `tags`: ["SaaS","Drones","GovTech"] → ["SaaS","Robotics","Drones","GovTech"]
 
 ### [Memfault](https://www.ycombinator.com/companies/memfault)
 
-- `long_description`: Memfault is the first IoT reliability platform that empowers teams to build more robust devices with software at scale. We believe that device reliability en... → Now part of nRF Cloud! Memfault is the first IoT reliability platform that empowers teams to build more robust devices with software at scale. We believe tha...
-- `one_liner`: First IoT reliability platform for debugging, monitoring, OTA updates → Understand how your devices really perform once they leave the lab
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/69aff41aabfb54d70629bb4411a828953bd10011.png → https://bookface-images.s3.amazonaws.com/small_logos/694a80e7e5b196d31b850f29b7556f3c1328d74f.png
-- `stage`: Growth → Early
-- `website`: https://memfault.com → https://nrfcloud.nordicsemi.com/
+- `stage`: Early → Growth
 
-### [Isabl](https://www.ycombinator.com/companies/isabl)
+### [Banner](https://www.ycombinator.com/companies/banner)
 
 - `status`: Active → Acquired
+
+### [Signadot](https://www.ycombinator.com/companies/signadot)
+
+- `long_description`: Signadot is a Kubernetes-native platform that empowers AI coding agents to verify code at scale. Combining fast, scalable ephemeral environments with a valid... → Signadot is the verification platform for the software factory. It gives every coding agent a production-like environment to verify its code changes against ...
+- `one_liner`: Scalable validation infrastructure for AI agents → The verification platform for software factories
+
+### [99minutos](https://www.ycombinator.com/companies/99minutos)
+
+- `long_description`: We're an e-commerce logistics solution for e-commerce in Latin America. Buy online and receive it in less than 99 minutes, same day, next day or choose our n... → We're the supply chain platform built for Latin America. One partner, one integration and one view of every shipment to move anything, from anywhere in the w...
+- `one_liner`: The fastest shipping for online shopping → The smartest supply chain for latin america
+
+### [Increase](https://www.ycombinator.com/companies/increase)
+
+- `regions`: ["United States of America","America / Canada"] → ["United States of America","America / Canada","Remote","Partly Remote"]
+- `stage`: Growth → Early
+- `team_size`: 15 → 40
 
 ### [Command AI](https://www.ycombinator.com/companies/command-ai)
 
+- `stage`: Early → Growth
+
+### [Ready](https://www.ycombinator.com/companies/ready)
+
+- `isHiring`: true → false
+
+### [Clau](https://www.ycombinator.com/companies/clau)
+
+- `status`: Active → Inactive
+
+### [Rinsed](https://www.ycombinator.com/companies/rinsed)
+
 - `stage`: Growth → Early
-- `website`: https://command.ai → null
-
-### [Akiflow](https://www.ycombinator.com/companies/akiflow)
-
-- `team_size`: 18 → 10
-
-### [Lume](https://www.ycombinator.com/companies/lume)
-
-- `long_description`: Lume is the banking platform purpose-built for healthcare professionals. We offer earned wage access, student loan refinancing, and a career marketplace to h... → Lume is the career and banking platform for nurses. We offer earned wage access, student loan refinancing, and a career marketplace to help them grow their c...
-- `one_liner`: Banking platform purpose-built for healthcare professionals. → Career and banking platform for nurses.
-
-### [Degrees of Freedom](https://www.ycombinator.com/companies/degrees-of-freedom)
-
-- `website`: https://www.DegreesOfFreedom.org → null
-
-### [Gonddo](https://www.ycombinator.com/companies/gonddo)
-
-- `website`: https://gonddo.com.br/ → null
-
-### [Gather](https://www.ycombinator.com/companies/gather-2)
-
-- `isHiring`: true → false
-- `status`: Active → Acquired
-
-### [GroMo](https://www.ycombinator.com/companies/gromo)
-
-- `isHiring`: true → false
-
-### [Curvenote](https://www.ycombinator.com/companies/curvenote)
-
-- `long_description`: At Curvenote we are building the communication and publishing tools for scientists and engineers. In the future, every scientific report will feature interac... → Curvenote is a scientific content management system (SCMS) for teams that report and share scientific work. Teams build papers, reports and other shareable m...
-- `one_liner`: Communication and publishing tools for scientists → The scientific content management system for R&D teams
-- `tags`: ["Documents","Developer Tools","SaaS"] → ["Documents","Developer Tools","SaaS","B2B","Biotech"]
-- `team_size`: 3 → 8
 
 ### [Darrow](https://www.ycombinator.com/companies/darrow)
 
-- `stage`: Growth → Early
+- `stage`: Early → Growth
 
 ### [Slash](https://www.ycombinator.com/companies/slash)
 
-- `stage`: Growth → Early
+- `stage`: Early → Growth
 
 ### [Ontop](https://www.ycombinator.com/companies/ontop)
 
-- `industries`: ["B2B"] → ["Fintech","Payments"]
-- `industry`: B2B → Fintech
-- `long_description`: Ontop allows companies to hire global workers and gives those workers access to a Global Financial Account. → Ontop is the financial infrastructure companies use to hire, manage, and pay talent anywhere in the world, and the global account where that talent receives,...
-- `one_liner`: Simplifying hiring and payments for the global workforce → How global talent gets paid
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/5dbb79988f18a52e0b199ca7f510d224c687729f.png → https://bookface-images.s3.amazonaws.com/small_logos/7d3e04a281612b8c346c20d0640d191c68639f5b.png
+- `stage`: Early → Growth
+
+### [Okani](https://www.ycombinator.com/companies/okani)
+
+- `all_locations`: Mexico City, CDMX, Mexico; Remote → Paris, Île-de-France, France; Mexico City, CDMX, Mexico; Remote
+- `regions`: ["Mexico","Latin America","Remote","Fully Remote"] → ["France","Mexico","Europe","Latin America","Remote","Fully Remote"]
+
+### [Float](https://www.ycombinator.com/companies/float)
+
+- `all_locations`: Honolulu, HI, USA; Remote → Miami, FL, USA; Honolulu, HI, USA; Remote
+
+### [Squire.ai](https://www.ycombinator.com/companies/squire-ai)
+
+- `regions`: ["United States of America","Canada","America / Canada","Remote","Partly Remote"] → ["United States of America","Canada","America / Canada","America / Canada","Remote","Partly Remote"]
+
+### [InferEdge](https://www.ycombinator.com/companies/inferedge)
+
+- `isHiring`: true → false
+
+### [Embedded Labs](https://www.ycombinator.com/companies/embedded-labs)
+
+- `website`: https://getironleap.io/ → https://embeddedlabs.ai/
+
+### [Elementary](https://www.ycombinator.com/companies/elementary)
+
+- `status`: Active → Acquired
+
+### [PropelAuth](https://www.ycombinator.com/companies/propelauth)
+
+- `isHiring`: true → false
+
+### [FlyCode](https://www.ycombinator.com/companies/flycode)
+
+- `team_size`: 7 → 17
+
+### [Wand Solar](https://www.ycombinator.com/companies/wand-solar)
+
+- `status`: Active → Inactive
+
+### [Infinia](https://www.ycombinator.com/companies/infinia)
+
 - `stage`: Growth → Early
-- `subindustry`: B2B → Fintech -> Payments
-- `tags`: ["Fintech","SaaS","B2B","HR Tech"] → ["Fintech","B2B","HR Tech"]
-- `team_size`: 186 → 128
 
-### [FrontPage](https://www.ycombinator.com/companies/frontpage)
+### [Modulari-T](https://www.ycombinator.com/companies/modulari-t)
 
-- `isHiring`: true → false
+- `regions`: ["Canada","United States of America","America / Canada"] → ["Canada","United States of America","America / Canada","America / Canada"]
 
-### [Zoios.](https://www.ycombinator.com/companies/zoios)
-
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/45e05e3946f68c57eaa653dc1051cb5546d68eb3.png → https://bookface-images.s3.amazonaws.com/small_logos/6250393afb4551a54598d00d26c2d2a18d615784.png
-
-### [FlowDeploy](https://www.ycombinator.com/companies/flowdeploy)
-
-- `website`: https://flowdeploy.com → null
-
-### [SnapTrade](https://www.ycombinator.com/companies/snaptrade)
-
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/4b0254a9a5db6150bdd38c4f4f6c5e4e98ac8c8e.png → https://bookface-images.s3.amazonaws.com/small_logos/2b885be266500441faed35bf0a42f335c62c60b2.png
-
-### [Finku](https://www.ycombinator.com/companies/finku)
+### [Escape](https://www.ycombinator.com/companies/escape)
 
 - `isHiring`: true → false
 
-### [Olympus Auto](https://www.ycombinator.com/companies/olympus-auto)
+### [Webhound](https://www.ycombinator.com/companies/webhound)
 
-- `api`: https://yc-oss.github.io/api/batches/winter-2022/olympian-motors.json → https://yc-oss.github.io/api/batches/winter-2022/olympus-auto.json
-- `former_names`: [] → ["Olympian Motors"]
-- `long_description`: ⚡️Olympian manufactures timeless, art-deco electric vehicles. We challenge today’s mundane, over-standardized car designs produced by the traditional automot... → ⚡️Olympus manufactures timeless electric vehicles and open-source EV platform chassis. We challenge today’s mundane, over-standardized car designs produced b...
-- `name`: Olympian Motors → Olympus Auto
-- `one_liner`: Next-generation, modular electric vehicles → Iconic electric vehicles built with open-source EV platform
-- `slug`: olympian-motors → olympus-auto
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/295a828c811272d963b3ebd52d4f226bb1023827.png → https://bookface-images.s3.amazonaws.com/small_logos/dca44b25936a83e96e6a0e66f91e9bd769ecfd37.png
-- `url`: https://www.ycombinator.com/companies/olympian-motors → https://www.ycombinator.com/companies/olympus-auto
-- `website`: https://olympianmotors.com/ → https://olympus.auto
+- `status`: Active → Inactive
 
-### [Accountable](https://www.ycombinator.com/companies/accountable)
+### [Statular](https://www.ycombinator.com/companies/statular)
 
-- `status`: Active → Acquired
-
-### [Lumier](https://www.ycombinator.com/companies/lumier)
-
-- `api`: https://yc-oss.github.io/api/batches/summer-2022/superbar.json → https://yc-oss.github.io/api/batches/summer-2022/lumier.json
-- `former_names`: ["Caddie","Caddie AI","Superbar (Formerly Caddie)"] → ["Caddie","Caddie AI","Superbar (Formerly Caddie)","Superbar"]
-- `industries`: ["B2B","Marketing"] → ["Consumer"]
-- `industry`: B2B → Consumer
-- `long_description`: Superbar instantly answers questions on your website and drives conversions 24/7. It's like having a top salesperson on every page. → Lumier is a fully agentic video studio. Describe the edit you want in chat and it builds it, so anyone can make studio-quality video with no experience, and ...
-- `name`: Superbar → Lumier
-- `one_liner`: Sales AI for your Website → Fully Agentic Video Studio
-- `slug`: superbar → lumier
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/00fd47f91143cc8393a67e9aa539ee075762df08.png → https://bookface-images.s3.amazonaws.com/small_logos/f6d967826769987c08b5a10402619dcf07df6066.png
-- `subindustry`: B2B -> Marketing → Consumer
-- `tags`: ["SaaS","B2B","Marketing","Enterprise"] → ["Consumer","Video","Marketing","Advertising","AI"]
-- `team_size`: 7 → 6
-- `url`: https://www.ycombinator.com/companies/superbar → https://www.ycombinator.com/companies/lumier
-- `website`: http://www.superbar.ai → https://www.lumier.ai/?utm_source=ycombinator&utm_medium=referral
-
-### [Knowtex](https://www.ycombinator.com/companies/knowtex)
-
-- `team_size`: null → 35
-
-### [Coverage Cat](https://www.ycombinator.com/companies/coverage-cat)
-
-- `team_size`: 4 → 5
-
-### [Hammr](https://www.ycombinator.com/companies/hammr)
-
-- `isHiring`: true → false
-
-### [Untether Labs](https://www.ycombinator.com/companies/untether-labs)
-
-- `long_description`: Digital Clinics are facing an existential problem - fix margins, or die. We’ve built a clinic, and seen the tech they need to fix their margins. Now we’re br... → Untether is AI workforce management for telehealth companies and health systems. It builds provider schedules around state licenses, payer enrollment, contra...
-- `one_liner`: Scheduling software for digital health clinics to do more with less. → AI workforce management for telehealth and health systems.
-- `team_size`: 6 → 8
-
-### [Sweetspot](https://www.ycombinator.com/companies/sweetspot)
-
-- `isHiring`: true → false
-- `status`: Active → Acquired
+- `api`: https://yc-oss.github.io/api/batches/summer-2023/cembla.json → https://yc-oss.github.io/api/batches/summer-2023/statular.json
+- `former_names`: ["Taylor","Taylor AI"] → ["Taylor","Taylor AI","Cembla"]
+- `long_description`:  → Statular allows attorneys specializing in trusts and estates to run their whole practice on a single platform. Statular brings together modern and delightful...
+- `name`: Cembla → Statular
+- `one_liner`: AI for legal & government → Intake, drafting, and estate administration in one software platform.
+- `slug`: cembla → statular
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/41b0a27e54d4ae8ccb5d6d44522528df85b7ed7a.png → https://bookface-images.s3.amazonaws.com/small_logos/df2238c459f7ae5a09ee77bf1b865a0caae6603b.png
+- `tags`: ["SaaS","GovTech","B2B","Legal"] → ["SaaS","B2B","Legal"]
+- `url`: https://www.ycombinator.com/companies/cembla → https://www.ycombinator.com/companies/statular
+- `website`: https://cembla.com → https://statular.com
 
 ### [basalt](https://www.ycombinator.com/companies/fractal-labs)
 
-- `former_names`: ["DaLMatian.ai","DaLMatian"] → ["DaLMatian.ai","DaLMatian","Fractal Labs"]
-- `name`: Fractal Labs → basalt
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/62ed66cf02e4f3325860639cb82fd47ea3c68dc0.png → https://bookface-images.s3.amazonaws.com/small_logos/2cae558e80ffde31d823cbbbad52d5d8787776ff.png
+- `website`: https://fractal-labs.gg/ → 
+
+### [LemonSlice](https://www.ycombinator.com/companies/lemonslice)
+
+- `tags`: ["Consumer","Video","AI"] → ["Developer Tools","Generative AI","Video","AI"]
+
+### [Parabolic Bio](https://www.ycombinator.com/companies/parabolic-bio)
+
+- `api`: https://yc-oss.github.io/api/batches/winter-2024/gloglo.json → https://yc-oss.github.io/api/batches/winter-2024/parabolic-bio.json
+- `former_names`: ["Markprompt","14.ai"] → ["Markprompt","14.ai","GloGlo"]
+- `long_description`: GloGlo is developing therapeutics that intercept autoimmune disease before the immune attack takes place. Michael has lived with T1D for 17 years, conducted ... → Parabolic Bio is developing therapeutics that intercept autoimmune disease before the immune attack takes place. Michael has lived with T1D for 17 years, con...
+- `name`: GloGlo → Parabolic Bio
+- `slug`: gloglo → parabolic-bio
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/bf27e2b5fff1afcb51538ca47d0ce384847305c2.png → https://bookface-images.s3.amazonaws.com/small_logos/ad95261a7e3eb5ec9677bd012530e48e0c3dceaa.png
+- `url`: https://www.ycombinator.com/companies/gloglo → https://www.ycombinator.com/companies/parabolic-bio
+- `website`: https://gloglo.com → https://parabolic.bio
+
+### [Superagent](https://www.ycombinator.com/companies/superagent)
+
+- `all_locations`: San Francisco, CA, USA → 
+- `long_description`: Superagent helps AI-native developers trust what they merge, control what their agents do, and show users it's safe. We work in your coding agent and on GitH... → Superagent helps engineering teams secure their software without growing their security team. AI lets developers ship more code and makes it cheap for attack...
+- `one_liner`: Security for AI-native developers → Defend your software from attacks
+- `regions`: ["United States of America","America / Canada"] → ["Unspecified"]
+
+### [Diana](https://www.ycombinator.com/companies/diana)
+
+- `all_locations`: San Francisco, CA, USA → Mexico City, CDMX, Mexico
+- `regions`: ["United States of America","America / Canada","Remote","Partly Remote"] → ["Mexico","Latin America","Remote","Partly Remote"]
+
+### [camelAI](https://www.ycombinator.com/companies/camelai)
+
+- `all_locations`: San Francisco, CA, USA → Dallas, TX, USA
 
 ### [Sauna](https://www.ycombinator.com/companies/sauna)
 
-- `api`: https://yc-oss.github.io/api/batches/summer-2024/wordware.json → https://yc-oss.github.io/api/batches/summer-2024/sauna.json
-- `former_names`: [] → ["Wordware"]
-- `name`: Wordware → Sauna
-- `slug`: wordware → sauna
-- `stage`: Growth → Early
-- `tags`: ["AIOps","Developer Tools","Infrastructure","AI"] → ["AIOps","Developer Tools","Infrastructure","AI","AI Assistant"]
-- `team_size`: 15 → 20
-- `url`: https://www.ycombinator.com/companies/wordware → https://www.ycombinator.com/companies/sauna
-- `website`: https://wordware.ai/ → https://www.sauna.ai/
+- `stage`: Early → Growth
 
-### [Dimely](https://www.ycombinator.com/companies/dimely)
+### [Zuni](https://www.ycombinator.com/companies/zuni)
 
-- `isHiring`: true → false
+- `status`: Active → Inactive
 
-### [Durate](https://www.ycombinator.com/companies/durate)
+### [Propaya](https://www.ycombinator.com/companies/propaya)
 
-- `team_size`: 3 → 4
+- `all_locations`: San Francisco, CA, USA → Aurora, IL, USA
 
-### [Crustdata](https://www.ycombinator.com/companies/crustdata)
+### [Kilvin](https://www.ycombinator.com/companies/kilvin)
 
-- `tags`: [] → ["B2B","Recruiting","Sales","API","Investing"]
+- `tags`: ["Developer Tools","Productivity","Data Engineering","Automation","AI"] → ["AIOps","Developer Tools","Collaboration","No-code","AI"]
 
-### [Flowtel](https://www.ycombinator.com/companies/flowtel)
+### [Elip AI](https://www.ycombinator.com/companies/elip-ai)
 
-- `isHiring`: true → false
+- `long_description`: Good matches have reasons. A title leaves things out. "More responsibility" can mean leading a team, or owning the work without managing anyone. Your resume ... → Good matches have reasons. A title leaves things out. "More responsibility" can mean leading a team, or owning the work without managing anyone. Your resume ...
 
 ### [Operand](https://www.ycombinator.com/companies/operand)
 
-- `stage`: Growth → Early
-- `team_size`: 8 → 12
-
-### [truthsystems](https://www.ycombinator.com/companies/truthsystems)
-
-- `team_size`: 6 → 12
-
-### [Embedder](https://www.ycombinator.com/companies/embedder)
-
-- `long_description`: Embedder is an AI research lab building an engineering platform to autonomously design, build and verify embedded systems. → Embedder is an AI platform that autonomously designs, implements and verifies embedded software. Its agents read datasheets, errata, register descriptions an...
-
-### [Evergrove](https://www.ycombinator.com/companies/evergrove)
-
-- `long_description`: We've built voice agents for the largest work comp managed care orgs and specialist PT networks in the country, making >500K calls annually and accelerating ... → We've built voice agents for the largest work comp managed care orgs and specialist PT networks in the country, making >1MK calls annually and accelerating t...
-
-### [Duranium](https://www.ycombinator.com/companies/duranium)
-
-- `long_description`: Duranium is building the next great American light-metals company, modernizing how magnesium and aluminum are made and integrating the entire value chain fro... → Duranium is building the next great American light-metals company, modernizing how magnesium and aluminum are made and integrating the entire value chain fro...
-
-### [Nox Metals](https://www.ycombinator.com/companies/nox-metals)
-
 - `stage`: Early → Growth
+
+### [NODI Energy](https://www.ycombinator.com/companies/nodi-energy)
+
+- `long_description`: NODI Energy is building distributed energy infrastructure to rewire the grid. We deploy and aggregate batteries at the edge and orchestrate them as distribut... → NODI Energy releases grid capacity for data centers and other large loads at constrained locations, in months instead of the years they would otherwise wait ...
+- `one_liner`: Distributed energy infrastructure unlocking grid power to data centers → Unlocking grid capacity for data centers in months, not years
+
+### [Dedalus Labs](https://www.ycombinator.com/companies/dedalus-labs)
+
+- `team_size`: 8 → 6
+
+### [Janet AI](https://www.ycombinator.com/companies/tryjanet)
+
+- `long_description`: Janet AI lets you deploy reliable, cost-efficient 24/7 agents across every workflow, powered by custom agent memory and decision infrastructure we built for ... → Janet AI is backed by Y Combinator, Paul Graham, Formosa Capital, Charles Ferguson, and others. Check out our product suite at janet.ai!
+- `one_liner`: Agents that learn your company and work 24/7 → Your highest-intent leads every week and why
+
+### [Avelian Health](https://www.ycombinator.com/companies/avelian-health)
+
+- `api`: https://yc-oss.github.io/api/batches/summer-2025/avelis-health.json → https://yc-oss.github.io/api/batches/summer-2025/avelian-health.json
+- `former_names`: ["Avelis"] → ["Avelis","Avelis Health"]
+- `name`: Avelis Health → Avelian Health
+- `slug`: avelis-health → avelian-health
+- `url`: https://www.ycombinator.com/companies/avelis-health → https://www.ycombinator.com/companies/avelian-health
+- `website`: https://avelishealth.com → https://avelianhealth.com
+
+### [Bolna AI](https://www.ycombinator.com/companies/bolna-ai)
+
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/0b089abe00badc05c8bba9c5210bd4a34f636170.png → https://bookface-images.s3.amazonaws.com/small_logos/3323699a2c4feb846706c427d62225e081e6b8a6.png
+
+### [Bravi](https://www.ycombinator.com/companies/bravi)
+
+- `isHiring`: false → true
+
+### [Radius](https://www.ycombinator.com/companies/radiusbrowser)
+
+- `long_description`: Radius is a browser where developers can orchestrate agents from their tabs. Ship 100x from a single place where agents can see, navigate, and act on your wo... → Radius brings your apps, projects, and AI agents together in one app for macOS. Work across the web in a built-in Chromium browser and use Claude Code, Codex...
+- `one_liner`: Code and browse in the same place → The super-app for work
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/dbe7084af8a106e89b75c980e855e0e9ac2aaedf.png → https://bookface-images.s3.amazonaws.com/small_logos/d11338a776cf1f1ae3c4d2b3992f4c81149ee901.png
+- `website`: https://www.radiusbrowser.com → https://radius.computer/
 
 ### [Leadbay](https://www.ycombinator.com/companies/leadbay)
 
-- `long_description`: Leadbay qualifies leads for agentic workflows. Teams at L'Oréal, Saint-Gobain, Gerflor USA, Corgi, and Nespresso B2B have 3x'd their addressable market and 1... → One MCP/API to find any information on companies and people. Now qualified, enriched, and free with Leadbay in Claude or ChatGPT. Outperforms Exa, Treg, Full...
-- `one_liner`: Qualified leads for agentic workflows. → Any data and qualification on companies + people
+- `one_liner`: Any data and qualification on companies + people → One MCP/API to find any information on companies and people.
 
-### [Imagine AI](https://www.ycombinator.com/companies/imagine-ai)
-
-- `team_size`: 5 → 4
-
-### [Sensor.dev](https://www.ycombinator.com/companies/sensordev)
-
-- `api`: https://yc-oss.github.io/api/batches/summer-2026/archal.json → https://yc-oss.github.io/api/batches/summer-2026/sensordev.json
-- `former_names`: ["Archal Labs"] → ["Archal Labs","Archal"]
-- `long_description`: Archal provisions sandboxes with the API environments your CI, tests, and evals need. Your coding agent can start the sandbox & environments, connect to your... → Sensor.dev does AI code and security review for teams that ship fast. It catches bugs and security issues in pull requests before they reach production.
-- `name`: Archal → Sensor.dev
-- `one_liner`: API sandboxes, built for AI agents → AI code & security review for teams that ship fast
-- `slug`: archal → sensordev
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/d5457b412312bd26ecc72ccead99d16248cd087a.png → https://bookface-images.s3.amazonaws.com/small_logos/fa2be69e0a4bda8be2e6a1a3878137bb1b86988d.png
-- `url`: https://www.ycombinator.com/companies/archal → https://www.ycombinator.com/companies/sensordev
-- `website`: https://www.archal.ai/ → https://sensor.dev
-
-### [Paradev (formerly Superset)](https://www.ycombinator.com/companies/paradev)
-
-- `long_description`: Paradev (formerly Superset) is an open-source IDE that helps engineers run 100s of coding agents in parallel. Our desktop app is loved by tens of thousands o... → Paradev (formerly Superset) is an open-source (MIT) desktop app for running Claude Code, Codex, OpenCode and other coding agents in parallel. Each task gets ...
-- `one_liner`: Building self-improving software → Open-source app for running Claude Code, Codex and other coding…
-
-### [Chasi](https://www.ycombinator.com/companies/chasi)
-
-- `team_size`: 2 → 9
-
-### [Cardinal](https://www.ycombinator.com/companies/trycardinal-ai)
-
-- `long_description`: Cardinal builds revenue agents for GTM teams. 100+ YC companies, including Mintlify, Greptile, Deepgram, and Luminai, use Cardinal to run their top of funnel... → Cardinal is where ambitious companies build, scale and operate revenue agents alongside their team. 100+ YC companies, including Mintlify, Greptile, Deepgram...
-
-### [Korso](https://www.ycombinator.com/companies/korso)
-
-- `industries`: ["B2B","Infrastructure"] → ["B2B","Sales"]
-- `long_description`: reach out to find out more: https://cal.com/korso-founders/15min → Korso is an all-in-one revenue system for teams of humans and agents. We provide go-to-market infrastructure including fresher contact data, waterfall enrich...
-- `one_liner`: In Development → All-in-one revenue system for agents
-- `subindustry`: B2B -> Infrastructure → B2B -> Sales
-- `tags`: ["Developer Tools","SaaS","AI"] → ["SaaS","Sales","AI"]
-
-### [Collar](https://www.ycombinator.com/companies/collar)
-
-- `long_description`: Traction in just 2 months: $372K anualized revenue >30 clients including Fortune 500, NYSE and NASDAQ-listed companies. 6X month over month revenue growth ac... → Traction in just 2 months: $840K ARR across 14 enterprise clients after early access discount period >30 clients including Fortune 500, NYSE and NASDAQ-liste...
-- `one_liner`: AI-Native Investor Relations → Agent-To-Agent Exchange, starting with investor relations
-
-### [Panacea](https://www.ycombinator.com/companies/panacea)
-
-- `one_liner`: AI-Native FDA Regulatory Services → Bringing therapies to patients faster
-
-### [CONUS](https://www.ycombinator.com/companies/conus)
-
-- `long_description`: CONUS structures fragmented medical device information for surgeons. We combine manufacturer documentation, hospital protocols and medical research in one pl... → CONUS structures fragmented medical device information for surgeons. We combine manufacturer documentation, hospital protocols and medical research in one pl...
-
-### [Verdant](https://www.ycombinator.com/companies/verdant)
+### [Nucleo](https://www.ycombinator.com/companies/nucleo)
 
 - `isHiring`: true → false
 
-### [Ooak Data](https://www.ycombinator.com/companies/ooak-data)
+### [Patent Watch](https://www.ycombinator.com/companies/patent-watch)
 
-- `all_locations`: San Francisco, CA, USA → Paris, Île-de-France, France
-- `regions`: ["United States of America","America / Canada","Remote","Partly Remote"] → ["France","Europe","Remote","Partly Remote"]
+- `all_locations`: Bucharest, Romania → Toronto, ON, Canada
+- `regions`: ["Romania","Europe"] → ["Canada","America / Canada"]
 
-### [Financial Datasets](https://www.ycombinator.com/companies/financial-datasets)
+### [shortkit](https://www.ycombinator.com/companies/shortkit)
+
+- `isHiring`: true → false
+
+### [Paradev (formerly Superset)](https://www.ycombinator.com/companies/paradev)
+
+- `one_liner`: Open-source app for running Claude Code, Codex and other coding… → Run an army of coding agents
+
+### [Sila](https://www.ycombinator.com/companies/sila)
+
+- `long_description`: Sila is the agent messenger for your company, where your team and AI agents work as one. Every team creates and runs agents that work around the clock achiev... → Sila Intelligence is the AI deployment company that helps companies put agents to work across every team using Sila. Sila is a multiplayer AI workspace that ...
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/30eef975f26ed420159ac335c08eb8b950705ee2.png → https://bookface-images.s3.amazonaws.com/small_logos/d5b574a54a6e48e7220dd587013751189dd89a6f.png
+
+### [TensorTest](https://www.ycombinator.com/companies/tensortest)
+
+- `long_description`: TensorTest works with AI labs, robotics companies, and enterprises across the stack, from pre-training and post-training data to reinforcement learning (RL) ... → TensorTest (Tensor Test) works with AI labs, robotics companies, and enterprises across the stack, from pre-training and post-training data to reinforcement ...
+
+### [Fixture](https://www.ycombinator.com/companies/fixture)
+
+- `long_description`: Fixture is a CRM for startups that helps you find your next customers and keep deals moving. It brings your customer emails, meetings, and conversations toge... → Fixture is an agentic GTM suite and AI-native CRM for founder-led startups and early GTM teams. It helps you find your next customers, win deals, and grow ac...
+- `one_liner`: An agentic CRM built for Startups → Agentic GTM suite and AI-native CRM to find, win, and grow accounts
+- `tags`: [] → ["Sales","CRM","AI"]
+- `website`: https://fixture.ai → https://www.fixture.ai
+
+### [Arga Labs](https://www.ycombinator.com/companies/arga-labs)
+
+- `long_description`: We build environments to test your app and agents against the real world. Deploy your code/agent into a sandbox that runs against replicas of external servic... → We build the infrastructure to test and train long-running, multi-app. Our product, Pantheon, gives teams stateful replicas of the apps their agents use, on-...
+- `one_liner`: Real-world sandboxes to test and train AI agents → Full-stack infrastructure to test and train self-improving agents
+- `tags`: [] → ["AI"]
+
+### [Synphony](https://www.ycombinator.com/companies/synphony)
+
+- `long_description`: Synphony Robotics trains and deploys robots for factories, processors, and other industrial facilities. Our product, Forte, works across robot hardware. We c... → Synphony Robotics trains and deploys robots for factories, processors, and other industrial facilities. Our product, Forte, works across robot hardware. We c...
+- `tags`: [] → ["Robotics"]
+
+### [Alchemize](https://www.ycombinator.com/companies/alchemize)
+
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/f82ae07ea418af65738a5555df328a4907b4da13.png → https://bookface-images.s3.amazonaws.com/small_logos/b37cf0bda4ed5fcf3f29fd944b0bbb0ebc3c8d8d.png
+
+### [Arlo Industries](https://www.ycombinator.com/companies/arlo-industries)
+
+- `long_description`: Arlo Industries is building a network of sensors that precisely tracks stealthy drones and aerial threats better than radars. This capability does not exist ... → Arlo Industries is building a network of sensors that precisely tracks stealthy drones and aerial threats better than radars. This capability does not exist ...
+
+### [Hoplite](https://www.ycombinator.com/companies/hoplite)
+
+- `one_liner`: Effortlessly deploy cloud software factories. → Deploy a swarm of coding agents on the cloud
+
+### [Snowstone](https://www.ycombinator.com/companies/snowstone)
+
+- `all_locations`: San Francisco, CA, USA → Boston, MA, USA
+
+### [Denta](https://www.ycombinator.com/companies/denta)
+
+- `one_liner`: Fortune 500 Dental Benefits → Health Insurance for Startups
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/8126dcec05004e9a335df14d0116cf4774a61b06.png → https://bookface-images.s3.amazonaws.com/small_logos/c26bdd95eafb9b5942a1ad7fef0edf31f5aff974.png
+
+### [Luca IQ](https://www.ycombinator.com/companies/luca-iq)
 
 - `isHiring`: false → true
 
-### [Dock](https://www.ycombinator.com/companies/dock)
+### [TovenAI](https://www.ycombinator.com/companies/tovenai)
 
-- `long_description`: Dock is where you hire AI agents for business. Bring an idea, and your agents turn it into a company that runs: they find the customers, do the work and keep... → Dock gives every team AI business agents for sales, support, finance, legal and IT. Each agent has a name, a job, its own memory and a schedule. They work in...
-- `one_liner`: AI agents that run your business. → Hire AI agents for business work.
+- `all_locations`: San Francisco, CA, USA → New York City, NY, USA
 
-### [Altair Health](https://www.ycombinator.com/companies/altair-health)
+### [SubVysion](https://www.ycombinator.com/companies/subvysion)
 
-- `long_description`: Altair turns independent practices into AI-native clinics: doctors see patients, Altair OS runs the rest, and we get paid 20% of every dollar each clinic bri... → Altair turns independent practices into AI-native clinics: doctors see patients, Altair OS runs the rest. We started where most clinics lose: getting paid by...
+- `all_locations`: San Francisco, CA, USA → Philadelphia, PA, USA
 
-### [Resin Technologies](https://www.ycombinator.com/companies/resin-technologies)
+### [Biomes](https://www.ycombinator.com/companies/biomes)
 
-- `team_size`: 0 → 2
+- `one_liner`: Deploying AI → Deploying AI & Monetizing Data
 
-### [Covera](https://www.ycombinator.com/companies/covera)
+### [Asterline](https://www.ycombinator.com/companies/asterline)
 
-- `isHiring`: false → true
-
-### [Verdun](https://www.ycombinator.com/companies/verdun)
-
-- `all_locations`: San Francisco, CA, USA → Los Angeles, CA, USA
-
-### [Acyclic Labs](https://www.ycombinator.com/companies/acyclic)
-
-- `all_locations`: London, England, United Kingdom → San Francisco, CA, USA
-- `regions`: ["United Kingdom","Europe"] → ["United States of America","America / Canada"]
-
-### [Lark](https://www.ycombinator.com/companies/lark-2)
-
-- `long_description`: Lark helps distributors run leaner inventory and automate purchasing, order entry, and sales updates. Our agents work with their existing systems to forecast... → Lark helps distributors run leaner inventory and automate purchasing, order entry, and sales updates. Our agents work with their existing systems to forecast...
-
-### [DataNode](https://www.ycombinator.com/companies/datanode)
-
-- `all_locations`:  → London, England, United Kingdom
-- `regions`: ["Remote","Partly Remote"] → ["United Kingdom","Europe","Remote","Partly Remote"]
+- `long_description`: Asterline is building automated systems to trade and provide liquidity on new markets. → Asterline develops AI systems for autonomous quantitative research. We equip agents with extensive data, computational resources, and specialized infrastruct...
+- `one_liner`: Quantitative trading of prediction markets → Autonomous AI research for prediction markets
+- `tags`: ["Fintech","Finance","Trading"] → ["Fintech","Trading","AI"]
 
