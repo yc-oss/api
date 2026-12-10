@@ -8169,6 +8169,54 @@
     "api": "https://yc-oss.github.io/api/batches/summer-2024/simplex.json"
   },
   {
+    "id": 29325,
+    "name": "Respan",
+    "slug": "respan",
+    "former_names": [
+      "Keywords AI"
+    ],
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/511c79fc4e10857bff72dd38626234991f19c62c.png",
+    "website": "https://respan.ai",
+    "all_locations": "San Francisco, CA, USA",
+    "long_description": "Respan is an AI research company building real-time foundation models and gateway infrastructure. \r\n\r\nSpan-03 is the first stateful perception model with unlimited memory. It watches streaming video, remembers what it sees and answers questions in plain language at five frames a second for $0.20 an hour, 400x cheaper than LLMs.\r\n\r\nSpan-02 is an open-weight decision model that takes a deadline and returns its best decision so far. It sits on the Pareto frontier of decision quality and latency. Span-01 ranks first on the Behavior Benchmark at 700x lower cost than GPT-6 Luna. \r\n\r\nRespan Gateway is one open-source API for 1,000+ models with observability and evals on every call. It serves teams including Retell AI, Mem0 and AlphaSense at a 300T+ token annual run rate. Respan is backed by Gradient and Y Combinator.",
+    "one_liner": "Real-time foundation models and gateway infrastructure",
+    "team_size": 16,
+    "industry": "B2B",
+    "subindustry": "B2B -> Infrastructure",
+    "launched_at": 1711136962,
+    "tags": [
+      "Machine Learning",
+      "Computer Vision",
+      "Open Source",
+      "Infrastructure",
+      "AI"
+    ],
+    "tags_highlighted": [],
+    "top_company": false,
+    "isHiring": false,
+    "nonprofit": false,
+    "batch": "Winter 2024",
+    "status": "Active",
+    "industries": [
+      "B2B",
+      "Infrastructure"
+    ],
+    "regions": [
+      "United States of America",
+      "America / Canada",
+      "Remote",
+      "Partly Remote"
+    ],
+    "stage": "Early",
+    "partners": "Harj",
+    "app_video_public": false,
+    "demo_day_video_public": false,
+    "app_answers": true,
+    "question_answers": false,
+    "url": "https://www.ycombinator.com/companies/respan",
+    "api": "https://yc-oss.github.io/api/batches/winter-2024/respan.json"
+  },
+  {
     "id": 29365,
     "name": "Ellipsis",
     "slug": "ellipsis",
@@ -8463,7 +8511,7 @@
     ],
     "tags_highlighted": [],
     "top_company": false,
-    "isHiring": true,
+    "isHiring": false,
     "nonprofit": false,
     "batch": "Summer 2024",
     "status": "Active",
@@ -11307,9 +11355,9 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/94408cc02a79b94fd281d47aabc0056465683df6.png",
     "website": "https://TrueMile.AI/",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "TrueMile is an AI-native trucking company. AI agents fill the weekly schedule with the most profitable jobs and run the back-office. Small fleets and owner-operators who lease on with us earn 30% more in profit.\r\n  \r\nSmall fleets can't win contracts from shippers, so they book one load at a time through brokers. That's the trap: a well-paying load today can leave a truck stuck where the next loads pay less. We plan the most profitable week across multiple markets, and our agents negotiate with dozens of brokers at once to book it.\r\n  \r\nIn the last 6 weeks, our AI booked $114,000 of freight revenue on our first 3 trucks. Each truck earns 40% more revenue, and managing a truck takes 40 minutes a week instead of 7 hours.\r\n  \r\nTrucking has always grown by hiring people. We grow with agents. Today they coordinate human drivers; next, autonomous trucks.\r\n\r\nFounder / CEO Harpreet is a data scientist who has generated over $7.2M in freight revenue. \r\n\r\nFor owner-operators and freight partnerships: harpreet@truemile.ai",
-    "one_liner": "AI agents for small trucking companies and independent truckers.",
-    "team_size": 3,
+    "long_description": "TrueMile is a free AI assistant for small trucking companies and independent truckers. \r\n\r\nTruckers spend hours going back and forth with brokers: booking the next job, sending trip updates and submitting delivery paperwork.\r\n\r\nOur agents handle all of it. They search the entire market for the best-paying jobs, call and email brokers at the same time, and stay on every trip until it's delivered. \r\n\r\nFor truckers and freight partnerships: harpreet@truemile.ai",
+    "one_liner": "Instinct for small trucking companies and independent truckers.",
+    "team_size": 2,
     "industry": "B2B",
     "subindustry": "B2B -> Supply Chain and Logistics",
     "launched_at": 1790031761,

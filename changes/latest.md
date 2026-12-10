@@ -1,366 +1,296 @@
-# YC company changes for 2026-12-09
+# YC company changes for 2026-12-10
 
-- Previous total: 6413
-- Current total: 6414
+- Previous total: 6414
+- Current total: 6415
 - Added: 2
 - Removed: 1
-- Updated: 75
+- Updated: 49
 
 ## Added companies
 
-- [Uno Wallet](https://www.ycombinator.com/companies/uno-wallet) (Spring 2026 — The AI mobile wallet that replaces Apple Pay)
-- [Sisyphus Labs](https://www.ycombinator.com/companies/sisyphus-labs) (Winter 2027 — Dori, the super-agent that works like you)
+- [Valkai](https://www.ycombinator.com/companies/valkai) (Winter 2025 — Valkai is an AI-powered workspace designed for life sciences teams)
+- [sotto](https://www.ycombinator.com/companies/sotto) (Summer 2025 — A ring you whisper to. It types wherever your cursor is.)
 
 ## Removed companies
 
-- [Definite](https://www.ycombinator.com/companies/definite) (Winter 2027 — Connect operational data with finance to see what drives the numbers.)
+- [Lumina](https://www.ycombinator.com/companies/lumina) (Winter 2022 — AI+human powered automation on job-community platform with 1.5M…)
 
 ## Updated companies
 
-### [Talkable](https://www.ycombinator.com/companies/talkable)
+### [StyleUP](https://www.ycombinator.com/companies/styleup)
 
-- `isHiring`: true → false
-
-### [Mino Games](https://www.ycombinator.com/companies/mino-games)
-
-- `regions`: ["United States of America","Canada","America / Canada"] → ["United States of America","Canada","America / Canada","America / Canada"]
-
-### [Fivetran](https://www.ycombinator.com/companies/fivetran)
-
-- `stage`: Early → Growth
+- `former_names`: [] → ["StyleUp"]
+- `name`: StyleUp → StyleUP
 
 ### [True Link](https://www.ycombinator.com/companies/true-link)
-
-- `stage`: Growth → Early
-
-### [GrubMarket](https://www.ycombinator.com/companies/grubmarket)
 
 - `stage`: Early → Growth
 
 ### [PickTrace](https://www.ycombinator.com/companies/picktrace)
 
-- `stage`: Growth → Early
+- `stage`: Early → Growth
 
 ### [Deako](https://www.ycombinator.com/companies/deako)
 
-- `stage`: Growth → Early
-- `status`: Active → Acquired
+- `stage`: Early → Growth
 
 ### [Opentrons](https://www.ycombinator.com/companies/opentrons)
 
-- `stage`: Growth → Early
-
-### [CocuSocial](https://www.ycombinator.com/companies/cocusocial)
-
-- `regions`: ["Canada","United States of America","America / Canada","Remote","Fully Remote"] → ["Canada","United States of America","America / Canada","America / Canada","Remote","Fully Remote"]
-
-### [Paladin](https://www.ycombinator.com/companies/paladin)
-
-- `tags`: ["SaaS","Drones","GovTech"] → ["SaaS","Robotics","Drones","GovTech"]
-
-### [Memfault](https://www.ycombinator.com/companies/memfault)
-
 - `stage`: Early → Growth
 
-### [Banner](https://www.ycombinator.com/companies/banner)
+### [Seneca Systems](https://www.ycombinator.com/companies/seneca-systems)
 
-- `status`: Active → Acquired
+- `long_description`: Every day, incredible government workers serve the public without the resources—and appreciation—their important work deserves. These hard-working teams have... → Every day, incredible government workers serve the public without the resources—and appreciation—their important work deserves. These hard-working teams have...
+- `small_logo_thumb_url`: /company/thumb/missing.png → https://bookface-images.s3.amazonaws.com/small_logos/3c8713802e10b140f2aa94c64d409264b3844124.png
 
-### [Signadot](https://www.ycombinator.com/companies/signadot)
-
-- `long_description`: Signadot is a Kubernetes-native platform that empowers AI coding agents to verify code at scale. Combining fast, scalable ephemeral environments with a valid... → Signadot is the verification platform for the software factory. It gives every coding agent a production-like environment to verify its code changes against ...
-- `one_liner`: Scalable validation infrastructure for AI agents → The verification platform for software factories
-
-### [99minutos](https://www.ycombinator.com/companies/99minutos)
-
-- `long_description`: We're an e-commerce logistics solution for e-commerce in Latin America. Buy online and receive it in less than 99 minutes, same day, next day or choose our n... → We're the supply chain platform built for Latin America. One partner, one integration and one view of every shipment to move anything, from anywhere in the w...
-- `one_liner`: The fastest shipping for online shopping → The smartest supply chain for latin america
-
-### [Increase](https://www.ycombinator.com/companies/increase)
-
-- `regions`: ["United States of America","America / Canada"] → ["United States of America","America / Canada","Remote","Partly Remote"]
-- `stage`: Growth → Early
-- `team_size`: 15 → 40
-
-### [Command AI](https://www.ycombinator.com/companies/command-ai)
-
-- `stage`: Early → Growth
-
-### [Ready](https://www.ycombinator.com/companies/ready)
-
-- `isHiring`: true → false
-
-### [Clau](https://www.ycombinator.com/companies/clau)
-
-- `status`: Active → Inactive
-
-### [Rinsed](https://www.ycombinator.com/companies/rinsed)
-
-- `stage`: Growth → Early
-
-### [Darrow](https://www.ycombinator.com/companies/darrow)
-
-- `stage`: Early → Growth
-
-### [Slash](https://www.ycombinator.com/companies/slash)
-
-- `stage`: Early → Growth
-
-### [Ontop](https://www.ycombinator.com/companies/ontop)
-
-- `stage`: Early → Growth
-
-### [Okani](https://www.ycombinator.com/companies/okani)
-
-- `all_locations`: Mexico City, CDMX, Mexico; Remote → Paris, Île-de-France, France; Mexico City, CDMX, Mexico; Remote
-- `regions`: ["Mexico","Latin America","Remote","Fully Remote"] → ["France","Mexico","Europe","Latin America","Remote","Fully Remote"]
-
-### [Float](https://www.ycombinator.com/companies/float)
-
-- `all_locations`: Honolulu, HI, USA; Remote → Miami, FL, USA; Honolulu, HI, USA; Remote
-
-### [Squire.ai](https://www.ycombinator.com/companies/squire-ai)
-
-- `regions`: ["United States of America","Canada","America / Canada","Remote","Partly Remote"] → ["United States of America","Canada","America / Canada","America / Canada","Remote","Partly Remote"]
-
-### [InferEdge](https://www.ycombinator.com/companies/inferedge)
-
-- `isHiring`: true → false
-
-### [Embedded Labs](https://www.ycombinator.com/companies/embedded-labs)
-
-- `website`: https://getironleap.io/ → https://embeddedlabs.ai/
-
-### [Elementary](https://www.ycombinator.com/companies/elementary)
-
-- `status`: Active → Acquired
-
-### [PropelAuth](https://www.ycombinator.com/companies/propelauth)
-
-- `isHiring`: true → false
-
-### [FlyCode](https://www.ycombinator.com/companies/flycode)
-
-- `team_size`: 7 → 17
-
-### [Wand Solar](https://www.ycombinator.com/companies/wand-solar)
-
-- `status`: Active → Inactive
-
-### [Infinia](https://www.ycombinator.com/companies/infinia)
-
-- `stage`: Growth → Early
-
-### [Modulari-T](https://www.ycombinator.com/companies/modulari-t)
-
-- `regions`: ["Canada","United States of America","America / Canada"] → ["Canada","United States of America","America / Canada","America / Canada"]
-
-### [Escape](https://www.ycombinator.com/companies/escape)
-
-- `isHiring`: true → false
-
-### [Webhound](https://www.ycombinator.com/companies/webhound)
-
-- `status`: Active → Inactive
-
-### [Statular](https://www.ycombinator.com/companies/statular)
-
-- `api`: https://yc-oss.github.io/api/batches/summer-2023/cembla.json → https://yc-oss.github.io/api/batches/summer-2023/statular.json
-- `former_names`: ["Taylor","Taylor AI"] → ["Taylor","Taylor AI","Cembla"]
-- `long_description`:  → Statular allows attorneys specializing in trusts and estates to run their whole practice on a single platform. Statular brings together modern and delightful...
-- `name`: Cembla → Statular
-- `one_liner`: AI for legal & government → Intake, drafting, and estate administration in one software platform.
-- `slug`: cembla → statular
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/41b0a27e54d4ae8ccb5d6d44522528df85b7ed7a.png → https://bookface-images.s3.amazonaws.com/small_logos/df2238c459f7ae5a09ee77bf1b865a0caae6603b.png
-- `tags`: ["SaaS","GovTech","B2B","Legal"] → ["SaaS","B2B","Legal"]
-- `url`: https://www.ycombinator.com/companies/cembla → https://www.ycombinator.com/companies/statular
-- `website`: https://cembla.com → https://statular.com
-
-### [basalt](https://www.ycombinator.com/companies/fractal-labs)
-
-- `website`: https://fractal-labs.gg/ → 
-
-### [LemonSlice](https://www.ycombinator.com/companies/lemonslice)
-
-- `tags`: ["Consumer","Video","AI"] → ["Developer Tools","Generative AI","Video","AI"]
-
-### [Parabolic Bio](https://www.ycombinator.com/companies/parabolic-bio)
-
-- `api`: https://yc-oss.github.io/api/batches/winter-2024/gloglo.json → https://yc-oss.github.io/api/batches/winter-2024/parabolic-bio.json
-- `former_names`: ["Markprompt","14.ai"] → ["Markprompt","14.ai","GloGlo"]
-- `long_description`: GloGlo is developing therapeutics that intercept autoimmune disease before the immune attack takes place. Michael has lived with T1D for 17 years, conducted ... → Parabolic Bio is developing therapeutics that intercept autoimmune disease before the immune attack takes place. Michael has lived with T1D for 17 years, con...
-- `name`: GloGlo → Parabolic Bio
-- `slug`: gloglo → parabolic-bio
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/bf27e2b5fff1afcb51538ca47d0ce384847305c2.png → https://bookface-images.s3.amazonaws.com/small_logos/ad95261a7e3eb5ec9677bd012530e48e0c3dceaa.png
-- `url`: https://www.ycombinator.com/companies/gloglo → https://www.ycombinator.com/companies/parabolic-bio
-- `website`: https://gloglo.com → https://parabolic.bio
-
-### [Superagent](https://www.ycombinator.com/companies/superagent)
-
-- `all_locations`: San Francisco, CA, USA → 
-- `long_description`: Superagent helps AI-native developers trust what they merge, control what their agents do, and show users it's safe. We work in your coding agent and on GitH... → Superagent helps engineering teams secure their software without growing their security team. AI lets developers ship more code and makes it cheap for attack...
-- `one_liner`: Security for AI-native developers → Defend your software from attacks
-- `regions`: ["United States of America","America / Canada"] → ["Unspecified"]
-
-### [Diana](https://www.ycombinator.com/companies/diana)
-
-- `all_locations`: San Francisco, CA, USA → Mexico City, CDMX, Mexico
-- `regions`: ["United States of America","America / Canada","Remote","Partly Remote"] → ["Mexico","Latin America","Remote","Partly Remote"]
-
-### [camelAI](https://www.ycombinator.com/companies/camelai)
-
-- `all_locations`: San Francisco, CA, USA → Dallas, TX, USA
-
-### [Sauna](https://www.ycombinator.com/companies/sauna)
-
-- `stage`: Early → Growth
-
-### [Zuni](https://www.ycombinator.com/companies/zuni)
-
-- `status`: Active → Inactive
-
-### [Propaya](https://www.ycombinator.com/companies/propaya)
-
-- `all_locations`: San Francisco, CA, USA → Aurora, IL, USA
-
-### [Kilvin](https://www.ycombinator.com/companies/kilvin)
-
-- `tags`: ["Developer Tools","Productivity","Data Engineering","Automation","AI"] → ["AIOps","Developer Tools","Collaboration","No-code","AI"]
-
-### [Elip AI](https://www.ycombinator.com/companies/elip-ai)
-
-- `long_description`: Good matches have reasons. A title leaves things out. "More responsibility" can mean leading a team, or owning the work without managing anyone. Your resume ... → Good matches have reasons. A title leaves things out. "More responsibility" can mean leading a team, or owning the work without managing anyone. Your resume ...
-
-### [Operand](https://www.ycombinator.com/companies/operand)
-
-- `stage`: Early → Growth
-
-### [NODI Energy](https://www.ycombinator.com/companies/nodi-energy)
-
-- `long_description`: NODI Energy is building distributed energy infrastructure to rewire the grid. We deploy and aggregate batteries at the edge and orchestrate them as distribut... → NODI Energy releases grid capacity for data centers and other large loads at constrained locations, in months instead of the years they would otherwise wait ...
-- `one_liner`: Distributed energy infrastructure unlocking grid power to data centers → Unlocking grid capacity for data centers in months, not years
-
-### [Dedalus Labs](https://www.ycombinator.com/companies/dedalus-labs)
-
-- `team_size`: 8 → 6
-
-### [Janet AI](https://www.ycombinator.com/companies/tryjanet)
-
-- `long_description`: Janet AI lets you deploy reliable, cost-efficient 24/7 agents across every workflow, powered by custom agent memory and decision infrastructure we built for ... → Janet AI is backed by Y Combinator, Paul Graham, Formosa Capital, Charles Ferguson, and others. Check out our product suite at janet.ai!
-- `one_liner`: Agents that learn your company and work 24/7 → Your highest-intent leads every week and why
-
-### [Avelian Health](https://www.ycombinator.com/companies/avelian-health)
-
-- `api`: https://yc-oss.github.io/api/batches/summer-2025/avelis-health.json → https://yc-oss.github.io/api/batches/summer-2025/avelian-health.json
-- `former_names`: ["Avelis"] → ["Avelis","Avelis Health"]
-- `name`: Avelis Health → Avelian Health
-- `slug`: avelis-health → avelian-health
-- `url`: https://www.ycombinator.com/companies/avelis-health → https://www.ycombinator.com/companies/avelian-health
-- `website`: https://avelishealth.com → https://avelianhealth.com
-
-### [Bolna AI](https://www.ycombinator.com/companies/bolna-ai)
-
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/0b089abe00badc05c8bba9c5210bd4a34f636170.png → https://bookface-images.s3.amazonaws.com/small_logos/3323699a2c4feb846706c427d62225e081e6b8a6.png
-
-### [Bravi](https://www.ycombinator.com/companies/bravi)
+### [Culdesac](https://www.ycombinator.com/companies/culdesac)
 
 - `isHiring`: false → true
 
-### [Radius](https://www.ycombinator.com/companies/radiusbrowser)
-
-- `long_description`: Radius is a browser where developers can orchestrate agents from their tabs. Ship 100x from a single place where agents can see, navigate, and act on your wo... → Radius brings your apps, projects, and AI agents together in one app for macOS. Work across the web in a built-in Chromium browser and use Claude Code, Codex...
-- `one_liner`: Code and browse in the same place → The super-app for work
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/dbe7084af8a106e89b75c980e855e0e9ac2aaedf.png → https://bookface-images.s3.amazonaws.com/small_logos/d11338a776cf1f1ae3c4d2b3992f4c81149ee901.png
-- `website`: https://www.radiusbrowser.com → https://radius.computer/
-
-### [Leadbay](https://www.ycombinator.com/companies/leadbay)
-
-- `one_liner`: Any data and qualification on companies + people → One MCP/API to find any information on companies and people.
-
-### [Nucleo](https://www.ycombinator.com/companies/nucleo)
+### [Trexo Robotics](https://www.ycombinator.com/companies/trexo-robotics)
 
 - `isHiring`: true → false
 
-### [Patent Watch](https://www.ycombinator.com/companies/patent-watch)
-
-- `all_locations`: Bucharest, Romania → Toronto, ON, Canada
-- `regions`: ["Romania","Europe"] → ["Canada","America / Canada"]
-
-### [shortkit](https://www.ycombinator.com/companies/shortkit)
+### [Beacons](https://www.ycombinator.com/companies/beacons)
 
 - `isHiring`: true → false
 
-### [Paradev (formerly Superset)](https://www.ycombinator.com/companies/paradev)
+### [Legacy](https://www.ycombinator.com/companies/legacy)
 
-- `one_liner`: Open-source app for running Claude Code, Codex and other coding… → Run an army of coding agents
+- `long_description`: **TL;DR:** Legacy (YC S19) is a startup focused on the fast-growing field of fertility and family planning. Founded at Harvard, the company has now raised $4... → Legacy (Give Legacy, Inc.) is a US male fertility company that offers at-home sperm testing and sperm freezing through mail-in kits. Services include semen a...
 
-### [Sila](https://www.ycombinator.com/companies/sila)
+### [Increase](https://www.ycombinator.com/companies/increase)
 
-- `long_description`: Sila is the agent messenger for your company, where your team and AI agents work as one. Every team creates and runs agents that work around the clock achiev... → Sila Intelligence is the AI deployment company that helps companies put agents to work across every team using Sila. Sila is a multiplayer AI workspace that ...
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/30eef975f26ed420159ac335c08eb8b950705ee2.png → https://bookface-images.s3.amazonaws.com/small_logos/d5b574a54a6e48e7220dd587013751189dd89a6f.png
+- `stage`: Early → Growth
 
-### [TensorTest](https://www.ycombinator.com/companies/tensortest)
+### [Rupin](https://www.ycombinator.com/companies/rupin)
 
-- `long_description`: TensorTest works with AI labs, robotics companies, and enterprises across the stack, from pre-training and post-training data to reinforcement learning (RL) ... → TensorTest (Tensor Test) works with AI labs, robotics companies, and enterprises across the stack, from pre-training and post-training data to reinforcement ...
+- `api`: https://yc-oss.github.io/api/batches/winter-2021/udhaar-app.json → https://yc-oss.github.io/api/batches/winter-2021/rupin.json
+- `former_names`: [] → ["Udhaar App"]
+- `industries`: ["Fintech","Payments"] → ["Fintech"]
+- `long_description`: We are a simple book-keeping app, to help 30M micro SMEs run their finances digitally. I was visiting Pakistan. 1-day, asked our local store owner on plans f... → Rupin is a licensed wallet and banking platform built to run a small business end to end. It combines bank accounts, payments, bookkeeping and invoicing in o...
+- `name`: Udhaar App → Rupin
+- `one_liner`: We're Khatabook / OkCredit for Pakistan → Licensed wallet for SMEs in Pakistan, merging banking and bookkeeping.
+- `slug`: udhaar-app → rupin
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/c65e57759d0ba9c7f2f132cd48a606ba9a1bb245.png → https://bookface-images.s3.amazonaws.com/small_logos/0e6f5c8b9d88b44ea884df22e8e4434a4cdbbb7b.png
+- `subindustry`: Fintech -> Payments → Fintech
+- `team_size`: 32 → 86
+- `url`: https://www.ycombinator.com/companies/udhaar-app → https://www.ycombinator.com/companies/rupin
+- `website`: https://udhaar.pk/ → https://rupin.pk/
 
-### [Fixture](https://www.ycombinator.com/companies/fixture)
+### [Rinsed](https://www.ycombinator.com/companies/rinsed)
 
-- `long_description`: Fixture is a CRM for startups that helps you find your next customers and keep deals moving. It brings your customer emails, meetings, and conversations toge... → Fixture is an agentic GTM suite and AI-native CRM for founder-led startups and early GTM teams. It helps you find your next customers, win deals, and grow ac...
-- `one_liner`: An agentic CRM built for Startups → Agentic GTM suite and AI-native CRM to find, win, and grow accounts
-- `tags`: [] → ["Sales","CRM","AI"]
-- `website`: https://fixture.ai → https://www.fixture.ai
+- `stage`: Early → Growth
 
-### [Arga Labs](https://www.ycombinator.com/companies/arga-labs)
+### [FrontPage](https://www.ycombinator.com/companies/frontpage)
 
-- `long_description`: We build environments to test your app and agents against the real world. Deploy your code/agent into a sandbox that runs against replicas of external servic... → We build the infrastructure to test and train long-running, multi-app. Our product, Pantheon, gives teams stateful replicas of the apps their agents use, on-...
-- `one_liner`: Real-world sandboxes to test and train AI agents → Full-stack infrastructure to test and train self-improving agents
-- `tags`: [] → ["AI"]
+- `isHiring`: false → true
+
+### [Alrighty](https://www.ycombinator.com/companies/alrighty)
+
+- `long_description`: Alrighty is a Mac mail app that fixes email. Anyone with your address can reach you, so most inboxes fill up with cold outreach, sales pitches, newsletters n... → Alrighty is the smart inbox that only shows you what matters, on Mac, Windows and Linux. Anyone with your address can reach you, so most inboxes fill up with...
+- `one_liner`: Email that only shows you what matters. → The smart inbox that only shows you what matters.
+
+### [Pillar](https://www.ycombinator.com/companies/pillar)
+
+- `status`: Active → Acquired
+
+### [Exa](https://www.ycombinator.com/companies/exa)
+
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/9a54e5c11b9f296fb3be7980c9aaaf6ddd2f0c8c.png → https://bookface-images.s3.amazonaws.com/small_logos/d0c2bcdd36bc7779d0b9490c7a2c94f02027d877.png
+
+### [Aldro](https://www.ycombinator.com/companies/aldro)
+
+- `api`: https://yc-oss.github.io/api/batches/winter-2022/trueplace.json → https://yc-oss.github.io/api/batches/winter-2022/aldro.json
+- `former_names`: ["Trueplace","Argo","Trueplace","Inden"] → ["Trueplace","Argo","Trueplace","Inden","Trueplace"]
+- `industries`: ["Consumer"] → ["B2B","Finance and Accounting"]
+- `industry`: Consumer → B2B
+- `isHiring`: true → false
+- `long_description`: Preparing individuals for important interviews → Helping small businesses with bookkeeping and accounting.
+- `name`: Trueplace → Aldro
+- `one_liner`: Supercharging humans → Accounting for small businesses
+- `slug`: trueplace → aldro
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/8ac66a4d432434bcfa3584f3b5edb68a3103a350.png → https://bookface-images.s3.amazonaws.com/small_logos/0bf2c617a66578356a7181be2d587de122658678.png
+- `subindustry`: Consumer → B2B -> Finance and Accounting
+- `url`: https://www.ycombinator.com/companies/trueplace → https://www.ycombinator.com/companies/aldro
+- `website`: https://trueplace.ca/ → https://aldro.ai/
+
+### [Shaped](https://www.ycombinator.com/companies/shaped)
+
+- `status`: Active → Acquired
+
+### [Stream](https://www.ycombinator.com/companies/stream)
+
+- `long_description`: At Stream, we’re on a mission to modernize the insurance industry. Our product—the Stream AI Claims Workbench—uses custom AI agents to turn a constant stream... → Stream is AI for injury claims defense. Carriers, TPAs, defense law firms and employers use Stream to review, evaluate and defend workers' compensation, auto...
+- `one_liner`: The AI Claims Workbench automating insurance claims → AI for injury claims defense
+
+### [Substrate](https://www.ycombinator.com/companies/substrateco)
+
+- `api`: https://yc-oss.github.io/api/batches/summer-2022/blockscope.json → https://yc-oss.github.io/api/batches/summer-2022/substrateco.json
+- `former_names`: ["https://www.blockscope.co/"] → ["https://www.blockscope.co/","Blockscope"]
+- `industries`: ["B2B","Infrastructure"] → ["B2B","Productivity"]
+- `long_description`: Blockscope is a Web3 data platform that enables anyone interested in on-chain data to quickly spin up live or historical data pipelines (for blocks, event, t... → Substrate is an open-source workspace where teams and AI agents work side by side. Messages, tasks, tables, routines, and apps all live in one connected work...
+- `name`: Blockscope → Substrate
+- `one_liner`: Palantir for Web3 → Open-source agentic Slack: a workspace for you and your agents
+- `slug`: blockscope → substrateco
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/3b82c758ebac11667f3da0075088a57d8d7852c8.png → https://bookface-images.s3.amazonaws.com/small_logos/1a7a0c5a77bec9b367d2cab271bad0a877233086.png
+- `subindustry`: B2B -> Infrastructure → B2B -> Productivity
+- `url`: https://www.ycombinator.com/companies/blockscope → https://www.ycombinator.com/companies/substrateco
+- `website`: https://www.blockscope.co/ → https://substrateco.xyz/
+
+### [Honeydew](https://www.ycombinator.com/companies/honeydew)
+
+- `status`: Active → Acquired
+
+### [Infinia](https://www.ycombinator.com/companies/infinia)
+
+- `stage`: Early → Growth
+
+### [Shekel Mobility](https://www.ycombinator.com/companies/shekel-mobility)
+
+- `all_locations`: Lagos, LA, Nigeria; San Francisco, CA, USA → Delaware City, DE, USA; San Francisco, CA, USA
+- `industries`: ["Fintech"] → ["B2B","Infrastructure"]
+- `industry`: Fintech → B2B
+- `long_description`: Our platform helps car dealers find, finance and sell more cars in the $30B African used Car market. We are building the largest auto dealership ecosystem ; ... → We help dealers finance, import and sell cars — $300M+ in transactions across 2,400 dealers in Nigeria and Kenya.
+- `one_liner`: B2B marketplace for Auto Dealers in Africa → Financial and trade infrastructure for Africa's car dealers
+- `regions`: ["Nigeria","United States of America","Africa","America / Canada"] → ["United States of America","America / Canada"]
+- `subindustry`: Fintech → B2B -> Infrastructure
+- `team_size`: 18 → 30
+
+### [Respan](https://www.ycombinator.com/companies/respan)
+
+- `app_video_public`: true → false
+- `isHiring`: true → false
+- `long_description`: Respan is an open-source AI gateway that helps companies run reliable AI applications at scale. Written in Rust and designed to be extended, it gives develop... → Respan is an AI research company building real-time foundation models and gateway infrastructure. Span-03 is the first stateful perception model with unlimit...
+- `one_liner`: Open-source, extensible AI gateway with observability and evals → Real-time foundation models and gateway infrastructure
+- `tags`: ["AIOps","Developer Tools","SaaS","Monitoring","AI"] → ["Machine Learning","Computer Vision","Open Source","Infrastructure","AI"]
+- `team_size`: 17 → 16
+
+### [Parallel](https://www.ycombinator.com/companies/parallel)
+
+- `isHiring`: false → true
+- `long_description`: We build AI agents that automate healthcare admin workflows. Our agents navigate legacy hospital software like humans (using mouse and keyboard) and automate... → At Parallel, we build AI agents that run hospitals' hardest workflows We build a platform of AI agents that take on the complex, repetitive workflows cloggin...
+- `one_liner`: AI agents for healthcare admin → AI agents that run hospitals' hardest workflows
+- `tags`: ["Healthcare","Automation","AI"] → ["Health Tech","Automation","AI"]
+- `team_size`: 15 → 40
+- `website`: https://www.beparallel.com/?utm_source=ycombinator&utm_medium=directory → https://www.beparallel.com/
+
+### [InspectMind AI](https://www.ycombinator.com/companies/inspectmind-ai)
+
+- `long_description`: An AI agent that catches issues in construction drawings before they become costly rework and project delays → InspectMind reviews construction drawings, specifications and building codes the way a senior reviewer would, then flags every conflict, missing detail and c...
+- `one_liner`: AI agent for construction drawings review → AI that catches costly errors in construction plans before they're…
+
+### [Saffron](https://www.ycombinator.com/companies/saffron-sh)
+
+- `api`: https://yc-oss.github.io/api/batches/summer-2024/stardrift.json → https://yc-oss.github.io/api/batches/summer-2024/saffron-sh.json
+- `former_names`: ["Kopfkino","Moonglow"] → ["Kopfkino","Moonglow","Stardrift"]
+- `industries`: ["Consumer","Travel, Leisure and Tourism"] → ["B2B","Infrastructure"]
+- `industry`: Consumer → B2B
+- `isHiring`: true → false
+- `long_description`: Stardrift is an AI travel planner. We help our users find and book flights, hotels and activities for their vacations. → Saffron is the code host for your team & agents.
+- `name`: Stardrift → Saffron
+- `one_liner`: AI travel planner → The code host for your team & agents
+- `slug`: stardrift → saffron-sh
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/509f2048cdd77eab05ee8a3d68e8bbc31e9d9af1.png → https://bookface-images.s3.amazonaws.com/small_logos/12fb972ed68181641ef50822503baf6b741acff1.png
+- `subindustry`: Consumer -> Travel, Leisure and Tourism → B2B -> Infrastructure
+- `tags`: ["Consumer","Travel","AI"] → ["Developer Tools","Infrastructure","AI"]
+- `team_size`: 3 → 2
+- `url`: https://www.ycombinator.com/companies/stardrift → https://www.ycombinator.com/companies/saffron-sh
+- `website`: https://stardrift.ai → https://saffron.sh
+
+### [Cloudglue](https://www.ycombinator.com/companies/cloudglue)
+
+- `isHiring`: true → false
+
+### [Luthor](https://www.ycombinator.com/companies/luthor)
+
+- `one_liner`: Real-time governance for enterprise communications → Marketing compliance for regulated financial services
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/bb20b2bce4f5e0cb26cffa31072a6cc5d7bc7145.png → https://bookface-images.s3.amazonaws.com/small_logos/0c687e9c53f69754b200d7b0e656e3d88e6966a6.png
+
+### [Unusual](https://www.ycombinator.com/companies/unusual)
+
+- `long_description`: AI agents are the newest audience brands need to speak to, but go-to-market teams don't have the tools to understand how they form opinions or make decisions... → Unusual is a research-driven growth consultancy that helps companies build a program to win AI recommendations at scale. Winning AI recommendations requires ...
+- `one_liner`: Market to AI agents → Win your AI audience
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/cd15b298040da78745561fe92b10fb7b1c25f4d5.png → https://bookface-images.s3.amazonaws.com/small_logos/37529689dae4605d25132c2a4cc2940590e105af.png
+- `team_size`: 4 → 6
+
+### [10x Dental](https://www.ycombinator.com/companies/10x-dental)
+
+- `team_size`: 4 → 5
+
+### [SAMMY Labs](https://www.ycombinator.com/companies/sammy-labs)
+
+- `isHiring`: true → false
+
+### [QFEX](https://www.ycombinator.com/companies/qfex)
+
+- `team_size`: 14 → 21
+
+### [Paper Instruments](https://www.ycombinator.com/companies/paper-instruments)
+
+- `long_description`: Paper Instruments post-trains LLMs to accelerate knowledge work. → Paper Instruments trains open models for professional work. We make Ultramarine Work, an AI assistant for work built for over 130 jobs (https://www.paperinst...
+- `team_size`: 3 → 5
+
+### [Autosana](https://www.ycombinator.com/companies/autosana)
+
+- `long_description`: Autosana is the end-to-end testing layer for your coding agents, across iOS, Android, and Web apps. Step away from your laptop. Come back to full-stack featu... → The AI infrastructure for teams to build & validate mobile apps at scale. Mobile sandboxes give agents cloud iOS/Android devices to build, test, and iterate ...
+- `one_liner`: AI agents for E2E testing across mobile & web → AI infra to ship mobile apps at scale
+- `team_size`: 5 → 6
+
+### [Aspect](https://www.ycombinator.com/companies/aspect-inc)
+
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/815d0ff1058841ad5ec2314755cc2f91d92a6472.png → https://bookface-images.s3.amazonaws.com/small_logos/d0d4faa7b1c690e60e92d7e44861ed40561befcf.png
+
+### [Multifactor](https://www.ycombinator.com/companies/multifactor)
+
+- `isHiring`: false → true
+
+### [Cumulus Labs](https://www.ycombinator.com/companies/cumulus-labs)
+
+- `long_description`: Cumulus Labs lets engineering teams ship AI in production without needing a dedicated ML platform team. Right now, companies building AI products are forced ... → Cumulus Labs is a GPU cloud that owns its GPUs. Teams use it four ways: rent GPUs by the hour, call open models through an OpenAI-compatible API billed per t...
+- `one_liner`: The Fastest Multimodal Inference OS → GPU cloud with custom inference SLAs
+
+### [CodeWisp](https://www.ycombinator.com/companies/codewisp)
+
+- `long_description`: CodeWisp lets anyone build and publish web games using plain-English prompts. Traditional game development requires learning complex engines, managing assets... → CodeWisp lets anyone build and publish web games using plain-English prompts. Traditional game development requires learning complex engines, managing assets...
+
+### [Ditto Biosciences](https://www.ycombinator.com/companies/ditto-biosciences)
+
+- `long_description`: Ditto Bio discovers drugs for autoimmune diseases by harnessing parasite biology. Viruses, ticks, and worms have experimented over millions of years to creat... → Ditto Bio discovers drugs for autoimmune diseases by harnessing parasite biology. Viruses, ticks, and worms have experimented over millions of years to creat...
+- `team_size`: 4 → 3
+
+### [Fort](https://www.ycombinator.com/companies/fort)
+
+- `isHiring`: true → false
 
 ### [Synphony](https://www.ycombinator.com/companies/synphony)
 
 - `long_description`: Synphony Robotics trains and deploys robots for factories, processors, and other industrial facilities. Our product, Forte, works across robot hardware. We c... → Synphony Robotics trains and deploys robots for factories, processors, and other industrial facilities. Our product, Forte, works across robot hardware. We c...
-- `tags`: [] → ["Robotics"]
 
-### [Alchemize](https://www.ycombinator.com/companies/alchemize)
+### [Speko](https://www.ycombinator.com/companies/speko)
 
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/f82ae07ea418af65738a5555df328a4907b4da13.png → https://bookface-images.s3.amazonaws.com/small_logos/b37cf0bda4ed5fcf3f29fd944b0bbb0ebc3c8d8d.png
+- `long_description`: Speko is a voice agent platform for business phone calls: teams build, test, run and monitor AI phone agents for scripted calls such as interviews, candidate... → Speko is the complete voice agent platform: teams build, test, run and monitor AI phone agents for scripted calls such as interviews, candidate screens and i...
+- `one_liner`: AI Phone Agents for Business Calls → Complete Voice AI Platform
 
-### [Arlo Industries](https://www.ycombinator.com/companies/arlo-industries)
+### [Floracene](https://www.ycombinator.com/companies/floracene)
 
-- `long_description`: Arlo Industries is building a network of sensors that precisely tracks stealthy drones and aerial threats better than radars. This capability does not exist ... → Arlo Industries is building a network of sensors that precisely tracks stealthy drones and aerial threats better than radars. This capability does not exist ...
+- `team_size`: 2 → 3
 
-### [Hoplite](https://www.ycombinator.com/companies/hoplite)
+### [Nodus Compute](https://www.ycombinator.com/companies/nodus-compute)
 
-- `one_liner`: Effortlessly deploy cloud software factories. → Deploy a swarm of coding agents on the cloud
+- `demo_day_video_public`: false → true
 
-### [Snowstone](https://www.ycombinator.com/companies/snowstone)
+### [TrueMile](https://www.ycombinator.com/companies/truemile)
 
-- `all_locations`: San Francisco, CA, USA → Boston, MA, USA
+- `long_description`: TrueMile is an AI-native trucking company. AI agents fill the weekly schedule with the most profitable jobs and run the back-office. Small fleets and owner-o... → TrueMile is a free AI assistant for small trucking companies and independent truckers. Truckers spend hours going back and forth with brokers: booking the ne...
+- `one_liner`: AI agents for small trucking companies and independent truckers. → Instinct for small trucking companies and independent truckers.
+- `team_size`: 3 → 2
 
-### [Denta](https://www.ycombinator.com/companies/denta)
-
-- `one_liner`: Fortune 500 Dental Benefits → Health Insurance for Startups
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/8126dcec05004e9a335df14d0116cf4774a61b06.png → https://bookface-images.s3.amazonaws.com/small_logos/c26bdd95eafb9b5942a1ad7fef0edf31f5aff974.png
-
-### [Luca IQ](https://www.ycombinator.com/companies/luca-iq)
+### [Kairox Systems](https://www.ycombinator.com/companies/kairox-systems)
 
 - `isHiring`: false → true
 
-### [TovenAI](https://www.ycombinator.com/companies/tovenai)
+### [Plyxl](https://www.ycombinator.com/companies/plyxl)
 
-- `all_locations`: San Francisco, CA, USA → New York City, NY, USA
-
-### [SubVysion](https://www.ycombinator.com/companies/subvysion)
-
-- `all_locations`: San Francisco, CA, USA → Philadelphia, PA, USA
-
-### [Biomes](https://www.ycombinator.com/companies/biomes)
-
-- `one_liner`: Deploying AI → Deploying AI & Monetizing Data
-
-### [Asterline](https://www.ycombinator.com/companies/asterline)
-
-- `long_description`: Asterline is building automated systems to trade and provide liquidity on new markets. → Asterline develops AI systems for autonomous quantitative research. We equip agents with extensive data, computational resources, and specialized infrastruct...
-- `one_liner`: Quantitative trading of prediction markets → Autonomous AI research for prediction markets
-- `tags`: ["Fintech","Finance","Trading"] → ["Fintech","Trading","AI"]
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/1d468d354f426da820fcb703f4377d877510140e.png → https://bookface-images.s3.amazonaws.com/small_logos/3d98ead5cd6239952b003efe7971b53be6c33e2a.png
 

@@ -7210,9 +7210,11 @@
   },
   {
     "id": 470,
-    "name": "StyleUp",
+    "name": "StyleUP",
     "slug": "styleup",
-    "former_names": [],
+    "former_names": [
+      "StyleUp"
+    ],
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/0b9e6ef382c45610608bd2bdb72d905cd6a41486.png",
     "website": null,
     "all_locations": "San Francisco, CA, USA",
@@ -12321,7 +12323,7 @@
       "United States of America",
       "America / Canada"
     ],
-    "stage": "Early",
+    "stage": "Growth",
     "partners": "Unspecified",
     "app_video_public": false,
     "demo_day_video_public": false,
@@ -20101,7 +20103,7 @@
     ],
     "tags_highlighted": [],
     "top_company": false,
-    "isHiring": true,
+    "isHiring": false,
     "nonprofit": false,
     "batch": "Summer 2019",
     "status": "Active",
@@ -27198,8 +27200,8 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/b4dd92fd129337a5cc1b3409b9d8bd4faa271160.png",
     "website": "https://alrighty.me",
     "all_locations": "New York City, NY, USA",
-    "long_description": "Alrighty is a Mac mail app that fixes email. Anyone with your address can reach you, so most inboxes fill up with cold outreach, sales pitches, newsletters nobody reads and privacy-policy updates, and the few emails that matter get buried. Alrighty gets that mail out of your way and lets the AI you already use keep track of the conversations that matter. It works with the Gmail, iCloud and Outlook accounts you already have, and every AI feature is one you choose to turn on.",
-    "one_liner": "Email that only shows you what matters.",
+    "long_description": "Alrighty is the smart inbox that only shows you what matters, on Mac, Windows and Linux. Anyone with your address can reach you, so most inboxes fill up with cold outreach, sales pitches, newsletters nobody reads and privacy-policy updates, and the few emails that matter get buried. Alrighty gets that mail out of your way and lets the AI you already use keep track of the conversations that matter. It works with the Gmail, iCloud and Outlook accounts you already have, and every AI feature is one you choose to turn on.",
+    "one_liner": "The smart inbox that only shows you what matters.",
     "team_size": 2,
     "industry": "Consumer",
     "subindustry": "Consumer",
@@ -29116,48 +29118,6 @@
     "question_answers": false,
     "url": "https://www.ycombinator.com/companies/avairsense",
     "api": "https://yc-oss.github.io/api/batches/winter-2022/avairsense.json"
-  },
-  {
-    "id": 25913,
-    "name": "Trueplace",
-    "slug": "trueplace",
-    "former_names": [
-      "Trueplace",
-      "Argo",
-      "Trueplace",
-      "Inden"
-    ],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/8ac66a4d432434bcfa3584f3b5edb68a3103a350.png",
-    "website": "https://trueplace.ca/",
-    "all_locations": "Vancouver, BC, Canada",
-    "long_description": "Preparing individuals for important interviews",
-    "one_liner": "Supercharging humans",
-    "team_size": 4,
-    "industry": "Consumer",
-    "subindustry": "Consumer",
-    "launched_at": 1644373814,
-    "tags": [],
-    "tags_highlighted": [],
-    "top_company": false,
-    "isHiring": true,
-    "nonprofit": false,
-    "batch": "Winter 2022",
-    "status": "Active",
-    "industries": [
-      "Consumer"
-    ],
-    "regions": [
-      "Canada",
-      "America / Canada"
-    ],
-    "stage": "Early",
-    "partners": "Unspecified",
-    "app_video_public": false,
-    "demo_day_video_public": false,
-    "app_answers": null,
-    "question_answers": false,
-    "url": "https://www.ycombinator.com/companies/trueplace",
-    "api": "https://yc-oss.github.io/api/batches/winter-2022/trueplace.json"
   },
   {
     "id": 25915,
@@ -33500,51 +33460,6 @@
     "api": "https://yc-oss.github.io/api/batches/summer-2024/sauna.json"
   },
   {
-    "id": 29654,
-    "name": "Stardrift",
-    "slug": "stardrift",
-    "former_names": [
-      "Kopfkino",
-      "Moonglow"
-    ],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/509f2048cdd77eab05ee8a3d68e8bbc31e9d9af1.png",
-    "website": "https://stardrift.ai",
-    "all_locations": "San Francisco, CA, USA",
-    "long_description": "Stardrift is an AI travel planner. We help our users find and book flights, hotels and activities for their vacations.",
-    "one_liner": "AI travel planner",
-    "team_size": 3,
-    "industry": "Consumer",
-    "subindustry": "Consumer -> Travel, Leisure and Tourism",
-    "launched_at": 1721868567,
-    "tags": [
-      "Consumer",
-      "Travel",
-      "AI"
-    ],
-    "tags_highlighted": [],
-    "top_company": false,
-    "isHiring": true,
-    "nonprofit": false,
-    "batch": "Summer 2024",
-    "status": "Active",
-    "industries": [
-      "Consumer",
-      "Travel, Leisure and Tourism"
-    ],
-    "regions": [
-      "United States of America",
-      "America / Canada"
-    ],
-    "stage": "Early",
-    "partners": "Gustaf",
-    "app_video_public": false,
-    "demo_day_video_public": false,
-    "app_answers": null,
-    "question_answers": false,
-    "url": "https://www.ycombinator.com/companies/stardrift",
-    "api": "https://yc-oss.github.io/api/batches/summer-2024/stardrift.json"
-  },
-  {
     "id": 29666,
     "name": "Willow",
     "slug": "willow",
@@ -35805,6 +35720,49 @@
     "api": "https://yc-oss.github.io/api/batches/summer-2025/opennote.json"
   },
   {
+    "id": 30803,
+    "name": "sotto",
+    "slug": "sotto",
+    "former_names": [
+      "Mobile Operator",
+      "Sotto"
+    ],
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/bf528c0d9a195215a8a1af2433c51f6e80c5b81f.png",
+    "website": "https://sottoring.com",
+    "all_locations": "Shenzhen, Guangdong, China",
+    "long_description": "sotto is a ring you whisper to.\r\n\r\nTalk to Claude and ChatGPT without anyone hearing you.\r\n\r\nIn an open space, a coffee shop, wherever you are.",
+    "one_liner": "A ring you whisper to. It types wherever your cursor is.",
+    "team_size": 1,
+    "industry": "Consumer",
+    "subindustry": "Consumer",
+    "launched_at": 1754272215,
+    "tags": [
+      "Consumer",
+      "Consumer Products"
+    ],
+    "tags_highlighted": [],
+    "top_company": false,
+    "isHiring": false,
+    "nonprofit": false,
+    "batch": "Summer 2025",
+    "status": "Active",
+    "industries": [
+      "Consumer"
+    ],
+    "regions": [
+      "China",
+      "East Asia"
+    ],
+    "stage": "Early",
+    "partners": "Jon",
+    "app_video_public": false,
+    "demo_day_video_public": false,
+    "app_answers": null,
+    "question_answers": false,
+    "url": "https://www.ycombinator.com/companies/sotto",
+    "api": "https://yc-oss.github.io/api/batches/summer-2025/sotto.json"
+  },
+  {
     "id": 30805,
     "name": "RealRoots",
     "slug": "realroots",
@@ -36666,7 +36624,7 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/fbb4da2e7614c1fd4c6c439a1afa51661f2fb7dc.png",
     "website": "https://codewisp.ai/",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "CodeWisp lets anyone build and publish web games using plain-English prompts.\r\n\r\nTraditional game development requires learning complex engines, managing assets and code, and following rigid workflows, making it slow and inaccessible for most people.\r\n\r\nWith CodeWisp, users describe the game they want. CodeWisp generates the game’s code, structure, and assets, and users can refine it with follow-up prompts. This makes it possible to go from idea to a playable web game in minutes, without prior game-development experience.\r\n\r\nCodeWisp also makes Petlings: Merge & Battle, a free pet merge game for iPhone and iPad: https://playpetlings.com/",
+    "long_description": "CodeWisp lets anyone build and publish web games using plain-English prompts.\r\n\r\nTraditional game development requires learning complex engines, managing assets and code, and following rigid workflows, making it slow and inaccessible for most people.\r\n\r\nWith CodeWisp, users describe the game they want. CodeWisp generates the game’s code, structure, and assets, and users can refine it with follow-up prompts. This makes it possible to go from idea to a playable web game in minutes, without prior game-development experience.\r\n\r\nCodeWisp also makes Petlings: Merge & Battle, a free pet merge game for iPhone, iPad and Android: https://playpetlings.com/",
     "one_liner": "Anyone can create real games with AI",
     "team_size": 3,
     "industry": "Consumer",
@@ -36870,7 +36828,7 @@
     "tags": [],
     "tags_highlighted": [],
     "top_company": false,
-    "isHiring": true,
+    "isHiring": false,
     "nonprofit": false,
     "batch": "Winter 2026",
     "status": "Active",

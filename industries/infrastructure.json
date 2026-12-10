@@ -6128,7 +6128,7 @@
     "isHiring": false,
     "nonprofit": false,
     "batch": "Winter 2022",
-    "status": "Active",
+    "status": "Acquired",
     "industries": [
       "B2B",
       "Infrastructure"
@@ -6938,48 +6938,6 @@
     "api": "https://yc-oss.github.io/api/batches/summer-2022/sunpia.json"
   },
   {
-    "id": 27167,
-    "name": "Blockscope",
-    "slug": "blockscope",
-    "former_names": [
-      "https://www.blockscope.co/"
-    ],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/3b82c758ebac11667f3da0075088a57d8d7852c8.png",
-    "website": "https://www.blockscope.co/",
-    "all_locations": "Toronto, ON, Canada",
-    "long_description": "Blockscope is a Web3 data platform that enables anyone interested in on-chain data to quickly spin up live or historical data pipelines (for blocks, event, transaction, wallets, token, NFTs, etc). Similar to AWS, users have access to variety of managed software services to analyze, interact with or inject captured data into their apps.\r\n\r\nOur platform is built around the core idea of off-loading the on-chain data that our customers need for their Web3 apps, and reliably storing them for quick access/use.\r\n\r\nWe offer products on top of the core data we index for our customers. Some of these services are contract analytics, wallet profiling, events & transactions database as a service, push notifications, webhooks, and developer tools.\r\n\r\nOur mission is to enable everyone to easily access and consume on-chain data!",
-    "one_liner": "Palantir for Web3",
-    "team_size": 4,
-    "industry": "B2B",
-    "subindustry": "B2B -> Infrastructure",
-    "launched_at": 1657226714,
-    "tags": [
-      "Cryptocurrency"
-    ],
-    "tags_highlighted": [],
-    "top_company": false,
-    "isHiring": false,
-    "nonprofit": false,
-    "batch": "Summer 2022",
-    "status": "Active",
-    "industries": [
-      "B2B",
-      "Infrastructure"
-    ],
-    "regions": [
-      "Canada",
-      "America / Canada"
-    ],
-    "stage": "Early",
-    "partners": "Harj",
-    "app_video_public": false,
-    "demo_day_video_public": false,
-    "app_answers": null,
-    "question_answers": false,
-    "url": "https://www.ycombinator.com/companies/blockscope",
-    "api": "https://yc-oss.github.io/api/batches/summer-2022/blockscope.json"
-  },
-  {
     "id": 27258,
     "name": "AccessOwl",
     "slug": "accessowl",
@@ -7555,6 +7513,50 @@
     "question_answers": false,
     "url": "https://www.ycombinator.com/companies/arroyo",
     "api": "https://yc-oss.github.io/api/batches/winter-2023/arroyo.json"
+  },
+  {
+    "id": 27987,
+    "name": "Shekel Mobility",
+    "slug": "shekel-mobility",
+    "former_names": [
+      "Shekel Mobility Limited"
+    ],
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/317b78e8b020f4585c1d370268635374dbd5c4a4.png",
+    "website": "https://www.shekelmobility.com/",
+    "all_locations": "Delaware City, DE, USA; San Francisco, CA, USA",
+    "long_description": "\r\nWe help dealers finance, import and sell cars — $300M+ in transactions across 2,400 dealers in Nigeria and Kenya.",
+    "one_liner": "Financial and trade infrastructure for Africa's car dealers",
+    "team_size": 30,
+    "industry": "B2B",
+    "subindustry": "B2B -> Infrastructure",
+    "launched_at": 1670346791,
+    "tags": [
+      "Fintech",
+      "B2B",
+      "Neobank"
+    ],
+    "tags_highlighted": [],
+    "top_company": false,
+    "isHiring": false,
+    "nonprofit": false,
+    "batch": "Winter 2023",
+    "status": "Active",
+    "industries": [
+      "B2B",
+      "Infrastructure"
+    ],
+    "regions": [
+      "United States of America",
+      "America / Canada"
+    ],
+    "stage": "Early",
+    "partners": "Nicolas",
+    "app_video_public": false,
+    "demo_day_video_public": false,
+    "app_answers": true,
+    "question_answers": false,
+    "url": "https://www.ycombinator.com/companies/shekel-mobility",
+    "api": "https://yc-oss.github.io/api/batches/winter-2023/shekel-mobility.json"
   },
   {
     "id": 28087,
@@ -8425,22 +8427,22 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/511c79fc4e10857bff72dd38626234991f19c62c.png",
     "website": "https://respan.ai",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "Respan is an open-source AI gateway that helps companies run reliable AI applications at scale. Written in Rust and designed to be extended, it gives developers control over how their applications connect to models and providers. Respan combines the gateway with observability and evaluations so teams can understand agent behavior, resolve issues and improve quality in production. The platform processes over 10T tokens each month and supports more than 6.5M end users.",
-    "one_liner": "Open-source, extensible AI gateway with observability and evals",
-    "team_size": 17,
+    "long_description": "Respan is an AI research company building real-time foundation models and gateway infrastructure. \r\n\r\nSpan-03 is the first stateful perception model with unlimited memory. It watches streaming video, remembers what it sees and answers questions in plain language at five frames a second for $0.20 an hour, 400x cheaper than LLMs.\r\n\r\nSpan-02 is an open-weight decision model that takes a deadline and returns its best decision so far. It sits on the Pareto frontier of decision quality and latency. Span-01 ranks first on the Behavior Benchmark at 700x lower cost than GPT-6 Luna. \r\n\r\nRespan Gateway is one open-source API for 1,000+ models with observability and evals on every call. It serves teams including Retell AI, Mem0 and AlphaSense at a 300T+ token annual run rate. Respan is backed by Gradient and Y Combinator.",
+    "one_liner": "Real-time foundation models and gateway infrastructure",
+    "team_size": 16,
     "industry": "B2B",
     "subindustry": "B2B -> Infrastructure",
     "launched_at": 1711136962,
     "tags": [
-      "AIOps",
-      "Developer Tools",
-      "SaaS",
-      "Monitoring",
+      "Machine Learning",
+      "Computer Vision",
+      "Open Source",
+      "Infrastructure",
       "AI"
     ],
     "tags_highlighted": [],
     "top_company": false,
-    "isHiring": true,
+    "isHiring": false,
     "nonprofit": false,
     "batch": "Winter 2024",
     "status": "Active",
@@ -8456,7 +8458,7 @@
     ],
     "stage": "Early",
     "partners": "Harj",
-    "app_video_public": true,
+    "app_video_public": false,
     "demo_day_video_public": false,
     "app_answers": true,
     "question_answers": false,
@@ -8900,6 +8902,52 @@
     "question_answers": true,
     "url": "https://www.ycombinator.com/companies/synnax",
     "api": "https://yc-oss.github.io/api/batches/summer-2024/synnax.json"
+  },
+  {
+    "id": 29654,
+    "name": "Saffron",
+    "slug": "saffron-sh",
+    "former_names": [
+      "Kopfkino",
+      "Moonglow",
+      "Stardrift"
+    ],
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/12fb972ed68181641ef50822503baf6b741acff1.png",
+    "website": "https://saffron.sh",
+    "all_locations": "San Francisco, CA, USA",
+    "long_description": "Saffron is the code host for your team & agents.",
+    "one_liner": "The code host for your team & agents",
+    "team_size": 2,
+    "industry": "B2B",
+    "subindustry": "B2B -> Infrastructure",
+    "launched_at": 1721868567,
+    "tags": [
+      "Developer Tools",
+      "Infrastructure",
+      "AI"
+    ],
+    "tags_highlighted": [],
+    "top_company": false,
+    "isHiring": false,
+    "nonprofit": false,
+    "batch": "Summer 2024",
+    "status": "Active",
+    "industries": [
+      "B2B",
+      "Infrastructure"
+    ],
+    "regions": [
+      "United States of America",
+      "America / Canada"
+    ],
+    "stage": "Early",
+    "partners": "Gustaf",
+    "app_video_public": false,
+    "demo_day_video_public": false,
+    "app_answers": null,
+    "question_answers": false,
+    "url": "https://www.ycombinator.com/companies/saffron-sh",
+    "api": "https://yc-oss.github.io/api/batches/summer-2024/saffron-sh.json"
   },
   {
     "id": 29699,
@@ -11750,8 +11798,8 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/a985c19aae7a6332fcfc82b7724dd2f4276053d2.png",
     "website": "https://cumuluslabs.io",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "Cumulus Labs lets engineering teams ship AI in production without needing a dedicated ML platform team. Right now, companies building AI products are forced to stitch together separate vendors for routing, observability, evaluation, fine-tuning, and inference. This fragmented approach is brittle, expensive, and is a common reason enterprises fail with AI.  \r\n\r\nWe replace that entire stack with a single unified platform. Developers can keep their existing code while instantly upgrading to a unified platform that handles routing, semantic caching, continuous shadow evaluation, simulated data, and one-click fine-tuning. \r\n\r\nBehind the platform is Ion, our proprietary inference engine running on a custom NVIDIA Grace GPU fleet. Ion uses in-house custom GPU kernels to deliver 30 to 50 percent more throughput than standard vLLM or SGLang, giving our customers SOTA inference economics.",
-    "one_liner": "The Fastest Multimodal Inference OS",
+    "long_description": "Cumulus Labs is a GPU cloud that owns its GPUs. Teams use it four ways: rent GPUs by the hour, call open models through an OpenAI-compatible API billed per token, run their own model on dedicated replicas, or train and fine-tune and keep the weights.\r\n\r\nFor dedicated inference, you name your latency, time to first token, tokens per second and concurrent streams. Cumulus load-tests them on your traffic and writes them into your order.\r\n\r\nCumulus owns the layers under the model, from the power and the GPUs to the scheduler and the inference engine, so it can size and tune a deployment to one customer's numbers.",
+    "one_liner": "GPU cloud with custom inference SLAs",
     "team_size": 3,
     "industry": "B2B",
     "subindustry": "B2B -> Infrastructure",
@@ -13292,8 +13340,8 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/a79212fefd832b4ac7d28da1ad3a7bc206dffaa1.png",
     "website": "https://speko.com",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "Speko is a voice agent platform for business phone calls: teams build, test, run and monitor AI phone agents for scripted calls such as interviews, candidate screens and intake. Use cases include hiring screens, clinic intake, customer support and appointment booking. Simulated callers test each draft, and an AI judge reviews each call. Free credit on signup, no sales call needed. Speko is audited for SOC 2 Type 2 and compliant with HIPAA and GDPR. Speko is based in San Francisco (YC S26).",
-    "one_liner": "AI Phone Agents for Business Calls",
+    "long_description": "Speko is the complete voice agent platform: teams build, test, run and monitor AI phone agents for scripted calls such as interviews, candidate screens and intake. Use cases include hiring screens, clinic intake, customer support and appointment booking. Simulated callers test each draft, and an AI judge reviews each call. Free credit on signup, no sales call needed. Speko is audited for SOC 2 Type 2 and compliant with HIPAA and GDPR. Speko is based in San Francisco (YC S26).",
+    "one_liner": "Complete Voice AI Platform",
     "team_size": 4,
     "industry": "B2B",
     "subindustry": "B2B -> Infrastructure",

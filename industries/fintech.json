@@ -1159,7 +1159,7 @@
       "Remote",
       "Fully Remote"
     ],
-    "stage": "Early",
+    "stage": "Growth",
     "partners": "Unspecified",
     "app_video_public": false,
     "demo_day_video_public": false,
@@ -9192,7 +9192,7 @@
       "Remote",
       "Partly Remote"
     ],
-    "stage": "Early",
+    "stage": "Growth",
     "partners": "Jared",
     "app_video_public": false,
     "demo_day_video_public": false,
@@ -11112,17 +11112,19 @@
   },
   {
     "id": 22853,
-    "name": "Udhaar App",
-    "slug": "udhaar-app",
-    "former_names": [],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/c65e57759d0ba9c7f2f132cd48a606ba9a1bb245.png",
-    "website": "https://udhaar.pk/",
+    "name": "Rupin",
+    "slug": "rupin",
+    "former_names": [
+      "Udhaar App"
+    ],
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/0e6f5c8b9d88b44ea884df22e8e4434a4cdbbb7b.png",
+    "website": "https://rupin.pk/",
     "all_locations": "Karachi, Sindh, Pakistan; Sindh, Pakistan",
-    "long_description": "We are a simple book-keeping app, to help 30M micro SMEs run their finances digitally.\r\n\r\nI was visiting Pakistan. 1-day, asked our local store owner on plans for his next location. His response, 'never'. \r\n\r\nSince business operations & money flow are manual, he worked 16 hours / 7 days to minimize theft. Zero time with family. We got obsessed with identifying how we can help small business owners run their business and have a life. \r\n\r\nEverything in Pakistan is manual, store credit, sales, purchasing inventory, cash management, tax filings, payments, etc.\r\n\r\nThis idea got us hooked as it allows us to build a large company and have a huge impact on ~30M small businesses in Pakistan that contribute 74% of the overall GDP.\r\n\r\nExplosion in 4G adoption (91M 4G subscribers, 720% growth in 5 years), is helping drive product market fit:\r\ni. >1M downloads\r\nii. 4.6 star rating on Playstore & Appstore\r\niii. MAUs & GTV: get in touch :)",
-    "one_liner": "We're Khatabook / OkCredit for Pakistan",
-    "team_size": 32,
+    "long_description": "Rupin is a licensed wallet and banking platform built to run a small business end to end. It combines bank accounts, payments, bookkeeping and invoicing in one app, so every rupee collected, spent or owed shows up in real time, no manual reconciliation needed.\r\n\r\nRupin serves over 5 million businesses across Pakistan, from retail stores, pharmacies and restaurants to wholesalers, freelancers and professional practices such as clinics and law firms.\r\n\r\nRupin offers:\r\n- Bank Accounts: IBAN-based bank account with instant settlements. No hidden fees\r\n- Payments: send, receive and collect via QR, online, payment link or account details\r\n- Bookkeeping: track customer credit, see who owes you, send automated payment reminders\r\n- Invoicing: invoices and purchase orders with payment QR codes built in\r\n- P&L: real-time view of sales, expenses and profit\r\n- Point of Sale: bill, discount and record sales at checkout\r\n- Inventory: stock tracking with low-stock alerts\r\n- Staff Management: attendance, salaries, advances",
+    "one_liner": "Licensed wallet for SMEs in Pakistan, merging banking and bookkeeping.",
+    "team_size": 86,
     "industry": "Fintech",
-    "subindustry": "Fintech -> Payments",
+    "subindustry": "Fintech",
     "launched_at": 1615201342,
     "tags": [
       "Fintech"
@@ -11134,8 +11136,7 @@
     "batch": "Winter 2021",
     "status": "Active",
     "industries": [
-      "Fintech",
-      "Payments"
+      "Fintech"
     ],
     "regions": [
       "Pakistan",
@@ -11149,8 +11150,8 @@
     "demo_day_video_public": false,
     "app_answers": null,
     "question_answers": false,
-    "url": "https://www.ycombinator.com/companies/udhaar-app",
-    "api": "https://yc-oss.github.io/api/batches/winter-2021/udhaar-app.json"
+    "url": "https://www.ycombinator.com/companies/rupin",
+    "api": "https://yc-oss.github.io/api/batches/winter-2021/rupin.json"
   },
   {
     "id": 22857,
@@ -13174,7 +13175,7 @@
     ],
     "tags_highlighted": [],
     "top_company": false,
-    "isHiring": false,
+    "isHiring": true,
     "nonprofit": false,
     "batch": "Summer 2021",
     "status": "Active",
@@ -19421,8 +19422,8 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/4afa12f148d4692ca9eb6839e409ffa30655b470.png",
     "website": "http://www.stream.claims",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "At Stream, we’re on a mission to modernize the insurance industry. Our product—the Stream AI Claims Workbench—uses custom AI agents to turn a constant stream of PDFs into automated workflows and high-value signals. This helps claims teams focus on the human work—getting people the medical treatment they need and the benefits they’re owed—while reducing costs for insurance companies.",
-    "one_liner": "The AI Claims Workbench automating insurance claims ",
+    "long_description": "Stream is AI for injury claims defense. Carriers, TPAs, defense law firms and employers use Stream to review, evaluate and defend workers' compensation, auto casualty and bodily injury claims, with every finding cited to its source page.\r\n\r\nStream turns the entire claim file, from medical records to demand packages, into one structured record. On a single claim, teams get a timeline, summaries and answers to their questions. Across the book, they see which files need attention and which patterns warrant a fraud investigation.\r\n\r\nFounded in 2022 in San Francisco. Backed by Y Combinator (S22), Spark Capital, Acrew Capital and TTV Capital.",
+    "one_liner": "AI for injury claims defense",
     "team_size": 15,
     "industry": "Fintech",
     "subindustry": "Fintech -> Insurance",
@@ -22207,7 +22208,7 @@
       "Remote",
       "Partly Remote"
     ],
-    "stage": "Early",
+    "stage": "Growth",
     "partners": "Harj",
     "app_video_public": false,
     "demo_day_video_public": false,
@@ -22306,51 +22307,6 @@
     "question_answers": false,
     "url": "https://www.ycombinator.com/companies/rally-tax",
     "api": "https://yc-oss.github.io/api/batches/winter-2023/rally-tax.json"
-  },
-  {
-    "id": 27987,
-    "name": "Shekel Mobility",
-    "slug": "shekel-mobility",
-    "former_names": [
-      "Shekel Mobility Limited"
-    ],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/317b78e8b020f4585c1d370268635374dbd5c4a4.png",
-    "website": "https://www.shekelmobility.com/",
-    "all_locations": "Lagos, LA, Nigeria; San Francisco, CA, USA",
-    "long_description": "Our platform helps car dealers find, finance and sell more cars in the $30B African used Car market.\r\n\r\nWe are building the largest auto dealership ecosystem ; powering $10Bn transactions annually\r\n\r\n",
-    "one_liner": "B2B marketplace for Auto Dealers in Africa",
-    "team_size": 18,
-    "industry": "Fintech",
-    "subindustry": "Fintech",
-    "launched_at": 1670346791,
-    "tags": [
-      "Fintech",
-      "B2B",
-      "Neobank"
-    ],
-    "tags_highlighted": [],
-    "top_company": false,
-    "isHiring": false,
-    "nonprofit": false,
-    "batch": "Winter 2023",
-    "status": "Active",
-    "industries": [
-      "Fintech"
-    ],
-    "regions": [
-      "Nigeria",
-      "United States of America",
-      "Africa",
-      "America / Canada"
-    ],
-    "stage": "Early",
-    "partners": "Nicolas",
-    "app_video_public": false,
-    "demo_day_video_public": false,
-    "app_answers": true,
-    "question_answers": false,
-    "url": "https://www.ycombinator.com/companies/shekel-mobility",
-    "api": "https://yc-oss.github.io/api/batches/winter-2023/shekel-mobility.json"
   },
   {
     "id": 28007,
@@ -25620,7 +25576,7 @@
     "all_locations": "New York City, NY, USA",
     "long_description": "QFEX is the 24/7 exchange for traditional financial markets.\r\n\r\nWe let you trade US equities, commodities and FX pairs with (or without) leverages of up to 100x. On QFEX, UX comes first: brokerless market access, seamless integration with traditional payment rails, and ultra-efficient Perpetual Futures offered over all asset classes. Trading has never been simpler, cheaper or fairer than with QFEX.\r\n\r\nFounded by Quants and Engineers from Citadel & Tower Research who saw an opportunity to make markets how they always should have been, QFEX will eventually replace the entire $100 billion exchange and clearing industry.",
     "one_liner": "24/7 Global Stock Exchange",
-    "team_size": 14,
+    "team_size": 21,
     "industry": "Fintech",
     "subindustry": "Fintech -> Banking and Exchange",
     "launched_at": 1747069734,

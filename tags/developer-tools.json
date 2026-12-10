@@ -9686,7 +9686,7 @@
       "Exa Search",
       "Metaphor"
     ],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/9a54e5c11b9f296fb3be7980c9aaaf6ddd2f0c8c.png",
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/d0c2bcdd36bc7779d0b9490c7a2c94f02027d877.png",
     "website": "https://exa.ai",
     "all_locations": "San Francisco, CA, USA",
     "long_description": "Exa is a search engine built for AIs. We enable developers to filter the internet's content with complex queries in order to bring the world's knowledge into their AI apps.",
@@ -16761,54 +16761,6 @@
     "api": "https://yc-oss.github.io/api/batches/winter-2024/celest.json"
   },
   {
-    "id": 29325,
-    "name": "Respan",
-    "slug": "respan",
-    "former_names": [
-      "Keywords AI"
-    ],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/511c79fc4e10857bff72dd38626234991f19c62c.png",
-    "website": "https://respan.ai",
-    "all_locations": "San Francisco, CA, USA",
-    "long_description": "Respan is an open-source AI gateway that helps companies run reliable AI applications at scale. Written in Rust and designed to be extended, it gives developers control over how their applications connect to models and providers. Respan combines the gateway with observability and evaluations so teams can understand agent behavior, resolve issues and improve quality in production. The platform processes over 10T tokens each month and supports more than 6.5M end users.",
-    "one_liner": "Open-source, extensible AI gateway with observability and evals",
-    "team_size": 17,
-    "industry": "B2B",
-    "subindustry": "B2B -> Infrastructure",
-    "launched_at": 1711136962,
-    "tags": [
-      "AIOps",
-      "Developer Tools",
-      "SaaS",
-      "Monitoring",
-      "AI"
-    ],
-    "tags_highlighted": [],
-    "top_company": false,
-    "isHiring": true,
-    "nonprofit": false,
-    "batch": "Winter 2024",
-    "status": "Active",
-    "industries": [
-      "B2B",
-      "Infrastructure"
-    ],
-    "regions": [
-      "United States of America",
-      "America / Canada",
-      "Remote",
-      "Partly Remote"
-    ],
-    "stage": "Early",
-    "partners": "Harj",
-    "app_video_public": true,
-    "demo_day_video_public": false,
-    "app_answers": true,
-    "question_answers": false,
-    "url": "https://www.ycombinator.com/companies/respan",
-    "api": "https://yc-oss.github.io/api/batches/winter-2024/respan.json"
-  },
-  {
     "id": 29332,
     "name": "Polished",
     "slug": "polished",
@@ -18172,6 +18124,52 @@
     "api": "https://yc-oss.github.io/api/batches/summer-2024/ideate-xyz.json"
   },
   {
+    "id": 29654,
+    "name": "Saffron",
+    "slug": "saffron-sh",
+    "former_names": [
+      "Kopfkino",
+      "Moonglow",
+      "Stardrift"
+    ],
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/12fb972ed68181641ef50822503baf6b741acff1.png",
+    "website": "https://saffron.sh",
+    "all_locations": "San Francisco, CA, USA",
+    "long_description": "Saffron is the code host for your team & agents.",
+    "one_liner": "The code host for your team & agents",
+    "team_size": 2,
+    "industry": "B2B",
+    "subindustry": "B2B -> Infrastructure",
+    "launched_at": 1721868567,
+    "tags": [
+      "Developer Tools",
+      "Infrastructure",
+      "AI"
+    ],
+    "tags_highlighted": [],
+    "top_company": false,
+    "isHiring": false,
+    "nonprofit": false,
+    "batch": "Summer 2024",
+    "status": "Active",
+    "industries": [
+      "B2B",
+      "Infrastructure"
+    ],
+    "regions": [
+      "United States of America",
+      "America / Canada"
+    ],
+    "stage": "Early",
+    "partners": "Gustaf",
+    "app_video_public": false,
+    "demo_day_video_public": false,
+    "app_answers": null,
+    "question_answers": false,
+    "url": "https://www.ycombinator.com/companies/saffron-sh",
+    "api": "https://yc-oss.github.io/api/batches/summer-2024/saffron-sh.json"
+  },
+  {
     "id": 29660,
     "name": "Hyrex",
     "slug": "hyrex",
@@ -18243,7 +18241,7 @@
     ],
     "tags_highlighted": [],
     "top_company": false,
-    "isHiring": true,
+    "isHiring": false,
     "nonprofit": false,
     "batch": "Summer 2024",
     "status": "Active",
@@ -22182,9 +22180,9 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/5c7dda83aa113d5017c2cb187435ccccb356bd6a.png",
     "website": "https://autosana.ai",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "Autosana is the end-to-end testing layer for your coding agents, across iOS, Android, and Web apps.\r\n\r\nStep away from your laptop. Come back to full-stack features built and tested end-to-end, production ready.\r\n\r\nAutosana creates, updates, and runs tests automatically from your code diffs. Locally, it loops with your coding agent until every test passes. In PRs, it loops with cloud agents and shows video proof of your new feature or bug fix working end-to-end.\r\n\r\nNo setup, no maintenance, just tests evolving with your codebase. Ship with confidence.",
-    "one_liner": "AI agents for E2E testing across mobile & web",
-    "team_size": 5,
+    "long_description": "The AI infrastructure for teams to build & validate mobile apps at scale.\r\n\r\nMobile sandboxes give agents cloud iOS/Android devices to build, test, and iterate at scale. Agentic tests are written in natural language, fully vision-based, and test your app like a human would.\r\n\r\nSupports physical and virtual devices, any device model, OS, language, region — all in the cloud. A few use cases are cloud software factories, bug fixing loops, regression testing, etc",
+    "one_liner": "AI infra to ship mobile apps at scale",
+    "team_size": 6,
     "industry": "B2B",
     "subindustry": "B2B -> Engineering, Product and Design",
     "launched_at": 1751416575,
@@ -24452,8 +24450,8 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/a79212fefd832b4ac7d28da1ad3a7bc206dffaa1.png",
     "website": "https://speko.com",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "Speko is a voice agent platform for business phone calls: teams build, test, run and monitor AI phone agents for scripted calls such as interviews, candidate screens and intake. Use cases include hiring screens, clinic intake, customer support and appointment booking. Simulated callers test each draft, and an AI judge reviews each call. Free credit on signup, no sales call needed. Speko is audited for SOC 2 Type 2 and compliant with HIPAA and GDPR. Speko is based in San Francisco (YC S26).",
-    "one_liner": "AI Phone Agents for Business Calls",
+    "long_description": "Speko is the complete voice agent platform: teams build, test, run and monitor AI phone agents for scripted calls such as interviews, candidate screens and intake. Use cases include hiring screens, clinic intake, customer support and appointment booking. Simulated callers test each draft, and an AI judge reviews each call. Free credit on signup, no sales call needed. Speko is audited for SOC 2 Type 2 and compliant with HIPAA and GDPR. Speko is based in San Francisco (YC S26).",
+    "one_liner": "Complete Voice AI Platform",
     "team_size": 4,
     "industry": "B2B",
     "subindustry": "B2B -> Infrastructure",
