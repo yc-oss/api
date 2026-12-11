@@ -8,8 +8,8 @@
   "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/a985c19aae7a6332fcfc82b7724dd2f4276053d2.png",
   "website": "https://cumuluslabs.io",
   "all_locations": "San Francisco, CA, USA",
-  "long_description": "Cumulus Labs is a GPU cloud that owns its GPUs. Teams use it four ways: rent GPUs by the hour, call open models through an OpenAI-compatible API billed per token, run their own model on dedicated replicas, or train and fine-tune and keep the weights.\r\n\r\nFor dedicated inference, you name your latency, time to first token, tokens per second and concurrent streams. Cumulus load-tests them on your traffic and writes them into your order.\r\n\r\nCumulus owns the layers under the model, from the power and the GPUs to the scheduler and the inference engine, so it can size and tune a deployment to one customer's numbers.",
-  "one_liner": "GPU cloud with custom inference SLAs",
+  "long_description": "Cumulus Labs is a GPU cloud. We own our GPUs and run everything under them ourselves, from the electricity to token.\r\n\r\nYou can buy compute from us in whichever way works:\r\n\r\n- Rent GPUs. NVIDIA B300s now and Vera Rubin in March 2027, by the hour, on demand or spot, or reserved for one to five years. You can run your own software on them.\r\n- Call open models. One OpenAI-compatible API key gets you open language, vision, speech, embedding, image and video models, billed per token. That includes unlocked/abliterated/uncensored models for security and trust & safety work.\r\n- Run your own model. We host your open or fine-tuned model on GPUs that serve only you. It comes with the entire Cumulus inference stack so you get the most performance possible\r\n- Train and fine-tune. Bring your data, we do the rest. We can host the result too.\r\n- Run containers and agents. Put your own Docker image on a GPU, or give an AI agent its own isolated sandbox.\r\n\r\nGPU rentals are live today and the rest is coming soon.\r\n\r\nThe difference is our SLA. Most inference providers only promise uptime. With us, you say how fast responses need to be and how many users you need to serve at once: latency, time to first token, tokens per second and concurrent streams. We test those numbers on your real traffic, write them into your contract, and pay you back if we miss them.\r\n\r\nWe can do that because the whole stack is ours, including our own inference engine. It gives us more room to hit an SLA and tune for speed than a standard vLLM or SGLang setup, so if that's what you run today, talk to us.\r\n\r\nFor bigger deployments we also build and host dedicated capacity: colocation for your own hardware and multi-year GPU reservations in the Bay Area, Texas, Florida and Virginia.",
+  "one_liner": "GPU cloud with SOTA inference SLAs",
   "team_size": 3,
   "industry": "B2B",
   "subindustry": "B2B -> Infrastructure",
@@ -29,9 +29,7 @@
   ],
   "regions": [
     "United States of America",
-    "America / Canada",
-    "Remote",
-    "Partly Remote"
+    "America / Canada"
   ],
   "stage": "Early",
   "partners": "Jon",

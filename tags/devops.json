@@ -911,6 +911,55 @@
     "api": "https://yc-oss.github.io/api/batches/summer-2020/streamdal.json"
   },
   {
+    "id": 23781,
+    "name": "Openlayer",
+    "slug": "openlayer",
+    "former_names": [
+      "Unbox",
+      "OpenLayer"
+    ],
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/e4bcde17a1c35fc1fa8968cd91793167f71bb07c.png",
+    "website": "https://openlayer.com",
+    "all_locations": "San Francisco, CA, USA",
+    "long_description": "Every AI system in your company. In one place, under control.",
+    "one_liner": "The complete AI governance platform.",
+    "team_size": 25,
+    "industry": "B2B",
+    "subindustry": "B2B -> Engineering, Product and Design",
+    "launched_at": 1625008531,
+    "tags": [
+      "AIOps",
+      "Developer Tools",
+      "B2B",
+      "DevOps",
+      "AI"
+    ],
+    "tags_highlighted": [],
+    "top_company": false,
+    "isHiring": false,
+    "nonprofit": false,
+    "batch": "Summer 2021",
+    "status": "Active",
+    "industries": [
+      "B2B",
+      "Engineering, Product and Design"
+    ],
+    "regions": [
+      "United States of America",
+      "America / Canada",
+      "Remote",
+      "Partly Remote"
+    ],
+    "stage": "Growth",
+    "partners": "Jared",
+    "app_video_public": false,
+    "demo_day_video_public": false,
+    "app_answers": null,
+    "question_answers": false,
+    "url": "https://www.ycombinator.com/companies/openlayer",
+    "api": "https://yc-oss.github.io/api/batches/summer-2021/openlayer.json"
+  },
+  {
     "id": 23943,
     "name": "Artillery",
     "slug": "artillery",
@@ -1682,8 +1731,8 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/f292fd64c9e2943d040e390cd2700e19b243bb8c.png",
     "website": "https://struct.ai",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "Struct is Datadog for agentic teams. Your agents need to manage telemetry without a human slowing them down. Struct makes it possible to add logs without deploying anything, emitting 3x more events per GB & 27x less app overhead.",
-    "one_liner": "Struct keeps prod running",
+    "long_description": "Struct is Datadog rebuilt from the ground-up for agentic teams: agent-native, 20x faster, 1/10th the cost.\r\n\r\nLet your agents manage your observability without waiting on deploys:\r\n- add and remove logs live, including in 3rd party libraries\r\n- debug incidents with missing telemetry live without redeploying\r\n- toggle on logs or traces for specific users\r\n- instantly fix monitoring coverage without a human in the loop\r\n- emit everything useful instead of sampling\r\n\r\nHow it works: log.error was built for humans. Struct observes code points in a compressed format that agents can query back as standard OTel, but emitted 10x more efficiently and using 20x less CPU. \r\n\r\nPoint your agent to https://docs.struct.ai/quickstart.md to set it up end-to-end in <10m. Free to use up to 10GB/mo, no credit card or sign-up required.",
+    "one_liner": "Agent-native observability, 10x cheaper & 20x faster than Datadog",
     "team_size": 3,
     "industry": "B2B",
     "subindustry": "B2B -> Engineering, Product and Design",
