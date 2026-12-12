@@ -15,8 +15,8 @@ review what YC changed without digging through the full repository diff.
 
 API endpoint: https://yc-oss.github.io/api/meta.json
 
-- Last updated: December 11, 2026 at 12:53 PM
-- Companies: 6415
+- Last updated: December 12, 2026 at 1:00 PM
+- Companies: 6416
 - Batches: 51
 - Industries: 59
 - Tags: 338
@@ -52,7 +52,7 @@ API endpoint: https://yc-oss.github.io/api/meta.json
 | Batch       | Count | API endpoint                                          |
 | ----------- | ----- | ----------------------------------------------------- |
 | Summer 2027 | 1     | https://yc-oss.github.io/api/batches/summer-2027.json |
-| Winter 2027 | 28    | https://yc-oss.github.io/api/batches/winter-2027.json |
+| Winter 2027 | 29    | https://yc-oss.github.io/api/batches/winter-2027.json |
 | Fall 2026   | 239   | https://yc-oss.github.io/api/batches/fall-2026.json   |
 | Summer 2026 | 226   | https://yc-oss.github.io/api/batches/summer-2026.json |
 | Spring 2026 | 192   | https://yc-oss.github.io/api/batches/spring-2026.json |
@@ -125,27 +125,27 @@ API endpoint: https://yc-oss.github.io/api/meta.json
 | Consumer                        | 892   | https://yc-oss.github.io/api/industries/consumer.json                       |
 | Consumer Electronics            | 52    | https://yc-oss.github.io/api/industries/consumer-electronics.json           |
 | Consumer Finance                | 91    | https://yc-oss.github.io/api/industries/consumer-finance.json               |
-| Consumer Health and Wellness    | 121   | https://yc-oss.github.io/api/industries/consumer-health-and-wellness.json   |
+| Consumer Health and Wellness    | 123   | https://yc-oss.github.io/api/industries/consumer-health-and-wellness.json   |
 | Content                         | 119   | https://yc-oss.github.io/api/industries/content.json                        |
 | Credit and Lending              | 76    | https://yc-oss.github.io/api/industries/credit-and-lending.json             |
 | Defense                         | 31    | https://yc-oss.github.io/api/industries/defense.json                        |
 | Diagnostics                     | 59    | https://yc-oss.github.io/api/industries/diagnostics.json                    |
 | Drones                          | 25    | https://yc-oss.github.io/api/industries/drones.json                         |
 | Drug Discovery and Delivery     | 62    | https://yc-oss.github.io/api/industries/drug-discovery-and-delivery.json    |
-| Education                       | 126   | https://yc-oss.github.io/api/industries/education.json                      |
+| Education                       | 125   | https://yc-oss.github.io/api/industries/education.json                      |
 | Energy                          | 62    | https://yc-oss.github.io/api/industries/energy.json                         |
-| Engineering, Product and Design | 637   | https://yc-oss.github.io/api/industries/engineering-product-and-design.json |
+| Engineering, Product and Design | 636   | https://yc-oss.github.io/api/industries/engineering-product-and-design.json |
 | Finance and Accounting          | 142   | https://yc-oss.github.io/api/industries/finance-and-accounting.json         |
 | Fintech                         | 673   | https://yc-oss.github.io/api/industries/fintech.json                        |
 | Food and Beverage               | 93    | https://yc-oss.github.io/api/industries/food-and-beverage.json              |
 | Gaming                          | 71    | https://yc-oss.github.io/api/industries/gaming.json                         |
 | Government                      | 47    | https://yc-oss.github.io/api/industries/government.json                     |
-| Healthcare                      | 717   | https://yc-oss.github.io/api/industries/healthcare.json                     |
+| Healthcare                      | 719   | https://yc-oss.github.io/api/industries/healthcare.json                     |
 | Healthcare IT                   | 144   | https://yc-oss.github.io/api/industries/healthcare-it.json                  |
 | Healthcare Services             | 74    | https://yc-oss.github.io/api/industries/healthcare-services.json            |
 | Home and Personal               | 124   | https://yc-oss.github.io/api/industries/home-and-personal.json              |
 | Housing and Real Estate         | 87    | https://yc-oss.github.io/api/industries/housing-and-real-estate.json        |
-| Human Resources                 | 84    | https://yc-oss.github.io/api/industries/human-resources.json                |
+| Human Resources                 | 83    | https://yc-oss.github.io/api/industries/human-resources.json                |
 | Industrial Bio                  | 34    | https://yc-oss.github.io/api/industries/industrial-bio.json                 |
 | Industrials                     | 519   | https://yc-oss.github.io/api/industries/industrials.json                    |
 | Infrastructure                  | 348   | https://yc-oss.github.io/api/industries/infrastructure.json                 |
@@ -160,9 +160,9 @@ API endpoint: https://yc-oss.github.io/api/meta.json
 | Payments                        | 120   | https://yc-oss.github.io/api/industries/payments.json                       |
 | Productivity                    | 230   | https://yc-oss.github.io/api/industries/productivity.json                   |
 | Real Estate and Construction    | 166   | https://yc-oss.github.io/api/industries/real-estate-and-construction.json   |
-| Recruiting and Talent           | 76    | https://yc-oss.github.io/api/industries/recruiting-and-talent.json          |
+| Recruiting and Talent           | 77    | https://yc-oss.github.io/api/industries/recruiting-and-talent.json          |
 | Retail                          | 126   | https://yc-oss.github.io/api/industries/retail.json                         |
-| Sales                           | 137   | https://yc-oss.github.io/api/industries/sales.json                          |
+| Sales                           | 136   | https://yc-oss.github.io/api/industries/sales.json                          |
 | Security                        | 126   | https://yc-oss.github.io/api/industries/security.json                       |
 | Social                          | 109   | https://yc-oss.github.io/api/industries/social.json                         |
 | Supply Chain and Logistics      | 143   | https://yc-oss.github.io/api/industries/supply-chain-and-logistics.json     |
@@ -185,9 +185,9 @@ API endpoint: https://yc-oss.github.io/api/meta.json
 | 3D Printing                                            | 13    | https://yc-oss.github.io/api/tags/3d-printing.json                                           |
 | Advanced Materials                                     | 11    | https://yc-oss.github.io/api/tags/advanced-materials.json                                    |
 | Advertising                                            | 53    | https://yc-oss.github.io/api/tags/advertising.json                                           |
-| Aerospace                                              | 55    | https://yc-oss.github.io/api/tags/aerospace.json                                             |
+| Aerospace                                              | 54    | https://yc-oss.github.io/api/tags/aerospace.json                                             |
 | Agriculture                                            | 33    | https://yc-oss.github.io/api/tags/agriculture.json                                           |
-| AI                                                     | 1919  | https://yc-oss.github.io/api/tags/ai.json                                                    |
+| AI                                                     | 1920  | https://yc-oss.github.io/api/tags/ai.json                                                    |
 | AI Assistant                                           | 172   | https://yc-oss.github.io/api/tags/ai-assistant.json                                          |
 | AI-Enhanced Learning                                   | 47    | https://yc-oss.github.io/api/tags/ai-enhanced-learning.json                                  |
 | AI-powered Drug Discovery                              | 41    | https://yc-oss.github.io/api/tags/ai-powered-drug-discovery.json                             |
@@ -221,7 +221,7 @@ API endpoint: https://yc-oss.github.io/api/meta.json
 | Billing                                                | 6     | https://yc-oss.github.io/api/tags/billing.json                                               |
 | Biometrics                                             | 6     | https://yc-oss.github.io/api/tags/biometrics.json                                            |
 | Bioplastic                                             | 3     | https://yc-oss.github.io/api/tags/bioplastic.json                                            |
-| Biotech                                                | 155   | https://yc-oss.github.io/api/tags/biotech.json                                               |
+| Biotech                                                | 156   | https://yc-oss.github.io/api/tags/biotech.json                                               |
 | Biotechnology                                          | 23    | https://yc-oss.github.io/api/tags/biotechnology.json                                         |
 | Blockchain                                             | 2     | https://yc-oss.github.io/api/tags/blockchain.json                                            |
 | Booking                                                | 2     | https://yc-oss.github.io/api/tags/booking.json                                               |
@@ -254,7 +254,7 @@ API endpoint: https://yc-oss.github.io/api/meta.json
 | Construction                                           | 78    | https://yc-oss.github.io/api/tags/construction.json                                          |
 | Consumer                                               | 260   | https://yc-oss.github.io/api/tags/consumer.json                                              |
 | Consumer Finance                                       | 36    | https://yc-oss.github.io/api/tags/consumer-finance.json                                      |
-| Consumer Health Services                               | 106   | https://yc-oss.github.io/api/tags/consumer-health-services.json                              |
+| Consumer Health Services                               | 107   | https://yc-oss.github.io/api/tags/consumer-health-services.json                              |
 | Consumer Products                                      | 14    | https://yc-oss.github.io/api/tags/consumer-products.json                                     |
 | Conversational AI                                      | 52    | https://yc-oss.github.io/api/tags/conversational-ai.json                                     |
 | Conversational Banking                                 | 2     | https://yc-oss.github.io/api/tags/conversational-banking.json                                |
@@ -263,7 +263,7 @@ API endpoint: https://yc-oss.github.io/api/meta.json
 | CRISPR                                                 | 5     | https://yc-oss.github.io/api/tags/crispr.json                                                |
 | CRM                                                    | 24    | https://yc-oss.github.io/api/tags/crm.json                                                   |
 | Crowdfunding                                           | 9     | https://yc-oss.github.io/api/tags/crowdfunding.json                                          |
-| Crowdsourcing                                          | 5     | https://yc-oss.github.io/api/tags/crowdsourcing.json                                         |
+| Crowdsourcing                                          | 4     | https://yc-oss.github.io/api/tags/crowdsourcing.json                                         |
 | Crypto / Web3                                          | 92    | https://yc-oss.github.io/api/tags/crypto-web3.json                                           |
 | Cryptocurrency                                         | 11    | https://yc-oss.github.io/api/tags/cryptocurrency.json                                        |
 | Cryptography                                           | 3     | https://yc-oss.github.io/api/tags/cryptography.json                                          |
@@ -291,12 +291,12 @@ API endpoint: https://yc-oss.github.io/api/meta.json
 | Dental                                                 | 5     | https://yc-oss.github.io/api/tags/dental.json                                                |
 | Design                                                 | 34    | https://yc-oss.github.io/api/tags/design.json                                                |
 | Design Tools                                           | 62    | https://yc-oss.github.io/api/tags/design-tools.json                                          |
-| Developer Tools                                        | 588   | https://yc-oss.github.io/api/tags/developer-tools.json                                       |
+| Developer Tools                                        | 587   | https://yc-oss.github.io/api/tags/developer-tools.json                                       |
 | DevOps                                                 | 50    | https://yc-oss.github.io/api/tags/devops.json                                                |
 | DevSecOps                                              | 38    | https://yc-oss.github.io/api/tags/devsecops.json                                             |
 | Diagnostics                                            | 34    | https://yc-oss.github.io/api/tags/diagnostics.json                                           |
 | Digital Freight Brokerage                              | 4     | https://yc-oss.github.io/api/tags/digital-freight-brokerage.json                             |
-| Digital Health                                         | 117   | https://yc-oss.github.io/api/tags/digital-health.json                                        |
+| Digital Health                                         | 118   | https://yc-oss.github.io/api/tags/digital-health.json                                        |
 | Diversity & Inclusion                                  | 3     | https://yc-oss.github.io/api/tags/diversity-and-inclusion.json                               |
 | Documents                                              | 34    | https://yc-oss.github.io/api/tags/documents.json                                             |
 | Drones                                                 | 40    | https://yc-oss.github.io/api/tags/drones.json                                                |
@@ -309,7 +309,7 @@ API endpoint: https://yc-oss.github.io/api/meta.json
 | eLearning                                              | 53    | https://yc-oss.github.io/api/tags/elearning.json                                             |
 | Election Tech                                          | 2     | https://yc-oss.github.io/api/tags/election-tech.json                                         |
 | Electric Vehicles                                      | 25    | https://yc-oss.github.io/api/tags/electric-vehicles.json                                     |
-| Electronics                                            | 18    | https://yc-oss.github.io/api/tags/electronics.json                                           |
+| Electronics                                            | 19    | https://yc-oss.github.io/api/tags/electronics.json                                           |
 | Email                                                  | 27    | https://yc-oss.github.io/api/tags/email.json                                                 |
 | Emerging Markets                                       | 9     | https://yc-oss.github.io/api/tags/emerging-markets.json                                      |
 | Energy                                                 | 67    | https://yc-oss.github.io/api/tags/energy.json                                                |
@@ -323,7 +323,7 @@ API endpoint: https://yc-oss.github.io/api/meta.json
 | Feedback                                               | 6     | https://yc-oss.github.io/api/tags/feedback.json                                              |
 | Femtech                                                | 5     | https://yc-oss.github.io/api/tags/femtech.json                                               |
 | Fertility Tech                                         | 8     | https://yc-oss.github.io/api/tags/fertility-tech.json                                        |
-| Finance                                                | 104   | https://yc-oss.github.io/api/tags/finance.json                                               |
+| Finance                                                | 105   | https://yc-oss.github.io/api/tags/finance.json                                               |
 | FinOps                                                 | 33    | https://yc-oss.github.io/api/tags/finops.json                                                |
 | Fintech                                                | 724   | https://yc-oss.github.io/api/tags/fintech.json                                               |
 | Fitness                                                | 21    | https://yc-oss.github.io/api/tags/fitness.json                                               |
@@ -339,7 +339,7 @@ API endpoint: https://yc-oss.github.io/api/meta.json
 | Gaming                                                 | 89    | https://yc-oss.github.io/api/tags/gaming.json                                                |
 | Gardening                                              | 1     | https://yc-oss.github.io/api/tags/gardening.json                                             |
 | Gene Therapy                                           | 15    | https://yc-oss.github.io/api/tags/gene-therapy.json                                          |
-| Generative AI                                          | 261   | https://yc-oss.github.io/api/tags/generative-ai.json                                         |
+| Generative AI                                          | 260   | https://yc-oss.github.io/api/tags/generative-ai.json                                         |
 | Genetic Engineering                                    | 4     | https://yc-oss.github.io/api/tags/genetic-engineering.json                                   |
 | Genomics                                               | 28    | https://yc-oss.github.io/api/tags/genomics.json                                              |
 | Geographic Information System                          | 7     | https://yc-oss.github.io/api/tags/geographic-information-system.json                         |
@@ -347,7 +347,7 @@ API endpoint: https://yc-oss.github.io/api/meta.json
 | GovTech                                                | 55    | https://yc-oss.github.io/api/tags/govtech.json                                               |
 | GraphQL                                                | 3     | https://yc-oss.github.io/api/tags/graphql.json                                               |
 | Grocery                                                | 33    | https://yc-oss.github.io/api/tags/grocery.json                                               |
-| Hard Tech                                              | 157   | https://yc-oss.github.io/api/tags/hard-tech.json                                             |
+| Hard Tech                                              | 158   | https://yc-oss.github.io/api/tags/hard-tech.json                                             |
 | Hardware                                               | 197   | https://yc-oss.github.io/api/tags/hardware.json                                              |
 | Health & Wellness                                      | 51    | https://yc-oss.github.io/api/tags/health-and-wellness.json                                   |
 | Health Insurance                                       | 30    | https://yc-oss.github.io/api/tags/health-insurance.json                                      |
@@ -516,7 +516,7 @@ API endpoint: https://yc-oss.github.io/api/meta.json
 | Warehouse Management Tech                              | 15    | https://yc-oss.github.io/api/tags/warehouse-management-tech.json                             |
 | Weather                                                | 3     | https://yc-oss.github.io/api/tags/weather.json                                               |
 | Web Development                                        | 22    | https://yc-oss.github.io/api/tags/web-development.json                                       |
-| Women's Health                                         | 14    | https://yc-oss.github.io/api/tags/women's-health.json                                        |
+| Women's Health                                         | 15    | https://yc-oss.github.io/api/tags/women's-health.json                                        |
 | Workflow Automation                                    | 79    | https://yc-oss.github.io/api/tags/workflow-automation.json                                   |
 
 </details>

@@ -1879,7 +1879,6 @@
     "regions": [
       "United States of America",
       "Canada",
-      "America / Canada",
       "America / Canada"
     ],
     "stage": "Growth",
@@ -35379,25 +35378,25 @@
   },
   {
     "id": 30637,
-    "name": "Design Arena",
-    "slug": "design-arena",
+    "name": "Intelligence",
+    "slug": "intelligence",
     "former_names": [
       "Arcada",
       "Design Arena",
-      "Arcada"
+      "Arcada",
+      "Design Arena"
     ],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/4ac909ee76924412f3072f355a4f8129e69e1478.png",
-    "website": "https://www.designarena.ai/",
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/c94a2c6652379cfb341f31ef2027785f9b565fa0.png",
+    "website": "https://intelligence.ai/",
     "all_locations": "San Francisco, CA, USA",
     "long_description": "",
-    "one_liner": "World's largest crowdsourced benchmark for AI-generated design",
-    "team_size": 3,
+    "one_liner": "Bringing humanity to intelligence. Creators of DesignArena.",
+    "team_size": 10,
     "industry": "Consumer",
     "subindustry": "Consumer",
     "launched_at": 1753857560,
     "tags": [
       "Design",
-      "Crowdsourcing",
       "AI"
     ],
     "tags_highlighted": [],
@@ -35419,8 +35418,8 @@
     "demo_day_video_public": false,
     "app_answers": null,
     "question_answers": false,
-    "url": "https://www.ycombinator.com/companies/design-arena",
-    "api": "https://yc-oss.github.io/api/batches/summer-2025/design-arena.json"
+    "url": "https://www.ycombinator.com/companies/intelligence",
+    "api": "https://yc-oss.github.io/api/batches/summer-2025/intelligence.json"
   },
   {
     "id": 30664,
@@ -35597,8 +35596,8 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/15e87b5dae1ddc0ace7595505c49a86f51b6979a.png",
     "website": "https://epicenter.so",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "Epicenter is an ecosystem of open-source, local-first apps that share a memory. We store all your work—notes, transcripts, chat histories—in a single folder of plain text and SQLite. Every tool we build shares this memory: your text editor, personal assistant, etc.. It's open, tweakable, and yours. Grep it, open it in Obsidian, host it wherever you like. The choice is yours.\r\n\r\nOur vision is to build a personal workspace where you own your data, choose your own AI models, and replace siloed apps with open, interoperable alternatives. All while preserving authenticity and being free and open source. ❤️",
-    "one_liner": "ChatGPT's memory feature in an open, portable format",
+    "long_description": "Epicenter is an open-source framework for building and running personal software.\n\nYou can build a reading log that remembers who recommended each book, a task manager that works the way you think, or a dashboard for your own life. Write the code yourself or have a coding agent help you.\n\nYour apps and data live together in one Git repository on a computer you control. You can use them from your phone, your terminal, or an AI agent.\n\nWe're building a place where one person's software lives.",
+    "one_liner": "Build and run personal apps on your own computer.",
     "team_size": 1,
     "industry": "Consumer",
     "subindustry": "Consumer",
