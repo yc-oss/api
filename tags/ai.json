@@ -577,7 +577,7 @@
     "website": "http://www.checkr.com",
     "all_locations": "San Francisco, CA, USA",
     "long_description": "Checkr builds people infrastructure for the future of work. And we believe everyone should have a fair chance to work. That's why we've designed a faster—and fairer—way to screen job seekers. For more information on our mission and products, visit https://checkr.com.",
-    "one_liner": "People infrastructure for the future of work",
+    "one_liner": "The data platform to verify identity and credentials",
     "team_size": 800,
     "industry": "B2B",
     "subindustry": "B2B -> Human Resources",
@@ -55711,7 +55711,7 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/fff60eea85b9ade2d36bcbadce6b69ecf3141b25.png",
     "website": "https://www.getswerve.com/",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "Play stories in your own words. Swerve is AI fiction that unfolds around what you say and do.",
+    "long_description": "Play stories in your own words. Swerve is an interactive fiction app where AI characters respond to what you say and do. Explore romance, fantasy, and drama with 500,000+ community-created characters, or create your own.",
     "one_liner": "AI Chat & Stories",
     "team_size": 2,
     "industry": "Consumer",
@@ -59383,7 +59383,7 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/b0612dcacbdc26af352611e30ccd5d9b8e4dfc31.png",
     "website": "https://www.paperinstruments.com/",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "Paper Instruments trains open models for professional work. We make Ultramarine Work, an AI assistant for work built for over 130 jobs (https://www.paperinstruments.com/work), and Ultramarine 1 Flash, our open model for finance, law, consulting and operations (https://www.paperinstruments.com/models).",
+    "long_description": "Paper Instruments trains open models for professional work. We make Ultramarine Work, an AI assistant for work built for over 130 jobs (https://ultramarinework.com/), and Ultramarine 1 Flash, our open model for finance, law, consulting and operations (https://www.paperinstruments.com/models).",
     "one_liner": "Open-source frontier models for knowledge work",
     "team_size": 5,
     "industry": "B2B",
@@ -61108,7 +61108,7 @@
       "America / Canada"
     ],
     "stage": "Early",
-    "partners": "Tom",
+    "partners": "Pete",
     "app_video_public": false,
     "demo_day_video_public": false,
     "app_answers": null,
@@ -64555,23 +64555,24 @@
   },
   {
     "id": 30739,
-    "name": "Quotain",
-    "slug": "quotain",
+    "name": "Eden",
+    "slug": "edenhq",
     "former_names": [
-      "Eden"
+      "Eden",
+      "Quotain"
     ],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/37a5e96e86c6ccc42f303588c30f27f31a1fad2d.png",
-    "website": "https://quotain.com",
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/d391bd9aaa208499226fb5ea66c6b0942ce580b3.png",
+    "website": "https://www.edenhq.com/",
     "all_locations": "New York City, NY, USA",
-    "long_description": "Quotain is AI sales roleplay software for revenue teams. Reps practice the calls they need to win against AI buyers built from your playbook, CRM context, and past calls, from cold calls and discovery to negotiations, buying committees, and screen-share demos. Every session is scored against your methodology, and reps retry the exact moment that slipped. Managers see who is ready and what to coach. Try a free practice call at quotain.com.",
-    "one_liner": "AI sales roleplay built from your real deals",
+    "long_description": "Eden deploys AI for law firms, healthcare organizations, financial institutions, and aerospace and defense companies. Our engineers work with your team to find where work stalls. We build AI into the tools you already use, test it against the cases your experts find hardest, and deploy it in your cloud or on your own servers.",
+    "one_liner": "AI deployment for regulated industries",
     "team_size": 2,
     "industry": "B2B",
-    "subindustry": "B2B -> Sales",
+    "subindustry": "B2B",
     "launched_at": 1753907556,
     "tags": [
-      "Sales",
-      "Sales Enablement",
+      "B2B",
+      "Enterprise",
       "AI"
     ],
     "tags_highlighted": [],
@@ -64581,8 +64582,7 @@
     "batch": "Summer 2025",
     "status": "Active",
     "industries": [
-      "B2B",
-      "Sales"
+      "B2B"
     ],
     "regions": [
       "United States of America",
@@ -64594,8 +64594,8 @@
     "demo_day_video_public": false,
     "app_answers": null,
     "question_answers": false,
-    "url": "https://www.ycombinator.com/companies/quotain",
-    "api": "https://yc-oss.github.io/api/batches/summer-2025/quotain.json"
+    "url": "https://www.ycombinator.com/companies/edenhq",
+    "api": "https://yc-oss.github.io/api/batches/summer-2025/edenhq.json"
   },
   {
     "id": 30744,
@@ -68303,8 +68303,8 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/7d6cf9656ff81c358bc8acc1f8b0221e2f963a06.png",
     "website": "https://metorial.com",
     "all_locations": "Vienna, Vienna, Austria; Remote",
-    "long_description": "Metorial is the open-source MCP gateway and AI control plane for AI enablement. Your team logs in once with SSO and gets the MCP servers and Skills their role allows, in whatever AI client they use. Every tool call is logged.\r\n\r\nCompanies use it to roll out Claude or Cursor across the whole company, share Skills between engineers and non-technical teams, give internal agents scoped access, find and block shadow AI, and pass customer security reviews. Teams building agents into their own product use the same 1,000+ integrations with per-user OAuth through one SDK, as an open-source alternative to Composio.\r\n\r\n~4,000 GitHub stars across our repos. SOC 2, GDPR, BAAs and on-prem available. Trusted by companies such as Tractive (at Bending Spoons), Super.com, Moonfire and Crunched.",
-    "one_liner": "Open-source MCP gateway for AI enablement: MCP servers and Skills for…",
+    "long_description": "Metorial is the MCP gateway and AI control plane for AI enablement, built on the Model Context Protocol (MCP). Your team logs in once with SSO and gets the MCP servers and Claude Skills their role allows, in whatever AI client they use. Every tool call goes into audit logs. LLM token usage and AI costs are tracked per user and team.\n\nCompanies use it to:\n- Roll out Claude or Cursor across the whole company\n- Share Skills between engineers and non-technical teams\n- Give internal agents scoped permissions\n- Find and block shadow AI\n- Handle AI governance and MCP security, and pass customer security reviews\n\nTeams building agents into their own product get the same platform: 1,000+ integrations for AI agents, per-user OAuth and managed MCP hosting, all through one SDK. It's an alternative to Composio.\n\n3.8k GitHub stars, and our MCP registry is open. SOC 2, GDPR, BAAs and on-prem available. Used by Tractive (at Bending Spoons), Super.com, Moonfire and Crunched.",
+    "one_liner": "MCP gateway and AI control plane: MCP servers, Claude Skills and AI…",
     "team_size": 4,
     "industry": "B2B",
     "subindustry": "B2B",
@@ -69371,8 +69371,8 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/8fd9b0c5942ea44ee3ac2c2d8bb900901501cd22.png",
     "website": "https://www.haladir.com/",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "Haladir builds advanced AI decision intelligence systems for logistics. Our systems are built for warehousing, fulfillment and transportation operations, deciding with AI and optimization solvers what happens today and what changes over time, from one site to the whole network. Today's AI brought intelligence. The next frontier is judgement.",
-    "one_liner": "Operational Intelligence for Global Logistics",
+    "long_description": "Haladir builds Nomos, the AI system that plans, optimizes, and executes operational decisions across warehousing, fulfillment, transportation, and broader logistics. We sit on top of your existing management systems and turn their data into decisions across operational planning and execution. Every decision serves one mission: to help the physical economy build and move ambitious things again.",
+    "one_liner": "Deploying Frontier AI Into the Core of Global Logistics",
     "team_size": 4,
     "industry": "B2B",
     "subindustry": "B2B -> Supply Chain and Logistics",
@@ -73894,6 +73894,50 @@
     "api": "https://yc-oss.github.io/api/batches/spring-2026/armature.json"
   },
   {
+    "id": 31472,
+    "name": "Wato",
+    "slug": "wato",
+    "former_names": [],
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/8a0fda3e03dbdf2968a5299c0170999587d03c6a.png",
+    "website": "https://www.watolabs.com/",
+    "all_locations": "San Francisco, CA, USA",
+    "long_description": "Wato is a research lab teaching AI agents to do real infrastructure work, starting with cybersecurity, networking and software engineering. We partner with the companies whose platforms that work runs on and with the labs training the models, building the environments and benchmarks that connect the two.",
+    "one_liner": "Lab building environments and models for real infrastructure work",
+    "team_size": 2,
+    "industry": "B2B",
+    "subindustry": "B2B -> Infrastructure",
+    "launched_at": 1779059409,
+    "tags": [
+      "Next-gen Network Security",
+      "Security",
+      "Open Source",
+      "Infrastructure",
+      "AI"
+    ],
+    "tags_highlighted": [],
+    "top_company": false,
+    "isHiring": false,
+    "nonprofit": false,
+    "batch": "Spring 2026",
+    "status": "Active",
+    "industries": [
+      "B2B",
+      "Infrastructure"
+    ],
+    "regions": [
+      "United States of America",
+      "America / Canada"
+    ],
+    "stage": "Early",
+    "partners": "Nicolas",
+    "app_video_public": false,
+    "demo_day_video_public": false,
+    "app_answers": null,
+    "question_answers": false,
+    "url": "https://www.ycombinator.com/companies/wato",
+    "api": "https://yc-oss.github.io/api/batches/spring-2026/wato.json"
+  },
+  {
     "id": 31480,
     "name": "Current",
     "slug": "current",
@@ -74561,8 +74605,8 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/ff9ff8e9954b9ef735ba6d947c3a427df77bd519.png",
     "website": "https://www.rightnowai.co",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "Bring any Hugging Face model, open or your own. Our system automatically tunes it down to the GPU kernel and hosts it at full speed on private GPUs reserved for your company, with zero data retention. You test every model at your own load before you pay, and we migrate a production model within a day",
-    "one_liner": "Automated GPU kernel tuning and hosting for any AI model",
+    "long_description": "Bring any Hugging Face model. Our system automatically tunes it down to the GPU kernel for the GPUs you run it on, measures it against the stock engine, and gives you the optimized model to serve on your own GPUs, with the same outputs.",
+    "one_liner": "GPU kernel optimization for any Hugging Face model",
     "team_size": 2,
     "industry": "B2B",
     "subindustry": "B2B -> Infrastructure",
@@ -85962,7 +86006,7 @@
       "Plyxl",
       "PLYXL"
     ],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/f65701b7b3ec652f67244e65092f71115afeeba0.png",
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/dd36d97345ac8468902deb517be97763b3be58ec.png",
     "website": "https://plyxl.com/",
     "all_locations": "San Francisco, CA, USA",
     "long_description": "Most small manufacturers run on spreadsheets because off the shelf ERPs don't fit how they work and take months to implement. Plyxl builds each company its own ERP from its real data and workflows, live in weeks for a fraction of the cost.",

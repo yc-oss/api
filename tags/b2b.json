@@ -29032,7 +29032,7 @@
     ],
     "tags_highlighted": [],
     "top_company": false,
-    "isHiring": false,
+    "isHiring": true,
     "nonprofit": false,
     "batch": "Winter 2023",
     "status": "Active",
@@ -45954,6 +45954,50 @@
     "api": "https://yc-oss.github.io/api/batches/summer-2026/os3.json"
   },
   {
+    "id": 30739,
+    "name": "Eden",
+    "slug": "edenhq",
+    "former_names": [
+      "Eden",
+      "Quotain"
+    ],
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/d391bd9aaa208499226fb5ea66c6b0942ce580b3.png",
+    "website": "https://www.edenhq.com/",
+    "all_locations": "New York City, NY, USA",
+    "long_description": "Eden deploys AI for law firms, healthcare organizations, financial institutions, and aerospace and defense companies. Our engineers work with your team to find where work stalls. We build AI into the tools you already use, test it against the cases your experts find hardest, and deploy it in your cloud or on your own servers.",
+    "one_liner": "AI deployment for regulated industries",
+    "team_size": 2,
+    "industry": "B2B",
+    "subindustry": "B2B",
+    "launched_at": 1753907556,
+    "tags": [
+      "B2B",
+      "Enterprise",
+      "AI"
+    ],
+    "tags_highlighted": [],
+    "top_company": false,
+    "isHiring": false,
+    "nonprofit": false,
+    "batch": "Summer 2025",
+    "status": "Active",
+    "industries": [
+      "B2B"
+    ],
+    "regions": [
+      "United States of America",
+      "America / Canada"
+    ],
+    "stage": "Early",
+    "partners": "Jared",
+    "app_video_public": false,
+    "demo_day_video_public": false,
+    "app_answers": null,
+    "question_answers": false,
+    "url": "https://www.ycombinator.com/companies/edenhq",
+    "api": "https://yc-oss.github.io/api/batches/summer-2025/edenhq.json"
+  },
+  {
     "id": 30741,
     "name": "F4 Industries",
     "slug": "f4-industries",
@@ -47543,8 +47587,8 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/7d6cf9656ff81c358bc8acc1f8b0221e2f963a06.png",
     "website": "https://metorial.com",
     "all_locations": "Vienna, Vienna, Austria; Remote",
-    "long_description": "Metorial is the open-source MCP gateway and AI control plane for AI enablement. Your team logs in once with SSO and gets the MCP servers and Skills their role allows, in whatever AI client they use. Every tool call is logged.\r\n\r\nCompanies use it to roll out Claude or Cursor across the whole company, share Skills between engineers and non-technical teams, give internal agents scoped access, find and block shadow AI, and pass customer security reviews. Teams building agents into their own product use the same 1,000+ integrations with per-user OAuth through one SDK, as an open-source alternative to Composio.\r\n\r\n~4,000 GitHub stars across our repos. SOC 2, GDPR, BAAs and on-prem available. Trusted by companies such as Tractive (at Bending Spoons), Super.com, Moonfire and Crunched.",
-    "one_liner": "Open-source MCP gateway for AI enablement: MCP servers and Skills for…",
+    "long_description": "Metorial is the MCP gateway and AI control plane for AI enablement, built on the Model Context Protocol (MCP). Your team logs in once with SSO and gets the MCP servers and Claude Skills their role allows, in whatever AI client they use. Every tool call goes into audit logs. LLM token usage and AI costs are tracked per user and team.\n\nCompanies use it to:\n- Roll out Claude or Cursor across the whole company\n- Share Skills between engineers and non-technical teams\n- Give internal agents scoped permissions\n- Find and block shadow AI\n- Handle AI governance and MCP security, and pass customer security reviews\n\nTeams building agents into their own product get the same platform: 1,000+ integrations for AI agents, per-user OAuth and managed MCP hosting, all through one SDK. It's an alternative to Composio.\n\n3.8k GitHub stars, and our MCP registry is open. SOC 2, GDPR, BAAs and on-prem available. Used by Tractive (at Bending Spoons), Super.com, Moonfire and Crunched.",
+    "one_liner": "MCP gateway and AI control plane: MCP servers, Claude Skills and AI…",
     "team_size": 4,
     "industry": "B2B",
     "subindustry": "B2B",
@@ -53161,7 +53205,7 @@
       "Plyxl",
       "PLYXL"
     ],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/f65701b7b3ec652f67244e65092f71115afeeba0.png",
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/dd36d97345ac8468902deb517be97763b3be58ec.png",
     "website": "https://plyxl.com/",
     "all_locations": "San Francisco, CA, USA",
     "long_description": "Most small manufacturers run on spreadsheets because off the shelf ERPs don't fit how they work and take months to implement. Plyxl builds each company its own ERP from its real data and workflows, live in weeks for a fraction of the cost.",
