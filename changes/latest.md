@@ -1,97 +1,152 @@
-# YC company changes for 2026-12-13
+# YC company changes for 2026-12-14
 
 - Previous total: 6416
-- Current total: 6416
-- Added: 0
+- Current total: 6417
+- Added: 1
 - Removed: 0
-- Updated: 17
+- Updated: 28
+
+## Added companies
+
+- [Sculpta](https://www.ycombinator.com/companies/sculpta) (Winter 2027 — Ground truth biological training data)
 
 ## Updated companies
 
-### [Checkr](https://www.ycombinator.com/companies/checkr)
+### [Goodybag](https://www.ycombinator.com/companies/goodybag)
 
-- `one_liner`: People infrastructure for the future of work → The data platform to verify identity and credentials
+- `small_logo_thumb_url`: /company/thumb/missing.png → https://bookface-images.s3.amazonaws.com/small_logos/6c552141b451ea3d90e7c16a9b391783be35d37c.png
 
-### [Nourish](https://www.ycombinator.com/companies/nourish)
+### [CocuSocial](https://www.ycombinator.com/companies/cocusocial)
 
-- `long_description`: Nourish is solving America's healthcare crisis by helping people eat better. We connect chronic condition patients with a Registered Dietitian via telehealth... → Nourish is solving America's healthcare crisis by making healthy living easy. We combine a personalized care team and technology to treat chronic disease.
-- `one_liner`: Telehealth dietitians covered by insurance → Virtual lifestyle medicine practice
-- `team_size`: 250 → 400
+- `regions`: ["Canada","United States of America","America / Canada","America / Canada","Remote","Fully Remote"] → ["Canada","United States of America","America / Canada","Remote","Fully Remote"]
+
+### [AccioJob](https://www.ycombinator.com/companies/acciojob)
+
+- `isHiring`: true → false
+
+### [Nephrogen](https://www.ycombinator.com/companies/nephrogen)
+
+- `all_locations`: New York City, NY, USA → Philadelphia, PA, USA
 
 ### [Recover](https://www.ycombinator.com/companies/recover)
 
-- `stage`: Early → Growth
+- `stage`: Growth → Early
 
-### [Miracle](https://www.ycombinator.com/companies/miracle)
+### [ODWEN](https://www.ycombinator.com/companies/odwen)
+
+- `all_locations`: Delhi, DL, India → Hyderabad, Telangana, India; Delhi, DL, India
+
+### [MindFi](https://www.ycombinator.com/companies/mindfi)
+
+- `long_description`: MindFi is an app that reduces burnout and improves mental health for employees. We sell to companies in Asia such as Deutsche Bank, KPMG, PatSnap, Visa. The ... → MindFi is a global Employee Assistance Program (EAP) and workplace mental health platform that helps companies provide therapy and coaching to employees in o...
+- `one_liner`: Transforming Mental Health for Corporate Asia → A modern mental health platform for global and distributed teams
+- `tags`: ["Machine Learning","Mental Health Tech","B2B","HR Tech","Health & Wellness"] → ["Mental Health Tech","B2B","HR Tech","Health & Wellness","AI"]
+
+### [Squire.ai](https://www.ycombinator.com/companies/squire-ai)
+
+- `regions`: ["United States of America","Canada","America / Canada","America / Canada","Remote","Partly Remote"] → ["United States of America","Canada","America / Canada","Remote","Partly Remote"]
+
+### [Rollstack](https://www.ycombinator.com/companies/rollstack-2)
+
+- `long_description`: At Rollstack, we are revolutionizing the way businesses share and communicate data and insights. Organizations worldwide rely on slide decks and documents to... → At Rollstack, we are building the AI presentation platform for business reporting. Organizations worldwide rely on slide decks to make their most important d...
+- `one_liner`: Automate data-driven slide decks and documents with AI → The AI presentation platform for business reporting
+- `stage`: Growth → Early
+- `team_size`: 30 → 25
+
+### [rex.fit](https://www.ycombinator.com/companies/rex-fit)
+
+- `all_locations`: San Francisco, CA, USA → Uster, ZH, Switzerland
+- `regions`: ["United States of America","America / Canada"] → ["Switzerland","Europe"]
+
+### [Modulari-T](https://www.ycombinator.com/companies/modulari-t)
+
+- `regions`: ["Canada","United States of America","America / Canada","America / Canada"] → ["Canada","United States of America","America / Canada"]
+
+### [Docsum](https://www.ycombinator.com/companies/docsum)
+
+- `one_liner`: AI contract repository → AI Legal Intelligence Platform
+- `team_size`: 4 → 6
+
+### [Outset](https://www.ycombinator.com/companies/outset)
+
+- `long_description`: Outset offers AI-powered user interviews to conduct qualitative research. Traditional surveys are fast but lack depth while live interviews produce high qual... → Outset is the AI-native customer understanding platform connecting research, customer experience, and human simulations. Outset scales customer insight throu...
+- `one_liner`: AI-powered user interviews → The AI platform for understanding and simulating customers
+
+### [Bretton AI](https://www.ycombinator.com/companies/bretton-ai)
+
+- `long_description`: Bretton runs AI-native operations for the financial back office. OCC, Fed and FDIC regulated banks use Bretton to run compliance, risk, fraud operations on o... → Bretton helps financial institutions own and deploy frontier intelligence. Our platform combines AI agents, continuous evaluation and model training so that ...
+- `one_liner`: AI-native operations for the banks → Frontier AI for Financial Services
+- `team_size`: 34 → 55
+
+### [Opensteer](https://www.ycombinator.com/companies/opensteer)
+
+- `all_locations`: Los Angeles, CA, USA; Remote → New York City, NY, USA; Remote
+
+### [Axal](https://www.ycombinator.com/companies/axal)
 
 - `isHiring`: false → true
 
-### [HappyRobot](https://www.ycombinator.com/companies/happyrobot)
+### [Wardstone](https://www.ycombinator.com/companies/wardstone)
 
-- `one_liner`: Intelligence that runs your operations. → Putting AI agents to work across enterprises
+- `industries`: ["Industrials","Aviation and Space"] → ["Industrials","Defense"]
+- `subindustry`: Industrials -> Aviation and Space → Industrials -> Defense
+- `team_size`: 8 → 15
 
-### [Swerve](https://www.ycombinator.com/companies/swerve)
+### [Rovi Health](https://www.ycombinator.com/companies/rovi-health)
 
-- `long_description`: Play stories in your own words. Swerve is AI fiction that unfolds around what you say and do. → Play stories in your own words. Swerve is an interactive fiction app where AI characters respond to what you say and do. Explore romance, fantasy, and drama ...
+- `long_description`: We deliver high-quality, cost-effective healthcare to employees through text. Employers cut 10–20% of healthcare spend. Employees get concierge care that imp... → Rovi is the clinical intelligence layer for employer health plans. Two in-network doctors can differ widely in cost and quality, yet members pay the same cop...
+- `one_liner`: AI healthcare concierge for employees → Clinical intelligence for employer health plans
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/854d5ebc9419a8974e7acf5bf13e395923c740a6.png → https://bookface-images.s3.amazonaws.com/small_logos/a4aaf08376fbaceb069d9260ccfba1cf7812c154.png
+- `team_size`: 3 → 10
 
-### [Valkai](https://www.ycombinator.com/companies/valkai)
+### [Ventura](https://www.ycombinator.com/companies/ventura)
 
-- `one_liner`: Valkai is an AI-powered workspace designed for life sciences teams → Valkai builds agent systems for the life sciences
+- `team_size`: 2 → 7
 
-### [Paper Instruments](https://www.ycombinator.com/companies/paper-instruments)
+### [Prana](https://www.ycombinator.com/companies/prana-health)
 
-- `long_description`: Paper Instruments trains open models for professional work. We make Ultramarine Work, an AI assistant for work built for over 130 jobs (https://www.paperinst... → Paper Instruments trains open models for professional work. We make Ultramarine Work, an AI assistant for work built for over 130 jobs (https://ultramarinewo...
+- `long_description`: Prana replaces the reactive, 15-minute annual physical with continuous, proactive care. We connect to your medical records and wearables to watch for "clinic... → We’re building Prana to give people one place to turn for care, from the first question about a symptom to finding out whether a treatment worked. Patients c...
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/c6fd6b3bc7fb91c70acd850ce7a537f0e519187f.png → https://bookface-images.s3.amazonaws.com/small_logos/03b1e4c36196a5eff300db8a344a7bcd32303a5e.png
+- `team_size`: 4 → 7
 
-### [Linewise](https://www.ycombinator.com/companies/linewise)
+### [Traverse](https://www.ycombinator.com/companies/traverse)
 
-- `partners`: Tom → Pete
+- `team_size`: 1 → 2
 
-### [Eden](https://www.ycombinator.com/companies/edenhq)
+### [Standard Signal](https://www.ycombinator.com/companies/standard-signal)
 
-- `api`: https://yc-oss.github.io/api/batches/summer-2025/quotain.json → https://yc-oss.github.io/api/batches/summer-2025/edenhq.json
-- `former_names`: ["Eden"] → ["Eden","Quotain"]
-- `industries`: ["B2B","Sales"] → ["B2B"]
-- `long_description`: Quotain is AI sales roleplay software for revenue teams. Reps practice the calls they need to win against AI buyers built from your playbook, CRM context, an... → Eden deploys AI for law firms, healthcare organizations, financial institutions, and aerospace and defense companies. Our engineers work with your team to fi...
-- `name`: Quotain → Eden
-- `one_liner`: AI sales roleplay built from your real deals → AI deployment for regulated industries
-- `slug`: quotain → edenhq
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/37a5e96e86c6ccc42f303588c30f27f31a1fad2d.png → https://bookface-images.s3.amazonaws.com/small_logos/d391bd9aaa208499226fb5ea66c6b0942ce580b3.png
-- `subindustry`: B2B -> Sales → B2B
-- `tags`: ["Sales","Sales Enablement","AI"] → ["B2B","Enterprise","AI"]
-- `url`: https://www.ycombinator.com/companies/quotain → https://www.ycombinator.com/companies/edenhq
-- `website`: https://quotain.com → https://www.edenhq.com/
+- `one_liner`: Quant hedge fund where AI researches and executes every trade… → Quant hedge fund where AI researches and executes every trade.
+- `tags`: ["Generative AI","Reinforcement Learning","Finance","Trading","AI"] → ["Reinforcement Learning","Finance","Investing","Trading","AI"]
 
-### [Metorial](https://www.ycombinator.com/companies/metorial)
+### [Graphify Labs](https://www.ycombinator.com/companies/graphify-labs)
 
-- `long_description`: Metorial is the open-source MCP gateway and AI control plane for AI enablement. Your team logs in once with SSO and gets the MCP servers and Skills their rol... → Metorial is the MCP gateway and AI control plane for AI enablement, built on the Model Context Protocol (MCP). Your team logs in once with SSO and gets the M...
-- `one_liner`: Open-source MCP gateway for AI enablement: MCP servers and Skills for… → MCP gateway and AI control plane: MCP servers, Claude Skills and AI…
+- `all_locations`: San Francisco, CA, USA → London, England, United Kingdom
+- `regions`: ["United States of America","America / Canada","Remote","Partly Remote"] → ["United Kingdom","Europe","Remote","Partly Remote"]
 
-### [Haladir](https://www.ycombinator.com/companies/haladir)
+### [Tracer](https://www.ycombinator.com/companies/tracer)
 
-- `long_description`: Haladir builds advanced AI decision intelligence systems for logistics. Our systems are built for warehousing, fulfillment and transportation operations, dec... → Haladir builds Nomos, the AI system that plans, optimizes, and executes operational decisions across warehousing, fulfillment, transportation, and broader lo...
-- `one_liner`: Operational Intelligence for Global Logistics → Deploying Frontier AI Into the Core of Global Logistics
+- `all_locations`: San Francisco, CA, USA → San Francisco, CA, USA; Remote
+- `long_description`: Tracer is an AI research lab building more capable and efficient AI through model coordination. We research adaptive inference, ensembling, and systems in wh... → Tracer is an independent AI research lab building the next generation of post-training technology. Our research focuses on capability transfer, knowledge dis...
+- `one_liner`: Combining open-source AI models for better answers at lower cost → Building the next generation of post-training technology
+- `regions`: ["United States of America","America / Canada"] → ["United States of America","America / Canada","Remote","Fully Remote"]
 
-### [Wato](https://www.ycombinator.com/companies/wato)
+### [Nitroduck](https://www.ycombinator.com/companies/nitroduck)
 
-- `long_description`: Wato gives AI agents shared memory, reusable workflows, connected tools, and living artifacts so work compounds across a team instead of disappearing into ch... → Wato is a research lab teaching AI agents to do real infrastructure work, starting with cybersecurity, networking and software engineering. We partner with t...
-- `one_liner`: The control point for AI agents at work. → Lab building environments and models for real infrastructure work
-- `tags`: [] → ["Next-gen Network Security","Security","Open Source","Infrastructure","AI"]
+- `all_locations`: Brno, South Moravian Region, Czechia → San Francisco, CA, USA
+- `regions`: ["Czechia","Europe"] → ["United States of America","America / Canada"]
 
-### [RightNow](https://www.ycombinator.com/companies/rightnow)
+### [Munito AI](https://www.ycombinator.com/companies/munito-ai)
 
-- `long_description`: Bring any Hugging Face model, open or your own. Our system automatically tunes it down to the GPU kernel and hosts it at full speed on private GPUs reserved ... → Bring any Hugging Face model. Our system automatically tunes it down to the GPU kernel for the GPUs you run it on, measures it against the stock engine, and ...
-- `one_liner`: Automated GPU kernel tuning and hosting for any AI model → GPU kernel optimization for any Hugging Face model
+- `all_locations`: Paris, Île-de-France, France; Remote → San Francisco, CA, USA; Remote
+- `regions`: ["France","Europe","Remote","Fully Remote"] → ["United States of America","America / Canada","Remote","Fully Remote"]
 
-### [Taan.ai](https://www.ycombinator.com/companies/taanai)
+### [Ascenix](https://www.ycombinator.com/companies/ascenix)
 
-- `tags`: ["Generative AI"] → ["Generative AI","Music","Infrastructure"]
-- `team_size`: 0 → 5
+- `all_locations`: Toronto, ON, Canada → San Francisco, CA, USA
+- `regions`: ["Canada","America / Canada"] → ["United States of America","America / Canada"]
 
-### [Archangel Health](https://www.ycombinator.com/companies/archangel-health)
+### [Infinilearn](https://www.ycombinator.com/companies/infinilearn)
 
-- `tags`: ["Health Tech"] → ["Machine Learning","Reinforcement Learning","Health Tech","Healthcare","Data Labeling"]
-
-### [Plyxl](https://www.ycombinator.com/companies/plyxl)
-
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/f65701b7b3ec652f67244e65092f71115afeeba0.png → https://bookface-images.s3.amazonaws.com/small_logos/dd36d97345ac8468902deb517be97763b3be58ec.png
+- `long_description`: Infinilearn is a retro-style math RPG for grades 3-9. Explore a story-driven world, battle monsters using math, and progress through an epic adventure. How i... → Infinilearn is a retro-style math RPG for grades 2-9. Explore a story-driven world, battle monsters using math, and progress through an epic adventure. How i...
+- `one_liner`: Infinilearn is a math RPG for 3rd–9th graders. → Infinilearn is a math RPG for 2nd–9th graders.
 
