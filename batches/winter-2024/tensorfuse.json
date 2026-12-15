@@ -4,33 +4,41 @@
   "slug": "tensorfuse",
   "former_names": [
     "10K",
-    "TensorFuse"
+    "TensorFuse",
+    "Tensorfuse",
+    "Whip"
   ],
-  "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/2bef07502fc1183c53ca01386fbdf17f2db71ba2.png",
-  "website": "https://www.tensorfuse.io/",
+  "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/179dd2b4b95fea4caeb4b10b756ce196f2672ac5.png",
+  "website": "https://tensorfuse.io/",
   "all_locations": "San Francisco, CA, USA",
-  "long_description": "Tensorfuse helps you run fast, scalable AI inference in your own AWS account. Run any model, use any inference server (vLLM, TensorRT, Dynamo) and get ready to scale your AI inference to 1000s of users - all set up in under 60 mins\r\n\r\nJust bring:\r\n1. Your code and env as Dockerfile\r\n2. Your AWS account with GPU capacity\r\n\r\nWe handle the rest—deploying, managing, and autoscaling your GPU containers on production-grade infrastructure. ",
-  "one_liner": "Run serverless GPUs on your own cloud",
-  "team_size": 2,
+  "long_description": "Tensorfuse builds agent swarms that hill-climb hard problems in science and R&D. Hundreds or thousands of AI agents work in parallel on one problem, like a GPU kernel, a maths proof or an engineering design, and a check scores every attempt so the swarm keeps what works and builds on it.\r\n\r\nSwarms can try thousands of ideas overnight, learn from each other's results, and in the last year they have found faster GPU kernels and proved open maths results. We think this is an early paradigm and a new scaling law for inference: on the right problem, more agents and more compute give a better result.\r\n\r\nWe want to partner with researchers and industry teams who have a problem with a fixed metric that they need to push further. We'll work alongside you to swarmaxx on your hardest business problems",
+  "one_liner": "Agent swarms for hill-climbing science and R&D problems",
+  "team_size": 6,
   "industry": "B2B",
-  "subindustry": "B2B -> Engineering, Product and Design",
+  "subindustry": "B2B -> Infrastructure",
   "launched_at": 1708013970,
-  "tags": [],
+  "tags": [
+    "Infrastructure",
+    "AI"
+  ],
   "tags_highlighted": [],
   "top_company": false,
-  "isHiring": true,
+  "isHiring": false,
   "nonprofit": false,
   "batch": "Winter 2024",
   "status": "Active",
   "industries": [
     "B2B",
-    "Engineering, Product and Design"
+    "Infrastructure"
   ],
   "regions": [
     "United States of America",
-    "America / Canada"
+    "America / Canada",
+    "Remote",
+    "Partly Remote"
   ],
   "stage": "Early",
+  "partners": "Tom",
   "app_video_public": false,
   "demo_day_video_public": false,
   "app_answers": null,

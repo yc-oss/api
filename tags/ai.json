@@ -7070,7 +7070,7 @@
     ],
     "tags_highlighted": [],
     "top_company": false,
-    "isHiring": true,
+    "isHiring": false,
     "nonprofit": false,
     "batch": "Winter 2019",
     "status": "Active",
@@ -13309,6 +13309,56 @@
     "api": "https://yc-oss.github.io/api/batches/winter-2021/datrics.json"
   },
   {
+    "id": 22983,
+    "name": "Flowmingo",
+    "slug": "flowmingo",
+    "former_names": [
+      "Princep Pte Ltd.",
+      "Homebase"
+    ],
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/dbe69802647a00dd3a26f28417de31d3ca744e23.png",
+    "website": "https://flowmingo.ai/",
+    "all_locations": "Singapore, Singapore; Ho Chi Minh City, Vietnam",
+    "long_description": "Flowmingo is a powerful AI hiring platform with a Free Forever Plan. Built for BPOs, recruitment agencies, staffing firms, and high-volume hiring teams, Flowmingo powers the entire recruitment lifecycle, from talent sourcing and applicant tracking to AI-powered assessments and hiring automation. Backed by Y Combinator and Antler, and supported by NVIDIA Inception, Google Cloud, and Microsoft, Flowmingo is trusted by 4,000+ recruiting teams assessing 1M+ candidates annually across 60+ languages.\r\n\r\nIts AI Interviewer leads: each applicant interviews in their own time, and the recruiter gets the recording, the transcript and a report scored against their own criteria, with unlimited AI interviews on every plan.",
+    "one_liner": "Free yet powerful AI interviewer & ATS that comes with free candidates",
+    "team_size": 20,
+    "industry": "B2B",
+    "subindustry": "B2B -> Recruiting and Talent",
+    "launched_at": 1614618857,
+    "tags": [
+      "SaaS",
+      "B2B",
+      "Recruiting",
+      "HR Tech",
+      "AI"
+    ],
+    "tags_highlighted": [],
+    "top_company": false,
+    "isHiring": true,
+    "nonprofit": false,
+    "batch": "Winter 2021",
+    "status": "Active",
+    "industries": [
+      "B2B",
+      "Recruiting and Talent"
+    ],
+    "regions": [
+      "Singapore",
+      "Vietnam",
+      "Southeast Asia",
+      "Remote",
+      "Partly Remote"
+    ],
+    "stage": "Early",
+    "partners": "Unspecified",
+    "app_video_public": false,
+    "demo_day_video_public": false,
+    "app_answers": null,
+    "question_answers": true,
+    "url": "https://www.ycombinator.com/companies/flowmingo",
+    "api": "https://yc-oss.github.io/api/batches/winter-2021/flowmingo.json"
+  },
+  {
     "id": 23000,
     "name": "Nimbus",
     "slug": "nimbus-3",
@@ -16278,7 +16328,7 @@
     ],
     "tags_highlighted": [],
     "top_company": false,
-    "isHiring": true,
+    "isHiring": false,
     "nonprofit": false,
     "batch": "Summer 2021",
     "status": "Active",
@@ -22538,7 +22588,7 @@
     "isHiring": false,
     "nonprofit": false,
     "batch": "Winter 2022",
-    "status": "Active",
+    "status": "Inactive",
     "industries": [
       "Fintech",
       "Asset Management"
@@ -24115,7 +24165,7 @@
     "isHiring": false,
     "nonprofit": false,
     "batch": "Summer 2022",
-    "status": "Active",
+    "status": "Inactive",
     "industries": [
       "B2B",
       "Sales"
@@ -27685,7 +27735,7 @@
       "Remote",
       "Fully Remote"
     ],
-    "stage": "Early",
+    "stage": "Growth",
     "partners": "Tom",
     "app_video_public": false,
     "demo_day_video_public": false,
@@ -27767,7 +27817,7 @@
     ],
     "tags_highlighted": [],
     "top_company": false,
-    "isHiring": false,
+    "isHiring": true,
     "nonprofit": false,
     "batch": "Winter 2023",
     "status": "Active",
@@ -28902,25 +28952,23 @@
     "former_names": [
       "Buildt"
     ],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/4e00745e7a3c3ee63862572e35ef2d37f8197af5.png",
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/6c9b95b543b97267492096cd80d7e86a7c524d05.png",
     "website": "http://www.cosine.sh",
     "all_locations": "London, England, United Kingdom",
-    "long_description": "Cosine is a fully agentic SWE that allows you to instantly work on every single ticket at once, asynchronously. ",
-    "one_liner": "Fully Agentic SWE",
-    "team_size": 12,
+    "long_description": "\r\nCosine is a UK-based AI research lab building advanced models and secure AI systems for organisations where capability, security, and control matter most.\r\n\r\nOur models and agents support research, document and data analysis, and software engineering. We specialise in air-gapped AI, bringing models, software, and local compute together so organisations can run AI within their own infrastructure and keep sensitive work inside controlled environments.\r\n\r\nWe are developing Lumen Sovereign, a family of sovereign frontier AI models for regulated industries, using compute awarded through the UK Government’s AI Research Resource and training on Isambard-AI. Lumen Sovereign is being designed for critical work across defence, government, financial services, healthcare, and critical national infrastructure.\r\n\r\nBuilding on our roots in autonomous software engineering, we also develop specialised solutions for niche and legacy programming languages, and help organisations adapt models to their own data, workflows, and operational requirements.\r\n",
+    "one_liner": "Sovereign AI models and agents for regulated industries",
+    "team_size": 35,
     "industry": "B2B",
     "subindustry": "B2B",
     "launched_at": 1670878872,
     "tags": [
-      "Developer Tools",
       "Generative AI",
       "Machine Learning",
-      "NLP",
       "AI"
     ],
     "tags_highlighted": [],
     "top_company": false,
-    "isHiring": true,
+    "isHiring": false,
     "nonprofit": false,
     "batch": "Winter 2023",
     "status": "Active",
@@ -28929,14 +28977,12 @@
     ],
     "regions": [
       "United Kingdom",
-      "Europe",
-      "Remote",
-      "Partly Remote"
+      "Europe"
     ],
     "stage": "Early",
     "partners": "Tom",
     "app_video_public": false,
-    "demo_day_video_public": true,
+    "demo_day_video_public": false,
     "app_answers": null,
     "question_answers": false,
     "url": "https://www.ycombinator.com/companies/cosine",
@@ -32159,30 +32205,29 @@
   },
   {
     "id": 28744,
-    "name": "Reworkd",
-    "slug": "reworkd",
+    "name": "Docket",
+    "slug": "docket-2",
     "former_names": [
       "Reworkd",
-      "Reworkd AI"
+      "Reworkd AI",
+      "Reworkd"
     ],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/b0530c04819d4d4e9f06ad3bb6fed6b85f152baf.png",
-    "website": "https://reworkd.ai",
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/2b4a23a8b8faf14c756369b5ba1634b5f3724a3f.png",
+    "website": "",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "At Reworkd, we're working on multimodal LLM agents that serve as the simplest way to extract web data at scale. Customers come to us with lists of 100s to 1000s of websites along with a data schema. Our agents traverse these websites, understand their structure, and generate code to extract data from them.\r\n\r\nWe've been working on LLM agents since their inception and have received over 30k stars on GitHub and 1M+ users across previous agent products. If you're interested in our pilot program, shoot us an email!",
-    "one_liner": "The simplest way to extract web data at scale",
+    "long_description": "",
+    "one_liner": "",
     "team_size": 1,
     "industry": "B2B",
     "subindustry": "B2B",
     "launched_at": 1686444973,
     "tags": [
-      "Generative AI",
       "B2B",
-      "Open Source",
       "AI"
     ],
     "tags_highlighted": [],
     "top_company": false,
-    "isHiring": false,
+    "isHiring": true,
     "nonprofit": false,
     "batch": "Summer 2023",
     "status": "Active",
@@ -32199,8 +32244,8 @@
     "demo_day_video_public": false,
     "app_answers": null,
     "question_answers": false,
-    "url": "https://www.ycombinator.com/companies/reworkd",
-    "api": "https://yc-oss.github.io/api/batches/summer-2023/reworkd.json"
+    "url": "https://www.ycombinator.com/companies/docket-2",
+    "api": "https://yc-oss.github.io/api/batches/summer-2023/docket-2.json"
   },
   {
     "id": 28759,
@@ -32684,7 +32729,7 @@
     ],
     "tags_highlighted": [],
     "top_company": false,
-    "isHiring": true,
+    "isHiring": false,
     "nonprofit": false,
     "batch": "Summer 2023",
     "status": "Active",
@@ -33102,7 +33147,7 @@
     "isHiring": false,
     "nonprofit": false,
     "batch": "Summer 2023",
-    "status": "Active",
+    "status": "Inactive",
     "industries": [
       "B2B",
       "Engineering, Product and Design"
@@ -36604,7 +36649,7 @@
     "isHiring": false,
     "nonprofit": false,
     "batch": "Summer 2023",
-    "status": "Active",
+    "status": "Inactive",
     "industries": [
       "B2B",
       "Engineering, Product and Design"
@@ -41862,25 +41907,25 @@
   },
   {
     "id": 29378,
-    "name": "Whip",
-    "slug": "whip",
+    "name": "Tensorfuse",
+    "slug": "tensorfuse",
     "former_names": [
       "10K",
       "TensorFuse",
-      "Tensorfuse"
+      "Tensorfuse",
+      "Whip"
     ],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/67c055fb6b37674bee00462ed6a2c2e6292f35b1.png",
-    "website": "https://whip.run/",
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/179dd2b4b95fea4caeb4b10b756ce196f2672ac5.png",
+    "website": "https://tensorfuse.io/",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "Whip is a mobile app where you can create and discover interactive mini apps and games, we call them \"whips\". \r\n\r\nScroll a social feed of playable posts like trivia games, quizzes, polls, party games, and more. Build your own whip in the app and publish it on the feed in minutes. Discover, remix, like, and comment on whips built by others on the platform.\r\n\r\nwhip is built by the team behind tensorfuse",
-    "one_liner": "A social feed for interactive AI Creations",
+    "long_description": "Tensorfuse builds agent swarms that hill-climb hard problems in science and R&D. Hundreds or thousands of AI agents work in parallel on one problem, like a GPU kernel, a maths proof or an engineering design, and a check scores every attempt so the swarm keeps what works and builds on it.\r\n\r\nSwarms can try thousands of ideas overnight, learn from each other's results, and in the last year they have found faster GPU kernels and proved open maths results. We think this is an early paradigm and a new scaling law for inference: on the right problem, more agents and more compute give a better result.\r\n\r\nWe want to partner with researchers and industry teams who have a problem with a fixed metric that they need to push further. We'll work alongside you to swarmaxx on your hardest business problems",
+    "one_liner": "Agent swarms for hill-climbing science and R&D problems",
     "team_size": 6,
-    "industry": "Consumer",
-    "subindustry": "Consumer -> Social",
+    "industry": "B2B",
+    "subindustry": "B2B -> Infrastructure",
     "launched_at": 1708013970,
     "tags": [
-      "Social",
-      "Social Network",
+      "Infrastructure",
       "AI"
     ],
     "tags_highlighted": [],
@@ -41890,8 +41935,8 @@
     "batch": "Winter 2024",
     "status": "Active",
     "industries": [
-      "Consumer",
-      "Social"
+      "B2B",
+      "Infrastructure"
     ],
     "regions": [
       "United States of America",
@@ -41905,8 +41950,8 @@
     "demo_day_video_public": false,
     "app_answers": null,
     "question_answers": false,
-    "url": "https://www.ycombinator.com/companies/whip",
-    "api": "https://yc-oss.github.io/api/batches/winter-2024/whip.json"
+    "url": "https://www.ycombinator.com/companies/tensorfuse",
+    "api": "https://yc-oss.github.io/api/batches/winter-2024/tensorfuse.json"
   },
   {
     "id": 29379,
@@ -45984,6 +46029,7 @@
     "launched_at": 1720644316,
     "tags": [
       "Fintech",
+      "Finance",
       "Insurance",
       "AI"
     ],
@@ -48464,27 +48510,27 @@
   },
   {
     "id": 29751,
-    "name": "Opslane",
-    "slug": "opslane",
+    "name": "Macbox",
+    "slug": "macbox",
     "former_names": [
       "TBD",
       "Opslane",
-      "Octopipe"
+      "Octopipe",
+      "Opslane"
     ],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/2f632f905565346c94d60925b5fcc1728cf28368.png",
-    "website": "https://opslane.com",
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/93383af9af78e1ef2e1d839b949626a7df39fdf8.png",
+    "website": "https://macbox.ai",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "Opslane catches the bugs code review misses. On every PR, it runs your app against realistic copies of the services it depends(from Stripe to Slack). Then it tries what breaks in production: a service failing, two requests at once, a restart mid-job.",
-    "one_liner": "AI Code Review tool that runs your app",
+    "long_description": "Macbox gives AI coding agents access to Macs in the cloud.\r\n\r\nAgents like Claude Code and Codex can write iOS apps on Linux, but they need a Mac to build and test them. With Macbox, they can run Xcode, fix build errors, and interact with the iOS simulator. Developers can open a link in their browser to try the app themselves.\r\n\r\nWe're building a programmable Mac cloud for coding agents, CI, computer use, and AI evaluations.",
+    "one_liner": "A Mac cloud for coding agents",
     "team_size": 1,
     "industry": "B2B",
     "subindustry": "B2B -> Infrastructure",
     "launched_at": 1721925789,
     "tags": [
       "Developer Tools",
-      "Open Source",
-      "Enterprise",
       "DevOps",
+      "Infrastructure",
       "AI"
     ],
     "tags_highlighted": [],
@@ -48507,8 +48553,8 @@
     "demo_day_video_public": false,
     "app_answers": null,
     "question_answers": false,
-    "url": "https://www.ycombinator.com/companies/opslane",
-    "api": "https://yc-oss.github.io/api/batches/summer-2024/opslane.json"
+    "url": "https://www.ycombinator.com/companies/macbox",
+    "api": "https://yc-oss.github.io/api/batches/summer-2024/macbox.json"
   },
   {
     "id": 29754,
@@ -52715,11 +52761,11 @@
       "issen"
     ],
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/7cd641f60601d1542af5d677938a1afb3b727537.png",
-    "website": "https://issen.com",
+    "website": "https://www.issen.com",
     "all_locations": "New York City, NY, USA",
-    "long_description": "ISSEN is an AI conversational language app that helps you become fluent. Your on-demand voice tutor is personal to you, adapting lessons and chats to your particular interests, learning style, and goals. Our mission is to transform language learning by offering a level of connection, effectiveness and fun that, until now, only human teachers could provide.",
-    "one_liner": "AI realtime voice companion for language learning",
-    "team_size": 1,
+    "long_description": "ISSEN is an AI language tutor and companion for people who want to speak a new language. You talk with a tutor out loud about whatever you want. The tutor answers, corrects your grammar and phrasing as you speak (or only when you ask), and remembers earlier sessions, so conversations build on your recurring mistakes and progress.\r\n\r\nTutors have distinct voices and regional accents, for example Spanish from Madrid, Mexico City, Buenos Aires and Medellín, and American, British and Australian English. Words from your conversations become spaced-repetition flashcards, and shadowing drills help with pronunciation. Voice conversation is continuous with no push-to-talk button, and works hands-free on iOS and Android.\r\n\r\nWe've grown to over 1.6 Million users in dozens of countries.\r\n\r\nISSEN runs in the browser, on iOS and on Android, with a free trial. US App Store prices for eligible new subscribers are $39/month, $113.99 for 6 months, $199/year or $349 lifetime. Prices vary by country and store.",
+    "one_liner": "AI voice tutor for speaking practice in 50+ languages",
+    "team_size": 2,
     "industry": "Consumer",
     "subindustry": "Consumer",
     "launched_at": 1729707215,
@@ -58992,8 +59038,8 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/4376dcee0d9f629b17716a4c480cf0b33c46b8c6.png",
     "website": "https://sim.ai",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "Sim is a platform to build autonomous AI agents for enterprise systems. Teams connect their integrations and Sim builds a knowledge graph of company data and processes; from there, they work with Sim to build and monitor the AI agents and workflows that run production systems.",
-    "one_liner": "Build autonomous AI agents for enterprise systems",
+    "long_description": "Translate company workflows into background agents. 280+ integrations, durable execution, and observability.\r\n\r\nSim is your team’s autonomous AI engineer. Sim learns company processes and stores them in a work map, then builds agents to automate them. Agents are maintained and improved automatically. Bugs are remediated and model improvements are rolled out after testing.\r\n\r\nTeams at eXp Realty, Monaco, Rivian and Volkswagen build on Sim. Sim is open source under Apache 2.0.\r\n\r\nBacked by Standard Capital, Y Combinator, Perplexity Fund, SV Angel, Liquid 2, Twenty Two and Ritual Capital, and by Paul Graham, Paul Buchheit, Ali Rowghani and Kaz Nejatian.",
+    "one_liner": "Translate company workflows into background agents",
     "team_size": 10,
     "industry": "B2B",
     "subindustry": "B2B",
@@ -64600,16 +64646,17 @@
   },
   {
     "id": 30739,
-    "name": "Eden",
-    "slug": "edenhq",
+    "name": "Jevonian",
+    "slug": "jevonian",
     "former_names": [
       "Eden",
-      "Quotain"
+      "Quotain",
+      "Eden"
     ],
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/d391bd9aaa208499226fb5ea66c6b0942ce580b3.png",
-    "website": "https://www.edenhq.com/",
+    "website": "https://www.jevonian.com/",
     "all_locations": "New York City, NY, USA",
-    "long_description": "Eden deploys AI for law firms, healthcare organizations, financial institutions, and aerospace and defense companies. Our engineers work with your team to find where work stalls. We build AI into the tools you already use, test it against the cases your experts find hardest, and deploy it in your cloud or on your own servers.",
+    "long_description": "Jevonian deploys AI for law firms, healthcare organizations, financial institutions, and aerospace and defense companies. Our engineers work with your team to find where work stalls. We build AI into the tools you already use, test it against the cases your experts find hardest, and deploy it in your cloud or on your own servers.",
     "one_liner": "AI deployment for regulated industries",
     "team_size": 2,
     "industry": "B2B",
@@ -64639,8 +64686,8 @@
     "demo_day_video_public": false,
     "app_answers": null,
     "question_answers": false,
-    "url": "https://www.ycombinator.com/companies/edenhq",
-    "api": "https://yc-oss.github.io/api/batches/summer-2025/edenhq.json"
+    "url": "https://www.ycombinator.com/companies/jevonian",
+    "api": "https://yc-oss.github.io/api/batches/summer-2025/jevonian.json"
   },
   {
     "id": 30744,
@@ -66711,6 +66758,47 @@
     "question_answers": false,
     "url": "https://www.ycombinator.com/companies/veria-labs",
     "api": "https://yc-oss.github.io/api/batches/fall-2025/veria-labs.json"
+  },
+  {
+    "id": 30876,
+    "name": "Velum Labs",
+    "slug": "velum-labs",
+    "former_names": [],
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/4835d7d3adbc5c3756ca811175142dfc73c7ddbe.png",
+    "website": "https://www.velum-labs.com/",
+    "all_locations": "San Francisco, CA, USA",
+    "long_description": "We're building an inference engine that runs open-source and fine-tuned AI models in your own cloud.\r\n\r\nOur approach is to make inference resumable. A request should be able to start on one GPU and resume on another without repeating the work already done.\r\n\r\nThis would allow us to move workloads between different GPUs, use spare computing capacity and take advantage of cheaper, interruptible instances while keeping response times predictable.\r\n\r\nYou choose the model and performance requirements. Our engine continuously figures out the most efficient way to run it.",
+    "one_liner": "Ultra-fast AI inference in your own cloud.",
+    "team_size": 2,
+    "industry": "B2B",
+    "subindustry": "B2B -> Infrastructure",
+    "launched_at": 1762847882,
+    "tags": [
+      "Machine Learning",
+      "AI"
+    ],
+    "tags_highlighted": [],
+    "top_company": false,
+    "isHiring": false,
+    "nonprofit": false,
+    "batch": "Winter 2026",
+    "status": "Active",
+    "industries": [
+      "B2B",
+      "Infrastructure"
+    ],
+    "regions": [
+      "United States of America",
+      "America / Canada"
+    ],
+    "stage": "Early",
+    "partners": "Aaron",
+    "app_video_public": false,
+    "demo_day_video_public": false,
+    "app_answers": null,
+    "question_answers": false,
+    "url": "https://www.ycombinator.com/companies/velum-labs",
+    "api": "https://yc-oss.github.io/api/batches/winter-2026/velum-labs.json"
   },
   {
     "id": 30877,
@@ -71498,7 +71586,7 @@
     ],
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/7a4b2fb5aaa99f5f795d2aa898508681eae26222.png",
     "website": "https://www.atlia.com",
-    "all_locations": "San Francisco, CA, USA",
+    "all_locations": "San Diego, CA, USA",
     "long_description": "We use AI agents to manage short-term rental properties by running operations completely autonomously. We cut traditional human management fees in half so owners take home 20% to 30% more revenue. And we operate with near-zero boots-on-the-ground so we can scale nationwide with software margins and at venture speed in a traditionally physical industry.",
     "one_liner": "The AI-native property management company for short-term rentals",
     "team_size": 2,
@@ -75728,7 +75816,7 @@
     ],
     "tags_highlighted": [],
     "top_company": false,
-    "isHiring": false,
+    "isHiring": true,
     "nonprofit": false,
     "batch": "Summer 2026",
     "status": "Active",
@@ -80689,7 +80777,7 @@
     "former_names": [],
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/e1683f4d302e40ce6dad6719b268139065b19753.png",
     "website": "https://www.conifer.build",
-    "all_locations": "San Francisco, CA, USA",
+    "all_locations": "Princeton, NJ, USA",
     "long_description": "AI now runs on a market of hundreds of models and providers that changes constantly, each with its own price, strengths and failure modes. Agents also act faster, and on more information, than people can meaningfully review. Conifer builds the decision layer between agents and the people in charge. Our gateway puts 240+ models from 28 providers behind one key, with 99.99% uptime. Our router picks a model for each request by weighing the task against its cost, and Parallax reviews the code agents write. ",
     "one_liner": "Intelligent decisions for critical AI operations",
     "team_size": 4,
@@ -81692,7 +81780,7 @@
     "website": "https://biomes.co/",
     "all_locations": "San Francisco, CA, USA",
     "long_description": "",
-    "one_liner": "Deploying AI & Monetizing Data",
+    "one_liner": "Autonomous Data Vendor",
     "team_size": 2,
     "industry": "B2B",
     "subindustry": "B2B",
@@ -84749,7 +84837,7 @@
     "website": "https://www.axiomat.com",
     "all_locations": "San Francisco, CA, USA",
     "long_description": "Axiomat makes it impossible for AI agents to make mistakes when querying a company’s data. It formally verifies that the agents’ queries are correct before employees or customers rely on the answers. \r\n\r\nIt is becoming increasingly important for companies to rely on AI without the need for humans to manually check the answers. This has created a need for systems which can guarantee correctness without limiting the agent’s capabilities. Axiomat provides the infrastructure to prove that answers are correct, starting with data queries and analysis. It brings mathematical guarantees to the agents working with your data.\r\n\r\nThe team brings direct experience solving AI hallucinations through Ethan’s work as an Applied Scientist at AWS, where he worked on formally verifying AI responses. They also bring research experience in AI, LLMs, and formal methods from EPFL, the University of Toronto, and Georgia Tech. ",
-    "one_liner": "The formal verification layer for enterprise AI",
+    "one_liner": "AI that never hallucinates.",
     "team_size": 3,
     "industry": "B2B",
     "subindustry": "B2B",

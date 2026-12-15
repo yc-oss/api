@@ -8913,7 +8913,7 @@
     ],
     "tags_highlighted": [],
     "top_company": false,
-    "isHiring": true,
+    "isHiring": false,
     "nonprofit": false,
     "batch": "Summer 2021",
     "status": "Active",
@@ -13117,53 +13117,6 @@
     "api": "https://yc-oss.github.io/api/batches/winter-2023/omnistrate.json"
   },
   {
-    "id": 27839,
-    "name": "Cosine",
-    "slug": "cosine",
-    "former_names": [
-      "Buildt"
-    ],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/4e00745e7a3c3ee63862572e35ef2d37f8197af5.png",
-    "website": "http://www.cosine.sh",
-    "all_locations": "London, England, United Kingdom",
-    "long_description": "Cosine is a fully agentic SWE that allows you to instantly work on every single ticket at once, asynchronously. ",
-    "one_liner": "Fully Agentic SWE",
-    "team_size": 12,
-    "industry": "B2B",
-    "subindustry": "B2B",
-    "launched_at": 1670878872,
-    "tags": [
-      "Developer Tools",
-      "Generative AI",
-      "Machine Learning",
-      "NLP",
-      "AI"
-    ],
-    "tags_highlighted": [],
-    "top_company": false,
-    "isHiring": true,
-    "nonprofit": false,
-    "batch": "Winter 2023",
-    "status": "Active",
-    "industries": [
-      "B2B"
-    ],
-    "regions": [
-      "United Kingdom",
-      "Europe",
-      "Remote",
-      "Partly Remote"
-    ],
-    "stage": "Early",
-    "partners": "Tom",
-    "app_video_public": false,
-    "demo_day_video_public": true,
-    "app_answers": null,
-    "question_answers": false,
-    "url": "https://www.ycombinator.com/companies/cosine",
-    "api": "https://yc-oss.github.io/api/batches/winter-2023/cosine.json"
-  },
-  {
     "id": 27844,
     "name": "Cloudchipr",
     "slug": "cloudchipr",
@@ -15930,7 +15883,7 @@
     "isHiring": false,
     "nonprofit": false,
     "batch": "Summer 2023",
-    "status": "Active",
+    "status": "Inactive",
     "industries": [
       "B2B",
       "Engineering, Product and Design"
@@ -18572,27 +18525,27 @@
   },
   {
     "id": 29751,
-    "name": "Opslane",
-    "slug": "opslane",
+    "name": "Macbox",
+    "slug": "macbox",
     "former_names": [
       "TBD",
       "Opslane",
-      "Octopipe"
+      "Octopipe",
+      "Opslane"
     ],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/2f632f905565346c94d60925b5fcc1728cf28368.png",
-    "website": "https://opslane.com",
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/93383af9af78e1ef2e1d839b949626a7df39fdf8.png",
+    "website": "https://macbox.ai",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "Opslane catches the bugs code review misses. On every PR, it runs your app against realistic copies of the services it depends(from Stripe to Slack). Then it tries what breaks in production: a service failing, two requests at once, a restart mid-job.",
-    "one_liner": "AI Code Review tool that runs your app",
+    "long_description": "Macbox gives AI coding agents access to Macs in the cloud.\r\n\r\nAgents like Claude Code and Codex can write iOS apps on Linux, but they need a Mac to build and test them. With Macbox, they can run Xcode, fix build errors, and interact with the iOS simulator. Developers can open a link in their browser to try the app themselves.\r\n\r\nWe're building a programmable Mac cloud for coding agents, CI, computer use, and AI evaluations.",
+    "one_liner": "A Mac cloud for coding agents",
     "team_size": 1,
     "industry": "B2B",
     "subindustry": "B2B -> Infrastructure",
     "launched_at": 1721925789,
     "tags": [
       "Developer Tools",
-      "Open Source",
-      "Enterprise",
       "DevOps",
+      "Infrastructure",
       "AI"
     ],
     "tags_highlighted": [],
@@ -18615,8 +18568,8 @@
     "demo_day_video_public": false,
     "app_answers": null,
     "question_answers": false,
-    "url": "https://www.ycombinator.com/companies/opslane",
-    "api": "https://yc-oss.github.io/api/batches/summer-2024/opslane.json"
+    "url": "https://www.ycombinator.com/companies/macbox",
+    "api": "https://yc-oss.github.io/api/batches/summer-2024/macbox.json"
   },
   {
     "id": 29767,
@@ -25246,7 +25199,7 @@
     "former_names": [],
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/e1683f4d302e40ce6dad6719b268139065b19753.png",
     "website": "https://www.conifer.build",
-    "all_locations": "San Francisco, CA, USA",
+    "all_locations": "Princeton, NJ, USA",
     "long_description": "AI now runs on a market of hundreds of models and providers that changes constantly, each with its own price, strengths and failure modes. Agents also act faster, and on more information, than people can meaningfully review. Conifer builds the decision layer between agents and the people in charge. Our gateway puts 240+ models from 28 providers behind one key, with 99.99% uptime. Our router picks a model for each request by weighing the task against its cost, and Parallax reviews the code agents write. ",
     "one_liner": "Intelligent decisions for critical AI operations",
     "team_size": 4,

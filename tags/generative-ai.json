@@ -811,7 +811,7 @@
     ],
     "tags_highlighted": [],
     "top_company": false,
-    "isHiring": false,
+    "isHiring": true,
     "nonprofit": false,
     "batch": "Winter 2020",
     "status": "Active",
@@ -1892,7 +1892,7 @@
     ],
     "tags_highlighted": [],
     "top_company": false,
-    "isHiring": true,
+    "isHiring": false,
     "nonprofit": false,
     "batch": "Summer 2021",
     "status": "Active",
@@ -4387,25 +4387,23 @@
     "former_names": [
       "Buildt"
     ],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/4e00745e7a3c3ee63862572e35ef2d37f8197af5.png",
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/6c9b95b543b97267492096cd80d7e86a7c524d05.png",
     "website": "http://www.cosine.sh",
     "all_locations": "London, England, United Kingdom",
-    "long_description": "Cosine is a fully agentic SWE that allows you to instantly work on every single ticket at once, asynchronously. ",
-    "one_liner": "Fully Agentic SWE",
-    "team_size": 12,
+    "long_description": "\r\nCosine is a UK-based AI research lab building advanced models and secure AI systems for organisations where capability, security, and control matter most.\r\n\r\nOur models and agents support research, document and data analysis, and software engineering. We specialise in air-gapped AI, bringing models, software, and local compute together so organisations can run AI within their own infrastructure and keep sensitive work inside controlled environments.\r\n\r\nWe are developing Lumen Sovereign, a family of sovereign frontier AI models for regulated industries, using compute awarded through the UK Government’s AI Research Resource and training on Isambard-AI. Lumen Sovereign is being designed for critical work across defence, government, financial services, healthcare, and critical national infrastructure.\r\n\r\nBuilding on our roots in autonomous software engineering, we also develop specialised solutions for niche and legacy programming languages, and help organisations adapt models to their own data, workflows, and operational requirements.\r\n",
+    "one_liner": "Sovereign AI models and agents for regulated industries",
+    "team_size": 35,
     "industry": "B2B",
     "subindustry": "B2B",
     "launched_at": 1670878872,
     "tags": [
-      "Developer Tools",
       "Generative AI",
       "Machine Learning",
-      "NLP",
       "AI"
     ],
     "tags_highlighted": [],
     "top_company": false,
-    "isHiring": true,
+    "isHiring": false,
     "nonprofit": false,
     "batch": "Winter 2023",
     "status": "Active",
@@ -4414,14 +4412,12 @@
     ],
     "regions": [
       "United Kingdom",
-      "Europe",
-      "Remote",
-      "Partly Remote"
+      "Europe"
     ],
     "stage": "Early",
     "partners": "Tom",
     "app_video_public": false,
-    "demo_day_video_public": true,
+    "demo_day_video_public": false,
     "app_answers": null,
     "question_answers": false,
     "url": "https://www.ycombinator.com/companies/cosine",
@@ -5807,51 +5803,6 @@
     "question_answers": false,
     "url": "https://www.ycombinator.com/companies/kapa-ai",
     "api": "https://yc-oss.github.io/api/batches/summer-2023/kapa-ai.json"
-  },
-  {
-    "id": 28744,
-    "name": "Reworkd",
-    "slug": "reworkd",
-    "former_names": [
-      "Reworkd",
-      "Reworkd AI"
-    ],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/b0530c04819d4d4e9f06ad3bb6fed6b85f152baf.png",
-    "website": "https://reworkd.ai",
-    "all_locations": "San Francisco, CA, USA",
-    "long_description": "At Reworkd, we're working on multimodal LLM agents that serve as the simplest way to extract web data at scale. Customers come to us with lists of 100s to 1000s of websites along with a data schema. Our agents traverse these websites, understand their structure, and generate code to extract data from them.\r\n\r\nWe've been working on LLM agents since their inception and have received over 30k stars on GitHub and 1M+ users across previous agent products. If you're interested in our pilot program, shoot us an email!",
-    "one_liner": "The simplest way to extract web data at scale",
-    "team_size": 1,
-    "industry": "B2B",
-    "subindustry": "B2B",
-    "launched_at": 1686444973,
-    "tags": [
-      "Generative AI",
-      "B2B",
-      "Open Source",
-      "AI"
-    ],
-    "tags_highlighted": [],
-    "top_company": false,
-    "isHiring": false,
-    "nonprofit": false,
-    "batch": "Summer 2023",
-    "status": "Active",
-    "industries": [
-      "B2B"
-    ],
-    "regions": [
-      "United States of America",
-      "America / Canada"
-    ],
-    "stage": "Early",
-    "partners": "Unspecified",
-    "app_video_public": false,
-    "demo_day_video_public": false,
-    "app_answers": null,
-    "question_answers": false,
-    "url": "https://www.ycombinator.com/companies/reworkd",
-    "api": "https://yc-oss.github.io/api/batches/summer-2023/reworkd.json"
   },
   {
     "id": 28786,
@@ -9301,11 +9252,11 @@
       "issen"
     ],
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/7cd641f60601d1542af5d677938a1afb3b727537.png",
-    "website": "https://issen.com",
+    "website": "https://www.issen.com",
     "all_locations": "New York City, NY, USA",
-    "long_description": "ISSEN is an AI conversational language app that helps you become fluent. Your on-demand voice tutor is personal to you, adapting lessons and chats to your particular interests, learning style, and goals. Our mission is to transform language learning by offering a level of connection, effectiveness and fun that, until now, only human teachers could provide.",
-    "one_liner": "AI realtime voice companion for language learning",
-    "team_size": 1,
+    "long_description": "ISSEN is an AI language tutor and companion for people who want to speak a new language. You talk with a tutor out loud about whatever you want. The tutor answers, corrects your grammar and phrasing as you speak (or only when you ask), and remembers earlier sessions, so conversations build on your recurring mistakes and progress.\r\n\r\nTutors have distinct voices and regional accents, for example Spanish from Madrid, Mexico City, Buenos Aires and Medellín, and American, British and Australian English. Words from your conversations become spaced-repetition flashcards, and shadowing drills help with pronunciation. Voice conversation is continuous with no push-to-talk button, and works hands-free on iOS and Android.\r\n\r\nWe've grown to over 1.6 Million users in dozens of countries.\r\n\r\nISSEN runs in the browser, on iOS and on Android, with a free trial. US App Store prices for eligible new subscribers are $39/month, $113.99 for 6 months, $199/year or $349 lifetime. Prices vary by country and store.",
+    "one_liner": "AI voice tutor for speaking practice in 50+ languages",
+    "team_size": 2,
     "industry": "Consumer",
     "subindustry": "Consumer",
     "launched_at": 1729707215,

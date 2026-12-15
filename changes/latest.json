@@ -1,43 +1,41 @@
 {
-  "generated_at": "2026-12-14T11:39:20.856Z",
+  "generated_at": "2026-12-15T17:42:49.614Z",
   "summary": {
-    "previous_total": 6416,
-    "current_total": 6417,
-    "added": 1,
-    "removed": 0,
-    "updated": 28
+    "previous_total": 6417,
+    "current_total": 6416,
+    "added": 0,
+    "removed": 1,
+    "updated": 54
   },
-  "added": [
+  "added": [],
+  "removed": [
     {
-      "id": 39414,
-      "name": "Sculpta",
-      "slug": "sculpta",
+      "id": 31367,
+      "name": "Standard Gaussian",
+      "slug": "standard-gaussian",
       "former_names": [
-        "Sculpta, Inc."
+        "Andustry",
+        "Standard Gaussian",
+        "Andustry"
       ],
-      "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/60fd68e59e6824780c7fccd68692864885bbb8e4.png",
-      "website": "https://sculpta.bio/",
+      "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/9778771a5d790c8f95eaa5d5c9133478794b49da.png",
+      "website": "http://standardgaussian.com/",
       "all_locations": "San Francisco, CA, USA",
       "long_description": "",
-      "one_liner": "Ground truth biological training data",
-      "team_size": 4,
-      "industry": "Healthcare",
-      "subindustry": "Healthcare -> Drug Discovery and Delivery",
-      "launched_at": 1797226707,
-      "tags": [
-        "AI-powered Drug Discovery",
-        "Biotech",
-        "Data Science"
-      ],
+      "one_liner": "World models for finance",
+      "team_size": 3,
+      "industry": "Fintech",
+      "subindustry": "Fintech",
+      "launched_at": 1773916364,
+      "tags": [],
       "tags_highlighted": [],
       "top_company": false,
       "isHiring": false,
       "nonprofit": false,
-      "batch": "Winter 2027",
+      "batch": "Spring 2026",
       "status": "Active",
       "industries": [
-        "Healthcare",
-        "Drug Discovery and Delivery"
+        "Fintech"
       ],
       "regions": [
         "United States of America",
@@ -46,68 +44,86 @@
         "Partly Remote"
       ],
       "stage": "Early",
-      "partners": "Ankit",
+      "partners": "Tom",
       "app_video_public": false,
       "demo_day_video_public": false,
       "app_answers": null,
       "question_answers": false,
-      "url": "https://www.ycombinator.com/companies/sculpta",
-      "api": "https://yc-oss.github.io/api/batches/winter-2027/sculpta.json"
+      "url": "https://www.ycombinator.com/companies/standard-gaussian",
+      "api": "https://yc-oss.github.io/api/batches/spring-2026/standard-gaussian.json"
     }
   ],
-  "removed": [],
   "updated": [
     {
-      "id": 1025,
-      "name": "Goodybag",
-      "slug": "goodybag",
-      "batch": "Winter 2016",
-      "url": "https://www.ycombinator.com/companies/goodybag",
+      "id": 968,
+      "name": "Halolife",
+      "slug": "halolife",
+      "batch": "Summer 2015",
+      "url": "https://www.ycombinator.com/companies/halolife",
       "changed_fields": [
-        "small_logo_thumb_url"
+        "website"
       ],
       "changes": {
-        "small_logo_thumb_url": {
-          "before": "/company/thumb/missing.png",
-          "after": "https://bookface-images.s3.amazonaws.com/small_logos/6c552141b451ea3d90e7c16a9b391783be35d37c.png"
+        "website": {
+          "before": "http://halolife.com",
+          "after": null
         }
       }
     },
     {
-      "id": 1615,
-      "name": "CocuSocial",
-      "slug": "cocusocial",
+      "id": 1455,
+      "name": "Sleep Reset",
+      "slug": "sleep-reset",
+      "batch": "Winter 2017",
+      "url": "https://www.ycombinator.com/companies/sleep-reset",
+      "changed_fields": [
+        "status"
+      ],
+      "changes": {
+        "status": {
+          "before": "Active",
+          "after": "Acquired"
+        }
+      }
+    },
+    {
+      "id": 1622,
+      "name": "Value Voting",
+      "slug": "value-voting",
       "batch": "Summer 2017",
-      "url": "https://www.ycombinator.com/companies/cocusocial",
+      "url": "https://www.ycombinator.com/companies/value-voting",
       "changed_fields": [
-        "regions"
+        "website"
       ],
       "changes": {
-        "regions": {
-          "before": [
-            "Canada",
-            "United States of America",
-            "America / Canada",
-            "America / Canada",
-            "Remote",
-            "Fully Remote"
-          ],
-          "after": [
-            "Canada",
-            "United States of America",
-            "America / Canada",
-            "Remote",
-            "Fully Remote"
-          ]
+        "website": {
+          "before": "https://www.valuevoting.com",
+          "after": null
         }
       }
     },
     {
-      "id": 12242,
-      "name": "AccioJob",
-      "slug": "acciojob",
+      "id": 1790,
+      "name": "BioRender",
+      "slug": "biorender",
+      "batch": "Winter 2018",
+      "url": "https://www.ycombinator.com/companies/biorender",
+      "changed_fields": [
+        "one_liner"
+      ],
+      "changes": {
+        "one_liner": {
+          "before": "'Figma/Canva for scientists’",
+          "after": "Visual source of truth for science and medicine"
+        }
+      }
+    },
+    {
+      "id": 12036,
+      "name": "Probably Genetic",
+      "slug": "probably-genetic",
       "batch": "Winter 2019",
-      "url": "https://www.ycombinator.com/companies/acciojob",
+      "url": "https://www.ycombinator.com/companies/probably-genetic",
       "changed_fields": [
         "isHiring"
       ],
@@ -119,293 +135,27 @@
       }
     },
     {
-      "id": 22045,
-      "name": "Nephrogen",
-      "slug": "nephrogen",
-      "batch": "Summer 2020",
-      "url": "https://www.ycombinator.com/companies/nephrogen",
+      "id": 12047,
+      "name": "AuroraQ",
+      "slug": "auroraq",
+      "batch": "Winter 2019",
+      "url": "https://www.ycombinator.com/companies/auroraq",
       "changed_fields": [
-        "all_locations"
+        "website"
       ],
       "changes": {
-        "all_locations": {
-          "before": "New York City, NY, USA",
-          "after": "Philadelphia, PA, USA"
+        "website": {
+          "before": "http://auroraq.com",
+          "after": null
         }
       }
     },
     {
-      "id": 23432,
-      "name": "Recover",
-      "slug": "recover",
-      "batch": "Winter 2021",
-      "url": "https://www.ycombinator.com/companies/recover",
-      "changed_fields": [
-        "stage"
-      ],
-      "changes": {
-        "stage": {
-          "before": "Growth",
-          "after": "Early"
-        }
-      }
-    },
-    {
-      "id": 24053,
-      "name": "ODWEN",
-      "slug": "odwen",
-      "batch": "Summer 2021",
-      "url": "https://www.ycombinator.com/companies/odwen",
-      "changed_fields": [
-        "all_locations"
-      ],
-      "changes": {
-        "all_locations": {
-          "before": "Delhi, DL, India",
-          "after": "Hyderabad, Telangana, India; Delhi, DL, India"
-        }
-      }
-    },
-    {
-      "id": 24346,
-      "name": "MindFi",
-      "slug": "mindfi",
-      "batch": "Summer 2021",
-      "url": "https://www.ycombinator.com/companies/mindfi",
-      "changed_fields": [
-        "long_description",
-        "one_liner",
-        "tags"
-      ],
-      "changes": {
-        "long_description": {
-          "before": "MindFi is an app that reduces burnout and improves mental health for employees. We sell to companies in Asia such as Deutsche Bank, KPMG, PatSnap, Visa. The team is headquartered in Singapore and consists of Bjorn, (ex-Zendesk product manager), psychologist Anita Sadasivan (UMich alum, ex-Raffles Hospital), Leon 2X startup founder with 2 exits and Gangeshwar, an award-winning AI engineer. ",
-          "after": "MindFi is a global Employee Assistance Program (EAP) and workplace mental health platform that helps companies provide therapy and coaching to employees in over 60 countries.\r\n\r\nCompanies can sign up for free, set their budgets, invite employees and launch their mental health benefits in minutes. Employers pay for therapy sessions as they are used, with rates based on the provider’s country and experience.\r\n\r\nEmployees can choose from a network of over 1,500 licensed therapists, psychologists, counsellors and certified coaches, with appointments typically available within 24 hours.\r\n\r\nHR teams can manage benefits, control spending and track utilisation, employee wellbeing and outcomes in real time through a single dashboard, while protecting employee confidentiality.\r\n\r\nHeadquartered in Singapore, MindFi supports more than 1.5 million employees worldwide. Our customers include BlackRock, Yara, Fresha, Patsnap and CrimsonLogic."
-        },
-        "one_liner": {
-          "before": "Transforming Mental Health for Corporate Asia",
-          "after": "A modern mental health platform for global and distributed teams"
-        },
-        "tags": {
-          "before": [
-            "Machine Learning",
-            "Mental Health Tech",
-            "B2B",
-            "HR Tech",
-            "Health & Wellness"
-          ],
-          "after": [
-            "Mental Health Tech",
-            "B2B",
-            "HR Tech",
-            "Health & Wellness",
-            "AI"
-          ]
-        }
-      }
-    },
-    {
-      "id": 24787,
-      "name": "Squire.ai",
-      "slug": "squire-ai",
-      "batch": "Summer 2021",
-      "url": "https://www.ycombinator.com/companies/squire-ai",
-      "changed_fields": [
-        "regions"
-      ],
-      "changes": {
-        "regions": {
-          "before": [
-            "United States of America",
-            "Canada",
-            "America / Canada",
-            "America / Canada",
-            "Remote",
-            "Partly Remote"
-          ],
-          "after": [
-            "United States of America",
-            "Canada",
-            "America / Canada",
-            "Remote",
-            "Partly Remote"
-          ]
-        }
-      }
-    },
-    {
-      "id": 27692,
-      "name": "Rollstack",
-      "slug": "rollstack-2",
-      "batch": "Winter 2023",
-      "url": "https://www.ycombinator.com/companies/rollstack-2",
-      "changed_fields": [
-        "long_description",
-        "one_liner",
-        "stage",
-        "team_size"
-      ],
-      "changes": {
-        "long_description": {
-          "before": "At Rollstack, we are revolutionizing the way businesses share and communicate data and insights. Organizations worldwide rely on slide decks and documents to make informed decisions, whether for leadership, clients, or partners. Yet, preparing these materials often consumes countless hours. Rollstack fully automates that.\r\n\r\nWe help some of the world's leading organizations—from mid-sized to public companies like SoFi, Zillow and Whirlpool—in automating their slide decks and documents. Headquartered in New York, we offer a remote-friendly workplace and are backed by Insight Partners and Y Combinator, the most successful startup incubator in the world that produced the likes of Airbnb, Twitch, Instacart, Dropbox, Reddit, Doordash, Stripe, Coinbase, etc.\r\n\r\nOur team operates with speed and focus to deliver outsized impacts for our customers. We approach every challenge with first principles, never assuming things have to be done a certain way. We are a diverse team that believes intelligence and kindness go hand in hand, welcoming individuals from all backgrounds. Our persistence and rapid execution define us as a category leader and a future generational company.",
-          "after": "At Rollstack, we are building the AI presentation platform for business reporting. Organizations worldwide rely on slide decks to make their most important decisions, whether for leadership, clients, or partners. Yet building those decks still consumes countless hours of pulling numbers and formatting slides. Rollstack turns a company's trusted data into finished presentations, in its own template and with every number traced to its source, and keeps them up to date automatically.\r\n\r\nWe help some of the world's leading organizations, from mid-sized to public companies like SoFi, Zillow, and Whirlpool, in automating their slide decks and documents. Headquartered in New York, we offer a remote-friendly workplace and are backed by Insight Partners and Y Combinator.\r\n\r\nOur team operates with speed and focus to deliver outsized impacts for our customers. We approach every challenge with first principles, never assuming things have to be done a certain way. We are a diverse team that believes intelligence and kindness go hand in hand, welcoming individuals from all backgrounds. Our persistence and rapid execution define us as a category leader and a future generational company."
-        },
-        "one_liner": {
-          "before": "Automate data-driven slide decks and documents with AI",
-          "after": "The AI presentation platform for business reporting"
-        },
-        "stage": {
-          "before": "Growth",
-          "after": "Early"
-        },
-        "team_size": {
-          "before": 30,
-          "after": 25
-        }
-      }
-    },
-    {
-      "id": 28114,
-      "name": "rex.fit",
-      "slug": "rex-fit",
-      "batch": "Winter 2023",
-      "url": "https://www.ycombinator.com/companies/rex-fit",
-      "changed_fields": [
-        "all_locations",
-        "regions"
-      ],
-      "changes": {
-        "all_locations": {
-          "before": "San Francisco, CA, USA",
-          "after": "Uster, ZH, Switzerland"
-        },
-        "regions": {
-          "before": [
-            "United States of America",
-            "America / Canada"
-          ],
-          "after": [
-            "Switzerland",
-            "Europe"
-          ]
-        }
-      }
-    },
-    {
-      "id": 28205,
-      "name": "Modulari-T",
-      "slug": "modulari-t",
-      "batch": "Winter 2023",
-      "url": "https://www.ycombinator.com/companies/modulari-t",
-      "changed_fields": [
-        "regions"
-      ],
-      "changes": {
-        "regions": {
-          "before": [
-            "Canada",
-            "United States of America",
-            "America / Canada",
-            "America / Canada"
-          ],
-          "after": [
-            "Canada",
-            "United States of America",
-            "America / Canada"
-          ]
-        }
-      }
-    },
-    {
-      "id": 28854,
-      "name": "Docsum",
-      "slug": "docsum",
-      "batch": "Summer 2023",
-      "url": "https://www.ycombinator.com/companies/docsum",
-      "changed_fields": [
-        "one_liner",
-        "team_size"
-      ],
-      "changes": {
-        "one_liner": {
-          "before": "AI contract repository",
-          "after": "AI Legal Intelligence Platform"
-        },
-        "team_size": {
-          "before": 4,
-          "after": 6
-        }
-      }
-    },
-    {
-      "id": 28864,
-      "name": "Outset",
-      "slug": "outset",
-      "batch": "Summer 2023",
-      "url": "https://www.ycombinator.com/companies/outset",
-      "changed_fields": [
-        "long_description",
-        "one_liner"
-      ],
-      "changes": {
-        "long_description": {
-          "before": "Outset offers AI-powered user interviews to conduct qualitative research. Traditional surveys are fast but lack depth while live interviews produce high quality data but are slow and expensive. Outset uses LLMs to lead interviews and synthesize results so researchers get high quality data 100 times faster. ",
-          "after": "Outset is the AI-native customer understanding platform connecting research, customer experience, and human simulations. \r\n\r\nOutset scales customer insight through AI-led interviews and predicts customer behavior with Digital Twins (customer simulations grounded in real human data). \r\n\r\nTogether, they help companies build stuff that's more focused on humans. A world where we all love our products, services, and experiences much much more. \r\n\r\nTrusted by OpenAI, Microsoft, Google, Figma, Nestlé, Uber, Bain, and General Mills, Outset has raised $131M, including its recent $80M Series C. "
-        },
-        "one_liner": {
-          "before": "AI-powered user interviews",
-          "after": "The AI platform for understanding and simulating customers"
-        }
-      }
-    },
-    {
-      "id": 28929,
-      "name": "Bretton AI",
-      "slug": "bretton-ai",
-      "batch": "Summer 2023",
-      "url": "https://www.ycombinator.com/companies/bretton-ai",
-      "changed_fields": [
-        "long_description",
-        "one_liner",
-        "team_size"
-      ],
-      "changes": {
-        "long_description": {
-          "before": "Bretton runs AI-native operations for the financial back office. OCC, Fed and FDIC regulated banks use Bretton to run compliance, risk, fraud operations on one platform, on their own data and policies, with every output traced, cited, and audit-ready.\r\n\r\nBretton has pioneered AI use in financial services with its proprietary Trust Infrastructure — a system of model validation, governance and auditability guardrails that enables AI use in key regulated workflows.\r\n",
-          "after": "Bretton helps financial institutions own and deploy frontier intelligence. Our platform combines AI agents, continuous evaluation and model training so that every workflow our customers automate makes their proprietary models more capable and less expensive to run.\r\n\r\nWe’ve raised $95M from Greylock, Sapphire Ventures and Y Combinator. Our customers include top 20 US banks, global card networks and leading fintech platforms."
-        },
-        "one_liner": {
-          "before": "AI-native operations for the banks",
-          "after": "Frontier AI for Financial Services"
-        },
-        "team_size": {
-          "before": 34,
-          "after": 55
-        }
-      }
-    },
-    {
-      "id": 29137,
-      "name": "Opensteer",
-      "slug": "opensteer",
-      "batch": "Summer 2023",
-      "url": "https://www.ycombinator.com/companies/opensteer",
-      "changed_fields": [
-        "all_locations"
-      ],
-      "changes": {
-        "all_locations": {
-          "before": "Los Angeles, CA, USA; Remote",
-          "after": "New York City, NY, USA; Remote"
-        }
-      }
-    },
-    {
-      "id": 30353,
-      "name": "Axal",
-      "slug": "axal",
-      "batch": "Winter 2025",
-      "url": "https://www.ycombinator.com/companies/axal",
+      "id": 13104,
+      "name": "Letterdrop",
+      "slug": "letterdrop",
+      "batch": "Winter 2020",
+      "url": "https://www.ycombinator.com/companies/letterdrop",
       "changed_fields": [
         "isHiring"
       ],
@@ -417,332 +167,1300 @@
       }
     },
     {
-      "id": 30881,
-      "name": "Wardstone",
-      "slug": "wardstone",
-      "batch": "Fall 2025",
-      "url": "https://www.ycombinator.com/companies/wardstone",
+      "id": 13332,
+      "name": "PostEra",
+      "slug": "postera",
+      "batch": "Winter 2020",
+      "url": "https://www.ycombinator.com/companies/postera",
       "changed_fields": [
-        "industries",
-        "subindustry",
-        "team_size"
+        "isHiring"
       ],
       "changes": {
+        "isHiring": {
+          "before": true,
+          "after": false
+        }
+      }
+    },
+    {
+      "id": 22260,
+      "name": "Clover",
+      "slug": "clover",
+      "batch": "Summer 2020",
+      "url": "https://www.ycombinator.com/companies/clover",
+      "changed_fields": [
+        "website"
+      ],
+      "changes": {
+        "website": {
+          "before": "https://cloverapp.co",
+          "after": null
+        }
+      }
+    },
+    {
+      "id": 22953,
+      "name": "Enode",
+      "slug": "enode",
+      "batch": "Winter 2021",
+      "url": "https://www.ycombinator.com/companies/enode",
+      "changed_fields": [
+        "long_description",
+        "one_liner",
+        "small_logo_thumb_url",
+        "stage",
+        "website"
+      ],
+      "changes": {
+        "long_description": {
+          "before": "Device connectivity, home energy coordination, and grid orchestration in a single platform.",
+          "after": "One platform for energy retailers and the teams that trade for them. Connect every asset, coordinate every home, and shape thousands as one."
+        },
+        "one_liner": {
+          "before": "Energy Orchestration Platform",
+          "after": "Orchestrating energy for the next grid"
+        },
+        "small_logo_thumb_url": {
+          "before": "https://bookface-images.s3.amazonaws.com/small_logos/d173e80b5b8cf1006b5c3b5baa37e052acecc8c5.png",
+          "after": "https://bookface-images.s3.amazonaws.com/small_logos/33a09f2968d286df3329cfea5f712f8f08f22dae.png"
+        },
+        "stage": {
+          "before": "Growth",
+          "after": "Early"
+        },
+        "website": {
+          "before": "http://www.enode.com",
+          "after": "https://enode.com"
+        }
+      }
+    },
+    {
+      "id": 22983,
+      "name": "Flowmingo",
+      "slug": "flowmingo",
+      "batch": "Winter 2021",
+      "url": "https://www.ycombinator.com/companies/flowmingo",
+      "changed_fields": [
+        "api",
+        "former_names",
+        "industries",
+        "industry",
+        "long_description",
+        "name",
+        "one_liner",
+        "question_answers",
+        "regions",
+        "slug",
+        "small_logo_thumb_url",
+        "subindustry",
+        "tags",
+        "url",
+        "website"
+      ],
+      "changes": {
+        "api": {
+          "before": "https://yc-oss.github.io/api/batches/winter-2021/homebase.json",
+          "after": "https://yc-oss.github.io/api/batches/winter-2021/flowmingo.json"
+        },
+        "former_names": {
+          "before": [
+            "Princep Pte Ltd."
+          ],
+          "after": [
+            "Princep Pte Ltd.",
+            "Homebase"
+          ]
+        },
         "industries": {
           "before": [
-            "Industrials",
-            "Aviation and Space"
+            "Real Estate and Construction",
+            "Housing and Real Estate"
           ],
           "after": [
-            "Industrials",
-            "Defense"
+            "B2B",
+            "Recruiting and Talent"
           ]
         },
-        "subindustry": {
-          "before": "Industrials -> Aviation and Space",
-          "after": "Industrials -> Defense"
+        "industry": {
+          "before": "Real Estate and Construction",
+          "after": "B2B"
         },
-        "team_size": {
-          "before": 8,
-          "after": 15
-        }
-      }
-    },
-    {
-      "id": 30977,
-      "name": "Rovi Health",
-      "slug": "rovi-health",
-      "batch": "Fall 2025",
-      "url": "https://www.ycombinator.com/companies/rovi-health",
-      "changed_fields": [
-        "long_description",
-        "one_liner",
-        "small_logo_thumb_url",
-        "team_size"
-      ],
-      "changes": {
         "long_description": {
-          "before": "We deliver high-quality, cost-effective healthcare to employees through text. Employers cut 10–20% of healthcare spend. Employees get concierge care that improves outcomes.\r\n\r\nOur AI agents analyze clinical data to identify care needs. We treat common conditions through our integrated virtual clinic. For more complex care, our agents find the best in-network providers using millions of price and quality data points, and handle end-to-end appointment booking. ",
-          "after": "Rovi is the clinical intelligence layer for employer health plans.\n\nTwo in-network doctors can differ widely in cost and quality, yet members pay the same copay. Rovi fixes that on the plan an employer already has. We score every provider on price and quality, and the plan pays members back for choosing the best.\n\nOur nurses and AI agents catch care needs early from claims and hospital alerts, reach members before they book, schedule the visit and follow up. Our virtual clinic treats common conditions directly.\n\nBecause members follow our recommendations, we contract directly with the best providers, including centers of excellence for surgery, where employers see 40–50% lower costs and members get high-quality care for $0.\n\nWe have over 150,000 contracted lives and are integrated with 32+ TPAs and carriers."
+          "before": "Homebase provides Rent-To-Own real estate financing for buyers in Southeast Asia - the only alternative to inflexible/high-interest rate (12%+) mortgages in the region. We strive to provide more innovative, compelling, and empathetic solutions for those who aspire to own a home.\r\n\r\nHomebase was founded in 2019 in Singapore and is backed by Y Combinator, VinaCapital Ventures, Class 5 Global, Pegasus Technology Ventures, 1982 Ventures, Iterative VC and Antler, as well as the founders and executives at disruptive real estate financing companies including Opendoor, Zerodown, 99.co and Divvy Homes.",
+          "after": "Flowmingo is a powerful AI hiring platform with a Free Forever Plan. Built for BPOs, recruitment agencies, staffing firms, and high-volume hiring teams, Flowmingo powers the entire recruitment lifecycle, from talent sourcing and applicant tracking to AI-powered assessments and hiring automation. Backed by Y Combinator and Antler, and supported by NVIDIA Inception, Google Cloud, and Microsoft, Flowmingo is trusted by 4,000+ recruiting teams assessing 1M+ candidates annually across 60+ languages.\r\n\r\nIts AI Interviewer leads: each applicant interviews in their own time, and the recruiter gets the recording, the transcript and a report scored against their own criteria, with unlimited AI interviews on every plan."
+        },
+        "name": {
+          "before": "Homebase",
+          "after": "Flowmingo"
         },
         "one_liner": {
-          "before": "AI healthcare concierge for employees",
-          "after": "Clinical intelligence for employer health plans"
+          "before": "Personalized rent-to-own real estate financing using technology in SEA",
+          "after": "Free yet powerful AI interviewer & ATS that comes with free candidates"
         },
-        "small_logo_thumb_url": {
-          "before": "https://bookface-images.s3.amazonaws.com/small_logos/854d5ebc9419a8974e7acf5bf13e395923c740a6.png",
-          "after": "https://bookface-images.s3.amazonaws.com/small_logos/a4aaf08376fbaceb069d9260ccfba1cf7812c154.png"
-        },
-        "team_size": {
-          "before": 3,
-          "after": 10
-        }
-      }
-    },
-    {
-      "id": 31156,
-      "name": "Ventura",
-      "slug": "ventura",
-      "batch": "Winter 2026",
-      "url": "https://www.ycombinator.com/companies/ventura",
-      "changed_fields": [
-        "team_size"
-      ],
-      "changes": {
-        "team_size": {
-          "before": 2,
-          "after": 7
-        }
-      }
-    },
-    {
-      "id": 31177,
-      "name": "Prana",
-      "slug": "prana-health",
-      "batch": "Winter 2026",
-      "url": "https://www.ycombinator.com/companies/prana-health",
-      "changed_fields": [
-        "long_description",
-        "small_logo_thumb_url",
-        "team_size"
-      ],
-      "changes": {
-        "long_description": {
-          "before": "Prana replaces the reactive, 15-minute annual physical with continuous, proactive care. We connect to your medical records and wearables to watch for \"clinical drift,\" catching subtle declines in health that human doctors miss between visits.\r\n\r\nMost AI health apps are just chatbots. Prana is a full-stack medical provider. Our AI acts as a always-on physician that watches your data, explains your labs, and manages your prescriptions.\r\n\r\nSafety & Scale: We automate 90% of the \"grunt work\" (history taking, logistics, triage) so our human doctors can focus purely on high-leverage decisions. This allows us to offer 24/7 physician care for a fraction of the cost of traditional care.\r\n\r\nThe Team:\r\n - Meer Patel (CEO): JHU BME. Deferred Brown Medical School to build Prana because code scales better than appointments.\r\n- Vishvam Rawal (CTO): Ex-Quant. Building high-frequency data infrastructure for health signals.\r\n- Sanjit Menon (CHO): Graduating MD Candidate. Deep clinical expertise to ensure our models practice good medicine.\r\n\r\nTraction: Live in beta with early users.",
-          "after": "We’re building Prana to give people one place to turn for care, from the first question about a symptom to finding out whether a treatment worked.\r\n\r\nPatients can describe a concern in their own words in a free AI chat. Prana asks follow-up questions and helps them decide what to do next. If they want a physician’s judgment, that same conversation becomes the case history. Prana prepares the summary, and a U.S.-licensed physician reviews it and can prescribe when appropriate. The review costs a flat $29, shown up front, with no insurance required.\r\n\r\nWhat happens after that decision belongs in the history, too. We’re building Prana to follow up, learn what helped, and recognize when a concern that seemed isolated has become a pattern. Prana is the future of a personalized care ecosystem for every human being in the world."
-        },
-        "small_logo_thumb_url": {
-          "before": "https://bookface-images.s3.amazonaws.com/small_logos/c6fd6b3bc7fb91c70acd850ce7a537f0e519187f.png",
-          "after": "https://bookface-images.s3.amazonaws.com/small_logos/03b1e4c36196a5eff300db8a344a7bcd32303a5e.png"
-        },
-        "team_size": {
-          "before": 4,
-          "after": 7
-        }
-      }
-    },
-    {
-      "id": 31191,
-      "name": "Traverse",
-      "slug": "traverse",
-      "batch": "Winter 2026",
-      "url": "https://www.ycombinator.com/companies/traverse",
-      "changed_fields": [
-        "team_size"
-      ],
-      "changes": {
-        "team_size": {
-          "before": 1,
-          "after": 2
-        }
-      }
-    },
-    {
-      "id": 31330,
-      "name": "Standard Signal",
-      "slug": "standard-signal",
-      "batch": "Spring 2026",
-      "url": "https://www.ycombinator.com/companies/standard-signal",
-      "changed_fields": [
-        "one_liner",
-        "tags"
-      ],
-      "changes": {
-        "one_liner": {
-          "before": "Quant hedge fund where AI researches and executes every trade…",
-          "after": "Quant hedge fund where AI researches and executes every trade."
-        },
-        "tags": {
-          "before": [
-            "Generative AI",
-            "Reinforcement Learning",
-            "Finance",
-            "Trading",
-            "AI"
-          ],
-          "after": [
-            "Reinforcement Learning",
-            "Finance",
-            "Investing",
-            "Trading",
-            "AI"
-          ]
-        }
-      }
-    },
-    {
-      "id": 32583,
-      "name": "Graphify Labs",
-      "slug": "graphify-labs",
-      "batch": "Summer 2026",
-      "url": "https://www.ycombinator.com/companies/graphify-labs",
-      "changed_fields": [
-        "all_locations",
-        "regions"
-      ],
-      "changes": {
-        "all_locations": {
-          "before": "San Francisco, CA, USA",
-          "after": "London, England, United Kingdom"
+        "question_answers": {
+          "before": false,
+          "after": true
         },
         "regions": {
           "before": [
-            "United States of America",
-            "America / Canada",
+            "Singapore",
+            "Vietnam",
+            "Southeast Asia"
+          ],
+          "after": [
+            "Singapore",
+            "Vietnam",
+            "Southeast Asia",
+            "Remote",
+            "Partly Remote"
+          ]
+        },
+        "slug": {
+          "before": "homebase",
+          "after": "flowmingo"
+        },
+        "small_logo_thumb_url": {
+          "before": "https://bookface-images.s3.amazonaws.com/small_logos/40f593ffbf87115d864ecfbdee92baad6860322a.png",
+          "after": "https://bookface-images.s3.amazonaws.com/small_logos/dbe69802647a00dd3a26f28417de31d3ca744e23.png"
+        },
+        "subindustry": {
+          "before": "Real Estate and Construction -> Housing and Real Estate",
+          "after": "B2B -> Recruiting and Talent"
+        },
+        "tags": {
+          "before": [
+            "Fintech",
+            "Proptech"
+          ],
+          "after": [
+            "SaaS",
+            "B2B",
+            "Recruiting",
+            "HR Tech",
+            "AI"
+          ]
+        },
+        "url": {
+          "before": "https://www.ycombinator.com/companies/homebase",
+          "after": "https://www.ycombinator.com/companies/flowmingo"
+        },
+        "website": {
+          "before": "http://www.gethomebase.com/",
+          "after": "https://flowmingo.ai/"
+        }
+      }
+    },
+    {
+      "id": 24206,
+      "name": "Hyperbrowser",
+      "slug": "hyperbrowser",
+      "batch": "Summer 2021",
+      "url": "https://www.ycombinator.com/companies/hyperbrowser",
+      "changed_fields": [
+        "isHiring"
+      ],
+      "changes": {
+        "isHiring": {
+          "before": true,
+          "after": false
+        }
+      }
+    },
+    {
+      "id": 24391,
+      "name": "CoLoop",
+      "slug": "coloop",
+      "batch": "Summer 2021",
+      "url": "https://www.ycombinator.com/companies/coloop",
+      "changed_fields": [
+        "isHiring"
+      ],
+      "changes": {
+        "isHiring": {
+          "before": true,
+          "after": false
+        }
+      }
+    },
+    {
+      "id": 25913,
+      "name": "Aldro",
+      "slug": "aldro",
+      "batch": "Winter 2022",
+      "url": "https://www.ycombinator.com/companies/aldro",
+      "changed_fields": [
+        "isHiring"
+      ],
+      "changes": {
+        "isHiring": {
+          "before": false,
+          "after": true
+        }
+      }
+    },
+    {
+      "id": 26019,
+      "name": "AYC Fund",
+      "slug": "ayc-fund",
+      "batch": "Winter 2022",
+      "url": "https://www.ycombinator.com/companies/ayc-fund",
+      "changed_fields": [
+        "status"
+      ],
+      "changes": {
+        "status": {
+          "before": "Active",
+          "after": "Inactive"
+        }
+      }
+    },
+    {
+      "id": 26730,
+      "name": "Champ",
+      "slug": "champ",
+      "batch": "Summer 2022",
+      "url": "https://www.ycombinator.com/companies/champ",
+      "changed_fields": [
+        "status"
+      ],
+      "changes": {
+        "status": {
+          "before": "Active",
+          "after": "Inactive"
+        }
+      }
+    },
+    {
+      "id": 26869,
+      "name": "Sytex",
+      "slug": "sytex",
+      "batch": "Summer 2022",
+      "url": "https://www.ycombinator.com/companies/sytex",
+      "changed_fields": [
+        "small_logo_thumb_url"
+      ],
+      "changes": {
+        "small_logo_thumb_url": {
+          "before": "https://bookface-images.s3.amazonaws.com/small_logos/911263357a6383968942bb9fe2d9288aa036b92e.png",
+          "after": "https://bookface-images.s3.amazonaws.com/small_logos/0595b5ecdd47539ff1dc20bc02d580ec6b278fcc.png"
+        }
+      }
+    },
+    {
+      "id": 27692,
+      "name": "Rollstack",
+      "slug": "rollstack-2",
+      "batch": "Winter 2023",
+      "url": "https://www.ycombinator.com/companies/rollstack-2",
+      "changed_fields": [
+        "stage"
+      ],
+      "changes": {
+        "stage": {
+          "before": "Early",
+          "after": "Growth"
+        }
+      }
+    },
+    {
+      "id": 27696,
+      "name": "Novelcare",
+      "slug": "novelcare",
+      "batch": "Winter 2023",
+      "url": "https://www.ycombinator.com/companies/novelcare",
+      "changed_fields": [
+        "isHiring"
+      ],
+      "changes": {
+        "isHiring": {
+          "before": false,
+          "after": true
+        }
+      }
+    },
+    {
+      "id": 27839,
+      "name": "Cosine",
+      "slug": "cosine",
+      "batch": "Winter 2023",
+      "url": "https://www.ycombinator.com/companies/cosine",
+      "changed_fields": [
+        "demo_day_video_public",
+        "isHiring",
+        "long_description",
+        "one_liner",
+        "regions",
+        "small_logo_thumb_url",
+        "tags",
+        "team_size"
+      ],
+      "changes": {
+        "demo_day_video_public": {
+          "before": true,
+          "after": false
+        },
+        "isHiring": {
+          "before": true,
+          "after": false
+        },
+        "long_description": {
+          "before": "Cosine is a fully agentic SWE that allows you to instantly work on every single ticket at once, asynchronously. ",
+          "after": "\r\nCosine is a UK-based AI research lab building advanced models and secure AI systems for organisations where capability, security, and control matter most.\r\n\r\nOur models and agents support research, document and data analysis, and software engineering. We specialise in air-gapped AI, bringing models, software, and local compute together so organisations can run AI within their own infrastructure and keep sensitive work inside controlled environments.\r\n\r\nWe are developing Lumen Sovereign, a family of sovereign frontier AI models for regulated industries, using compute awarded through the UK Government’s AI Research Resource and training on Isambard-AI. Lumen Sovereign is being designed for critical work across defence, government, financial services, healthcare, and critical national infrastructure.\r\n\r\nBuilding on our roots in autonomous software engineering, we also develop specialised solutions for niche and legacy programming languages, and help organisations adapt models to their own data, workflows, and operational requirements.\r\n"
+        },
+        "one_liner": {
+          "before": "Fully Agentic SWE",
+          "after": "Sovereign AI models and agents for regulated industries"
+        },
+        "regions": {
+          "before": [
+            "United Kingdom",
+            "Europe",
             "Remote",
             "Partly Remote"
           ],
           "after": [
             "United Kingdom",
-            "Europe",
-            "Remote",
-            "Partly Remote"
+            "Europe"
           ]
+        },
+        "small_logo_thumb_url": {
+          "before": "https://bookface-images.s3.amazonaws.com/small_logos/4e00745e7a3c3ee63862572e35ef2d37f8197af5.png",
+          "after": "https://bookface-images.s3.amazonaws.com/small_logos/6c9b95b543b97267492096cd80d7e86a7c524d05.png"
+        },
+        "tags": {
+          "before": [
+            "Developer Tools",
+            "Generative AI",
+            "Machine Learning",
+            "NLP",
+            "AI"
+          ],
+          "after": [
+            "Generative AI",
+            "Machine Learning",
+            "AI"
+          ]
+        },
+        "team_size": {
+          "before": 12,
+          "after": 35
         }
       }
     },
     {
-      "id": 33316,
-      "name": "Tracer",
-      "slug": "tracer",
-      "batch": "Summer 2026",
-      "url": "https://www.ycombinator.com/companies/tracer",
+      "id": 28744,
+      "name": "Docket",
+      "slug": "docket-2",
+      "batch": "Summer 2023",
+      "url": "https://www.ycombinator.com/companies/docket-2",
       "changed_fields": [
-        "all_locations",
+        "api",
+        "former_names",
+        "isHiring",
         "long_description",
+        "name",
         "one_liner",
-        "regions"
+        "slug",
+        "small_logo_thumb_url",
+        "tags",
+        "url",
+        "website"
       ],
       "changes": {
-        "all_locations": {
-          "before": "San Francisco, CA, USA",
-          "after": "San Francisco, CA, USA; Remote"
+        "api": {
+          "before": "https://yc-oss.github.io/api/batches/summer-2023/reworkd.json",
+          "after": "https://yc-oss.github.io/api/batches/summer-2023/docket-2.json"
+        },
+        "former_names": {
+          "before": [
+            "Reworkd",
+            "Reworkd AI"
+          ],
+          "after": [
+            "Reworkd",
+            "Reworkd AI",
+            "Reworkd"
+          ]
+        },
+        "isHiring": {
+          "before": false,
+          "after": true
         },
         "long_description": {
-          "before": "Tracer is an AI research lab building more capable and efficient AI through model coordination. We research adaptive inference, ensembling, and systems in which multiple open-source models work together to produce capabilities beyond any single model.\n\nOur work spans reasoning, code, research, and agentic systems, with the goal of making advanced intelligence more accessible and economical.",
-          "after": "Tracer is an independent AI research lab building the next generation of post-training technology.\r\n\r\nOur research focuses on capability transfer, knowledge distillation, and how AI models acquire new capabilities. We develop novel training methodologies, proprietary datasets, reinforcement learning environments, and model composition techniques.\r\n\r\nOur mission is to advance the science of post-training and enable the development of increasingly capable and efficient AI systems."
+          "before": "At Reworkd, we're working on multimodal LLM agents that serve as the simplest way to extract web data at scale. Customers come to us with lists of 100s to 1000s of websites along with a data schema. Our agents traverse these websites, understand their structure, and generate code to extract data from them.\r\n\r\nWe've been working on LLM agents since their inception and have received over 30k stars on GitHub and 1M+ users across previous agent products. If you're interested in our pilot program, shoot us an email!",
+          "after": ""
+        },
+        "name": {
+          "before": "Reworkd",
+          "after": "Docket"
         },
         "one_liner": {
-          "before": "Combining open-source AI models for better answers at lower cost",
-          "after": "Building the next generation of post-training technology"
+          "before": "The simplest way to extract web data at scale",
+          "after": ""
         },
-        "regions": {
+        "slug": {
+          "before": "reworkd",
+          "after": "docket-2"
+        },
+        "small_logo_thumb_url": {
+          "before": "https://bookface-images.s3.amazonaws.com/small_logos/b0530c04819d4d4e9f06ad3bb6fed6b85f152baf.png",
+          "after": "https://bookface-images.s3.amazonaws.com/small_logos/2b4a23a8b8faf14c756369b5ba1634b5f3724a3f.png"
+        },
+        "tags": {
           "before": [
-            "United States of America",
-            "America / Canada"
+            "Generative AI",
+            "B2B",
+            "Open Source",
+            "AI"
           ],
           "after": [
-            "United States of America",
-            "America / Canada",
-            "Remote",
-            "Fully Remote"
+            "B2B",
+            "AI"
           ]
+        },
+        "url": {
+          "before": "https://www.ycombinator.com/companies/reworkd",
+          "after": "https://www.ycombinator.com/companies/docket-2"
+        },
+        "website": {
+          "before": "https://reworkd.ai",
+          "after": ""
         }
       }
     },
     {
-      "id": 35157,
-      "name": "Nitroduck",
-      "slug": "nitroduck",
-      "batch": "Fall 2026",
-      "url": "https://www.ycombinator.com/companies/nitroduck",
+      "id": 28807,
+      "name": "Pointhound",
+      "slug": "pointhound",
+      "batch": "Summer 2023",
+      "url": "https://www.ycombinator.com/companies/pointhound",
       "changed_fields": [
-        "all_locations",
-        "regions"
+        "isHiring"
       ],
       "changes": {
-        "all_locations": {
-          "before": "Brno, South Moravian Region, Czechia",
-          "after": "San Francisco, CA, USA"
-        },
-        "regions": {
-          "before": [
-            "Czechia",
-            "Europe"
-          ],
-          "after": [
-            "United States of America",
-            "America / Canada"
-          ]
+        "isHiring": {
+          "before": true,
+          "after": false
         }
       }
     },
     {
-      "id": 35191,
-      "name": "Munito AI",
-      "slug": "munito-ai",
-      "batch": "Fall 2026",
-      "url": "https://www.ycombinator.com/companies/munito-ai",
+      "id": 28826,
+      "name": "Talc",
+      "slug": "talc",
+      "batch": "Summer 2023",
+      "url": "https://www.ycombinator.com/companies/talc",
       "changed_fields": [
-        "all_locations",
-        "regions"
+        "status"
       ],
       "changes": {
-        "all_locations": {
-          "before": "Paris, Île-de-France, France; Remote",
-          "after": "San Francisco, CA, USA; Remote"
-        },
-        "regions": {
-          "before": [
-            "France",
-            "Europe",
-            "Remote",
-            "Fully Remote"
-          ],
-          "after": [
-            "United States of America",
-            "America / Canada",
-            "Remote",
-            "Fully Remote"
-          ]
+        "status": {
+          "before": "Active",
+          "after": "Inactive"
         }
       }
     },
     {
-      "id": 37434,
-      "name": "Ascenix",
-      "slug": "ascenix",
-      "batch": "Fall 2026",
-      "url": "https://www.ycombinator.com/companies/ascenix",
+      "id": 29103,
+      "name": "Inconvo",
+      "slug": "inconvo",
+      "batch": "Summer 2023",
+      "url": "https://www.ycombinator.com/companies/inconvo",
       "changed_fields": [
-        "all_locations",
-        "regions"
+        "status"
       ],
       "changes": {
-        "all_locations": {
-          "before": "Toronto, ON, Canada",
-          "after": "San Francisco, CA, USA"
-        },
-        "regions": {
-          "before": [
-            "Canada",
-            "America / Canada"
-          ],
-          "after": [
-            "United States of America",
-            "America / Canada"
-          ]
+        "status": {
+          "before": "Active",
+          "after": "Inactive"
         }
       }
     },
     {
-      "id": 45321,
-      "name": "Infinilearn",
-      "slug": "infinilearn",
-      "batch": "Winter 2027",
-      "url": "https://www.ycombinator.com/companies/infinilearn",
+      "id": 29287,
+      "name": "Paradigm",
+      "slug": "paradigm",
+      "batch": "Winter 2024",
+      "url": "https://www.ycombinator.com/companies/paradigm",
+      "changed_fields": [
+        "long_description",
+        "one_liner",
+        "team_size"
+      ],
+      "changes": {
+        "long_description": {
+          "before": "Centered around the primitive of a spreadsheet, Paradigm puts swarms of intelligent agents at your fingertips. Paradigm is the default AI agent orchestration platform for structured data.\r\n\r\nTry it now at paradigmai.com\r\n",
+          "after": "\r\nParadigm is a platform that helps financial institutions turn fragmented data into actionable intelligence."
+        },
+        "one_liner": {
+          "before": "A reimagined workspace with AI at its core",
+          "after": "The knowledge layer for financial firms"
+        },
+        "team_size": {
+          "before": 8,
+          "after": 12
+        }
+      }
+    },
+    {
+      "id": 29294,
+      "name": "Octolane AI",
+      "slug": "octolane-ai",
+      "batch": "Winter 2024",
+      "url": "https://www.ycombinator.com/companies/octolane-ai",
+      "changed_fields": [
+        "one_liner"
+      ],
+      "changes": {
+        "one_liner": {
+          "before": "Revenue Superintelligence",
+          "after": "Self-driving AI CRM"
+        }
+      }
+    },
+    {
+      "id": 29317,
+      "name": "CloudCruise",
+      "slug": "cloudcruise",
+      "batch": "Winter 2024",
+      "url": "https://www.ycombinator.com/companies/cloudcruise",
       "changed_fields": [
         "long_description",
         "one_liner"
       ],
       "changes": {
         "long_description": {
-          "before": "Infinilearn is a retro-style math RPG for grades 3-9. Explore a story-driven world, battle monsters using math, and progress through an epic adventure.\r\n\r\nHow it works:\r\n- Create your custom character\r\n- Explore the world and follow the story\r\n- Battle creatures by solving math problems\r\n- Level up, earn gold, and unlock new zones",
-          "after": "Infinilearn is a retro-style math RPG for grades 2-9. Explore a story-driven world, battle monsters using math, and progress through an epic adventure.\r\n\r\nHow it works:\r\n- Create your custom character\r\n- Explore the world and follow the story\r\n- Battle creatures by solving math problems\r\n- Level up, earn gold, and unlock new zones"
+          "before": "Build healthcare browser automations faster. Run self-healing payer portal and EHR workflows on a fully managed infrastructure.",
+          "after": "Run deterministic, self-healing payer portal and EHR workflows\r\non fully managed infrastructure."
         },
         "one_liner": {
-          "before": "Infinilearn is a math RPG for 3rd–9th graders.",
-          "after": "Infinilearn is a math RPG for 2nd–9th graders."
+          "before": "The developer platform for fast and reliable browser agents",
+          "after": "The developer platform for deterministic computer use"
+        }
+      }
+    },
+    {
+      "id": 29378,
+      "name": "Tensorfuse",
+      "slug": "tensorfuse",
+      "batch": "Winter 2024",
+      "url": "https://www.ycombinator.com/companies/tensorfuse",
+      "changed_fields": [
+        "api",
+        "former_names",
+        "industries",
+        "industry",
+        "long_description",
+        "name",
+        "one_liner",
+        "slug",
+        "small_logo_thumb_url",
+        "subindustry",
+        "tags",
+        "url",
+        "website"
+      ],
+      "changes": {
+        "api": {
+          "before": "https://yc-oss.github.io/api/batches/winter-2024/whip.json",
+          "after": "https://yc-oss.github.io/api/batches/winter-2024/tensorfuse.json"
+        },
+        "former_names": {
+          "before": [
+            "10K",
+            "TensorFuse",
+            "Tensorfuse"
+          ],
+          "after": [
+            "10K",
+            "TensorFuse",
+            "Tensorfuse",
+            "Whip"
+          ]
+        },
+        "industries": {
+          "before": [
+            "Consumer",
+            "Social"
+          ],
+          "after": [
+            "B2B",
+            "Infrastructure"
+          ]
+        },
+        "industry": {
+          "before": "Consumer",
+          "after": "B2B"
+        },
+        "long_description": {
+          "before": "Whip is a mobile app where you can create and discover interactive mini apps and games, we call them \"whips\". \r\n\r\nScroll a social feed of playable posts like trivia games, quizzes, polls, party games, and more. Build your own whip in the app and publish it on the feed in minutes. Discover, remix, like, and comment on whips built by others on the platform.\r\n\r\nwhip is built by the team behind tensorfuse",
+          "after": "Tensorfuse builds agent swarms that hill-climb hard problems in science and R&D. Hundreds or thousands of AI agents work in parallel on one problem, like a GPU kernel, a maths proof or an engineering design, and a check scores every attempt so the swarm keeps what works and builds on it.\r\n\r\nSwarms can try thousands of ideas overnight, learn from each other's results, and in the last year they have found faster GPU kernels and proved open maths results. We think this is an early paradigm and a new scaling law for inference: on the right problem, more agents and more compute give a better result.\r\n\r\nWe want to partner with researchers and industry teams who have a problem with a fixed metric that they need to push further. We'll work alongside you to swarmaxx on your hardest business problems"
+        },
+        "name": {
+          "before": "Whip",
+          "after": "Tensorfuse"
+        },
+        "one_liner": {
+          "before": "A social feed for interactive AI Creations",
+          "after": "Agent swarms for hill-climbing science and R&D problems"
+        },
+        "slug": {
+          "before": "whip",
+          "after": "tensorfuse"
+        },
+        "small_logo_thumb_url": {
+          "before": "https://bookface-images.s3.amazonaws.com/small_logos/67c055fb6b37674bee00462ed6a2c2e6292f35b1.png",
+          "after": "https://bookface-images.s3.amazonaws.com/small_logos/179dd2b4b95fea4caeb4b10b756ce196f2672ac5.png"
+        },
+        "subindustry": {
+          "before": "Consumer -> Social",
+          "after": "B2B -> Infrastructure"
+        },
+        "tags": {
+          "before": [
+            "Social",
+            "Social Network",
+            "AI"
+          ],
+          "after": [
+            "Infrastructure",
+            "AI"
+          ]
+        },
+        "url": {
+          "before": "https://www.ycombinator.com/companies/whip",
+          "after": "https://www.ycombinator.com/companies/tensorfuse"
+        },
+        "website": {
+          "before": "https://whip.run/",
+          "after": "https://tensorfuse.io/"
+        }
+      }
+    },
+    {
+      "id": 29444,
+      "name": "Vista Power",
+      "slug": "vista-power",
+      "batch": "Winter 2024",
+      "url": "https://www.ycombinator.com/companies/vista-power",
+      "changed_fields": [
+        "status"
+      ],
+      "changes": {
+        "status": {
+          "before": "Active",
+          "after": "Inactive"
+        }
+      }
+    },
+    {
+      "id": 29646,
+      "name": "Corgi",
+      "slug": "corgi",
+      "batch": "Summer 2024",
+      "url": "https://www.ycombinator.com/companies/corgi",
+      "changed_fields": [
+        "tags"
+      ],
+      "changes": {
+        "tags": {
+          "before": [
+            "Fintech",
+            "Insurance",
+            "AI"
+          ],
+          "after": [
+            "Fintech",
+            "Finance",
+            "Insurance",
+            "AI"
+          ]
+        }
+      }
+    },
+    {
+      "id": 29751,
+      "name": "Macbox",
+      "slug": "macbox",
+      "batch": "Summer 2024",
+      "url": "https://www.ycombinator.com/companies/macbox",
+      "changed_fields": [
+        "api",
+        "former_names",
+        "long_description",
+        "name",
+        "one_liner",
+        "slug",
+        "small_logo_thumb_url",
+        "tags",
+        "url",
+        "website"
+      ],
+      "changes": {
+        "api": {
+          "before": "https://yc-oss.github.io/api/batches/summer-2024/opslane.json",
+          "after": "https://yc-oss.github.io/api/batches/summer-2024/macbox.json"
+        },
+        "former_names": {
+          "before": [
+            "TBD",
+            "Opslane",
+            "Octopipe"
+          ],
+          "after": [
+            "TBD",
+            "Opslane",
+            "Octopipe",
+            "Opslane"
+          ]
+        },
+        "long_description": {
+          "before": "Opslane catches the bugs code review misses. On every PR, it runs your app against realistic copies of the services it depends(from Stripe to Slack). Then it tries what breaks in production: a service failing, two requests at once, a restart mid-job.",
+          "after": "Macbox gives AI coding agents access to Macs in the cloud.\r\n\r\nAgents like Claude Code and Codex can write iOS apps on Linux, but they need a Mac to build and test them. With Macbox, they can run Xcode, fix build errors, and interact with the iOS simulator. Developers can open a link in their browser to try the app themselves.\r\n\r\nWe're building a programmable Mac cloud for coding agents, CI, computer use, and AI evaluations."
+        },
+        "name": {
+          "before": "Opslane",
+          "after": "Macbox"
+        },
+        "one_liner": {
+          "before": "AI Code Review tool that runs your app",
+          "after": "A Mac cloud for coding agents"
+        },
+        "slug": {
+          "before": "opslane",
+          "after": "macbox"
+        },
+        "small_logo_thumb_url": {
+          "before": "https://bookface-images.s3.amazonaws.com/small_logos/2f632f905565346c94d60925b5fcc1728cf28368.png",
+          "after": "https://bookface-images.s3.amazonaws.com/small_logos/93383af9af78e1ef2e1d839b949626a7df39fdf8.png"
+        },
+        "tags": {
+          "before": [
+            "Developer Tools",
+            "Open Source",
+            "Enterprise",
+            "DevOps",
+            "AI"
+          ],
+          "after": [
+            "Developer Tools",
+            "DevOps",
+            "Infrastructure",
+            "AI"
+          ]
+        },
+        "url": {
+          "before": "https://www.ycombinator.com/companies/opslane",
+          "after": "https://www.ycombinator.com/companies/macbox"
+        },
+        "website": {
+          "before": "https://opslane.com",
+          "after": "https://macbox.ai"
+        }
+      }
+    },
+    {
+      "id": 30024,
+      "name": "Crouton",
+      "slug": "crouton",
+      "batch": "Fall 2024",
+      "url": "https://www.ycombinator.com/companies/crouton",
+      "changed_fields": [
+        "long_description",
+        "one_liner"
+      ],
+      "changes": {
+        "long_description": {
+          "before": "Crouton is the living map of your organization.\r\n\r\nIt’s for founders and operators at growing companies who need to understand how people, teams, roles, and ownership actually fit together.\r\n\r\nToday they piece this together from org charts, Notion docs, spreadsheets, Slack, and memory and then redo it every time something changes.",
+          "after": "Crouton is the first platform for forward-deployed ops.\r\n\r\nIt’s for founders and operators at growing companies who need to understand how people, teams, roles, and ownership actually fit together.\r\n\r\nToday they piece this together from org charts, Notion docs, spreadsheets, Slack, and memory and then redo it every time something changes."
+        },
+        "one_liner": {
+          "before": "The living map of your organization",
+          "after": "The first platform for forward-deployed ops"
+        }
+      }
+    },
+    {
+      "id": 30052,
+      "name": "ISSEN",
+      "slug": "issen",
+      "batch": "Fall 2024",
+      "url": "https://www.ycombinator.com/companies/issen",
+      "changed_fields": [
+        "long_description",
+        "one_liner",
+        "team_size",
+        "website"
+      ],
+      "changes": {
+        "long_description": {
+          "before": "ISSEN is an AI conversational language app that helps you become fluent. Your on-demand voice tutor is personal to you, adapting lessons and chats to your particular interests, learning style, and goals. Our mission is to transform language learning by offering a level of connection, effectiveness and fun that, until now, only human teachers could provide.",
+          "after": "ISSEN is an AI language tutor and companion for people who want to speak a new language. You talk with a tutor out loud about whatever you want. The tutor answers, corrects your grammar and phrasing as you speak (or only when you ask), and remembers earlier sessions, so conversations build on your recurring mistakes and progress.\r\n\r\nTutors have distinct voices and regional accents, for example Spanish from Madrid, Mexico City, Buenos Aires and Medellín, and American, British and Australian English. Words from your conversations become spaced-repetition flashcards, and shadowing drills help with pronunciation. Voice conversation is continuous with no push-to-talk button, and works hands-free on iOS and Android.\r\n\r\nWe've grown to over 1.6 Million users in dozens of countries.\r\n\r\nISSEN runs in the browser, on iOS and on Android, with a free trial. US App Store prices for eligible new subscribers are $39/month, $113.99 for 6 months, $199/year or $349 lifetime. Prices vary by country and store."
+        },
+        "one_liner": {
+          "before": "AI realtime voice companion for language learning",
+          "after": "AI voice tutor for speaking practice in 50+ languages"
+        },
+        "team_size": {
+          "before": 1,
+          "after": 2
+        },
+        "website": {
+          "before": "https://issen.com",
+          "after": "https://www.issen.com"
+        }
+      }
+    },
+    {
+      "id": 30119,
+      "name": "Canvas",
+      "slug": "canvas",
+      "batch": "Fall 2024",
+      "url": "https://www.ycombinator.com/companies/canvas",
+      "changed_fields": [
+        "status"
+      ],
+      "changes": {
+        "status": {
+          "before": "Active",
+          "after": "Inactive"
+        }
+      }
+    },
+    {
+      "id": 30440,
+      "name": "Sim",
+      "slug": "sim",
+      "batch": "Spring 2025",
+      "url": "https://www.ycombinator.com/companies/sim",
+      "changed_fields": [
+        "long_description",
+        "one_liner"
+      ],
+      "changes": {
+        "long_description": {
+          "before": "Sim is a platform to build autonomous AI agents for enterprise systems. Teams connect their integrations and Sim builds a knowledge graph of company data and processes; from there, they work with Sim to build and monitor the AI agents and workflows that run production systems.",
+          "after": "Translate company workflows into background agents. 280+ integrations, durable execution, and observability.\r\n\r\nSim is your team’s autonomous AI engineer. Sim learns company processes and stores them in a work map, then builds agents to automate them. Agents are maintained and improved automatically. Bugs are remediated and model improvements are rolled out after testing.\r\n\r\nTeams at eXp Realty, Monaco, Rivian and Volkswagen build on Sim. Sim is open source under Apache 2.0.\r\n\r\nBacked by Standard Capital, Y Combinator, Perplexity Fund, SV Angel, Liquid 2, Twenty Two and Ritual Capital, and by Paul Graham, Paul Buchheit, Ali Rowghani and Kaz Nejatian."
+        },
+        "one_liner": {
+          "before": "Build autonomous AI agents for enterprise systems",
+          "after": "Translate company workflows into background agents"
+        }
+      }
+    },
+    {
+      "id": 30598,
+      "name": "GETASAP",
+      "slug": "getasap",
+      "batch": "Summer 2025",
+      "url": "https://www.ycombinator.com/companies/getasap",
+      "changed_fields": [
+        "small_logo_thumb_url"
+      ],
+      "changes": {
+        "small_logo_thumb_url": {
+          "before": "https://bookface-images.s3.amazonaws.com/small_logos/642bff7a1b26de3309aed7fc5200498a8dca5180.png",
+          "after": "https://bookface-images.s3.amazonaws.com/small_logos/904c5fda827e4867b1bd9597727bcb8d738106e6.png"
+        }
+      }
+    },
+    {
+      "id": 30686,
+      "name": "OneStop",
+      "slug": "onestop",
+      "batch": "Summer 2025",
+      "url": "https://www.ycombinator.com/companies/onestop",
+      "changed_fields": [
+        "long_description"
+      ],
+      "changes": {
+        "long_description": {
+          "before": "onestop is the local social network: what's going on a few blocks from you, posted by the people who are there. Invite-only on iOS and Android, starting in New York from Hell's Kitchen.",
+          "after": "onestop is the local social network: what's going on a few blocks from you, posted by the people who are there. Free on iOS and Android, starting in New York from Hell's Kitchen."
+        }
+      }
+    },
+    {
+      "id": 30739,
+      "name": "Jevonian",
+      "slug": "jevonian",
+      "batch": "Summer 2025",
+      "url": "https://www.ycombinator.com/companies/jevonian",
+      "changed_fields": [
+        "api",
+        "former_names",
+        "long_description",
+        "name",
+        "slug",
+        "url",
+        "website"
+      ],
+      "changes": {
+        "api": {
+          "before": "https://yc-oss.github.io/api/batches/summer-2025/edenhq.json",
+          "after": "https://yc-oss.github.io/api/batches/summer-2025/jevonian.json"
+        },
+        "former_names": {
+          "before": [
+            "Eden",
+            "Quotain"
+          ],
+          "after": [
+            "Eden",
+            "Quotain",
+            "Eden"
+          ]
+        },
+        "long_description": {
+          "before": "Eden deploys AI for law firms, healthcare organizations, financial institutions, and aerospace and defense companies. Our engineers work with your team to find where work stalls. We build AI into the tools you already use, test it against the cases your experts find hardest, and deploy it in your cloud or on your own servers.",
+          "after": "Jevonian deploys AI for law firms, healthcare organizations, financial institutions, and aerospace and defense companies. Our engineers work with your team to find where work stalls. We build AI into the tools you already use, test it against the cases your experts find hardest, and deploy it in your cloud or on your own servers."
+        },
+        "name": {
+          "before": "Eden",
+          "after": "Jevonian"
+        },
+        "slug": {
+          "before": "edenhq",
+          "after": "jevonian"
+        },
+        "url": {
+          "before": "https://www.ycombinator.com/companies/edenhq",
+          "after": "https://www.ycombinator.com/companies/jevonian"
+        },
+        "website": {
+          "before": "https://www.edenhq.com/",
+          "after": "https://www.jevonian.com/"
+        }
+      }
+    },
+    {
+      "id": 30876,
+      "name": "Velum Labs",
+      "slug": "velum-labs",
+      "batch": "Winter 2026",
+      "url": "https://www.ycombinator.com/companies/velum-labs",
+      "changed_fields": [
+        "industries",
+        "long_description",
+        "one_liner",
+        "subindustry",
+        "tags"
+      ],
+      "changes": {
+        "industries": {
+          "before": [
+            "B2B"
+          ],
+          "after": [
+            "B2B",
+            "Infrastructure"
+          ]
+        },
+        "long_description": {
+          "before": "Velum is the operating system for data quality. Velum automatically monitors and enforces data quality across a company's data stack, so bad data never reaches dashboards. We turn data quality from a manual task into infrastructure that runs itself.\r\n\r\nData trust you can prove. From the pipeline to the boardroom.",
+          "after": "We're building an inference engine that runs open-source and fine-tuned AI models in your own cloud.\r\n\r\nOur approach is to make inference resumable. A request should be able to start on one GPU and resume on another without repeating the work already done.\r\n\r\nThis would allow us to move workloads between different GPUs, use spare computing capacity and take advantage of cheaper, interruptible instances while keeping response times predictable.\r\n\r\nYou choose the model and performance requirements. Our engine continuously figures out the most efficient way to run it."
+        },
+        "one_liner": {
+          "before": "The OS for data quality across any stack",
+          "after": "Ultra-fast AI inference in your own cloud."
+        },
+        "subindustry": {
+          "before": "B2B",
+          "after": "B2B -> Infrastructure"
+        },
+        "tags": {
+          "before": [
+            "Machine Learning",
+            "Data Engineering"
+          ],
+          "after": [
+            "Machine Learning",
+            "AI"
+          ]
+        }
+      }
+    },
+    {
+      "id": 31248,
+      "name": "BeeSafe AI",
+      "slug": "beesafe-ai",
+      "batch": "Winter 2026",
+      "url": "https://www.ycombinator.com/companies/beesafe-ai",
+      "changed_fields": [
+        "isHiring"
+      ],
+      "changes": {
+        "isHiring": {
+          "before": false,
+          "after": true
+        }
+      }
+    },
+    {
+      "id": 31254,
+      "name": "Sila",
+      "slug": "sila",
+      "batch": "Winter 2026",
+      "url": "https://www.ycombinator.com/companies/sila",
+      "changed_fields": [
+        "long_description"
+      ],
+      "changes": {
+        "long_description": {
+          "before": "Sila Intelligence is the AI deployment company that helps companies put agents to work across every team with our product Sila, a multiplayer agent workspace that gives each company one unified layer of intelligence and communication. \r\n\r\nYour team works together with agents to achieve your most ambitious goals. We handle every update as the frontier of AI advances, so your company never has to worry about keeping up. \r\n\r\nOur mission is to bring superintelligence to every company that grows alongside your people and mission.",
+          "after": "Sila is the AI deployment company that puts agents to work across your entire business. With Soah, your teams and agents work side by side in one shared workspace, building intelligence that grows with your people to achieve your most ambitious goals, together.\r\n\r\nWe handle every update as the frontier of AI advances, so your company never has to worry about keeping up. Our mission is to bring superintelligence to every company that grows alongside your people and mission."
+        }
+      }
+    },
+    {
+      "id": 31257,
+      "name": "Atlia",
+      "slug": "atlia",
+      "batch": "Summer 2026",
+      "url": "https://www.ycombinator.com/companies/atlia",
+      "changed_fields": [
+        "all_locations"
+      ],
+      "changes": {
+        "all_locations": {
+          "before": "San Francisco, CA, USA",
+          "after": "San Diego, CA, USA"
+        }
+      }
+    },
+    {
+      "id": 31299,
+      "name": "Wayco",
+      "slug": "wayco",
+      "batch": "Winter 2026",
+      "url": "https://www.ycombinator.com/companies/wayco",
+      "changed_fields": [
+        "industries",
+        "long_description",
+        "subindustry",
+        "team_size",
+        "website"
+      ],
+      "changes": {
+        "industries": {
+          "before": [
+            "B2B",
+            "Infrastructure"
+          ],
+          "after": [
+            "B2B",
+            "Legal"
+          ]
+        },
+        "long_description": {
+          "before": "Wayco is building a unified data intelligence layer for medical treatment of legal cases. From the first intake to instant settlement.",
+          "after": "Wayco is building a unified data intelligence layer for legal claims. From the first intake to settlement."
+        },
+        "subindustry": {
+          "before": "B2B -> Infrastructure",
+          "after": "B2B -> Legal"
+        },
+        "team_size": {
+          "before": 5,
+          "after": 4
+        },
+        "website": {
+          "before": "https://wayco.ai",
+          "after": "https://casehelp.com/"
+        }
+      }
+    },
+    {
+      "id": 31329,
+      "name": "primitive",
+      "slug": "primitive",
+      "batch": "Spring 2026",
+      "url": "https://www.ycombinator.com/companies/primitive",
+      "changed_fields": [
+        "isHiring"
+      ],
+      "changes": {
+        "isHiring": {
+          "before": true,
+          "after": false
+        }
+      }
+    },
+    {
+      "id": 31442,
+      "name": "AICE",
+      "slug": "aice",
+      "batch": "Spring 2026",
+      "url": "https://www.ycombinator.com/companies/aice",
+      "changed_fields": [
+        "team_size"
+      ],
+      "changes": {
+        "team_size": {
+          "before": 5,
+          "after": 10
+        }
+      }
+    },
+    {
+      "id": 31493,
+      "name": "Plena Health",
+      "slug": "plena-health",
+      "batch": "Spring 2026",
+      "url": "https://www.ycombinator.com/companies/plena-health",
+      "changed_fields": [
+        "isHiring"
+      ],
+      "changes": {
+        "isHiring": {
+          "before": true,
+          "after": false
+        }
+      }
+    },
+    {
+      "id": 31511,
+      "name": "Arzana",
+      "slug": "arzana",
+      "batch": "Spring 2026",
+      "url": "https://www.ycombinator.com/companies/arzana",
+      "changed_fields": [
+        "regions",
+        "small_logo_thumb_url",
+        "team_size"
+      ],
+      "changes": {
+        "regions": {
+          "before": [
+            "United States of America",
+            "America / Canada"
+          ],
+          "after": [
+            "United States of America",
+            "America / Canada",
+            "Remote",
+            "Partly Remote"
+          ]
+        },
+        "small_logo_thumb_url": {
+          "before": "https://bookface-images.s3.amazonaws.com/small_logos/4785fcf24308f1fcad59fe3eda9fea668524c25f.png",
+          "after": "https://bookface-images.s3.amazonaws.com/small_logos/7f5c5f58137b685964885cb5b5bbb2e43b20cfda.png"
+        },
+        "team_size": {
+          "before": 13,
+          "after": 15
+        }
+      }
+    },
+    {
+      "id": 31513,
+      "name": "CharacterQuilt",
+      "slug": "characterquilt",
+      "batch": "Spring 2026",
+      "url": "https://www.ycombinator.com/companies/characterquilt",
+      "changed_fields": [
+        "all_locations"
+      ],
+      "changes": {
+        "all_locations": {
+          "before": "San Francisco, CA, USA",
+          "after": "New York City, NY, USA"
+        }
+      }
+    },
+    {
+      "id": 32168,
+      "name": "Synapse Semiconductor",
+      "slug": "synapse-semiconductor",
+      "batch": "Summer 2026",
+      "url": "https://www.ycombinator.com/companies/synapse-semiconductor",
+      "changed_fields": [
+        "isHiring"
+      ],
+      "changes": {
+        "isHiring": {
+          "before": false,
+          "after": true
+        }
+      }
+    },
+    {
+      "id": 32522,
+      "name": "Peer",
+      "slug": "peer",
+      "batch": "Summer 2026",
+      "url": "https://www.ycombinator.com/companies/peer",
+      "changed_fields": [
+        "website"
+      ],
+      "changes": {
+        "website": {
+          "before": "https://peer-freight.com",
+          "after": "https://peerfreight.ai"
+        }
+      }
+    },
+    {
+      "id": 33936,
+      "name": "Conifer",
+      "slug": "conifer",
+      "batch": "Summer 2026",
+      "url": "https://www.ycombinator.com/companies/conifer",
+      "changed_fields": [
+        "all_locations"
+      ],
+      "changes": {
+        "all_locations": {
+          "before": "San Francisco, CA, USA",
+          "after": "Princeton, NJ, USA"
+        }
+      }
+    },
+    {
+      "id": 35092,
+      "name": "Biomes",
+      "slug": "biomes",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/biomes",
+      "changed_fields": [
+        "one_liner"
+      ],
+      "changes": {
+        "one_liner": {
+          "before": "Deploying AI & Monetizing Data",
+          "after": "Autonomous Data Vendor"
+        }
+      }
+    },
+    {
+      "id": 37104,
+      "name": "Axiomat",
+      "slug": "axiomat",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/axiomat",
+      "changed_fields": [
+        "one_liner"
+      ],
+      "changes": {
+        "one_liner": {
+          "before": "The formal verification layer for enterprise AI",
+          "after": "AI that never hallucinates."
+        }
+      }
+    },
+    {
+      "id": 43144,
+      "name": "Opsis",
+      "slug": "opsis",
+      "batch": "Winter 2027",
+      "url": "https://www.ycombinator.com/companies/opsis",
+      "changed_fields": [
+        "one_liner"
+      ],
+      "changes": {
+        "one_liner": {
+          "before": "Autocomplete everywhere that knows your work",
+          "after": "Autocomplete. Everything."
         }
       }
     }

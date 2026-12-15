@@ -2546,9 +2546,9 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/b01e48fa9c53000ae3242b4b927c1866aa68a75d.png",
     "website": "https://www.paradigmai.com/",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "Centered around the primitive of a spreadsheet, Paradigm puts swarms of intelligent agents at your fingertips. Paradigm is the default AI agent orchestration platform for structured data.\r\n\r\nTry it now at paradigmai.com\r\n",
-    "one_liner": "A reimagined workspace with AI at its core",
-    "team_size": 8,
+    "long_description": "\r\nParadigm is a platform that helps financial institutions turn fragmented data into actionable intelligence.",
+    "one_liner": "The knowledge layer for financial firms",
+    "team_size": 12,
     "industry": "B2B",
     "subindustry": "B2B",
     "launched_at": 1702315935,
@@ -2766,7 +2766,7 @@
     "website": "https://www.octolane.com",
     "all_locations": "San Francisco, CA, USA",
     "long_description": "Every account gets an agent that finds the next best action, does it once you approve, and gets smarter with every deal.",
-    "one_liner": "Revenue Superintelligence",
+    "one_liner": "Self-driving AI CRM",
     "team_size": 4,
     "industry": "B2B",
     "subindustry": "B2B -> Sales",
@@ -3672,8 +3672,8 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/71e4ab89282d96cbbe0eb42a1883f2331e1c77c3.png",
     "website": "https://cloudcruise.com",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "Build healthcare browser automations faster. Run self-healing payer portal and EHR workflows on a fully managed infrastructure.",
-    "one_liner": "The developer platform for fast and reliable browser agents",
+    "long_description": "Run deterministic, self-healing payer portal and EHR workflows\r\non fully managed infrastructure.",
+    "one_liner": "The developer platform for deterministic computer use",
     "team_size": 8,
     "industry": "B2B",
     "subindustry": "B2B",
@@ -5929,25 +5929,25 @@
   },
   {
     "id": 29378,
-    "name": "Whip",
-    "slug": "whip",
+    "name": "Tensorfuse",
+    "slug": "tensorfuse",
     "former_names": [
       "10K",
       "TensorFuse",
-      "Tensorfuse"
+      "Tensorfuse",
+      "Whip"
     ],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/67c055fb6b37674bee00462ed6a2c2e6292f35b1.png",
-    "website": "https://whip.run/",
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/179dd2b4b95fea4caeb4b10b756ce196f2672ac5.png",
+    "website": "https://tensorfuse.io/",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "Whip is a mobile app where you can create and discover interactive mini apps and games, we call them \"whips\". \r\n\r\nScroll a social feed of playable posts like trivia games, quizzes, polls, party games, and more. Build your own whip in the app and publish it on the feed in minutes. Discover, remix, like, and comment on whips built by others on the platform.\r\n\r\nwhip is built by the team behind tensorfuse",
-    "one_liner": "A social feed for interactive AI Creations",
+    "long_description": "Tensorfuse builds agent swarms that hill-climb hard problems in science and R&D. Hundreds or thousands of AI agents work in parallel on one problem, like a GPU kernel, a maths proof or an engineering design, and a check scores every attempt so the swarm keeps what works and builds on it.\r\n\r\nSwarms can try thousands of ideas overnight, learn from each other's results, and in the last year they have found faster GPU kernels and proved open maths results. We think this is an early paradigm and a new scaling law for inference: on the right problem, more agents and more compute give a better result.\r\n\r\nWe want to partner with researchers and industry teams who have a problem with a fixed metric that they need to push further. We'll work alongside you to swarmaxx on your hardest business problems",
+    "one_liner": "Agent swarms for hill-climbing science and R&D problems",
     "team_size": 6,
-    "industry": "Consumer",
-    "subindustry": "Consumer -> Social",
+    "industry": "B2B",
+    "subindustry": "B2B -> Infrastructure",
     "launched_at": 1708013970,
     "tags": [
-      "Social",
-      "Social Network",
+      "Infrastructure",
       "AI"
     ],
     "tags_highlighted": [],
@@ -5957,8 +5957,8 @@
     "batch": "Winter 2024",
     "status": "Active",
     "industries": [
-      "Consumer",
-      "Social"
+      "B2B",
+      "Infrastructure"
     ],
     "regions": [
       "United States of America",
@@ -5972,8 +5972,8 @@
     "demo_day_video_public": false,
     "app_answers": null,
     "question_answers": false,
-    "url": "https://www.ycombinator.com/companies/whip",
-    "api": "https://yc-oss.github.io/api/batches/winter-2024/whip.json"
+    "url": "https://www.ycombinator.com/companies/tensorfuse",
+    "api": "https://yc-oss.github.io/api/batches/winter-2024/tensorfuse.json"
   },
   {
     "id": 29379,
@@ -8450,7 +8450,7 @@
     "isHiring": false,
     "nonprofit": false,
     "batch": "Winter 2024",
-    "status": "Active",
+    "status": "Inactive",
     "industries": [
       "Industrials",
       "Energy"
