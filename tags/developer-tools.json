@@ -3314,7 +3314,7 @@
       "Remote",
       "Fully Remote"
     ],
-    "stage": "Growth",
+    "stage": "Early",
     "partners": "Unspecified",
     "app_video_public": false,
     "demo_day_video_public": false,
@@ -6655,6 +6655,7 @@
     "regions": [
       "Croatia",
       "United Kingdom",
+      "Europe",
       "Europe",
       "Remote",
       "Fully Remote"
@@ -21252,7 +21253,7 @@
     "isHiring": false,
     "nonprofit": false,
     "batch": "Spring 2025",
-    "status": "Active",
+    "status": "Inactive",
     "industries": [
       "B2B",
       "Engineering, Product and Design"
@@ -23843,6 +23844,49 @@
     "api": "https://yc-oss.github.io/api/batches/spring-2026/replicas.json"
   },
   {
+    "id": 31364,
+    "name": "Chert",
+    "slug": "chert",
+    "former_names": [],
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/85770945dddacad15d4c65b97769d08580f00733.png",
+    "website": "https://chert.dev/",
+    "all_locations": "New York City, NY, USA",
+    "long_description": "Chert is building the infrastructure that lets AI agents text, call, and FaceTime people over iMessage, SMS/RCS, and FaceTime audio and video. ",
+    "one_liner": "FaceTime and iMessage infrastructure for AI Agents",
+    "team_size": 4,
+    "industry": "B2B",
+    "subindustry": "B2B",
+    "launched_at": 1777155515,
+    "tags": [
+      "Developer Tools",
+      "Messaging",
+      "API",
+      "Infrastructure",
+      "AI"
+    ],
+    "tags_highlighted": [],
+    "top_company": false,
+    "isHiring": false,
+    "nonprofit": false,
+    "batch": "Spring 2026",
+    "status": "Active",
+    "industries": [
+      "B2B"
+    ],
+    "regions": [
+      "United States of America",
+      "America / Canada"
+    ],
+    "stage": "Early",
+    "partners": "David",
+    "app_video_public": false,
+    "demo_day_video_public": false,
+    "app_answers": null,
+    "question_answers": false,
+    "url": "https://www.ycombinator.com/companies/chert",
+    "api": "https://yc-oss.github.io/api/batches/spring-2026/chert.json"
+  },
+  {
     "id": 31380,
     "name": "Superlog",
     "slug": "superlog",
@@ -23906,7 +23950,7 @@
     "former_names": [],
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/2150b2f6e149aef04ef65b7381c3bd0b77037221.png",
     "website": "https://deepinteractions.ai/",
-    "all_locations": "San Francisco, CA, USA",
+    "all_locations": "Oxford, England, United Kingdom",
     "long_description": "Deep Interactions is a collaborative AI builder. We don't leave you with a spaghetti mess of a code. We bring product intelligence and power the context layer that enables your team to build in sync - saving companies tokens, time, and nerves. You give us a problem and we ship a working AI product in the same afternoon.\r\n",
     "one_liner": "Multiplayer AI app builder",
     "team_size": 6,
@@ -23930,8 +23974,8 @@
       "B2B"
     ],
     "regions": [
-      "United States of America",
-      "America / Canada",
+      "United Kingdom",
+      "Europe",
       "Remote",
       "Partly Remote"
     ],

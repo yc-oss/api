@@ -506,7 +506,7 @@
       "Remote",
       "Fully Remote"
     ],
-    "stage": "Early",
+    "stage": "Growth",
     "partners": "Gustaf",
     "app_video_public": false,
     "demo_day_video_public": false,
@@ -4077,7 +4077,7 @@
     "isHiring": false,
     "nonprofit": false,
     "batch": "Spring 2025",
-    "status": "Active",
+    "status": "Inactive",
     "industries": [
       "B2B",
       "Engineering, Product and Design"
@@ -5499,7 +5499,9 @@
     "subindustry": "B2B -> Security",
     "launched_at": 1771290879,
     "tags": [
+      "DevSecOps",
       "Security Orchestration, Automation and Response (SOAR)",
+      "Security",
       "Cybersecurity",
       "Infrastructure"
     ],
@@ -5662,6 +5664,49 @@
     "api": "https://yc-oss.github.io/api/batches/fall-2026/databuddy.json"
   },
   {
+    "id": 31364,
+    "name": "Chert",
+    "slug": "chert",
+    "former_names": [],
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/85770945dddacad15d4c65b97769d08580f00733.png",
+    "website": "https://chert.dev/",
+    "all_locations": "New York City, NY, USA",
+    "long_description": "Chert is building the infrastructure that lets AI agents text, call, and FaceTime people over iMessage, SMS/RCS, and FaceTime audio and video. ",
+    "one_liner": "FaceTime and iMessage infrastructure for AI Agents",
+    "team_size": 4,
+    "industry": "B2B",
+    "subindustry": "B2B",
+    "launched_at": 1777155515,
+    "tags": [
+      "Developer Tools",
+      "Messaging",
+      "API",
+      "Infrastructure",
+      "AI"
+    ],
+    "tags_highlighted": [],
+    "top_company": false,
+    "isHiring": false,
+    "nonprofit": false,
+    "batch": "Spring 2026",
+    "status": "Active",
+    "industries": [
+      "B2B"
+    ],
+    "regions": [
+      "United States of America",
+      "America / Canada"
+    ],
+    "stage": "Early",
+    "partners": "David",
+    "app_video_public": false,
+    "demo_day_video_public": false,
+    "app_answers": null,
+    "question_answers": false,
+    "url": "https://www.ycombinator.com/companies/chert",
+    "api": "https://yc-oss.github.io/api/batches/spring-2026/chert.json"
+  },
+  {
     "id": 31375,
     "name": "Hub Labs",
     "slug": "hub-labs",
@@ -5716,7 +5761,7 @@
     "name": "Limrun",
     "slug": "limrun",
     "former_names": [],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/ab10903dc4335cb12beff61e9e9cb75f732ed72a.png",
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/0d5d4ea6bd0b765ada69b48262e634e4630f28b4.png",
     "website": "https://lim.run",
     "all_locations": "San Francisco, CA, USA",
     "long_description": "Coding agents in the cloud don't work for majority of teams who require native capabilities; they lack XCode for iOS, Emulator for Android, Unity for game development teams. We are on a mission to cloudify every local development utility so that regardless of where it runs, your agent can compose an ideal set of capabilities on the fly so you don't need to run it on your laptop.\r\n\r\nToday, we provide remote services such as XCode, iOS & Android simulators to enable coding agents running in any sandbox to be able to build and iterate over mobile apps, too.\r\n\r\nReplit, Rork, Momentic, Minitap and more agent companies have built mobile development and testing experiences on Limrun platform. Coconote (Quizlet), SorceJobs (W25) and more companies with mobile apps use Limrun with their cloud agents, merging PRs without having to check out the code locally.",
