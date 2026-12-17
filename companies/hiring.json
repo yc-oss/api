@@ -1526,7 +1526,7 @@
     "name": "Checkr",
     "slug": "checkr",
     "former_names": [],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/211825b572def7bbe7c182d84f166129bc978b6b.png",
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/da5f33b542206c684974f22ae41cd2c7e29677f0.png",
     "website": "http://www.checkr.com",
     "all_locations": "San Francisco, CA, USA",
     "long_description": "Checkr builds people infrastructure for the future of work. And we believe everyone should have a fair chance to work. That's why we've designed a faster—and fairer—way to screen job seekers. For more information on our mission and products, visit https://checkr.com.",
@@ -4004,9 +4004,9 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/95735e616536b1a1cfcca07ddaaa04596244401a.png",
     "website": "https://www.onechronos.com/",
     "all_locations": "New York City, NY, USA",
-    "long_description": "OneChronos builds the markets where humans and AI agents transact more efficiently. We started in capital markets, where our U.S. Equity ATS is one of the fastest growing ATSs and handles a growing share of U.S. equity notional volume. But that's just the start: our mission is to build the bazaar for agentic systems, and grow the global economy along the way.",
-    "one_liner": "The Smart Market Powering The Future",
-    "team_size": 75,
+    "long_description": "OneChronos builds markets where humans and agents communicate with higher fidelity. Our combinatorial auctions let participants express complex preferences instead of simple bids and offers, unlocking trades that traditional venues miss. We already run this at scale.\r\n\r\nSince launch, our U.S. equities ATS has traded over $4T and grown into one of the largest independent off-exchange venues. In 2026, we expanded into FX and European equities. Next, we are launching physical and regulated financial markets for AI compute.\r\n\r\nCombinatorial auctions will power the agentic economy, and very few teams can build and run them at scale. OneChronos already does in regulated capital markets, and soon in the real economy.",
+    "one_liner": "High-fidelity markets for finance and the agentic economy.",
+    "team_size": 90,
     "industry": "Fintech",
     "subindustry": "Fintech -> Banking and Exchange",
     "launched_at": 1461210619,
@@ -4031,7 +4031,7 @@
       "Remote",
       "Partly Remote"
     ],
-    "stage": "Growth",
+    "stage": "Early",
     "partners": "Jared",
     "app_video_public": false,
     "demo_day_video_public": false,
@@ -5952,7 +5952,7 @@
       "Remote",
       "Partly Remote"
     ],
-    "stage": "Growth",
+    "stage": "Early",
     "partners": "Unspecified",
     "app_video_public": false,
     "demo_day_video_public": false,
@@ -15275,7 +15275,7 @@
     "all_locations": "San Francisco, CA, USA",
     "long_description": "‍Fieldguide is a vertical AI platform for modern audit and advisory firms that digitizes the end-to-end engagement workflow on a single platform. Built by former Big Four practitioners and experienced technology leaders, Fieldguide is trusted by top CPA firms to improve margins, win new business, and build stronger client relationships. We’re based in San Francisco, CA, but built as a remote-first company that enables you to do your best work from anywhere. We're backed by top investors including Goldman Sachs, Bessemer Venture Partners, 8VC, Y Combinator, Floodgate, Elad Gil, Justin Kan, Qasar Younis, Eric Ries, and more.",
     "one_liner": "Vertical AI for Audit & Advisory Firms",
-    "team_size": 200,
+    "team_size": 250,
     "industry": "B2B",
     "subindustry": "B2B -> Productivity",
     "launched_at": 1598200142,
@@ -15301,7 +15301,7 @@
       "Remote",
       "Partly Remote"
     ],
-    "stage": "Growth",
+    "stage": "Early",
     "partners": "Unspecified",
     "app_video_public": false,
     "demo_day_video_public": false,
@@ -27357,6 +27357,51 @@
     "api": "https://yc-oss.github.io/api/batches/summer-2022/flair-labs.json"
   },
   {
+    "id": 26859,
+    "name": "Typewise",
+    "slug": "typewise",
+    "former_names": [],
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/037b66c1bbe3365f03b5de5fac263f8ea652ae3f.png",
+    "website": "https://typewise.app",
+    "all_locations": "Zürich, ZH, Switzerland",
+    "long_description": "Typewise resolves customer service requests end-to-end. Someone sends a request; it reads the message, looks up the real order or account in your own systems, takes the action, and replies. Anything it shouldn't touch goes to a human. It works across email, chat, WhatsApp and social, and is MCP-native.\r\n\r\nUntil now, that took a proper setup project, which is why it was mostly larger companies using it. Nova does the setup for you. You describe how you want things handled, in plain sentences:\r\n- \"Handle refunds under €50 yourself.\"\r\n- \"Anything about enterprise pricing goes to a human.\"\r\n- \"Turn bug reports into Linear issues and assign them to the Excellence team.\"\r\n\r\nNova connects the tools, configures the agents, tests them against your past conversations, and shows you what it got wrong before anything goes live. Nothing ships without your approval. First deployment takes 15 minutes. After that, it keeps going: it surfaces what customers keep complaining about, proposes fixes, and ships the ones you approve. We call it an AI Operator because it doesn't just answer customers; it keeps the entire operation working and improving. Across live accounts, that means 90% of requests resolved without human involvement.\r\n\r\nYour team stays in control of what it may do on its own. Hybrid intelligence handles partial hand-offs, review-before-send, and context-preserving resumption.\r\n\r\nWe're YC S22 and work with companies like Superhuman and Unilever. Fortune 500 brands such as Unilever and DPD use Typewise to cut support effort by 50%+ while increasing CSAT and NPS. Run it natively in Typewise Ticketing or inside Zendesk, Salesforce or Freshdesk, with a CRM-embedded copilot for your human agents. EU-hosted, ISO 27001 certified.",
+    "one_liner": "Customer service AI that resolves requests end-to-end.",
+    "team_size": 20,
+    "industry": "B2B",
+    "subindustry": "B2B -> Productivity",
+    "launched_at": 1655022154,
+    "tags": [
+      "B2B",
+      "Productivity",
+      "API",
+      "AI"
+    ],
+    "tags_highlighted": [],
+    "top_company": false,
+    "isHiring": true,
+    "nonprofit": false,
+    "batch": "Summer 2022",
+    "status": "Active",
+    "industries": [
+      "B2B",
+      "Productivity"
+    ],
+    "regions": [
+      "Switzerland",
+      "Europe",
+      "Remote",
+      "Partly Remote"
+    ],
+    "stage": "Early",
+    "partners": "Nicolas",
+    "app_video_public": false,
+    "demo_day_video_public": false,
+    "app_answers": null,
+    "question_answers": false,
+    "url": "https://www.ycombinator.com/companies/typewise",
+    "api": "https://yc-oss.github.io/api/batches/summer-2022/typewise.json"
+  },
+  {
     "id": 26863,
     "name": "Provision",
     "slug": "provision",
@@ -29586,7 +29631,7 @@
     "all_locations": "San Francisco, CA, USA",
     "long_description": "Salient is an AI workflow automation tool for lenders. We're working with the largest auto lenders in America and are hiring! ",
     "one_liner": "AI Servicing for Lenders",
-    "team_size": 40,
+    "team_size": 90,
     "industry": "B2B",
     "subindustry": "B2B",
     "launched_at": 1677110461,
@@ -29610,7 +29655,7 @@
       "United States of America",
       "America / Canada"
     ],
-    "stage": "Growth",
+    "stage": "Early",
     "partners": "Diana",
     "app_video_public": false,
     "demo_day_video_public": false,
@@ -34067,7 +34112,7 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/17a2d106f9cdebdba12fd6e7d00d9e948e77f5be.png",
     "website": "https://www.metalware.com/",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "Metalware develops advanced firmware security solutions for critical infrastructure, protecting industries like aerospace, defense, automotive, telecom, and healthcare from cyber threats.\r\n\r\nOur product is an automated, intelligent binary fuzzer that enables organizations to efficiently discover and remediate security weaknesses in hardware products before deployment.",
+    "long_description": "Metalware is the first AI-native platform that finds security and reliability flaws in embedded systems across aerospace, defense, medical devices, critical infrastructure, and more.",
     "one_liner": "Firmware cybersecurity",
     "team_size": 4,
     "industry": "B2B",
@@ -34376,9 +34421,9 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/1c0b0e768a324b2566a3f866bf380445d3ae2fb8.png",
     "website": "https://www.kobaltlabs.com/",
     "all_locations": "New York City, NY, USA",
-    "long_description": "Kobalt Labs is the AI-native TPRM and compliance platform built for financial institutions. Kobalt eliminates the manual steps from third-party reviews of vendors and fintech partners by extracting critical evidence, identifying control gaps, and generating defensible risk analyses within minutes. Always synchronized with evolving federal and state regulations, Kobalt helps financial institutions improve consistency, accelerate review cycles, and strengthen risk management across ERM, compliance, information security, and third-party oversight.\r\n\r\nUsed by banks (community, regionals, sponsor banks), credit unions, and fintechs.\r\n",
-    "one_liner": "AI-powered risk and compliance for financial institutions",
-    "team_size": 15,
+    "long_description": "Kobalt Labs is the AI-native TPRM and compliance platform built for financial institutions and highly regulated enterprises. Kobalt eliminates the manual steps from third-party reviews of vendors and fintech partners by extracting critical evidence, identifying control gaps, and generating defensible risk analyses within minutes. Always synchronized with evolving federal and state regulations, Kobalt helps institutions improve consistency, accelerate review cycles, and strengthen risk management across ERM, compliance, information security, and third-party oversight.\r\n\r\nUsed by enterprises, banks (community, regionals, sponsor banks), credit unions, and fintechs.\r\n",
+    "one_liner": "AI-powered risk and compliance for finance and enterprise",
+    "team_size": 18,
     "industry": "B2B",
     "subindustry": "B2B -> Operations",
     "launched_at": 1688528207,
@@ -34386,7 +34431,7 @@
       "Banking as a Service",
       "Fintech",
       "Compliance",
-      "Neobank"
+      "Enterprise Software"
     ],
     "tags_highlighted": [],
     "top_company": false,
@@ -34402,7 +34447,7 @@
       "United States of America",
       "America / Canada"
     ],
-    "stage": "Growth",
+    "stage": "Early",
     "partners": "Aaron",
     "app_video_public": false,
     "demo_day_video_public": false,
@@ -35364,7 +35409,7 @@
       "Remote",
       "Partly Remote"
     ],
-    "stage": "Growth",
+    "stage": "Early",
     "partners": "Garry",
     "app_video_public": false,
     "demo_day_video_public": false,
@@ -37967,7 +38012,7 @@
     "all_locations": "San Francisco, CA, USA",
     "long_description": "Conduit is the leading AI agent platform for hospitality operations.\r\n\r\nOperators can create, test, and run AI agents on Conduit's harness purpose built for hospitality. On-brand agents handles the full guest journey, converting inquiries into bookings and driving upsell revenue, then runs internal operations and surfaces insights for leadership. All connected to the systems operators already use. \r\n\r\nTrusted by over 1000+ global hospitality brands across 120+ countries.",
     "one_liner": "AI Agents for Hospitality",
-    "team_size": 15,
+    "team_size": 24,
     "industry": "B2B",
     "subindustry": "B2B",
     "launched_at": 1707775068,
@@ -40048,6 +40093,52 @@
     "question_answers": false,
     "url": "https://www.ycombinator.com/companies/domu-technology-inc",
     "api": "https://yc-oss.github.io/api/batches/summer-2024/domu-technology-inc.json"
+  },
+  {
+    "id": 29574,
+    "name": "Superunit",
+    "slug": "superunit",
+    "former_names": [
+      "Unit IQ"
+    ],
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/fbd00107f697b5f5493bc13c93f8896ad8eff46b.png",
+    "website": "http://superunit.com",
+    "all_locations": "Los Angeles, CA, USA",
+    "long_description": "Superunit deploys AI voice and email agents to complete employment verifications for background check companies—faster, cheaper, and more compliant than internal teams or outsourced call centers.\r\n\r\nOur agents call and email employers, collect verification data, and log every interaction for audit and compliance. Customers are replacing manual workflows with Superunit to scale without adding headcount or compromising quality.\r\n\r\nWe work with background screeners and banks to process thousands of verifications per month.",
+    "one_liner": "Faster, more profitable background checks with AI",
+    "team_size": 5,
+    "industry": "B2B",
+    "subindustry": "B2B -> Operations",
+    "launched_at": 1719276994,
+    "tags": [
+      "SaaS",
+      "B2B",
+      "HR Tech",
+      "Enterprise Software",
+      "AI"
+    ],
+    "tags_highlighted": [],
+    "top_company": false,
+    "isHiring": true,
+    "nonprofit": false,
+    "batch": "Summer 2024",
+    "status": "Active",
+    "industries": [
+      "B2B",
+      "Operations"
+    ],
+    "regions": [
+      "United States of America",
+      "America / Canada"
+    ],
+    "stage": "Early",
+    "partners": "Gustaf",
+    "app_video_public": false,
+    "demo_day_video_public": false,
+    "app_answers": null,
+    "question_answers": false,
+    "url": "https://www.ycombinator.com/companies/superunit",
+    "api": "https://yc-oss.github.io/api/batches/summer-2024/superunit.json"
   },
   {
     "id": 29577,
@@ -46249,6 +46340,50 @@
     "api": "https://yc-oss.github.io/api/batches/winter-2025/adam.json"
   },
   {
+    "id": 30243,
+    "name": "Cifrato",
+    "slug": "cifrato",
+    "former_names": [],
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/0bb4c15c8e630dcffec655f29ad07b101afe03c5.png",
+    "website": "https://cifrato.ai",
+    "all_locations": "Bogotá, Bogota, Colombia; Remote",
+    "long_description": "End-to-end accounting workflows executed by AI agents.\r\n- Invoice capture + upload to ERP/POS\r\n- Invoice payment + reconciliation\r\n- Tax filings\r\n- CFO insights on demand",
+    "one_liner": "AI Accountant for Accounting Firms",
+    "team_size": 17,
+    "industry": "B2B",
+    "subindustry": "B2B -> Operations",
+    "launched_at": 1751513280,
+    "tags": [
+      "FinOps",
+      "SaaS",
+      "AI"
+    ],
+    "tags_highlighted": [],
+    "top_company": false,
+    "isHiring": true,
+    "nonprofit": false,
+    "batch": "Winter 2025",
+    "status": "Active",
+    "industries": [
+      "B2B",
+      "Operations"
+    ],
+    "regions": [
+      "Colombia",
+      "Latin America",
+      "Remote",
+      "Fully Remote"
+    ],
+    "stage": "Early",
+    "partners": "Harj",
+    "app_video_public": false,
+    "demo_day_video_public": false,
+    "app_answers": null,
+    "question_answers": false,
+    "url": "https://www.ycombinator.com/companies/cifrato",
+    "api": "https://yc-oss.github.io/api/batches/winter-2025/cifrato.json"
+  },
+  {
     "id": 30244,
     "name": "Mosaic",
     "slug": "mosaic-2",
@@ -49986,7 +50121,7 @@
     "launched_at": 1747110142,
     "tags": [
       "SaaS",
-      "Compliance",
+      "B2B",
       "Security",
       "Cybersecurity"
     ],
@@ -56204,46 +56339,6 @@
     "api": "https://yc-oss.github.io/api/batches/winter-2026/10x-science.json"
   },
   {
-    "id": 31101,
-    "name": "LegalOS",
-    "slug": "legalos",
-    "former_names": [],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/bfdd01c1d2dde8d7cec7f0d61a5c75e8551e254d.png",
-    "website": "https://www.legalos.ai",
-    "all_locations": "San Francisco, CA, USA; Remote",
-    "long_description": "LegalOS is an AI-native immigration law firm that combines cutting-edge technology with 40+ years of legal expertise.\r\n\r\nWe've studied 12,000 successful petitions to design our process, which allows us to deliver top-quality visa applications in 48 to 72 hours once we have your documents. Our specialized AI agents draft petition narratives, compile evidence, and anticipate USCIS objections: work that traditionally takes attorneys weeks, if not months.\r\n\r\nEvery case is reviewed and signed by licensed immigration attorneys with 40+ years of experience, so companies get both speed and reliability. We support O-1, H-1B, L-1A, L-1B, TN, E-2, E-3, EB-1A, EB-1C, and EB-2 NIW petitions.\r\n\r\nOur unique approach works. We have a near 100% approval rate. RFE responses are included, and if your case is denied, we refile it for free. Legal fees are fixed and public at https://www.legalos.ai/pricing (USCIS fees are separate).\r\n\r\nThe U.S. processes 1M+ work visas annually, a market where incumbents still operate on fax machines, email, and 1990s case management software. We're building the modern immigration law firm.",
-    "one_liner": "The AI-Native Immigration Law Firm",
-    "team_size": 7,
-    "industry": "B2B",
-    "subindustry": "B2B -> Legal",
-    "launched_at": 1765500266,
-    "tags": [],
-    "tags_highlighted": [],
-    "top_company": false,
-    "isHiring": true,
-    "nonprofit": false,
-    "batch": "Winter 2026",
-    "status": "Active",
-    "industries": [
-      "B2B",
-      "Legal"
-    ],
-    "regions": [
-      "United States of America",
-      "America / Canada",
-      "Remote",
-      "Fully Remote"
-    ],
-    "stage": "Early",
-    "partners": "Tyler",
-    "app_video_public": false,
-    "demo_day_video_public": false,
-    "app_answers": null,
-    "question_answers": false,
-    "url": "https://www.ycombinator.com/companies/legalos",
-    "api": "https://yc-oss.github.io/api/batches/winter-2026/legalos.json"
-  },
-  {
     "id": 31113,
     "name": "CellType",
     "slug": "celltype",
@@ -57015,6 +57110,48 @@
     "question_answers": false,
     "url": "https://www.ycombinator.com/companies/pax-historia",
     "api": "https://yc-oss.github.io/api/batches/winter-2026/pax-historia.json"
+  },
+  {
+    "id": 31177,
+    "name": "Prana",
+    "slug": "prana-health",
+    "former_names": [
+      "Prana Health",
+      "Prana",
+      "Prana Health"
+    ],
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/03b1e4c36196a5eff300db8a344a7bcd32303a5e.png",
+    "website": "https://pranadoc.com",
+    "all_locations": "San Francisco, CA, USA",
+    "long_description": "We’re building Prana to give people one place to turn for care, from the first question about a symptom to finding out whether a treatment worked.\r\n\r\nPatients can describe a concern in their own words in a free AI chat. Prana asks follow-up questions and helps them decide what to do next. If they want a physician’s judgment, that same conversation becomes the case history. Prana prepares the summary, and a U.S.-licensed physician reviews it and can prescribe when appropriate. The review costs a flat $29, shown up front, with no insurance required.\r\n\r\nWhat happens after that decision belongs in the history, too. We’re building Prana to follow up, learn what helped, and recognize when a concern that seemed isolated has become a pattern. Prana is the future of a personalized care ecosystem for every human being in the world.",
+    "one_liner": "An AI primary care doctor in your pocket",
+    "team_size": 7,
+    "industry": "Healthcare",
+    "subindustry": "Healthcare -> Consumer Health and Wellness",
+    "launched_at": 1766024605,
+    "tags": [],
+    "tags_highlighted": [],
+    "top_company": false,
+    "isHiring": true,
+    "nonprofit": false,
+    "batch": "Winter 2026",
+    "status": "Active",
+    "industries": [
+      "Healthcare",
+      "Consumer Health and Wellness"
+    ],
+    "regions": [
+      "United States of America",
+      "America / Canada"
+    ],
+    "stage": "Early",
+    "partners": "Tyler",
+    "app_video_public": false,
+    "demo_day_video_public": false,
+    "app_answers": null,
+    "question_answers": false,
+    "url": "https://www.ycombinator.com/companies/prana-health",
+    "api": "https://yc-oss.github.io/api/batches/winter-2026/prana-health.json"
   },
   {
     "id": 31178,
@@ -59067,8 +59204,8 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/5849b2060564f1836d25c1fa4a3cd18ef1bf9553.png",
     "website": "https://www.tenetindustries.com",
     "all_locations": "Munich, BY, Germany",
-    "long_description": "Tenet Industries is building AI-automated factories for electronics manufacturing services.\r\n\r\nWe're using AI and robotics to build a factory in München for instant-quote, fast-turnaround PCB Assembly and electronic manufacturing services.",
-    "one_liner": "AI-automated factory for PCBAs",
+    "long_description": "Tenet Industries is building AI-automated factories for electronics manufacturing services.\r\n\r\nWe're using AI and robotics to build factories for instant-quote, fast-turnaround manufacturing for defense, robotics, industrial, aerospace and medtech.",
+    "one_liner": "Most customer-friendly PCB Assembly & EMS company",
     "team_size": 3,
     "industry": "Industrials",
     "subindustry": "Industrials -> Manufacturing and Robotics",
@@ -59563,19 +59700,19 @@
     "name": "Lab0",
     "slug": "lab0",
     "former_names": [],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/e54ac65b683433835143a5b5da2159a7c9445255.png",
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/fca09729e91c3e88ec8c4f8f851fee558096a326.png",
     "website": "https://lab0.ai",
-    "all_locations": "Bengaluru, KA, India",
-    "long_description": "Enterprise software implementation is broken,  and it has been for decades. \r\nEvery rollout, whether it's a traditional ERP or a new AI system, requires months of manual integration, configuration, and tuning done by armies of system integrators and forward-deployed engineers. \r\nLab0 builds agentic systems that automate this layer, compressing months-long implementations into weeks.",
-    "one_liner": "Agent harness for ERP implementations",
+    "all_locations": "San Francisco, CA, USA",
+    "long_description": "Lab0 builds AI agents and AI accelerators for enterprise ERP and platform implementations across Microsoft Dynamics, Salesforce, Oracle, SAP, ServiceNow, Adobe, NetSuite, and more.\r\n\r\nWe sell our AI accelerators to tech consulting firms and system integrators (SIs), and co-sell with SIs to help them win proposals and speed up delivery while the SI keeps client ownership and consultant sign-off. Our AI agents accelerate every delivery phase: discovery, process inventory, workflow understanding and process mining, solutioning and artifact generation (HLD, LLD, design docs, requirements traceability matrices, plans), configuration workbooks, in-system configuration (roles, rules, policies, workflows), end-to-end testing (unit, regression, feature, SIT, UAT), and go-live and post-go-live support and maintenance.\r\n\r\nEnterprise buyers can ask their system integrator to use Lab0 on their ERP rollout, migration, upgrade testing, or ongoing support.\r\n\r\nLab0 is an official Salesforce, Microsoft, and Oracle partner (with additional vendor partnerships underway), backed by Y Combinator (Spring 2026). We have worked with five Fortune 500 enterprises, Big Four firms, and system integrators globally, with a presence in the US, India, and the Middle East. Legal name: Lab Zero AI, Inc. (HQ: San Francisco, CA). Lab0 at lab0.ai is unrelated to the warehouse robotics company at lab0.com.",
+    "one_liner": "AI accelerators for enterprise ERP implementations",
     "team_size": 10,
     "industry": "B2B",
     "subindustry": "B2B",
     "launched_at": 1775188246,
     "tags": [
-      "SaaS",
       "B2B",
       "Enterprise",
+      "Enterprise Software",
       "AI"
     ],
     "tags_highlighted": [],
@@ -59588,8 +59725,8 @@
       "B2B"
     ],
     "regions": [
-      "India",
-      "South Asia"
+      "United States of America",
+      "America / Canada"
     ],
     "stage": "Early",
     "partners": "Nicolas",
@@ -59943,7 +60080,7 @@
     "slug": "aseon-labs",
     "former_names": [],
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/3a7200a010691b9273e88c68a977b6ab42f7e674.png",
-    "website": "https://www.aseonlabs.com/",
+    "website": "https://aseon.com/",
     "all_locations": "San Francisco, CA, USA",
     "long_description": "Aseon Labs builds robotic pitstops for self-driving cars.\r\n\r\nAutonomous vehicles can drive themselves, but they still rely on humans and centralized depots for charging, cleaning and servicing multiple times per day. As fleets scale, the operational layer makes up 70% of the cost of the service and is of the largest barrier to uptime, profitability and market expansion.\r\n\r\nAseon Pods are robotic micro-depots that can be deployed directly within operating zones, bringing fleet servicing to where demand exists. By eliminating unnecessary depot trips and automating routine operations, Aseon helps autonomous fleet operators increase uptime, reduce reset cost by 50% and unlock scale.\r\n\r\nFounded by the team behind Pushme, which deployed 5,000 mobility infrastructure locations across 40 cities before its acquisition by TIER-Dott, Aseon is funded and building product in Redwood City for pilot deployment with major autonomous vehicle operators.",
     "one_liner": "Robotic pitstops for self-driving cars",
@@ -60006,7 +60143,7 @@
       "United States of America",
       "America / Canada"
     ],
-    "stage": "Early",
+    "stage": "Growth",
     "partners": "Andrew",
     "app_video_public": false,
     "demo_day_video_public": false,
@@ -61920,6 +62057,50 @@
     "question_answers": false,
     "url": "https://www.ycombinator.com/companies/whitespace",
     "api": "https://yc-oss.github.io/api/batches/summer-2026/whitespace.json"
+  },
+  {
+    "id": 32620,
+    "name": "Gradon",
+    "slug": "gradon",
+    "former_names": [
+      "Vendo"
+    ],
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/7505a6a55a850d54a7b75a5750c0282f58f9001f.png",
+    "website": "https://heygradon.com/",
+    "all_locations": "San Francisco, CA, USA",
+    "long_description": "Gradon is Legora for the firms that design the world's buildings and infrastructure. Every road, bridge, water system and building starts with engineers, and there aren't nearly enough of them for everything the world needs to build. \r\n\r\nGradon works across every workflow and tool an engineering firm runs on, from CAD design and calculations to full plan sets, and firms using it today have decreased average project times by more than 75%. We're building the platform that makes every engineer a 10x engineer, and with it, how the world gets built.",
+    "one_liner": "Legora for AEC (Architecture, Engineering, & Construction) firms",
+    "team_size": 3,
+    "industry": "B2B",
+    "subindustry": "B2B -> Engineering, Product and Design",
+    "launched_at": 1784444284,
+    "tags": [
+      "Construction",
+      "B2B",
+      "AI"
+    ],
+    "tags_highlighted": [],
+    "top_company": false,
+    "isHiring": true,
+    "nonprofit": false,
+    "batch": "Fall 2026",
+    "status": "Active",
+    "industries": [
+      "B2B",
+      "Engineering, Product and Design"
+    ],
+    "regions": [
+      "United States of America",
+      "America / Canada"
+    ],
+    "stage": "Early",
+    "partners": "Ankit",
+    "app_video_public": false,
+    "demo_day_video_public": false,
+    "app_answers": null,
+    "question_answers": false,
+    "url": "https://www.ycombinator.com/companies/gradon",
+    "api": "https://yc-oss.github.io/api/batches/fall-2026/gradon.json"
   },
   {
     "id": 32621,

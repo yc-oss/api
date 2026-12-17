@@ -11511,7 +11511,7 @@
     "all_locations": "San Francisco, CA, USA",
     "long_description": "‍Fieldguide is a vertical AI platform for modern audit and advisory firms that digitizes the end-to-end engagement workflow on a single platform. Built by former Big Four practitioners and experienced technology leaders, Fieldguide is trusted by top CPA firms to improve margins, win new business, and build stronger client relationships. We’re based in San Francisco, CA, but built as a remote-first company that enables you to do your best work from anywhere. We're backed by top investors including Goldman Sachs, Bessemer Venture Partners, 8VC, Y Combinator, Floodgate, Elad Gil, Justin Kan, Qasar Younis, Eric Ries, and more.",
     "one_liner": "Vertical AI for Audit & Advisory Firms",
-    "team_size": 200,
+    "team_size": 250,
     "industry": "B2B",
     "subindustry": "B2B -> Productivity",
     "launched_at": 1598200142,
@@ -11537,7 +11537,7 @@
       "Remote",
       "Partly Remote"
     ],
-    "stage": "Growth",
+    "stage": "Early",
     "partners": "Unspecified",
     "app_video_public": false,
     "demo_day_video_public": false,
@@ -26805,7 +26805,7 @@
     "all_locations": "Zürich, ZH, Switzerland",
     "long_description": "Typewise resolves customer service requests end-to-end. Someone sends a request; it reads the message, looks up the real order or account in your own systems, takes the action, and replies. Anything it shouldn't touch goes to a human. It works across email, chat, WhatsApp and social, and is MCP-native.\r\n\r\nUntil now, that took a proper setup project, which is why it was mostly larger companies using it. Nova does the setup for you. You describe how you want things handled, in plain sentences:\r\n- \"Handle refunds under €50 yourself.\"\r\n- \"Anything about enterprise pricing goes to a human.\"\r\n- \"Turn bug reports into Linear issues and assign them to the Excellence team.\"\r\n\r\nNova connects the tools, configures the agents, tests them against your past conversations, and shows you what it got wrong before anything goes live. Nothing ships without your approval. First deployment takes 15 minutes. After that, it keeps going: it surfaces what customers keep complaining about, proposes fixes, and ships the ones you approve. We call it an AI Operator because it doesn't just answer customers; it keeps the entire operation working and improving. Across live accounts, that means 90% of requests resolved without human involvement.\r\n\r\nYour team stays in control of what it may do on its own. Hybrid intelligence handles partial hand-offs, review-before-send, and context-preserving resumption.\r\n\r\nWe're YC S22 and work with companies like Superhuman and Unilever. Fortune 500 brands such as Unilever and DPD use Typewise to cut support effort by 50%+ while increasing CSAT and NPS. Run it natively in Typewise Ticketing or inside Zendesk, Salesforce or Freshdesk, with a CRM-embedded copilot for your human agents. EU-hosted, ISO 27001 certified.",
     "one_liner": "Customer service AI that resolves requests end-to-end.",
-    "team_size": 12,
+    "team_size": 20,
     "industry": "B2B",
     "subindustry": "B2B -> Productivity",
     "launched_at": 1655022154,
@@ -26817,7 +26817,7 @@
     ],
     "tags_highlighted": [],
     "top_company": false,
-    "isHiring": false,
+    "isHiring": true,
     "nonprofit": false,
     "batch": "Summer 2022",
     "status": "Active",
@@ -27604,7 +27604,7 @@
     "isHiring": false,
     "nonprofit": false,
     "batch": "Summer 2022",
-    "status": "Active",
+    "status": "Inactive",
     "industries": [
       "B2B",
       "Sales"
@@ -30087,7 +30087,7 @@
     "all_locations": "San Francisco, CA, USA",
     "long_description": "Salient is an AI workflow automation tool for lenders. We're working with the largest auto lenders in America and are hiring! ",
     "one_liner": "AI Servicing for Lenders",
-    "team_size": 40,
+    "team_size": 90,
     "industry": "B2B",
     "subindustry": "B2B",
     "launched_at": 1677110461,
@@ -30111,7 +30111,7 @@
       "United States of America",
       "America / Canada"
     ],
-    "stage": "Growth",
+    "stage": "Early",
     "partners": "Diana",
     "app_video_public": false,
     "demo_day_video_public": false,
@@ -35260,7 +35260,7 @@
       "Remote",
       "Partly Remote"
     ],
-    "stage": "Growth",
+    "stage": "Early",
     "partners": "Garry",
     "app_video_public": false,
     "demo_day_video_public": false,
@@ -38541,7 +38541,7 @@
     ],
     "tags_highlighted": [],
     "top_company": false,
-    "isHiring": false,
+    "isHiring": true,
     "nonprofit": false,
     "batch": "Summer 2024",
     "status": "Active",
@@ -44597,6 +44597,51 @@
     "api": "https://yc-oss.github.io/api/batches/spring-2025/pelica.json"
   },
   {
+    "id": 30535,
+    "name": "Cotool",
+    "slug": "cotool",
+    "former_names": [
+      "Holtzman"
+    ],
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/c50bede6546396b2ac97015979b5f1979c3c8f35.png",
+    "website": "https://cotool.ai",
+    "all_locations": "San Francisco, CA, USA",
+    "long_description": "Cotool builds AI agents and the infrastructure around them to help security teams detect threats, investigate alerts, hunt for attacks, and respond.\r\n\r\nOur agents work across a team's security tools and data. They investigate alerts, write and tune Python detections, and turn threat intelligence into hunts and new coverage. Teams can customize agents around their workflows, inspect the evidence, edit detection logic, and bring humans in when judgment or approval matters.\r\n\r\nUnderneath the agents, Cotool provides log storage and search built for their workloads, with access to data where it already lives. The goal is to give security teams more capacity to defend their companies as their environments and workloads grow.\r\n\r\nTeams at Ramp, EliseAI, ClickHouse, Legora, and many more use Cotool.",
+    "one_liner": "Security operations optimized for agents.",
+    "team_size": 8,
+    "industry": "B2B",
+    "subindustry": "B2B -> Security",
+    "launched_at": 1747110142,
+    "tags": [
+      "SaaS",
+      "B2B",
+      "Security",
+      "Cybersecurity"
+    ],
+    "tags_highlighted": [],
+    "top_company": false,
+    "isHiring": true,
+    "nonprofit": false,
+    "batch": "Spring 2025",
+    "status": "Active",
+    "industries": [
+      "B2B",
+      "Security"
+    ],
+    "regions": [
+      "United States of America",
+      "America / Canada"
+    ],
+    "stage": "Early",
+    "partners": "Pete",
+    "app_video_public": false,
+    "demo_day_video_public": false,
+    "app_answers": null,
+    "question_answers": false,
+    "url": "https://www.ycombinator.com/companies/cotool",
+    "api": "https://yc-oss.github.io/api/batches/spring-2025/cotool.json"
+  },
+  {
     "id": 30540,
     "name": "Lumari",
     "slug": "lumari",
@@ -46013,7 +46058,7 @@
       "Quotain",
       "Eden"
     ],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/d391bd9aaa208499226fb5ea66c6b0942ce580b3.png",
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/d4fcca8d719970bcf351731f4c600444f8772551.png",
     "website": "https://www.jevonian.com/",
     "all_locations": "New York City, NY, USA",
     "long_description": "Jevonian deploys AI for law firms, healthcare organizations, financial institutions, and aerospace and defense companies. Our engineers work with your team to find where work stalls. We build AI into the tools you already use, test it against the cases your experts find hardest, and deploy it in your cloud or on your own servers.",
@@ -49071,19 +49116,19 @@
     "name": "Lab0",
     "slug": "lab0",
     "former_names": [],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/e54ac65b683433835143a5b5da2159a7c9445255.png",
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/fca09729e91c3e88ec8c4f8f851fee558096a326.png",
     "website": "https://lab0.ai",
-    "all_locations": "Bengaluru, KA, India",
-    "long_description": "Enterprise software implementation is broken,  and it has been for decades. \r\nEvery rollout, whether it's a traditional ERP or a new AI system, requires months of manual integration, configuration, and tuning done by armies of system integrators and forward-deployed engineers. \r\nLab0 builds agentic systems that automate this layer, compressing months-long implementations into weeks.",
-    "one_liner": "Agent harness for ERP implementations",
+    "all_locations": "San Francisco, CA, USA",
+    "long_description": "Lab0 builds AI agents and AI accelerators for enterprise ERP and platform implementations across Microsoft Dynamics, Salesforce, Oracle, SAP, ServiceNow, Adobe, NetSuite, and more.\r\n\r\nWe sell our AI accelerators to tech consulting firms and system integrators (SIs), and co-sell with SIs to help them win proposals and speed up delivery while the SI keeps client ownership and consultant sign-off. Our AI agents accelerate every delivery phase: discovery, process inventory, workflow understanding and process mining, solutioning and artifact generation (HLD, LLD, design docs, requirements traceability matrices, plans), configuration workbooks, in-system configuration (roles, rules, policies, workflows), end-to-end testing (unit, regression, feature, SIT, UAT), and go-live and post-go-live support and maintenance.\r\n\r\nEnterprise buyers can ask their system integrator to use Lab0 on their ERP rollout, migration, upgrade testing, or ongoing support.\r\n\r\nLab0 is an official Salesforce, Microsoft, and Oracle partner (with additional vendor partnerships underway), backed by Y Combinator (Spring 2026). We have worked with five Fortune 500 enterprises, Big Four firms, and system integrators globally, with a presence in the US, India, and the Middle East. Legal name: Lab Zero AI, Inc. (HQ: San Francisco, CA). Lab0 at lab0.ai is unrelated to the warehouse robotics company at lab0.com.",
+    "one_liner": "AI accelerators for enterprise ERP implementations",
     "team_size": 10,
     "industry": "B2B",
     "subindustry": "B2B",
     "launched_at": 1775188246,
     "tags": [
-      "SaaS",
       "B2B",
       "Enterprise",
+      "Enterprise Software",
       "AI"
     ],
     "tags_highlighted": [],
@@ -49096,8 +49141,8 @@
       "B2B"
     ],
     "regions": [
-      "India",
-      "South Asia"
+      "United States of America",
+      "America / Canada"
     ],
     "stage": "Early",
     "partners": "Nicolas",
@@ -50617,7 +50662,7 @@
     ],
     "tags_highlighted": [],
     "top_company": false,
-    "isHiring": false,
+    "isHiring": true,
     "nonprofit": false,
     "batch": "Fall 2026",
     "status": "Active",
