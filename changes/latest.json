@@ -1,34 +1,114 @@
 {
-  "generated_at": "2026-12-17T03:57:20.803Z",
+  "generated_at": "2026-12-18T03:17:22.947Z",
   "summary": {
-    "previous_total": 6416,
-    "current_total": 6417,
-    "added": 1,
+    "previous_total": 6417,
+    "current_total": 6421,
+    "added": 4,
     "removed": 0,
-    "updated": 36
+    "updated": 53
   },
   "added": [
     {
-      "id": 42466,
-      "name": "calmea",
-      "slug": "calmea",
-      "former_names": [
-        "calmea AG"
-      ],
-      "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/c78f88801c1c970f2d2a16ac7278b18b6a1bb515.png",
-      "website": "https://www.calmea.com",
-      "all_locations": "ZH, Switzerland",
-      "long_description": "calmea makes sensor and action modules for bed and mattress manufacturers. We seamlessly integrate our technology into their legacy products and enable them to offer contactless health monitoring and interacting with smart home devices to improve sleep.",
-      "one_liner": "Making every bed on earth monitor your health.",
-      "team_size": 4,
+      "id": 30263,
+      "name": "Bindwell",
+      "slug": "bindwell",
+      "former_names": [],
+      "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/27909408e945386b5dab99b0a68f5cede01bee40.png",
+      "website": "https://www.bindwell.com/",
+      "all_locations": "San Francisco, CA, USA",
+      "long_description": "We're designing new molecules with our AI models, and validating them using our high-throughput labs.",
+      "one_liner": "Solving molecular discovery",
+      "team_size": 24,
       "industry": "Healthcare",
-      "subindustry": "Healthcare -> Consumer Health and Wellness",
-      "launched_at": 1797432190,
+      "subindustry": "Healthcare -> Therapeutics",
+      "launched_at": 1740392812,
+      "tags": [
+        "AI-powered Drug Discovery",
+        "Biotech",
+        "AI"
+      ],
+      "tags_highlighted": [],
+      "top_company": false,
+      "isHiring": false,
+      "nonprofit": false,
+      "batch": "Winter 2025",
+      "status": "Active",
+      "industries": [
+        "Healthcare",
+        "Therapeutics"
+      ],
+      "regions": [
+        "United States of America",
+        "America / Canada"
+      ],
+      "stage": "Early",
+      "partners": "Aaron",
+      "app_video_public": false,
+      "demo_day_video_public": false,
+      "app_answers": null,
+      "question_answers": false,
+      "url": "https://www.ycombinator.com/companies/bindwell",
+      "api": "https://yc-oss.github.io/api/batches/winter-2025/bindwell.json"
+    },
+    {
+      "id": 31106,
+      "name": "Protent",
+      "slug": "protent",
+      "former_names": [],
+      "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/55d72306735867d6ce9a54bd85cca4f881c8baf8.png",
+      "website": "https://protent.ai",
+      "all_locations": "San Francisco, CA, USA",
+      "long_description": "The physical world runs blind. Every plant, grid, port and facility generates more signal than any human team can follow, and almost none of it reaches software. Protent makes every site legible: a live, queryable understanding of everything happening, everywhere, at once. Know the moment something changes. Act before it matters.",
+      "one_liner": "Making the physical world legible to software",
+      "team_size": 5,
+      "industry": "B2B",
+      "subindustry": "B2B -> Security",
+      "launched_at": 1767579587,
+      "tags": [
+        "GovTech",
+        "Security"
+      ],
+      "tags_highlighted": [],
+      "top_company": false,
+      "isHiring": false,
+      "nonprofit": false,
+      "batch": "Winter 2026",
+      "status": "Active",
+      "industries": [
+        "B2B",
+        "Security"
+      ],
+      "regions": [
+        "United States of America",
+        "America / Canada"
+      ],
+      "stage": "Early",
+      "partners": "Jon",
+      "app_video_public": false,
+      "demo_day_video_public": false,
+      "app_answers": null,
+      "question_answers": false,
+      "url": "https://www.ycombinator.com/companies/protent",
+      "api": "https://yc-oss.github.io/api/batches/winter-2026/protent.json"
+    },
+    {
+      "id": 42653,
+      "name": "Phase Robotics",
+      "slug": "phase-robotics",
+      "former_names": [],
+      "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/9ef63bc12b91cba0bdf57f9cacf0d4f1bff584b2.png",
+      "website": "https://phaserobotics.cc",
+      "all_locations": "San Francisco, CA, USA",
+      "long_description": "Phase Robotics makes small precision actuators for robot hands. Hands are one of the hardest problems in robotics, and the actuators are a big reason why: they have to be tiny, strong and precise. We design and wind our own motors, build the driver boards and make the machines that manufacture them, so we can iterate on every layer of the actuator ourselves. If you're building hands, grippers or anything else that needs small, precise actuators, we'd love to talk.",
+      "one_liner": "Small precision actuators for robot hands",
+      "team_size": 2,
+      "industry": "Industrials",
+      "subindustry": "Industrials -> Manufacturing and Robotics",
+      "launched_at": 1794369223,
       "tags": [
         "Hardware",
-        "Sleep Tech",
-        "Consumer",
-        "Healthcare"
+        "Robotics",
+        "Supply Chain"
       ],
       "tags_highlighted": [],
       "top_company": false,
@@ -37,21 +117,65 @@
       "batch": "Winter 2027",
       "status": "Active",
       "industries": [
-        "Healthcare",
-        "Consumer Health and Wellness"
+        "Industrials",
+        "Manufacturing and Robotics"
       ],
       "regions": [
-        "Switzerland",
-        "Europe"
+        "United States of America",
+        "America / Canada"
       ],
       "stage": "Early",
-      "partners": "Jon",
+      "partners": "Jared",
       "app_video_public": false,
       "demo_day_video_public": false,
       "app_answers": null,
       "question_answers": false,
-      "url": "https://www.ycombinator.com/companies/calmea",
-      "api": "https://yc-oss.github.io/api/batches/winter-2027/calmea.json"
+      "url": "https://www.ycombinator.com/companies/phase-robotics",
+      "api": "https://yc-oss.github.io/api/batches/winter-2027/phase-robotics.json"
+    },
+    {
+      "id": 44958,
+      "name": "Pancake",
+      "slug": "pancake",
+      "former_names": [],
+      "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/ae50da6999b791958477be7fd6dfeab169d666da.png",
+      "website": "https://pancake.ai",
+      "all_locations": "San Francisco, CA, USA",
+      "long_description": "Pancake is the only infrastructure you need to handle revenue work from your own agents.\r\n- A data warehouse that unifies all your GTM data in one single place.\r\n- A revenue brain that detects patterns and learnings from your campaigns\r\n- Cloud execution to run all your revenue workflows based on your data",
+      "one_liner": "The GTM data warehouse for agents",
+      "team_size": 3,
+      "industry": "B2B",
+      "subindustry": "B2B -> Marketing",
+      "launched_at": 1797515832,
+      "tags": [
+        "Sales",
+        "Marketing",
+        "Infrastructure",
+        "AI",
+        "Databases"
+      ],
+      "tags_highlighted": [],
+      "top_company": false,
+      "isHiring": false,
+      "nonprofit": false,
+      "batch": "Winter 2027",
+      "status": "Active",
+      "industries": [
+        "B2B",
+        "Marketing"
+      ],
+      "regions": [
+        "United States of America",
+        "America / Canada"
+      ],
+      "stage": "Early",
+      "partners": "Raphael",
+      "app_video_public": false,
+      "demo_day_video_public": false,
+      "app_answers": null,
+      "question_answers": false,
+      "url": "https://www.ycombinator.com/companies/pancake",
+      "api": "https://yc-oss.github.io/api/batches/winter-2027/pancake.json"
     }
   ],
   "removed": [],
@@ -63,58 +187,28 @@
       "batch": "Winter 2014",
       "url": "https://www.ycombinator.com/companies/mbx",
       "changed_fields": [
-        "app_answers",
-        "demo_day_video_public",
-        "long_description",
-        "stage",
-        "tags",
-        "website"
+        "stage"
       ],
       "changes": {
-        "app_answers": {
-          "before": false,
-          "after": null
-        },
-        "demo_day_video_public": {
-          "before": true,
-          "after": false
-        },
-        "long_description": {
-          "before": "MBX (formerly Memebox) is a multi-brand beauty and personal care startup headquartered in San Francisco. The venture-backed company has raised over $190M in funding from prominent investors, including Formation 8 & Group, Goodwater Capital, Johnson & Johnson, Pear VC, Y Combinator, and other Silicon Valley VCs. Memebox operates a portfolio of beauty and personal care brands that are co-developed with strategic partners like Sephora and Ulta, using data-driven insights to identify white space opportunities in the market. The company’s products are made in Korea, leveraging the latest K-beauty innovations in the formula, packaging, and speed-to-market. MBX has offices in San Francisco, Seoul, Shanghai, and Taipei, and its brands include Kaja, I Dew Care, Pony Effect, I’m Meme, and Nooni. ",
-          "after": "MBX (also known as Memebox) is a Y Combinator-backed global K-beauty company headquartered in Los Angeles, with offices in Seoul. Its mission is to bring Korean beauty innovation to consumers worldwide, exporting to more than 40 countries. MBX has raised over $200 million from leading investors, including Formation 8, Goodwater Capital, Johnson & Johnson, Pear VC, Y Combinator, and other prominent Silicon Valley venture capital firms. Leveraging Korea’s world-class beauty manufacturing ecosystem, MBX combines product innovation, rapid speed-to-market, and AI-powered marketing to build and scale global beauty brands. Its portfolio includes Nooni, Kaja, I Dew Care, Pony Effect, and I’m Meme."
-        },
         "stage": {
-          "before": "Growth",
-          "after": "Early"
-        },
-        "tags": {
-          "before": [
-            "Beauty"
-          ],
-          "after": [
-            "Beauty",
-            "Consumer Products"
-          ]
-        },
-        "website": {
-          "before": "http://us.memebox.com",
-          "after": "http://mbx.co"
+          "before": "Early",
+          "after": "Growth"
         }
       }
     },
     {
-      "id": 662,
-      "name": "Checkr",
-      "slug": "checkr",
-      "batch": "Summer 2014",
-      "url": "https://www.ycombinator.com/companies/checkr",
+      "id": 964,
+      "name": "Eight Sleep",
+      "slug": "eight-sleep",
+      "batch": "Summer 2015",
+      "url": "https://www.ycombinator.com/companies/eight-sleep",
       "changed_fields": [
-        "small_logo_thumb_url"
+        "stage"
       ],
       "changes": {
-        "small_logo_thumb_url": {
-          "before": "https://bookface-images.s3.amazonaws.com/small_logos/211825b572def7bbe7c182d84f166129bc978b6b.png",
-          "after": "https://bookface-images.s3.amazonaws.com/small_logos/da5f33b542206c684974f22ae41cd2c7e29677f0.png"
+        "stage": {
+          "before": "Growth",
+          "after": "Early"
         }
       }
     },
@@ -125,27 +219,28 @@
       "batch": "Summer 2016",
       "url": "https://www.ycombinator.com/companies/onechronos",
       "changed_fields": [
-        "long_description",
-        "one_liner",
-        "stage",
-        "team_size"
+        "stage"
       ],
       "changes": {
-        "long_description": {
-          "before": "OneChronos builds the markets where humans and AI agents transact more efficiently. We started in capital markets, where our U.S. Equity ATS is one of the fastest growing ATSs and handles a growing share of U.S. equity notional volume. But that's just the start: our mission is to build the bazaar for agentic systems, and grow the global economy along the way.",
-          "after": "OneChronos builds markets where humans and agents communicate with higher fidelity. Our combinatorial auctions let participants express complex preferences instead of simple bids and offers, unlocking trades that traditional venues miss. We already run this at scale.\r\n\r\nSince launch, our U.S. equities ATS has traded over $4T and grown into one of the largest independent off-exchange venues. In 2026, we expanded into FX and European equities. Next, we are launching physical and regulated financial markets for AI compute.\r\n\r\nCombinatorial auctions will power the agentic economy, and very few teams can build and run them at scale. OneChronos already does in regulated capital markets, and soon in the real economy."
-        },
-        "one_liner": {
-          "before": "The Smart Market Powering The Future",
-          "after": "High-fidelity markets for finance and the agentic economy."
-        },
         "stage": {
-          "before": "Growth",
-          "after": "Early"
-        },
-        "team_size": {
-          "before": 75,
-          "after": 90
+          "before": "Early",
+          "after": "Growth"
+        }
+      }
+    },
+    {
+      "id": 1551,
+      "name": "Indee Labs",
+      "slug": "indee-labs",
+      "batch": "Winter 2017",
+      "url": "https://www.ycombinator.com/companies/indee-labs",
+      "changed_fields": [
+        "status"
+      ],
+      "changes": {
+        "status": {
+          "before": "Active",
+          "after": "Inactive"
         }
       }
     },
@@ -160,105 +255,60 @@
       ],
       "changes": {
         "stage": {
-          "before": "Growth",
-          "after": "Early"
+          "before": "Early",
+          "after": "Growth"
         }
       }
     },
     {
-      "id": 1960,
-      "name": "Ajaib",
-      "slug": "ajaib",
-      "batch": "Summer 2018",
-      "url": "https://www.ycombinator.com/companies/ajaib",
+      "id": 1752,
+      "name": "Simetrik",
+      "slug": "simetrik",
+      "batch": "Winter 2018",
+      "url": "https://www.ycombinator.com/companies/simetrik",
       "changed_fields": [
-        "all_locations",
-        "industries",
+        "long_description",
+        "small_logo_thumb_url"
+      ],
+      "changes": {
+        "long_description": {
+          "before": "No code enterprise SaaS for financial control automation. Empowering finops and accounting teams with a no code platform that allows them to automate and maintain financial control automation throughout the finops process. ",
+          "after": "Simetrik is an AI-native financial control infrastructure that automates complex reconciliations and financial controls across the entire transaction lifecycle, from cash flows and settlements to ledger and regulatory confidence. By enabling continuous control, companies can close faster, catch discrepancies in real time, protect margins, and scale without adding headcount.\r\n\r\nWith Simetrik, business and technical teams can execute and manage end-to-end financial controls through either an AI-assisted web experience or a headless architecture, without engineering dependency. Meanwhile, CTOs and IT leaders can orchestrate Simetrik directly from their own agents, pipelines, and existing data stack with enterprise-grade scalability and traceability."
+        },
+        "small_logo_thumb_url": {
+          "before": "https://bookface-images.s3.amazonaws.com/small_logos/ab2e29daec9e4efba8cc8dc5764edc5ad41ae1ee.png",
+          "after": "https://bookface-images.s3.amazonaws.com/small_logos/b0a895f135f631aabe5318c58794b981ad90e26d.png"
+        }
+      }
+    },
+    {
+      "id": 1979,
+      "name": "Canary Technologies",
+      "slug": "canary-technologies",
+      "batch": "Summer 2018",
+      "url": "https://www.ycombinator.com/companies/canary-technologies",
+      "changed_fields": [
         "long_description",
         "one_liner",
-        "regions",
-        "subindustry",
-        "tags",
-        "tags_highlighted",
+        "stage",
         "team_size"
       ],
       "changes": {
-        "all_locations": {
-          "before": "Jakarta, Jakarta, Indonesia; Remote",
-          "after": "Jakarta, Jakarta, Indonesia"
-        },
-        "industries": {
-          "before": [
-            "Fintech",
-            "Banking and Exchange"
-          ],
-          "after": [
-            "Fintech"
-          ]
-        },
         "long_description": {
-          "before": "Ajaib is an online brokerage that allows Indonesians to buy and sell stocks, ETFs and mutual funds. We are Indonesia's leading financial technology platform driven by a mission to educate the importance of investing for the future.\r\n\r\nGuided by the three principles; Everyone is an owner, a growth mindset, and a will to win, we aim to increase the number of financial inclusion within Indonesians through investment. Ajaib is committed to opening the door to access safe, trusted and affordable investment instruments. We transformed the way young generations invested when we first established in 2018.\r\n\r\nToday, Ajaib is the third-largest brokerage by the number of transactions in Indonesia, with over 1 million investors based on our platform and titled as the fastest-growing unicorn in South East Asia.",
-          "after": "Ajaib is a leading consumer fintech platform in Indonesia, empowering millions of young people to access stocks, crypto, stablecoins, and tokenized assets. Our mission is to democratize access to financial services and enable a new generation to participate in the global financial system.\r\n\r\nSoutheast Asia is home to many of the next billion people discovering financial services for the first time. In an increasingly tokenized and agentic world, we believe this generation has the opportunity to leapfrog traditional financial infrastructure and fundamentally reshape how people invest and build wealth."
+          "before": "We bring paper based workflows in hospitality online.  Canary's solutions are trusted by hotels worldwide, including Ace Hotel Group, Four Season, Wyndham Hotels, Classic Hotels, and others. We are going to eat all of hospitality software. ",
+          "after": "Canary Technologies is the hospitality AI platform powering more than 20,000 hotels in 125+ countries. Canary's AI agents answer guest calls, texts and web chats around the clock, and the same platform runs contactless check-in and checkout, upsells, mobile keys, digital tipping and secure payments. From discovery to post-stay, Canary autonomously manages tens of millions of guest and staff interactions end to end, improving operational efficiency, increasing revenue and elevating the guest experience.\r\n\r\nThe world's most renowned hotel brands run on Canary, including Marriott International, Four Seasons, Wyndham Hotels & Resorts, Choice Hotels, IHG Hotels & Resorts, Hyatt and Best Western. More than 25,000 hoteliers voted Canary the No. 1 Guest Experience Platform on HotelTechReport in 2025 and 2026, and Canary has made the Deloitte Technology Fast 500 three years running."
         },
         "one_liner": {
-          "before": "Consumer fintech for Indonesia",
-          "after": "Consumer fintech for Southeast Asia"
+          "before": "Modernizing the hospitality tech stack. ",
+          "after": "The hospitality AI platform powering 20,000+ hotels worldwide"
         },
-        "regions": {
-          "before": [
-            "Indonesia",
-            "Southeast Asia",
-            "Remote",
-            "Fully Remote"
-          ],
-          "after": [
-            "Indonesia",
-            "Southeast Asia",
-            "Remote",
-            "Partly Remote"
-          ]
-        },
-        "subindustry": {
-          "before": "Fintech -> Banking and Exchange",
-          "after": "Fintech"
-        },
-        "tags": {
-          "before": [
-            "Fintech",
-            "Consumer"
-          ],
-          "after": [
-            "Fintech",
-            "Crypto / Web3",
-            "Consumer",
-            "Investing"
-          ]
-        },
-        "tags_highlighted": {
-          "before": [],
-          "after": [
-            "Crypto / Web3"
-          ]
+        "stage": {
+          "before": "Growth",
+          "after": "Early"
         },
         "team_size": {
-          "before": 300,
-          "after": 500
-        }
-      }
-    },
-    {
-      "id": 12070,
-      "name": "Doppler",
-      "slug": "doppler",
-      "batch": "Winter 2019",
-      "url": "https://www.ycombinator.com/companies/doppler",
-      "changed_fields": [
-        "stage"
-      ],
-      "changes": {
-        "stage": {
-          "before": "Early",
-          "after": "Growth"
+          "before": 150,
+          "after": 450
         }
       }
     },
@@ -273,8 +323,46 @@
       ],
       "changes": {
         "stage": {
-          "before": "Growth",
-          "after": "Early"
+          "before": "Early",
+          "after": "Growth"
+        }
+      }
+    },
+    {
+      "id": 12283,
+      "name": "OutRival, Inc.",
+      "slug": "outrival-inc",
+      "batch": "Winter 2019",
+      "url": "https://www.ycombinator.com/companies/outrival-inc",
+      "changed_fields": [
+        "long_description",
+        "one_liner",
+        "tags"
+      ],
+      "changes": {
+        "long_description": {
+          "before": "OutRival's AI Agents make outbound calls, send texts, and write emails for enterprises in education, insurance, and travel. We drive revenue through millions of proactive conversations monthly. Companies go live in under 2 weeks.",
+          "after": "OutRival builds AI agents that run the student journey for universities, from first inquiry to graduation. Our agents call, text and email on the school's behalf, and connect every student to the right human and the right resource at the right time, so coaches and advisors spend their hours on the students who need them. Millions of proactive conversations a month, in production at scale for institutions like Miami Dade College, Penn Foster, and others. Schools go live in under 2 weeks."
+        },
+        "one_liner": {
+          "before": "Outbound AI Agents for Education, Insurance, and Travel",
+          "after": "AI agents that own the student relationship for universities"
+        },
+        "tags": {
+          "before": [
+            "Education",
+            "Travel",
+            "Insurance",
+            "Customer Service",
+            "AI"
+          ],
+          "after": [
+            "Education",
+            "B2B",
+            "Customer Service",
+            "Operations",
+            "AI"
+          ]
         }
       }
     },
@@ -285,17 +373,12 @@
       "batch": "Winter 2020",
       "url": "https://www.ycombinator.com/companies/angle-health",
       "changed_fields": [
-        "one_liner",
         "stage"
       ],
       "changes": {
-        "one_liner": {
-          "before": "Health Insurance for Startups",
-          "after": "AI-Native Healthcare Benefits & Insurance"
-        },
         "stage": {
-          "before": "Growth",
-          "after": "Early"
+          "before": "Early",
+          "after": "Growth"
         }
       }
     },
@@ -306,17 +389,28 @@
       "batch": "Winter 2020",
       "url": "https://www.ycombinator.com/companies/daedalus",
       "changed_fields": [
-        "stage",
-        "status"
+        "stage"
       ],
       "changes": {
         "stage": {
-          "before": "Growth",
-          "after": "Early"
-        },
-        "status": {
-          "before": "Active",
-          "after": "Inactive"
+          "before": "Early",
+          "after": "Growth"
+        }
+      }
+    },
+    {
+      "id": 22088,
+      "name": "CarbonChain",
+      "slug": "carbonchain",
+      "batch": "Summer 2020",
+      "url": "https://www.ycombinator.com/companies/carbonchain",
+      "changed_fields": [
+        "isHiring"
+      ],
+      "changes": {
+        "isHiring": {
+          "before": true,
+          "after": false
         }
       }
     },
@@ -327,47 +421,65 @@
       "batch": "Summer 2020",
       "url": "https://www.ycombinator.com/companies/fieldguide",
       "changed_fields": [
-        "stage",
-        "team_size"
+        "stage"
       ],
       "changes": {
         "stage": {
-          "before": "Growth",
-          "after": "Early"
-        },
-        "team_size": {
-          "before": 200,
-          "after": 250
+          "before": "Early",
+          "after": "Growth"
         }
       }
     },
     {
-      "id": 26859,
-      "name": "Typewise",
-      "slug": "typewise",
-      "batch": "Summer 2022",
-      "url": "https://www.ycombinator.com/companies/typewise",
+      "id": 22659,
+      "name": "Lygg",
+      "slug": "lygg",
+      "batch": "Winter 2021",
+      "url": "https://www.ycombinator.com/companies/lygg",
       "changed_fields": [
-        "isHiring",
-        "team_size"
+        "long_description",
+        "tags"
+      ],
+      "changes": {
+        "long_description": {
+          "before": "Up to 90% of skin aging is caused by UV light from the sun. Most of this is caused by UVA light and only two FDA-approved chemical ingredients protect against it, one of which is neither photostable nor GRASE. To address this, we have developed a patented, photostable, and safe ingredient that can dramatically increase current UVA protection.",
+          "after": "Up to 80% of skin aging is caused by UV light from the sun. Most of this is caused by UVA light and only two FDA-approved chemical ingredients protect against it, one of which is neither photostable nor GRASE. To address this, we have developed a patented, photostable, and safe ingredient that can dramatically increase current UVA protection."
+        },
+        "tags": {
+          "before": [
+            "Anti-Aging",
+            "Beauty"
+          ],
+          "after": [
+            "Anti-Aging",
+            "Beauty",
+            "Drug discovery"
+          ]
+        }
+      }
+    },
+    {
+      "id": 24384,
+      "name": "Whalesync",
+      "slug": "whalesync",
+      "batch": "Summer 2021",
+      "url": "https://www.ycombinator.com/companies/whalesync",
+      "changed_fields": [
+        "isHiring"
       ],
       "changes": {
         "isHiring": {
           "before": false,
           "after": true
-        },
-        "team_size": {
-          "before": 12,
-          "after": 20
         }
       }
     },
     {
-      "id": 27096,
-      "name": "Relate",
-      "slug": "relate",
-      "batch": "Summer 2022",
-      "url": "https://www.ycombinator.com/companies/relate",
+      "id": 25559,
+      "name": "Creizer",
+      "slug": "creizer",
+      "batch": "Winter 2022",
+      "url": "https://www.ycombinator.com/companies/creizer",
       "changed_fields": [
         "status"
       ],
@@ -379,84 +491,144 @@
       }
     },
     {
+      "id": 25732,
+      "name": "Sprites",
+      "slug": "sprites",
+      "batch": "Winter 2022",
+      "url": "https://www.ycombinator.com/companies/sprites",
+      "changed_fields": [
+        "isHiring",
+        "long_description",
+        "one_liner"
+      ],
+      "changes": {
+        "isHiring": {
+          "before": false,
+          "after": true
+        },
+        "long_description": {
+          "before": "Sprites is a proactive agent that achieves growth goals for businesses fully autonomously, starting with performance marketing. \r\n\r\nToday, Sprites manages $30M of annualized growth spend for 50+ businesses in a self-improving loop. Sprites has grown 5x this quarter with customers including Gameloft, Klarity Health, Hyperice, and leading AI labs.\r\n\r\nYou give it a growth goal and a budget - like \"Book me demoes with PMs at AI startups for up to $500 per demo\" or \"Get me trial sign ups from UGC video creators, up to $50 per sign up\". It does the work. Every week it gets better at your business.\r\n\r\nTeams use it instead of hiring an agency or a growth team.",
+          "after": "Sprites is the AI ads agent, AI video ads agent and AI Ads MCP in one product. One agent makes your ads, finished video included through Director by Sprites, and runs them on Google, Meta, Microsoft, LinkedIn, TikTok and Reddit through official APIs, in the Sprites app or inside Claude and ChatGPT. Every change waits for your approval.\r\n\r\nOver 10,000 users and 1000+ marketing teams use Sprites, with over $80M in ad spend managed on Sprites for companies including Snapchat, ElevenLabs, Gameloft and Klarity.\r\n\r\nYou give it a goal - a CPL, CAC or ROAS target - and a budget. It does the work: wasted-spend audits, research, creative and video, campaign builds, budget moves, SEO and AI visibility, and weekly reporting.\r\n\r\nTeams use it instead of hiring an agency or a growth team."
+        },
+        "one_liner": {
+          "before": "The proactive agent that achieves growth goals for businesses, fully…",
+          "after": "The AI ads agent that makes and runs your ads on every platform"
+        }
+      }
+    },
+    {
+      "id": 26120,
+      "name": "AirMyne",
+      "slug": "airmyne",
+      "batch": "Winter 2022",
+      "url": "https://www.ycombinator.com/companies/airmyne",
+      "changed_fields": [
+        "isHiring"
+      ],
+      "changes": {
+        "isHiring": {
+          "before": true,
+          "after": false
+        }
+      }
+    },
+    {
+      "id": 26850,
+      "name": "BiggerPicture",
+      "slug": "biggerpicture",
+      "batch": "Summer 2022",
+      "url": "https://www.ycombinator.com/companies/biggerpicture",
+      "changed_fields": [
+        "long_description"
+      ],
+      "changes": {
+        "long_description": {
+          "before": "BiggerPicture is a freight appointment network. Carriers, shippers and warehouses schedule from one shared shipment record, each in their own view.\r\n\r\nCarriers and brokers automate appointment booking across customer portals and email, with an exception queue for anything that needs a person. Warehouses run their docks and yards with a live dock schedule, QR driver self check-in, detention tracking and carrier compliance scorecards. Shippers see every order across facilities and grade carriers on the same compliance standard their warehouses use.\r\n\r\nBecause every party sees the same record, a confirmed time updates everyone at once. No reconciling emails, portals and spreadsheets.\r\n\r\nBiggerPicture runs the largest freight scheduling network. Founded in 2020 by Deema Adada and Guillaume Lo Re. SOC 2 Type I certified.",
+          "after": "BiggerPicture is a freight appointment network. Carriers, shippers and warehouses schedule from one shared shipment record, each in their own view.\r\n\r\nCarriers and brokers automate appointment booking across customer portals and email, with an exception queue for anything that needs a person. Warehouses run their docks and yards with a live dock schedule, QR driver self-check-in, detention tracking and carrier compliance scorecards. Shippers see every order across facilities and grade carriers on the same compliance standard their warehouses use.\r\n\r\nBecause every party sees the same record, a confirmed time updates everyone at once. No reconciling emails, portals, and spreadsheets.\r\n\r\nBiggerPicture runs the largest freight scheduling network. Founded in 2020 by Deema Adada and Guillaume Lo Re. SOC 2 Type II certified."
+        }
+      }
+    },
+    {
+      "id": 26903,
+      "name": "Chowdeck",
+      "slug": "chowdeck",
+      "batch": "Summer 2022",
+      "url": "https://www.ycombinator.com/companies/chowdeck",
+      "changed_fields": [
+        "stage"
+      ],
+      "changes": {
+        "stage": {
+          "before": "Growth",
+          "after": "Early"
+        }
+      }
+    },
+    {
+      "id": 27671,
+      "name": "Miracle",
+      "slug": "miracle",
+      "batch": "Winter 2023",
+      "url": "https://www.ycombinator.com/companies/miracle",
+      "changed_fields": [
+        "team_size"
+      ],
+      "changes": {
+        "team_size": {
+          "before": 7,
+          "after": 8
+        }
+      }
+    },
+    {
+      "id": 27696,
+      "name": "Novelcare",
+      "slug": "novelcare",
+      "batch": "Winter 2023",
+      "url": "https://www.ycombinator.com/companies/novelcare",
+      "changed_fields": [
+        "all_locations",
+        "regions",
+        "team_size"
+      ],
+      "changes": {
+        "all_locations": {
+          "before": "New York City, NY, USA; Remote",
+          "after": "New York City, NY, USA"
+        },
+        "regions": {
+          "before": [
+            "United States of America",
+            "America / Canada",
+            "Remote",
+            "Fully Remote"
+          ],
+          "after": [
+            "United States of America",
+            "America / Canada",
+            "Remote",
+            "Partly Remote"
+          ]
+        },
+        "team_size": {
+          "before": 5,
+          "after": 12
+        }
+      }
+    },
+    {
       "id": 27808,
       "name": "Salient",
       "slug": "salient",
       "batch": "Winter 2023",
       "url": "https://www.ycombinator.com/companies/salient",
       "changed_fields": [
-        "stage",
-        "team_size"
+        "stage"
       ],
       "changes": {
         "stage": {
-          "before": "Growth",
-          "after": "Early"
-        },
-        "team_size": {
-          "before": 40,
-          "after": 90
-        }
-      }
-    },
-    {
-      "id": 27898,
-      "name": "Forfeit",
-      "slug": "forfeit",
-      "batch": "Winter 2023",
-      "url": "https://www.ycombinator.com/companies/forfeit",
-      "changed_fields": [
-        "api",
-        "former_names",
-        "long_description",
-        "name",
-        "one_liner",
-        "slug",
-        "small_logo_thumb_url",
-        "url",
-        "website"
-      ],
-      "changes": {
-        "api": {
-          "before": "https://yc-oss.github.io/api/batches/winter-2023/overlord.json",
-          "after": "https://yc-oss.github.io/api/batches/winter-2023/forfeit.json"
-        },
-        "former_names": {
-          "before": [
-            "Forfeit"
-          ],
-          "after": [
-            "Forfeit",
-            "Overlord"
-          ]
-        },
-        "long_description": {
-          "before": "Overlord knows everything about you (location, Mac data, health data, +dozens more), and can take actions (block Mac/iOS/Android, text/call you, text your friends, take your money) to force you to stay on track with your habits.",
-          "after": "Forfeit is an app that takes your money if you don't complete your habits."
-        },
-        "name": {
-          "before": "Overlord",
-          "after": "Forfeit"
-        },
-        "one_liner": {
-          "before": "AI Accountability Partner",
-          "after": "App that takes your money if you don't complete your habits"
-        },
-        "slug": {
-          "before": "overlord",
-          "after": "forfeit"
-        },
-        "small_logo_thumb_url": {
-          "before": "https://bookface-images.s3.amazonaws.com/small_logos/6794908867671327914d0ac60da63f7da4549e15.png",
-          "after": "https://bookface-images.s3.amazonaws.com/small_logos/049beea0492bf4c74484095f7567de3f0b53d3cf.png"
-        },
-        "url": {
-          "before": "https://www.ycombinator.com/companies/overlord",
-          "after": "https://www.ycombinator.com/companies/forfeit"
-        },
-        "website": {
-          "before": "https://www.overlord.app/",
-          "after": "https://www.forfeit.app/"
+          "before": "Early",
+          "after": "Growth"
         }
       }
     },
@@ -467,6 +639,64 @@
       "batch": "Winter 2023",
       "url": "https://www.ycombinator.com/companies/onshore",
       "changed_fields": [
+        "stage"
+      ],
+      "changes": {
+        "stage": {
+          "before": "Early",
+          "after": "Growth"
+        }
+      }
+    },
+    {
+      "id": 28110,
+      "name": "Conduit",
+      "slug": "conduit",
+      "batch": "Winter 2023",
+      "url": "https://www.ycombinator.com/companies/conduit",
+      "changed_fields": [
+        "stage",
+        "website"
+      ],
+      "changes": {
+        "stage": {
+          "before": "Growth",
+          "after": "Early"
+        },
+        "website": {
+          "before": "http://helloconduit.com",
+          "after": "http://getconduit.ai"
+        }
+      }
+    },
+    {
+      "id": 28932,
+      "name": "AgentCollect",
+      "slug": "agentcollect",
+      "batch": "Summer 2023",
+      "url": "https://www.ycombinator.com/companies/agentcollect",
+      "changed_fields": [
+        "long_description",
+        "one_liner"
+      ],
+      "changes": {
+        "long_description": {
+          "before": "We recover aged B2B debt in weeks, not quarters: ~49% in 20 days vs ~20% in 4-6 months for traditional agencies.\r\nOur AI agents call, email, text, find the right contact (20% of B2B contact data is outdated), and negotiate payment plans 24/7 ; all under your brand. \r\nWe replace your offshore BPO and third-party agencies. \r\nYour AR team stays focused on strategic accounts.\r\n\r\nLive with Dell, Microsoft, FedEx, Plaid, and Checkr and hundreds of enterprise companies.\r\n\r\nLong-tail AR your team has deprioritized becomes recovered cash before a traditional agency even gets moving.",
+          "after": "What if every account got the attention of your best collector?\r\n\r\nAgentCollect is proactive AI for accounts receivable. It finds what's holding up payment and follows through before you have to ask, in the tools your team already uses.\r\n\r\nA dedicated AI agent on every customer account:\r\n• finds the right billing contact, sends the invoice and answers billing questions\r\n• follows up by voice, email and SMS, under your brand\r\n• routes disputes and exceptions to your team, with the full context\r\n• your customers pay you directly, and every action is logged\r\n\r\nYour team keeps the relationships and the judgment calls. The AI handles the follow-through nobody has time for. Get paid. Keep the relationship.\r\n\r\nStart from an Excel export or connect QuickBooks, NetSuite, Salesforce and other finance tools. Live with Dell, Microsoft, FedEx, Plaid, and Checkr."
+        },
+        "one_liner": {
+          "before": "B2B debt collection powered by AI agents",
+          "after": "Proactive AI for accounts receivable"
+        }
+      }
+    },
+    {
+      "id": 28935,
+      "name": "Fortuna Health",
+      "slug": "fortuna-health",
+      "batch": "Summer 2023",
+      "url": "https://www.ycombinator.com/companies/fortuna-health",
+      "changed_fields": [
         "stage",
         "team_size"
       ],
@@ -476,24 +706,8 @@
           "after": "Early"
         },
         "team_size": {
-          "before": 60,
-          "after": 86
-        }
-      }
-    },
-    {
-      "id": 28927,
-      "name": "Metalware",
-      "slug": "metalware",
-      "batch": "Summer 2023",
-      "url": "https://www.ycombinator.com/companies/metalware",
-      "changed_fields": [
-        "long_description"
-      ],
-      "changes": {
-        "long_description": {
-          "before": "Metalware develops advanced firmware security solutions for critical infrastructure, protecting industries like aerospace, defense, automotive, telecom, and healthcare from cyber threats.\r\n\r\nOur product is an automated, intelligent binary fuzzer that enables organizations to efficiently discover and remediate security weaknesses in hardware products before deployment.",
-          "after": "Metalware is the first AI-native platform that finds security and reliability flaws in embedded systems across aerospace, defense, medical devices, critical infrastructure, and more."
+          "before": 29,
+          "after": 40
         }
       }
     },
@@ -504,42 +718,89 @@
       "batch": "Summer 2023",
       "url": "https://www.ycombinator.com/companies/kobalt-labs",
       "changed_fields": [
-        "long_description",
-        "one_liner",
-        "stage",
-        "tags",
-        "team_size"
+        "stage"
       ],
       "changes": {
-        "long_description": {
-          "before": "Kobalt Labs is the AI-native TPRM and compliance platform built for financial institutions. Kobalt eliminates the manual steps from third-party reviews of vendors and fintech partners by extracting critical evidence, identifying control gaps, and generating defensible risk analyses within minutes. Always synchronized with evolving federal and state regulations, Kobalt helps financial institutions improve consistency, accelerate review cycles, and strengthen risk management across ERM, compliance, information security, and third-party oversight.\r\n\r\nUsed by banks (community, regionals, sponsor banks), credit unions, and fintechs.\r\n",
-          "after": "Kobalt Labs is the AI-native TPRM and compliance platform built for financial institutions and highly regulated enterprises. Kobalt eliminates the manual steps from third-party reviews of vendors and fintech partners by extracting critical evidence, identifying control gaps, and generating defensible risk analyses within minutes. Always synchronized with evolving federal and state regulations, Kobalt helps institutions improve consistency, accelerate review cycles, and strengthen risk management across ERM, compliance, information security, and third-party oversight.\r\n\r\nUsed by enterprises, banks (community, regionals, sponsor banks), credit unions, and fintechs.\r\n"
-        },
-        "one_liner": {
-          "before": "AI-powered risk and compliance for financial institutions",
-          "after": "AI-powered risk and compliance for finance and enterprise"
-        },
         "stage": {
-          "before": "Growth",
-          "after": "Early"
+          "before": "Early",
+          "after": "Growth"
+        }
+      }
+    },
+    {
+      "id": 29072,
+      "name": "Shoparoo AI",
+      "slug": "shoparoo-ai",
+      "batch": "Summer 2023",
+      "url": "https://www.ycombinator.com/companies/shoparoo-ai",
+      "changed_fields": [
+        "api",
+        "former_names",
+        "industries",
+        "industry",
+        "long_description",
+        "name",
+        "one_liner",
+        "slug",
+        "small_logo_thumb_url",
+        "subindustry",
+        "url",
+        "website"
+      ],
+      "changes": {
+        "api": {
+          "before": "https://yc-oss.github.io/api/batches/summer-2023/certainly-health.json",
+          "after": "https://yc-oss.github.io/api/batches/summer-2023/shoparoo-ai.json"
         },
-        "tags": {
-          "before": [
-            "Banking as a Service",
-            "Fintech",
-            "Compliance",
-            "Neobank"
-          ],
+        "former_names": {
+          "before": [],
           "after": [
-            "Banking as a Service",
-            "Fintech",
-            "Compliance",
-            "Enterprise Software"
+            "Certainly Health"
           ]
         },
-        "team_size": {
-          "before": 15,
-          "after": 18
+        "industries": {
+          "before": [
+            "Healthcare"
+          ],
+          "after": [
+            "Consumer"
+          ]
+        },
+        "industry": {
+          "before": "Healthcare",
+          "after": "Consumer"
+        },
+        "long_description": {
+          "before": "Patients enter their insurance and visit reason, and we use machine learning to predict and guarantee their out-of-pocket costs for every health provider.  For health providers, we ensure their patients always pay the bill.",
+          "after": "Roo learns your style, then finds pieces you’ll love. See every outfit on you, in your sizes, at the best prices."
+        },
+        "name": {
+          "before": "Certainly Health",
+          "after": "Shoparoo AI"
+        },
+        "one_liner": {
+          "before": "Marketplace to book doctors and avoid surprise bills",
+          "after": "AI Personal Shopper"
+        },
+        "slug": {
+          "before": "certainly-health",
+          "after": "shoparoo-ai"
+        },
+        "small_logo_thumb_url": {
+          "before": "https://bookface-images.s3.amazonaws.com/small_logos/93fd33b253eec852e7690d78d4114094de9ecc0c.png",
+          "after": "https://bookface-images.s3.amazonaws.com/small_logos/192bb58dc1c36f082ebabc526030468ca6bfd658.png"
+        },
+        "subindustry": {
+          "before": "Healthcare",
+          "after": "Consumer"
+        },
+        "url": {
+          "before": "https://www.ycombinator.com/companies/certainly-health",
+          "after": "https://www.ycombinator.com/companies/shoparoo-ai"
+        },
+        "website": {
+          "before": "https://certainlyhealth.com",
+          "after": "https://shoparoo.ai"
         }
       }
     },
@@ -554,123 +815,90 @@
       ],
       "changes": {
         "stage": {
-          "before": "Growth",
-          "after": "Early"
+          "before": "Early",
+          "after": "Growth"
         }
       }
     },
     {
-      "id": 29380,
-      "name": "Conduit",
-      "slug": "conduit-ai",
+      "id": 29355,
+      "name": "NanoCorp",
+      "slug": "nanocorp",
       "batch": "Winter 2024",
-      "url": "https://www.ycombinator.com/companies/conduit-ai",
+      "url": "https://www.ycombinator.com/companies/nanocorp",
       "changed_fields": [
-        "team_size"
-      ],
-      "changes": {
-        "team_size": {
-          "before": 15,
-          "after": 24
-        }
-      }
-    },
-    {
-      "id": 29574,
-      "name": "Superunit",
-      "slug": "superunit",
-      "batch": "Summer 2024",
-      "url": "https://www.ycombinator.com/companies/superunit",
-      "changed_fields": [
-        "isHiring"
-      ],
-      "changes": {
-        "isHiring": {
-          "before": false,
-          "after": true
-        }
-      }
-    },
-    {
-      "id": 29729,
-      "name": "Clearly AI",
-      "slug": "clearly-ai",
-      "batch": "Summer 2024",
-      "url": "https://www.ycombinator.com/companies/clearly-ai",
-      "changed_fields": [
+        "long_description",
+        "one_liner",
         "small_logo_thumb_url"
       ],
       "changes": {
+        "long_description": {
+          "before": "NanoCorp is the platform to create and run autonomous companies. In just one prompt, get an autonomous company run by an agent that maximizes revenues while trying to avoid bankruptcy with no human intervention.",
+          "after": "Start with an idea or a business you already run. You set the goal and the budget. NanoCorp’s AI agents build your website, set up checkout, reach out to potential customers, and run ads. They keep working after you log off and report back on what they did and what they spent."
+        },
+        "one_liner": {
+          "before": "Autonomous Companies Run by AI Working While You Sleep.",
+          "after": "Autonomous companies run by AI agents"
+        },
         "small_logo_thumb_url": {
-          "before": "https://bookface-images.s3.amazonaws.com/small_logos/9c287d41c131d5c10886a84c3cd7fd46b393f7af.png",
-          "after": "https://bookface-images.s3.amazonaws.com/small_logos/6e9bc6694788cfb667362c470b6c2a67c129cee6.png"
+          "before": "https://bookface-images.s3.amazonaws.com/small_logos/4d7970f5f9c344788556040b8a81a00a576fcef8.png",
+          "after": "https://bookface-images.s3.amazonaws.com/small_logos/dfeba1459ae08605748acdf30a85f3eb68455bf0.png"
         }
       }
     },
     {
-      "id": 30243,
-      "name": "Cifrato",
-      "slug": "cifrato",
-      "batch": "Winter 2025",
-      "url": "https://www.ycombinator.com/companies/cifrato",
+      "id": 29360,
+      "name": "Open",
+      "slug": "open",
+      "batch": "Winter 2024",
+      "url": "https://www.ycombinator.com/companies/open",
       "changed_fields": [
-        "isHiring"
+        "all_locations",
+        "regions"
       ],
       "changes": {
-        "isHiring": {
-          "before": false,
-          "after": true
-        }
-      }
-    },
-    {
-      "id": 30535,
-      "name": "Cotool",
-      "slug": "cotool",
-      "batch": "Spring 2025",
-      "url": "https://www.ycombinator.com/companies/cotool",
-      "changed_fields": [
-        "tags"
-      ],
-      "changes": {
-        "tags": {
+        "all_locations": {
+          "before": "Amman, Amman Governorate, Jordan",
+          "after": "San Francisco, CA, USA; Remote"
+        },
+        "regions": {
           "before": [
-            "SaaS",
-            "Compliance",
-            "Security",
-            "Cybersecurity"
+            "Jordan",
+            "Middle East and North Africa",
+            "Remote",
+            "Partly Remote"
           ],
           "after": [
-            "SaaS",
-            "B2B",
-            "Security",
-            "Cybersecurity"
+            "United States of America",
+            "America / Canada",
+            "Remote",
+            "Fully Remote"
           ]
         }
       }
     },
     {
-      "id": 30739,
-      "name": "Jevonian",
-      "slug": "jevonian",
-      "batch": "Summer 2025",
-      "url": "https://www.ycombinator.com/companies/jevonian",
+      "id": 29476,
+      "name": "Junction Bioscience",
+      "slug": "junction-bioscience",
+      "batch": "Winter 2024",
+      "url": "https://www.ycombinator.com/companies/junction-bioscience",
       "changed_fields": [
-        "small_logo_thumb_url"
+        "long_description"
       ],
       "changes": {
-        "small_logo_thumb_url": {
-          "before": "https://bookface-images.s3.amazonaws.com/small_logos/d391bd9aaa208499226fb5ea66c6b0942ce580b3.png",
-          "after": "https://bookface-images.s3.amazonaws.com/small_logos/d4fcca8d719970bcf351731f4c600444f8772551.png"
+        "long_description": {
+          "before": "Junction measures molecular structures with light, in water, at room temperature, in minutes instead of months. We're building the world's largest source of structural data for pharma, agtech, and AI.",
+          "after": "Junction measures molecular structures with light, in water, at room temperature, in minutes instead of months. We're building a new class of scientific hardware to generate the world's largest source of structural data for pharma, agtech, and AI."
         }
       }
     },
     {
-      "id": 31101,
-      "name": "LegalOS",
-      "slug": "legalos",
-      "batch": "Winter 2026",
-      "url": "https://www.ycombinator.com/companies/legalos",
+      "id": 29568,
+      "name": "Augment Inc.",
+      "slug": "augment-inc",
+      "batch": "Summer 2024",
+      "url": "https://www.ycombinator.com/companies/augment-inc",
       "changed_fields": [
         "isHiring"
       ],
@@ -682,37 +910,11 @@
       }
     },
     {
-      "id": 31159,
-      "name": "Sponge",
-      "slug": "sponge",
-      "batch": "Winter 2026",
-      "url": "https://www.ycombinator.com/companies/sponge",
-      "changed_fields": [
-        "long_description",
-        "one_liner",
-        "website"
-      ],
-      "changes": {
-        "long_description": {
-          "before": "Sponge is the easiest way for agents to hold and spend money, and for businesses to sell directly to them.\r\n\r\nFor agents: Sponge lets agents hold funds and transact autonomously with other agents and businesses using bank accounts, cards, and crypto. Agents can autonomously purchase services such as email, browser use, and premium data without human involvement.\r\n\r\nFor businesses: Sponge makes it easy to onboard and accept payments from agents without human interaction. Businesses can sell their services directly to agents with a few clicks, no code changes required.",
-          "after": "Sponge is building Sandboost: Infra for CAD agent factories."
-        },
-        "one_liner": {
-          "before": "Financial infrastructure for the agent economy",
-          "after": "Infrastructure for CAD agent factories"
-        },
-        "website": {
-          "before": "https://paysponge.com/",
-          "after": "https://sandboost.com/"
-        }
-      }
-    },
-    {
-      "id": 31177,
-      "name": "Prana",
-      "slug": "prana-health",
-      "batch": "Winter 2026",
-      "url": "https://www.ycombinator.com/companies/prana-health",
+      "id": 29586,
+      "name": "Glasskube",
+      "slug": "glasskube",
+      "batch": "Summer 2024",
+      "url": "https://www.ycombinator.com/companies/glasskube",
       "changed_fields": [
         "isHiring"
       ],
@@ -724,152 +926,43 @@
       }
     },
     {
-      "id": 31254,
-      "name": "Sila",
-      "slug": "sila",
-      "batch": "Winter 2026",
-      "url": "https://www.ycombinator.com/companies/sila",
+      "id": 29847,
+      "name": "Bucket Robotics",
+      "slug": "bucket-robotics",
+      "batch": "Summer 2024",
+      "url": "https://www.ycombinator.com/companies/bucket-robotics",
       "changed_fields": [
-        "long_description"
+        "isHiring"
       ],
       "changes": {
-        "long_description": {
-          "before": "Sila is the AI deployment company that puts agents to work across your entire business. With Soah, your teams and agents work side by side in one shared workspace, building intelligence that grows with your people to achieve your most ambitious goals, together.\r\n\r\nWe handle every update as the frontier of AI advances, so your company never has to worry about keeping up. Our mission is to bring superintelligence to every company that grows alongside your people and mission.",
-          "after": "Sila is the AI deployment company that puts agents to work across your entire business with Soah, a shared company workspace where your teams and agents work side by side to reach your most ambitious goals.\r\n\r\nWe become your long-term AI partner as the frontier advances, so your business accelerates with it. Our mission: bring superintelligence to every company that grows alongside your people and mission."
+        "isHiring": {
+          "before": true,
+          "after": false
         }
       }
     },
     {
-      "id": 31374,
-      "name": "Tenet Industries",
-      "slug": "tenet-industries",
-      "batch": "Spring 2026",
-      "url": "https://www.ycombinator.com/companies/tenet-industries",
+      "id": 30041,
+      "name": "Revyl",
+      "slug": "revyl",
+      "batch": "Fall 2024",
+      "url": "https://www.ycombinator.com/companies/revyl",
       "changed_fields": [
-        "long_description",
-        "one_liner"
+        "team_size"
       ],
       "changes": {
-        "long_description": {
-          "before": "Tenet Industries is building AI-automated factories for electronics manufacturing services.\r\n\r\nWe're using AI and robotics to build a factory in München for instant-quote, fast-turnaround PCB Assembly and electronic manufacturing services.",
-          "after": "Tenet Industries is building AI-automated factories for electronics manufacturing services.\r\n\r\nWe're using AI and robotics to build factories for instant-quote, fast-turnaround manufacturing for defense, robotics, industrial, aerospace and medtech."
-        },
-        "one_liner": {
-          "before": "AI-automated factory for PCBAs",
-          "after": "Most customer-friendly PCB Assembly & EMS company"
+        "team_size": {
+          "before": 16,
+          "after": 13
         }
       }
     },
     {
-      "id": 31396,
-      "name": "BAYMACHINES",
-      "slug": "baymachines",
-      "batch": "Spring 2026",
-      "url": "https://www.ycombinator.com/companies/baymachines",
-      "changed_fields": [
-        "former_names",
-        "name",
-        "small_logo_thumb_url"
-      ],
-      "changes": {
-        "former_names": {
-          "before": [
-            "qomplement"
-          ],
-          "after": [
-            "qomplement",
-            "BayMachines"
-          ]
-        },
-        "name": {
-          "before": "BayMachines",
-          "after": "BAYMACHINES"
-        },
-        "small_logo_thumb_url": {
-          "before": "https://bookface-images.s3.amazonaws.com/small_logos/70731d8a2f5b4d190c35770847f519b1ff172965.png",
-          "after": "https://bookface-images.s3.amazonaws.com/small_logos/4a5e59ae07f0135cf42d6480a5688f6ccd971258.png"
-        }
-      }
-    },
-    {
-      "id": 31424,
-      "name": "Lab0",
-      "slug": "lab0",
-      "batch": "Spring 2026",
-      "url": "https://www.ycombinator.com/companies/lab0",
-      "changed_fields": [
-        "all_locations",
-        "long_description",
-        "one_liner",
-        "regions",
-        "small_logo_thumb_url",
-        "tags"
-      ],
-      "changes": {
-        "all_locations": {
-          "before": "Bengaluru, KA, India",
-          "after": "San Francisco, CA, USA"
-        },
-        "long_description": {
-          "before": "Enterprise software implementation is broken,  and it has been for decades. \r\nEvery rollout, whether it's a traditional ERP or a new AI system, requires months of manual integration, configuration, and tuning done by armies of system integrators and forward-deployed engineers. \r\nLab0 builds agentic systems that automate this layer, compressing months-long implementations into weeks.",
-          "after": "Lab0 builds AI agents and AI accelerators for enterprise ERP and platform implementations across Microsoft Dynamics, Salesforce, Oracle, SAP, ServiceNow, Adobe, NetSuite, and more.\r\n\r\nWe sell our AI accelerators to tech consulting firms and system integrators (SIs), and co-sell with SIs to help them win proposals and speed up delivery while the SI keeps client ownership and consultant sign-off. Our AI agents accelerate every delivery phase: discovery, process inventory, workflow understanding and process mining, solutioning and artifact generation (HLD, LLD, design docs, requirements traceability matrices, plans), configuration workbooks, in-system configuration (roles, rules, policies, workflows), end-to-end testing (unit, regression, feature, SIT, UAT), and go-live and post-go-live support and maintenance.\r\n\r\nEnterprise buyers can ask their system integrator to use Lab0 on their ERP rollout, migration, upgrade testing, or ongoing support.\r\n\r\nLab0 is an official Salesforce, Microsoft, and Oracle partner (with additional vendor partnerships underway), backed by Y Combinator (Spring 2026). We have worked with five Fortune 500 enterprises, Big Four firms, and system integrators globally, with a presence in the US, India, and the Middle East. Legal name: Lab Zero AI, Inc. (HQ: San Francisco, CA). Lab0 at lab0.ai is unrelated to the warehouse robotics company at lab0.com."
-        },
-        "one_liner": {
-          "before": "Agent harness for ERP implementations",
-          "after": "AI accelerators for enterprise ERP implementations"
-        },
-        "regions": {
-          "before": [
-            "India",
-            "South Asia"
-          ],
-          "after": [
-            "United States of America",
-            "America / Canada"
-          ]
-        },
-        "small_logo_thumb_url": {
-          "before": "https://bookface-images.s3.amazonaws.com/small_logos/e54ac65b683433835143a5b5da2159a7c9445255.png",
-          "after": "https://bookface-images.s3.amazonaws.com/small_logos/fca09729e91c3e88ec8c4f8f851fee558096a326.png"
-        },
-        "tags": {
-          "before": [
-            "SaaS",
-            "B2B",
-            "Enterprise",
-            "AI"
-          ],
-          "after": [
-            "B2B",
-            "Enterprise",
-            "Enterprise Software",
-            "AI"
-          ]
-        }
-      }
-    },
-    {
-      "id": 31465,
-      "name": "Aseon Labs",
-      "slug": "aseon-labs",
-      "batch": "Spring 2026",
-      "url": "https://www.ycombinator.com/companies/aseon-labs",
-      "changed_fields": [
-        "website"
-      ],
-      "changes": {
-        "website": {
-          "before": "https://www.aseonlabs.com/",
-          "after": "https://aseon.com/"
-        }
-      }
-    },
-    {
-      "id": 31470,
-      "name": "Tasklet",
-      "slug": "tasklet-2",
-      "batch": "Spring 2026",
-      "url": "https://www.ycombinator.com/companies/tasklet-2",
+      "id": 30063,
+      "name": "Freebuff",
+      "slug": "freebuff",
+      "batch": "Fall 2024",
+      "url": "https://www.ycombinator.com/companies/freebuff",
       "changed_fields": [
         "stage"
       ],
@@ -881,11 +974,43 @@
       }
     },
     {
-      "id": 31512,
-      "name": "Aernata",
-      "slug": "aernata",
-      "batch": "Spring 2026",
-      "url": "https://www.ycombinator.com/companies/aernata",
+      "id": 30350,
+      "name": "TrainLoop",
+      "slug": "trainloop",
+      "batch": "Winter 2025",
+      "url": "https://www.ycombinator.com/companies/trainloop",
+      "changed_fields": [
+        "stage"
+      ],
+      "changes": {
+        "stage": {
+          "before": "Early",
+          "after": "Growth"
+        }
+      }
+    },
+    {
+      "id": 30742,
+      "name": "Sira",
+      "slug": "sira",
+      "batch": "Summer 2025",
+      "url": "https://www.ycombinator.com/companies/sira",
+      "changed_fields": [
+        "team_size"
+      ],
+      "changes": {
+        "team_size": {
+          "before": 4,
+          "after": 6
+        }
+      }
+    },
+    {
+      "id": 30870,
+      "name": "Koyal",
+      "slug": "koyal",
+      "batch": "Fall 2025",
+      "url": "https://www.ycombinator.com/companies/koyal",
       "changed_fields": [
         "long_description",
         "one_liner",
@@ -893,25 +1018,105 @@
       ],
       "changes": {
         "long_description": {
-          "before": "Aernata is an American chemicals company producing clean fuel from industrial emissions.\r\n\r\nWe're starting by converting CO2 to methanol for synthetic fuel production.",
-          "after": "Aernata is a chemical manufacturing company that builds small, off-grid refineries that produce clean fuel from abundant resources in the air, like CO2. We're starting with making methanol."
+          "before": "Koyal is an Agentic AI Filmmaking Platform that allows you to seamlessly convert script or audio into personalized, visually compelling stories. We’re a team from Carnegie Mellon, MIT and Meta, with experience in AI video generation.\r\n\r\nhttps://koyal.ai builds directly upon our published research at the AI conference NeurIPS in December. We’ve been covered in the international press for our patented secure personalization protocol CHARCHA: the genAI captcha.\r\n\r\nAnnouncement: https://x.com/meh_agarwal/status/1965866965425348687\r\nDemo: https://x.com/meh_agarwal/status/1965137062119752099\r\n\r\n\r\nWe currently have paid pilots with the biggest global music labels, podcasts and production houses, and just launched our public beta at beta.koyal.ai\r\n\r\nWe recently concluded a pilot with Universal Music and T-Series (world’s largest music label) alongside Bollywood production houses like Maddock Entertainment, and Collective Artists Network! As part of that, we launched 5 music videos for Grammy and Oscar winning artists like A R Rahman, Ricky Kej and Shankar Mahadevan all crossing 1.5 million views!\r\n\r\nWe've recently built SOTA capabilities in (i) multilingual script to audio to video, (ii) Agentic lip-sync with dynamic movement & (iii) Multi-character consistency.",
+          "after": "Koyal is an AI research lab purpose-built for filmmaking. We’re building a new kind of camera for filmmakers. Koyal Act 3 takes you from screenplay to finished film in one place, without writing prompts. Its AI assistant, Koko, breaks your script into scenes and builds storyboards and a rough cut. You direct and revise shot by shot while keeping characters, locations and props consistent.\r\n\r\nChoose a model for each shot or let Act 3 pick one using Film Arena, our public benchmark for image, video and editing models, built on more than 9.5 million human votes.\r\n\r\nKoyal has 6,000 users. Projects made with Act 3 include Connor Pritchard’s The Prince and Ian Wasseluk’s Workin’ on the Holidays. Our creative studio, Studio Koko, makes original films, and we’re developing the horror feature Jamlok with Waveband Productions. Koyal Experiences lets you cast yourself and friends in interactive short films."
         },
         "one_liner": {
-          "before": "Making clean fuels out of CO2.",
-          "after": "Making clean fuels out of captured air."
+          "before": "Agentic AI Filmmaking Platform",
+          "after": "The AI Film Company"
         },
         "team_size": {
-          "before": 2,
-          "after": 3
+          "before": 5,
+          "after": 12
         }
       }
     },
     {
-      "id": 32620,
-      "name": "Gradon",
-      "slug": "gradon",
-      "batch": "Fall 2026",
-      "url": "https://www.ycombinator.com/companies/gradon",
+      "id": 30928,
+      "name": "Darwin Robotics",
+      "slug": "darwin-robotics",
+      "batch": "Fall 2025",
+      "url": "https://www.ycombinator.com/companies/darwin-robotics",
+      "changed_fields": [
+        "team_size"
+      ],
+      "changes": {
+        "team_size": {
+          "before": 5,
+          "after": 4
+        }
+      }
+    },
+    {
+      "id": 30965,
+      "name": "Icarus",
+      "slug": "icarus",
+      "batch": "Fall 2025",
+      "url": "https://www.ycombinator.com/companies/icarus",
+      "changed_fields": [
+        "team_size"
+      ],
+      "changes": {
+        "team_size": {
+          "before": 50,
+          "after": 70
+        }
+      }
+    },
+    {
+      "id": 31091,
+      "name": "Mirabelle",
+      "slug": "mirabelle",
+      "batch": "Winter 2026",
+      "url": "https://www.ycombinator.com/companies/mirabelle",
+      "changed_fields": [
+        "website"
+      ],
+      "changes": {
+        "website": {
+          "before": "https://meetmirabelle.com",
+          "after": "https://mirabelle.com/yc"
+        }
+      }
+    },
+    {
+      "id": 31185,
+      "name": "Chamber",
+      "slug": "chamber",
+      "batch": "Winter 2026",
+      "url": "https://www.ycombinator.com/companies/chamber",
+      "changed_fields": [
+        "team_size"
+      ],
+      "changes": {
+        "team_size": {
+          "before": 4,
+          "after": 2
+        }
+      }
+    },
+    {
+      "id": 31283,
+      "name": "Ossus",
+      "slug": "ossus",
+      "batch": "Winter 2026",
+      "url": "https://www.ycombinator.com/companies/ossus",
+      "changed_fields": [
+        "long_description"
+      ],
+      "changes": {
+        "long_description": {
+          "before": "We build intelligence for cultural institutions.\r\n\r\nOur first commercial product is for the literature industry with a focus on school and public libraries. It is a AI-native OS for libraries, that helps librarians save time on tedious tasks and lets them focus on their patrons.\r\n",
+          "after": "We build intelligence for cultural institutions, starting with a library management system for schools that helps librarians save time on tedious tasks and lets them focus on their patrons.\r\n"
+        }
+      }
+    },
+    {
+      "id": 31298,
+      "name": "Applied Electrodynamics, Inc.",
+      "slug": "applied-electrodynamics-inc",
+      "batch": "Summer 2026",
+      "url": "https://www.ycombinator.com/companies/applied-electrodynamics-inc",
       "changed_fields": [
         "isHiring"
       ],
@@ -923,18 +1128,123 @@
       }
     },
     {
-      "id": 42459,
-      "name": "Vibe Robotics",
-      "slug": "vibe-robotics",
-      "batch": "Winter 2027",
-      "url": "https://www.ycombinator.com/companies/vibe-robotics",
+      "id": 31489,
+      "name": "Eden Robotics",
+      "slug": "eden-robotics",
+      "batch": "Spring 2026",
+      "url": "https://www.ycombinator.com/companies/eden-robotics",
+      "changed_fields": [
+        "isHiring"
+      ],
+      "changes": {
+        "isHiring": {
+          "before": true,
+          "after": false
+        }
+      }
+    },
+    {
+      "id": 31584,
+      "name": "CONUS",
+      "slug": "conus",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/conus",
       "changed_fields": [
         "long_description"
       ],
       "changes": {
         "long_description": {
-          "before": "Vibe Robotics builds robots for the work nobody should have to repeat.\r\n\r\nWe’re starting in hotels. Every day, housekeeping teams move linens between floors, restock carts, and fold stacks of laundry before the next guests arrive. It’s physical work that has to get done every shift.\r\n\r\nOur first robot, Vibe 01, folds a hand towel fully autonomously in 23.8 seconds. It learned from just a few hundred human demonstrations. We’re piloting Vibe 01 at a Hilton property and working with hotels under the Marriott, Hilton, and IHG brands to bring it to more locations.\r\n\r\nFolding is the first job. Next are restocking housekeeping carts and moving linens between floors. We’re Archer, Daniel, Katherine, and Pranav, and we’re building robots that can learn to do routine physical work across industries.",
-          "after": "Vibe Robotics builds robots for the work nobody should have to repeat.\r\n\r\nWe’re starting in hotels. Every day, housekeeping teams move linens between floors, restock carts, and fold stacks of laundry before the next guests arrive. It’s physical work that has to get done every shift.\r\n\r\nOur first robot, Vibe 01, folds a hand towel fully autonomously in 23.8 seconds. It learned from just a few hundred human demonstrations. We’re piloting Vibe 01 at a Hilton property and working with hotels under the Marriott, Hilton, and IHG brands to bring it to more locations.\r\n\r\nFolding is the first job. Next are restocking housekeeping carts and moving linens between floors. We’re Archer, Daniel, and Katherine and we’re building robots that can learn to do routine physical work across industries."
+          "before": "CONUS structures fragmented medical device information for surgeons. We combine manufacturer documentation, hospital protocols and medical research in one place, giving surgeons and MedTech teams reliable answers across products and procedures through search and source-backed AI.\r\n\r\nWe already work with 25 leading manufacturers including Johnson & Johnson, Stryker and Zimmer Biomet, and since launching six months ago we’re already being used in 87 hospitals, with 39 fully ramped.\r\n\r\nLong term, hospitals will use CONUS to source and order surgical devices across manufacturers.",
+          "after": "CONUS structures fragmented medical device information for surgeons. We combine manufacturer documentation, hospital protocols and medical research in one place, giving surgeons and MedTech teams reliable answers across products and procedures through search and source-backed AI.\r\n\r\nWe already work with 25 leading manufacturers including Johnson & Johnson, Stryker and Zimmer Biomet, and since launching six months ago we’re already being used in 94 hospitals, with 43 fully ramped.\r\n\r\nLong term, hospitals will use CONUS to source and order surgical devices across manufacturers."
+        }
+      }
+    },
+    {
+      "id": 32167,
+      "name": "Orchestra",
+      "slug": "orchestra",
+      "batch": "Summer 2026",
+      "url": "https://www.ycombinator.com/companies/orchestra",
+      "changed_fields": [
+        "small_logo_thumb_url"
+      ],
+      "changes": {
+        "small_logo_thumb_url": {
+          "before": "https://bookface-images.s3.amazonaws.com/small_logos/900e0fabf138d248123ff3ddf28833736fbfb71d.png",
+          "after": "https://bookface-images.s3.amazonaws.com/small_logos/b66480021a805066d6377bdf1d2a1ae02b982ccc.png"
+        }
+      }
+    },
+    {
+      "id": 32226,
+      "name": "Glen",
+      "slug": "glen",
+      "batch": "Summer 2026",
+      "url": "https://www.ycombinator.com/companies/glen",
+      "changed_fields": [
+        "team_size"
+      ],
+      "changes": {
+        "team_size": {
+          "before": 4,
+          "after": 5
+        }
+      }
+    },
+    {
+      "id": 32625,
+      "name": "Qlo",
+      "slug": "qlo",
+      "batch": "Summer 2026",
+      "url": "https://www.ycombinator.com/companies/qlo",
+      "changed_fields": [
+        "all_locations",
+        "long_description",
+        "one_liner",
+        "tags"
+      ],
+      "changes": {
+        "all_locations": {
+          "before": "San Francisco, CA, USA",
+          "after": "New York City, NY, USA"
+        },
+        "long_description": {
+          "before": "Qlo builds AI agents to run commercial insurance underwriting. We start by fully automating the operational work around risk decisions, become the system of record, and earn autonomy workflow by workflow toward the autonomous AI underwriter.\r\n\r\nWe’re rebuilding underwriting infrastructure from the ground up so human underwriters and AI agents can share the same accounts, rules, documents, permissions, and workflow state. \r\n\r\nWe believe every commercial insurance program will eventually be built and operated end to end by AI agents on Qlo.",
+          "after": "Qlo is an AI underwriting workbench for commercial insurance. Instead of clicking through legacy software, underwriters talk or chat in Microsoft Copilot, ChatGPT, Claude, or any AI app to handle submission intake, rating, quoting, binding, issuance, renewals, and bordereaux.\r\n\r\nUnderneath, we rebuild the AI underwriting infrastructure and customize on top of it for each line of business's rules, rating, documents, and workflows across insurance carriers, MGAs, and program administrators. Each line of business goes live in two weeks, runs alongside the existing system of record, and underwriters stay in control.\r\n\r\nWe believe the future is multi-line program administrators where each line of business is a one-person MGA, operated end to end with AI on Qlo."
+        },
+        "one_liner": {
+          "before": "Legora for commercial insurance carriers",
+          "after": "Underwrite commercial insurance in Copilot or ChatGPT"
+        },
+        "tags": {
+          "before": [
+            "Insurance",
+            "Enterprise Software",
+            "AI"
+          ],
+          "after": [
+            "B2B",
+            "Workflow Automation",
+            "Insurance",
+            "Enterprise Software",
+            "AI"
+          ]
+        }
+      }
+    },
+    {
+      "id": 38358,
+      "name": "Plyxl",
+      "slug": "plyxl",
+      "batch": "Winter 2027",
+      "url": "https://www.ycombinator.com/companies/plyxl",
+      "changed_fields": [
+        "small_logo_thumb_url"
+      ],
+      "changes": {
+        "small_logo_thumb_url": {
+          "before": "https://bookface-images.s3.amazonaws.com/small_logos/dd36d97345ac8468902deb517be97763b3be58ec.png",
+          "after": "https://bookface-images.s3.amazonaws.com/small_logos/d045ed1ec007df6a4cc76a08db7ac94f6e13b0c1.png"
         }
       }
     }

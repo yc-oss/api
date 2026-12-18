@@ -4701,7 +4701,7 @@
     "isHiring": false,
     "nonprofit": false,
     "batch": "Winter 2017",
-    "status": "Active",
+    "status": "Inactive",
     "industries": [
       "Healthcare",
       "Drug Discovery and Delivery"
@@ -21499,7 +21499,7 @@
     "all_locations": "San Francisco, CA, USA",
     "long_description": "Miracle is building the control room for clinical trials. Today, biotech companies rely on fragmented software systems, spreadsheet trackers, and manual processes to manage complex clinical trials. Miracle integrates and consolidates data from disparate sources into a single platform, giving teams real-time visibility, helping them identify risks early, and streamlining workflows to make faster, better decisions.\r\n\r\nBy unifying clinical trial data, we're also laying the foundation for AI-powered analytics and automation.\r\n\r\nOur mission is to modernize how clinical trials are run so new treatments can reach patients faster.",
     "one_liner": "Accelerate clinical trials with real-time, actionable insights",
-    "team_size": 7,
+    "team_size": 8,
     "industry": "Healthcare",
     "subindustry": "Healthcare -> Drug Discovery and Delivery",
     "launched_at": 1677015940,
@@ -21545,10 +21545,10 @@
     ],
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/7c996f3a2f99cc3139f3821e758390c21efe8183.png",
     "website": "https://www.novelcare.com",
-    "all_locations": "New York City, NY, USA; Remote",
+    "all_locations": "New York City, NY, USA",
     "long_description": "Novelcare addresses the primary bottleneck in drug development: recruiting patients into clinical trials.\r\n\r\nWe analyze electronic health records to help doctors find clinical trials for their patients, and to help trial sites find patients for their studies. 72% of doctors want to inform their patients of clinical trials, but only 5% do. We're on a mission to close that gap, ultimately bringing safer, more effective drugs to the patients who need them.",
     "one_liner": "Empowering every doctor and every patient to participate in research",
-    "team_size": 5,
+    "team_size": 12,
     "industry": "Healthcare",
     "subindustry": "Healthcare -> Drug Discovery and Delivery",
     "launched_at": 1677470068,
@@ -21573,7 +21573,7 @@
       "United States of America",
       "America / Canada",
       "Remote",
-      "Fully Remote"
+      "Partly Remote"
     ],
     "stage": "Early",
     "partners": "Brad",
@@ -23092,7 +23092,7 @@
     "all_locations": "New York City, NY, USA",
     "long_description": "Fortuna is a one-stop solution that helps consumers navigate Medicaid end-to-end from eligibility and enrollment to renewing coverage. \r\n\r\nOur platform creates value as the middleware layer for the $800B Medicaid ecosystem.",
     "one_liner": "TurboTax for Medicaid",
-    "team_size": 29,
+    "team_size": 40,
     "industry": "Healthcare",
     "subindustry": "Healthcare -> Healthcare IT",
     "launched_at": 1691019691,
@@ -23115,7 +23115,7 @@
       "United States of America",
       "America / Canada"
     ],
-    "stage": "Growth",
+    "stage": "Early",
     "partners": "Garry",
     "app_video_public": false,
     "demo_day_video_public": false,
@@ -23439,43 +23439,6 @@
     "question_answers": false,
     "url": "https://www.ycombinator.com/companies/nanograb",
     "api": "https://yc-oss.github.io/api/batches/summer-2023/nanograb.json"
-  },
-  {
-    "id": 29072,
-    "name": "Certainly Health",
-    "slug": "certainly-health",
-    "former_names": [],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/93fd33b253eec852e7690d78d4114094de9ecc0c.png",
-    "website": "https://certainlyhealth.com",
-    "all_locations": "New York City, NY, USA",
-    "long_description": "Patients enter their insurance and visit reason, and we use machine learning to predict and guarantee their out-of-pocket costs for every health provider.  For health providers, we ensure their patients always pay the bill.",
-    "one_liner": "Marketplace to book doctors and avoid surprise bills",
-    "team_size": 2,
-    "industry": "Healthcare",
-    "subindustry": "Healthcare",
-    "launched_at": 1690515660,
-    "tags": [],
-    "tags_highlighted": [],
-    "top_company": false,
-    "isHiring": false,
-    "nonprofit": false,
-    "batch": "Summer 2023",
-    "status": "Active",
-    "industries": [
-      "Healthcare"
-    ],
-    "regions": [
-      "United States of America",
-      "America / Canada"
-    ],
-    "stage": "Early",
-    "partners": "Unspecified",
-    "app_video_public": false,
-    "demo_day_video_public": false,
-    "app_answers": null,
-    "question_answers": false,
-    "url": "https://www.ycombinator.com/companies/certainly-health",
-    "api": "https://yc-oss.github.io/api/batches/summer-2023/certainly-health.json"
   },
   {
     "id": 29085,
@@ -25066,7 +25029,7 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/3c382f7f1170e4d96b382d69430f2fc2c9fffe94.png",
     "website": "https://www.junction.bio/",
     "all_locations": "New York City, NY, USA",
-    "long_description": "Junction measures molecular structures with light, in water, at room temperature, in minutes instead of months. We're building the world's largest source of structural data for pharma, agtech, and AI.",
+    "long_description": "Junction measures molecular structures with light, in water, at room temperature, in minutes instead of months. We're building a new class of scientific hardware to generate the world's largest source of structural data for pharma, agtech, and AI.",
     "one_liner": "Industrializing structural biology",
     "team_size": null,
     "industry": "Healthcare",
@@ -26911,6 +26874,48 @@
     "question_answers": false,
     "url": "https://www.ycombinator.com/companies/mecha-health",
     "api": "https://yc-oss.github.io/api/batches/winter-2025/mecha-health.json"
+  },
+  {
+    "id": 30263,
+    "name": "Bindwell",
+    "slug": "bindwell",
+    "former_names": [],
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/27909408e945386b5dab99b0a68f5cede01bee40.png",
+    "website": "https://www.bindwell.com/",
+    "all_locations": "San Francisco, CA, USA",
+    "long_description": "We're designing new molecules with our AI models, and validating them using our high-throughput labs.",
+    "one_liner": "Solving molecular discovery",
+    "team_size": 24,
+    "industry": "Healthcare",
+    "subindustry": "Healthcare -> Therapeutics",
+    "launched_at": 1740392812,
+    "tags": [
+      "AI-powered Drug Discovery",
+      "Biotech",
+      "AI"
+    ],
+    "tags_highlighted": [],
+    "top_company": false,
+    "isHiring": false,
+    "nonprofit": false,
+    "batch": "Winter 2025",
+    "status": "Active",
+    "industries": [
+      "Healthcare",
+      "Therapeutics"
+    ],
+    "regions": [
+      "United States of America",
+      "America / Canada"
+    ],
+    "stage": "Early",
+    "partners": "Aaron",
+    "app_video_public": false,
+    "demo_day_video_public": false,
+    "app_answers": null,
+    "question_answers": false,
+    "url": "https://www.ycombinator.com/companies/bindwell",
+    "api": "https://yc-oss.github.io/api/batches/winter-2025/bindwell.json"
   },
   {
     "id": 30265,
@@ -30207,7 +30212,7 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/8edd99606159933b27bd8c7f3992e7ad9e5b4dea.png",
     "website": "https://www.conus-med.com",
     "all_locations": "Cologne, NRW, Germany",
-    "long_description": "CONUS structures fragmented medical device information for surgeons. We combine manufacturer documentation, hospital protocols and medical research in one place, giving surgeons and MedTech teams reliable answers across products and procedures through search and source-backed AI.\r\n\r\nWe already work with 25 leading manufacturers including Johnson & Johnson, Stryker and Zimmer Biomet, and since launching six months ago we’re already being used in 87 hospitals, with 39 fully ramped.\r\n\r\nLong term, hospitals will use CONUS to source and order surgical devices across manufacturers.",
+    "long_description": "CONUS structures fragmented medical device information for surgeons. We combine manufacturer documentation, hospital protocols and medical research in one place, giving surgeons and MedTech teams reliable answers across products and procedures through search and source-backed AI.\r\n\r\nWe already work with 25 leading manufacturers including Johnson & Johnson, Stryker and Zimmer Biomet, and since launching six months ago we’re already being used in 94 hospitals, with 43 fully ramped.\r\n\r\nLong term, hospitals will use CONUS to source and order surgical devices across manufacturers.",
     "one_liner": "Medical Device Platform for Hospitals",
     "team_size": 3,
     "industry": "Healthcare",
