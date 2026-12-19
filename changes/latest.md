@@ -1,262 +1,216 @@
-# YC company changes for 2026-12-18
+# YC company changes for 2026-12-19
 
-- Previous total: 6417
-- Current total: 6421
-- Added: 4
+- Previous total: 6421
+- Current total: 6422
+- Added: 1
 - Removed: 0
-- Updated: 53
+- Updated: 40
 
 ## Added companies
 
-- [Bindwell](https://www.ycombinator.com/companies/bindwell) (Winter 2025 — Solving molecular discovery)
-- [Protent](https://www.ycombinator.com/companies/protent) (Winter 2026 — Making the physical world legible to software)
-- [Phase Robotics](https://www.ycombinator.com/companies/phase-robotics) (Winter 2027 — Small precision actuators for robot hands)
-- [Pancake](https://www.ycombinator.com/companies/pancake) (Winter 2027 — The GTM data warehouse for agents)
+- [Brookset](https://www.ycombinator.com/companies/brookset) (Winter 2027 — Infrastructure for Business Hedging on Regulated Exchanges)
 
 ## Updated companies
 
-### [MBX](https://www.ycombinator.com/companies/mbx)
+### [Rescale](https://www.ycombinator.com/companies/rescale)
 
-- `stage`: Early → Growth
+- `one_liner`: High Performance Computing Built for the Cloud → The Digital Engineering Platform for the AI Era
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/711fea8d5911eff2cca6ae58f7c2371f123c9dc1.png → https://bookface-images.s3.amazonaws.com/small_logos/7025cd6092ae71e277351f9f86ec9a23e4df51d5.png
+
+### [Confident LIMS](https://www.ycombinator.com/companies/confident-lims)
+
+- `long_description`: Confident LIMS is a leading Laboratory Information Management System (LIMS) serving high-throughput labs in regulated industries. Confident LIMS is a B2B Sof... → Confident LIMS is a leading Laboratory Information Management System (LIMS) serving high-throughput labs in regulated industries. Confident LIMS is a B2B Sof...
+- `stage`: Growth → Early
+- `team_size`: 17 → 12
+
+### [ShapeScale](https://www.ycombinator.com/companies/shapescale)
+
+- `api`: https://yc-oss.github.io/api/batches/summer-2015/shape-shapescale.json → https://yc-oss.github.io/api/batches/summer-2015/shapescale.json
+- `former_names`: ["ShapeScale"] → ["ShapeScale","Shape (ShapeScale)"]
+- `long_description`: Shape is a health tech startup based in San Francisco, California. We are backed by Y Combinator and the company is led by experienced hardware serial entrep... → ShapeScale is a 3D body scanner and progress platform from Shape Labs, Inc., founded in 2015 and based in San Francisco, for weight-management and aesthetic ...
+- `name`: Shape (ShapeScale) → ShapeScale
+- `one_liner`: ShapeScale is a personal 3D scanner and fitness tracker that… → 3D body scanner for clinics, med spas, and gyms.
+- `slug`: shape-shapescale → shapescale
+- `url`: https://www.ycombinator.com/companies/shape-shapescale → https://www.ycombinator.com/companies/shapescale
+- `website`: https://shapescale.com → https://business.shapescale.com
 
 ### [Eight Sleep](https://www.ycombinator.com/companies/eight-sleep)
 
-- `stage`: Growth → Early
-
-### [OneChronos](https://www.ycombinator.com/companies/onechronos)
-
 - `stage`: Early → Growth
 
-### [Indee Labs](https://www.ycombinator.com/companies/indee-labs)
+### [Skyscrape](https://www.ycombinator.com/companies/skyscrape)
 
 - `status`: Active → Inactive
 
-### [D-ID](https://www.ycombinator.com/companies/d-id)
+### [Verse Medical](https://www.ycombinator.com/companies/jetlenses)
 
-- `stage`: Early → Growth
-
-### [Simetrik](https://www.ycombinator.com/companies/simetrik)
-
-- `long_description`: No code enterprise SaaS for financial control automation. Empowering finops and accounting teams with a no code platform that allows them to automate and mai... → Simetrik is an AI-native financial control infrastructure that automates complex reconciliations and financial controls across the entire transaction lifecyc...
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/ab2e29daec9e4efba8cc8dc5764edc5ad41ae1ee.png → https://bookface-images.s3.amazonaws.com/small_logos/b0a895f135f631aabe5318c58794b981ad90e26d.png
+- `one_liner`: AI-enabled ordering for medical equipment & supplies → AI that that turns care plans into delivered care
+- `stage`: Growth → Early
 
 ### [Canary Technologies](https://www.ycombinator.com/companies/canary-technologies)
 
-- `long_description`: We bring paper based workflows in hospitality online. Canary's solutions are trusted by hotels worldwide, including Ace Hotel Group, Four Season, Wyndham Hot... → Canary Technologies is the hospitality AI platform powering more than 20,000 hotels in 125+ countries. Canary's AI agents answer guest calls, texts and web c...
-- `one_liner`: Modernizing the hospitality tech stack. → The hospitality AI platform powering 20,000+ hotels worldwide
-- `stage`: Growth → Early
-- `team_size`: 150 → 450
-
-### [Kovi](https://www.ycombinator.com/companies/kovi)
-
 - `stage`: Early → Growth
 
-### [OutRival, Inc.](https://www.ycombinator.com/companies/outrival-inc)
-
-- `long_description`: OutRival's AI Agents make outbound calls, send texts, and write emails for enterprises in education, insurance, and travel. We drive revenue through millions... → OutRival builds AI agents that run the student journey for universities, from first inquiry to graduation. Our agents call, text and email on the school's be...
-- `one_liner`: Outbound AI Agents for Education, Insurance, and Travel → AI agents that own the student relationship for universities
-- `tags`: ["Education","Travel","Insurance","Customer Service","AI"] → ["Education","B2B","Customer Service","Operations","AI"]
-
-### [Angle Health](https://www.ycombinator.com/companies/angle-health)
-
-- `stage`: Early → Growth
-
-### [Daedalus](https://www.ycombinator.com/companies/daedalus)
-
-- `stage`: Early → Growth
-
-### [CarbonChain](https://www.ycombinator.com/companies/carbonchain)
-
-- `isHiring`: true → false
-
-### [Fieldguide](https://www.ycombinator.com/companies/fieldguide)
-
-- `stage`: Early → Growth
-
-### [Lygg](https://www.ycombinator.com/companies/lygg)
-
-- `long_description`: Up to 90% of skin aging is caused by UV light from the sun. Most of this is caused by UVA light and only two FDA-approved chemical ingredients protect agains... → Up to 80% of skin aging is caused by UV light from the sun. Most of this is caused by UVA light and only two FDA-approved chemical ingredients protect agains...
-- `tags`: ["Anti-Aging","Beauty"] → ["Anti-Aging","Beauty","Drug discovery"]
-
-### [Whalesync](https://www.ycombinator.com/companies/whalesync)
-
-- `isHiring`: false → true
-
-### [Creizer](https://www.ycombinator.com/companies/creizer)
+### [Ravn](https://www.ycombinator.com/companies/ravn)
 
 - `status`: Active → Inactive
 
-### [Sprites](https://www.ycombinator.com/companies/sprites)
+### [Handoff](https://www.ycombinator.com/companies/handoff)
 
-- `isHiring`: false → true
-- `long_description`: Sprites is a proactive agent that achieves growth goals for businesses fully autonomously, starting with performance marketing. Today, Sprites manages $30M o... → Sprites is the AI ads agent, AI video ads agent and AI Ads MCP in one product. One agent makes your ads, finished video included through Director by Sprites,...
-- `one_liner`: The proactive agent that achieves growth goals for businesses, fully… → The AI ads agent that makes and runs your ads on every platform
+- `stage`: Growth → Early
 
-### [AirMyne](https://www.ycombinator.com/companies/airmyne)
+### [Inspectify](https://www.ycombinator.com/companies/inspectify)
+
+- `stage`: Growth → Early
+
+### [Zepto](https://www.ycombinator.com/companies/zepto)
+
+- `stage`: Growth → Early
+
+### [Pesto](https://www.ycombinator.com/companies/pesto)
+
+- `stage`: Growth → Early
+
+### [QuotaBook](https://www.ycombinator.com/companies/quotabook)
+
+- `stage`: Growth → Early
+
+### [Mederva](https://www.ycombinator.com/companies/mederva)
 
 - `isHiring`: true → false
 
-### [BiggerPicture](https://www.ycombinator.com/companies/biggerpicture)
+### [Loops](https://www.ycombinator.com/companies/loops)
 
-- `long_description`: BiggerPicture is a freight appointment network. Carriers, shippers and warehouses schedule from one shared shipment record, each in their own view. Carriers ... → BiggerPicture is a freight appointment network. Carriers, shippers and warehouses schedule from one shared shipment record, each in their own view. Carriers ...
+- `isHiring`: false → true
+
+### [Firezone](https://www.ycombinator.com/companies/firezone)
+
+- `tags`: ["DevSecOps","Next-gen Network Security","B2B","Security","Open Source"] → ["DevSecOps","Next-gen Network Security","B2B","Open Source","Cybersecurity"]
 
 ### [Chowdeck](https://www.ycombinator.com/companies/chowdeck)
 
+- `stage`: Early → Growth
+
+### [Trigger.dev](https://www.ycombinator.com/companies/trigger-dev)
+
 - `stage`: Growth → Early
 
-### [Miracle](https://www.ycombinator.com/companies/miracle)
+### [Infinia](https://www.ycombinator.com/companies/infinia)
 
-- `team_size`: 7 → 8
-
-### [Novelcare](https://www.ycombinator.com/companies/novelcare)
-
-- `all_locations`: New York City, NY, USA; Remote → New York City, NY, USA
-- `regions`: ["United States of America","America / Canada","Remote","Fully Remote"] → ["United States of America","America / Canada","Remote","Partly Remote"]
-- `team_size`: 5 → 12
-
-### [Salient](https://www.ycombinator.com/companies/salient)
-
-- `stage`: Early → Growth
-
-### [Onshore](https://www.ycombinator.com/companies/onshore)
-
-- `stage`: Early → Growth
+- `stage`: Growth → Early
+- `website`: https://www.infiniaweb.com/ → https://infinia.xyz/
 
 ### [Conduit](https://www.ycombinator.com/companies/conduit)
 
-- `stage`: Growth → Early
-- `website`: http://helloconduit.com → http://getconduit.ai
-
-### [AgentCollect](https://www.ycombinator.com/companies/agentcollect)
-
-- `long_description`: We recover aged B2B debt in weeks, not quarters: ~49% in 20 days vs ~20% in 4-6 months for traditional agencies. Our AI agents call, email, text, find the ri... → What if every account got the attention of your best collector? AgentCollect is proactive AI for accounts receivable. It finds what's holding up payment and ...
-- `one_liner`: B2B debt collection powered by AI agents → Proactive AI for accounts receivable
+- `stage`: Early → Growth
 
 ### [Fortuna Health](https://www.ycombinator.com/companies/fortuna-health)
 
-- `stage`: Growth → Early
-- `team_size`: 29 → 40
-
-### [Kobalt Labs](https://www.ycombinator.com/companies/kobalt-labs)
-
 - `stage`: Early → Growth
 
-### [Shoparoo AI](https://www.ycombinator.com/companies/shoparoo-ai)
+### [Guac](https://www.ycombinator.com/companies/guac)
 
-- `api`: https://yc-oss.github.io/api/batches/summer-2023/certainly-health.json → https://yc-oss.github.io/api/batches/summer-2023/shoparoo-ai.json
-- `former_names`: [] → ["Certainly Health"]
-- `industries`: ["Healthcare"] → ["Consumer"]
-- `industry`: Healthcare → Consumer
-- `long_description`: Patients enter their insurance and visit reason, and we use machine learning to predict and guarantee their out-of-pocket costs for every health provider. Fo... → Roo learns your style, then finds pieces you’ll love. See every outfit on you, in your sizes, at the best prices.
-- `name`: Certainly Health → Shoparoo AI
-- `one_liner`: Marketplace to book doctors and avoid surprise bills → AI Personal Shopper
-- `slug`: certainly-health → shoparoo-ai
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/93fd33b253eec852e7690d78d4114094de9ecc0c.png → https://bookface-images.s3.amazonaws.com/small_logos/192bb58dc1c36f082ebabc526030468ca6bfd658.png
-- `subindustry`: Healthcare → Consumer
-- `url`: https://www.ycombinator.com/companies/certainly-health → https://www.ycombinator.com/companies/shoparoo-ai
-- `website`: https://certainlyhealth.com → https://shoparoo.ai
+- `status`: Active → Acquired
 
-### [dili](https://www.ycombinator.com/companies/dili)
+### [ParadeDB](https://www.ycombinator.com/companies/paradedb)
 
-- `stage`: Early → Growth
+- `long_description`: When Postgres queries get too slow, developers usually reach for systems like Elasticsearch. ParadeDB makes text and vector search, filters, facets, and join... → Everything you need to build your next big thing. Transactions, vector search, text search, and aggregations — all in one powerful Postgres platform.
+- `one_liner`: You should just use Postgres. → Postgres you won’t outgrow.
 
-### [NanoCorp](https://www.ycombinator.com/companies/nanocorp)
+### [Pivot Robotics](https://www.ycombinator.com/companies/pivot-robotics)
 
-- `long_description`: NanoCorp is the platform to create and run autonomous companies. In just one prompt, get an autonomous company run by an agent that maximizes revenues while ... → Start with an idea or a business you already run. You set the goal and the budget. NanoCorp’s AI agents build your website, set up checkout, reach out to pot...
-- `one_liner`: Autonomous Companies Run by AI Working While You Sleep. → Autonomous companies run by AI agents
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/4d7970f5f9c344788556040b8a81a00a576fcef8.png → https://bookface-images.s3.amazonaws.com/small_logos/dfeba1459ae08605748acdf30a85f3eb68455bf0.png
+- `team_size`: 8 → 10
 
-### [Open](https://www.ycombinator.com/companies/open)
-
-- `all_locations`: Amman, Amman Governorate, Jordan → San Francisco, CA, USA; Remote
-- `regions`: ["Jordan","Middle East and North Africa","Remote","Partly Remote"] → ["United States of America","America / Canada","Remote","Fully Remote"]
-
-### [Junction Bioscience](https://www.ycombinator.com/companies/junction-bioscience)
-
-- `long_description`: Junction measures molecular structures with light, in water, at room temperature, in minutes instead of months. We're building the world's largest source of ... → Junction measures molecular structures with light, in water, at room temperature, in minutes instead of months. We're building a new class of scientific hard...
-
-### [Augment Inc.](https://www.ycombinator.com/companies/augment-inc)
+### [Scout](https://www.ycombinator.com/companies/cpgscout)
 
 - `isHiring`: true → false
 
-### [Glasskube](https://www.ycombinator.com/companies/glasskube)
+### [Archon](https://www.ycombinator.com/companies/archon)
+
+- `isHiring`: true → false
+- `status`: Active → Inactive
+
+### [GhostEye](https://www.ycombinator.com/companies/ghosteye)
+
+- `isHiring`: true → false
+- `long_description`: We emulate the attacks real adversaries run today: help-desk vishing, deepfaked executives, MFA fatigue, and the payloads that follow. We run them against yo... → GhostEye’s agentic workforce security platform continuously prioritizes risky employees, tests beyond engagement, trains beyond awareness, and validates that...
+- `one_liner`: Your always-on red team. → Agentic Workforce Security
+
+### [Fernstone](https://www.ycombinator.com/companies/fernstone)
 
 - `isHiring`: false → true
 
-### [Bucket Robotics](https://www.ycombinator.com/companies/bucket-robotics)
-
-- `isHiring`: true → false
-
-### [Revyl](https://www.ycombinator.com/companies/revyl)
-
-- `team_size`: 16 → 13
-
-### [Freebuff](https://www.ycombinator.com/companies/freebuff)
-
-- `stage`: Early → Growth
-
-### [TrainLoop](https://www.ycombinator.com/companies/trainloop)
-
-- `stage`: Early → Growth
-
-### [Sira](https://www.ycombinator.com/companies/sira)
-
-- `team_size`: 4 → 6
-
-### [Koyal](https://www.ycombinator.com/companies/koyal)
-
-- `long_description`: Koyal is an Agentic AI Filmmaking Platform that allows you to seamlessly convert script or audio into personalized, visually compelling stories. We’re a team... → Koyal is an AI research lab purpose-built for filmmaking. We’re building a new kind of camera for filmmakers. Koyal Act 3 takes you from screenplay to finish...
-- `one_liner`: Agentic AI Filmmaking Platform → The AI Film Company
-- `team_size`: 5 → 12
-
-### [Darwin Robotics](https://www.ycombinator.com/companies/darwin-robotics)
-
-- `team_size`: 5 → 4
-
-### [Icarus](https://www.ycombinator.com/companies/icarus)
-
-- `team_size`: 50 → 70
-
-### [Mirabelle](https://www.ycombinator.com/companies/mirabelle)
-
-- `website`: https://meetmirabelle.com → https://mirabelle.com/yc
-
-### [Chamber](https://www.ycombinator.com/companies/chamber)
-
-- `team_size`: 4 → 2
-
-### [Ossus](https://www.ycombinator.com/companies/ossus)
-
-- `long_description`: We build intelligence for cultural institutions. Our first commercial product is for the literature industry with a focus on school and public libraries. It ... → We build intelligence for cultural institutions, starting with a library management system for schools that helps librarians save time on tedious tasks and l...
-
-### [Applied Electrodynamics, Inc.](https://www.ycombinator.com/companies/applied-electrodynamics-inc)
+### [Brickwise](https://www.ycombinator.com/companies/brickwise)
 
 - `isHiring`: false → true
 
-### [Eden Robotics](https://www.ycombinator.com/companies/eden-robotics)
+### [Parrot](https://www.ycombinator.com/companies/parrot)
 
-- `isHiring`: true → false
+- `long_description`: Parrot is the TikTok for language learning. We turn doomscrolling into fluency with personalized short-form videos. Power users scroll for 6 hours/week on Pa... → Parrot (parrotapp.com) is the TikTok for language learning. It teaches Spanish through a feed of short videos from native speakers, built on comprehensible i...
 
-### [CONUS](https://www.ycombinator.com/companies/conus)
+### [Lance](https://www.ycombinator.com/companies/lance)
 
-- `long_description`: CONUS structures fragmented medical device information for surgeons. We combine manufacturer documentation, hospital protocols and medical research in one pl... → CONUS structures fragmented medical device information for surgeons. We combine manufacturer documentation, hospital protocols and medical research in one pl...
+- `long_description`: Autonomous AI agents that answer calls, close sales, and run operations, so your team can focus on guests. Trusted by some of the top hotel groups in the US,... → Autonomous AI agents that answer calls, close sales, and run operations, so your team can focus on guests. Trusted by some of the top hotel groups in the US,...
 
-### [Orchestra](https://www.ycombinator.com/companies/orchestra)
+### [Protent](https://www.ycombinator.com/companies/protent)
 
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/900e0fabf138d248123ff3ddf28833736fbfb71d.png → https://bookface-images.s3.amazonaws.com/small_logos/b66480021a805066d6377bdf1d2a1ae02b982ccc.png
+- `former_names`: [] → ["Protent","Prtent"]
 
-### [Glen](https://www.ycombinator.com/companies/glen)
+### [Taskhorse](https://www.ycombinator.com/companies/taskhorse)
 
+- `api`: https://yc-oss.github.io/api/batches/winter-2026/sparkles.json → https://yc-oss.github.io/api/batches/winter-2026/taskhorse.json
+- `former_names`: ["Litmus","Flics"] → ["Litmus","Flics","Sparkles","Taskhorse.ai"]
+- `industries`: ["B2B","Engineering, Product and Design"] → ["Real Estate and Construction","Construction"]
+- `industry`: B2B → Real Estate and Construction
+- `long_description`: Sparkles gives your whole team coding agents that work on your real codebase. Connect your GitHub repos once, and anyone on the team can start a run from the... → We’re building Taskhorse to handle construction paperwork from bid day to closeout.
+- `name`: Sparkles → Taskhorse
+- `one_liner`: Make everyone on your team an engineer → AI employees for construction
+- `slug`: sparkles → taskhorse
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/2fa726d414c3f4d378fa6af116bb14e3abb29e0f.png → https://bookface-images.s3.amazonaws.com/small_logos/cfe5f39d4bf199be66acfc8a3e78923bfb889798.png
+- `subindustry`: B2B -> Engineering, Product and Design → Real Estate and Construction -> Construction
+- `tags`: [] → ["Construction","AI"]
+- `url`: https://www.ycombinator.com/companies/sparkles → https://www.ycombinator.com/companies/taskhorse
+- `website`: https://sparkles.dev → https://taskhorse.ai
+
+### [Veriad](https://www.ycombinator.com/companies/veriad)
+
+- `api`: https://yc-oss.github.io/api/batches/winter-2026/agentmart.json → https://yc-oss.github.io/api/batches/winter-2026/veriad.json
+- `former_names`: ["Veriad","Supafax","Veriad"] → ["Veriad","Supafax","Veriad","Agentmart"]
+- `industries`: ["Consumer"] → ["B2B"]
+- `industry`: Consumer → B2B
+- `long_description`: Build AI agents and make money when people use them. → Enterprise automation on autopilot. Veriad watches how your team works, finds what's repetitive, and automates it.
+- `name`: Agentmart → Veriad
+- `one_liner`: AI agent marketplace → Agents that map enterprise processes and automate them
+- `slug`: agentmart → veriad
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/8d056fbf386b8bddeb5e792c21f04329f7f40fdd.png → https://bookface-images.s3.amazonaws.com/small_logos/956abe89871cd9b5c4716a597beff29cfd23d9f1.png
+- `subindustry`: Consumer → B2B
+- `tags`: ["Marketplace","AI"] → ["B2B","Enterprise","Automation","AI"]
+- `url`: https://www.ycombinator.com/companies/agentmart → https://www.ycombinator.com/companies/veriad
+- `website`: https://agentmart.to → https://veriad.com
+
+### [Superlog](https://www.ycombinator.com/companies/superlog)
+
+- `one_liner`: Make software self-healing → Find the bugs your monitoring misses.
+
+### [Juno](https://www.ycombinator.com/companies/juno-chat)
+
+- `all_locations`: London, England, United Kingdom → San Francisco, CA, USA
+- `regions`: ["United Kingdom","Europe"] → ["United States of America","America / Canada"]
+
+### [SubVysion](https://www.ycombinator.com/companies/subvysion)
+
+- `all_locations`: Philadelphia, PA, USA → San Francisco, CA, USA
+
+### [Rhem Labs](https://www.ycombinator.com/companies/rhem-labs)
+
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/131cd8bfc2db350da5db79a097a1c2f4e53fa284.png → https://bookface-images.s3.amazonaws.com/small_logos/f16e3ed345174de515f47aaca979a91913381c22.png
+
+### [Mantle Machines](https://www.ycombinator.com/companies/mantle-machines)
+
+- `team_size`: 2 → 3
+
+### [Render](https://www.ycombinator.com/companies/render)
+
+- `isHiring`: false → true
 - `team_size`: 4 → 5
-
-### [Qlo](https://www.ycombinator.com/companies/qlo)
-
-- `all_locations`: San Francisco, CA, USA → New York City, NY, USA
-- `long_description`: Qlo builds AI agents to run commercial insurance underwriting. We start by fully automating the operational work around risk decisions, become the system of ... → Qlo is an AI underwriting workbench for commercial insurance. Instead of clicking through legacy software, underwriters talk or chat in Microsoft Copilot, Ch...
-- `one_liner`: Legora for commercial insurance carriers → Underwrite commercial insurance in Copilot or ChatGPT
-- `tags`: ["Insurance","Enterprise Software","AI"] → ["B2B","Workflow Automation","Insurance","Enterprise Software","AI"]
-
-### [Plyxl](https://www.ycombinator.com/companies/plyxl)
-
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/dd36d97345ac8468902deb517be97763b3be58ec.png → https://bookface-images.s3.amazonaws.com/small_logos/d045ed1ec007df6a4cc76a08db7ac94f6e13b0c1.png
 

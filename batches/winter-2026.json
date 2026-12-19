@@ -1633,7 +1633,7 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/500f8974cf64740c19c12e8fa5b25e0284652488.png",
     "website": "https://www.lance.live",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "Autonomous AI agents that answer calls, close sales, and run operations, so your team can focus on guests. Trusted by some of the top hotel groups in the US, supporting 50+ hotels across brands like Marriott, Hilton, and Hyatt\r\n\r\nBuilt on advanced Computer Use Agent technology, Lance agents can navigate your existing hotel software, make real-time decisions, and handle complex multi-step tasks.",
+    "long_description": "Autonomous AI agents that answer calls, close sales, and run operations, so your team can focus on guests. Trusted by some of the top hotel groups in the US, supporting 50+ hotels across brands like Marriott, Hilton, and Hyatt",
     "one_liner": "AI Agents That Run Hotel Operations.",
     "team_size": 10,
     "industry": "B2B",
@@ -2103,7 +2103,10 @@
     "id": 31106,
     "name": "Protent",
     "slug": "protent",
-    "former_names": [],
+    "former_names": [
+      "Protent",
+      "Prtent"
+    ],
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/55d72306735867d6ce9a54bd85cca4f881c8baf8.png",
     "website": "https://protent.ai",
     "all_locations": "San Francisco, CA, USA",
@@ -3563,22 +3566,27 @@
   },
   {
     "id": 31151,
-    "name": "Sparkles",
-    "slug": "sparkles",
+    "name": "Taskhorse",
+    "slug": "taskhorse",
     "former_names": [
       "Litmus",
-      "Flics"
+      "Flics",
+      "Sparkles",
+      "Taskhorse.ai"
     ],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/2fa726d414c3f4d378fa6af116bb14e3abb29e0f.png",
-    "website": "https://sparkles.dev",
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/cfe5f39d4bf199be66acfc8a3e78923bfb889798.png",
+    "website": "https://taskhorse.ai",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "Sparkles gives your whole team coding agents that work on your real codebase.\r\n\r\nConnect your GitHub repos once, and anyone on the team can start a run from the web app or by @mentioning Sparkles in Slack. Pick Claude Code, Codex, or OpenCode and describe the change in plain language. The agent works in an isolated cloud sandbox with your tools already plugged in, like Linear, Sentry, Notion and Figma. You can watch every command and file edit live and jump in mid-run.\r\n\r\nEvery run ends as a GitHub pull request. CI checks stream back into Sparkles, and your reviews and branch protections still apply, so prod stays safe.",
-    "one_liner": "Make everyone on your team an engineer",
+    "long_description": "We’re building Taskhorse to handle construction paperwork from bid day to closeout.",
+    "one_liner": "AI employees for construction",
     "team_size": 2,
-    "industry": "B2B",
-    "subindustry": "B2B -> Engineering, Product and Design",
+    "industry": "Real Estate and Construction",
+    "subindustry": "Real Estate and Construction -> Construction",
     "launched_at": 1768436882,
-    "tags": [],
+    "tags": [
+      "Construction",
+      "AI"
+    ],
     "tags_highlighted": [],
     "top_company": false,
     "isHiring": false,
@@ -3586,8 +3594,8 @@
     "batch": "Winter 2026",
     "status": "Active",
     "industries": [
-      "B2B",
-      "Engineering, Product and Design"
+      "Real Estate and Construction",
+      "Construction"
     ],
     "regions": [
       "United States of America",
@@ -3599,8 +3607,8 @@
     "demo_day_video_public": false,
     "app_answers": null,
     "question_answers": false,
-    "url": "https://www.ycombinator.com/companies/sparkles",
-    "api": "https://yc-oss.github.io/api/batches/winter-2026/sparkles.json"
+    "url": "https://www.ycombinator.com/companies/taskhorse",
+    "api": "https://yc-oss.github.io/api/batches/winter-2026/taskhorse.json"
   },
   {
     "id": 31152,
@@ -7001,24 +7009,27 @@
   },
   {
     "id": 31263,
-    "name": "Agentmart",
-    "slug": "agentmart",
+    "name": "Veriad",
+    "slug": "veriad",
     "former_names": [
       "Veriad",
       "Supafax",
-      "Veriad"
+      "Veriad",
+      "Agentmart"
     ],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/8d056fbf386b8bddeb5e792c21f04329f7f40fdd.png",
-    "website": "https://agentmart.to",
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/956abe89871cd9b5c4716a597beff29cfd23d9f1.png",
+    "website": "https://veriad.com",
     "all_locations": "London, England, United Kingdom",
-    "long_description": "Build AI agents and make money when people use them.",
-    "one_liner": "AI agent marketplace",
+    "long_description": "Enterprise automation on autopilot. Veriad watches how your team works, finds what's repetitive, and automates it.",
+    "one_liner": "Agents that map enterprise processes and automate them",
     "team_size": 2,
-    "industry": "Consumer",
-    "subindustry": "Consumer",
+    "industry": "B2B",
+    "subindustry": "B2B",
     "launched_at": 1767420715,
     "tags": [
-      "Marketplace",
+      "B2B",
+      "Enterprise",
+      "Automation",
       "AI"
     ],
     "tags_highlighted": [],
@@ -7028,7 +7039,7 @@
     "batch": "Winter 2026",
     "status": "Active",
     "industries": [
-      "Consumer"
+      "B2B"
     ],
     "regions": [
       "United Kingdom",
@@ -7040,8 +7051,8 @@
     "demo_day_video_public": false,
     "app_answers": null,
     "question_answers": false,
-    "url": "https://www.ycombinator.com/companies/agentmart",
-    "api": "https://yc-oss.github.io/api/batches/winter-2026/agentmart.json"
+    "url": "https://www.ycombinator.com/companies/veriad",
+    "api": "https://yc-oss.github.io/api/batches/winter-2026/veriad.json"
   },
   {
     "id": 31264,

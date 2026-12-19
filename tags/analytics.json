@@ -6353,8 +6353,8 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/6668d68dbb65664dcc7f40eff60e4ee586f09132.png",
     "website": "https://paradedb.com",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "When Postgres queries get too slow, developers usually reach for systems like Elasticsearch. ParadeDB makes text and vector search, filters, facets, and joins fast in Postgres, so you can keep scaling with it.",
-    "one_liner": "You should just use Postgres.",
+    "long_description": "Everything you need to build your next big thing. Transactions, vector search, text search, and aggregations — all in one powerful Postgres platform.",
+    "one_liner": "Postgres you won’t outgrow.",
     "team_size": 12,
     "industry": "B2B",
     "subindustry": "B2B",
@@ -6641,7 +6641,7 @@
     ],
     "tags_highlighted": [],
     "top_company": false,
-    "isHiring": true,
+    "isHiring": false,
     "nonprofit": false,
     "batch": "Winter 2024",
     "status": "Active",
@@ -8334,5 +8334,48 @@
     "question_answers": false,
     "url": "https://www.ycombinator.com/companies/datanode",
     "api": "https://yc-oss.github.io/api/batches/winter-2027/datanode.json"
+  },
+  {
+    "id": 42982,
+    "name": "Brookset",
+    "slug": "brookset",
+    "former_names": [
+      "Anchr"
+    ],
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/aa9ebda35dc22eb2ae5ff88653a13adbc954a92d.png",
+    "website": "https://brookset.com",
+    "all_locations": "Philadelphia, PA, USA",
+    "long_description": "Brookset connects to businesses’ operating data, measures how much weather, events, and prices move profit, and keeps the exposures hedged with contracts on regulated exchanges.  \r\n\r\nOn a trading desk, every dollar of profit is broken into the factors that drive it. You keep the bets you mean to make, and hedge the rest. A business's profit has factors too. A snow plower rides on how much it snows. A bar by the stadium lives on the home team's season. A delivery fleet loses margin every time diesel jumps. These risks are real, but they were too small and too specific for a bank desk or an insurer to price. So businesses just absorbed the swing. \r\n\r\nThat just changed. Regulated exchanges now list $1 contracts on weather, sports games, fuel, rates, and policy decisions. What's missing is the layer in between: something that measures a business's risks, executes the right hedge, and calibrates as the world moves. That's Brookset.",
+    "one_liner": "Infrastructure for Business Hedging on Regulated Exchanges",
+    "team_size": 1,
+    "industry": "Fintech",
+    "subindustry": "Fintech",
+    "launched_at": 1797568628,
+    "tags": [
+      "Fintech",
+      "Analytics",
+      "Trading"
+    ],
+    "tags_highlighted": [],
+    "top_company": false,
+    "isHiring": false,
+    "nonprofit": false,
+    "batch": "Winter 2027",
+    "status": "Active",
+    "industries": [
+      "Fintech"
+    ],
+    "regions": [
+      "United States of America",
+      "America / Canada"
+    ],
+    "stage": "Early",
+    "partners": "Harshita",
+    "app_video_public": false,
+    "demo_day_video_public": false,
+    "app_answers": null,
+    "question_answers": false,
+    "url": "https://www.ycombinator.com/companies/brookset",
+    "api": "https://yc-oss.github.io/api/batches/winter-2027/brookset.json"
   }
 ]
