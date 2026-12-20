@@ -3846,7 +3846,7 @@
       "Remote",
       "Fully Remote"
     ],
-    "stage": "Early",
+    "stage": "Growth",
     "partners": "Unspecified",
     "app_video_public": false,
     "demo_day_video_public": false,
@@ -19895,7 +19895,7 @@
       "Remote",
       "Partly Remote"
     ],
-    "stage": "Early",
+    "stage": "Growth",
     "partners": "Unspecified",
     "app_video_public": false,
     "demo_day_video_public": false,
@@ -35175,7 +35175,7 @@
       "Remote",
       "Partly Remote"
     ],
-    "stage": "Early",
+    "stage": "Growth",
     "partners": "Aaron",
     "app_video_public": false,
     "demo_day_video_public": false,
@@ -47726,6 +47726,49 @@
     "api": "https://yc-oss.github.io/api/batches/winter-2026/quotient-labs.json"
   },
   {
+    "id": 31094,
+    "name": "Lexius",
+    "slug": "lexius",
+    "former_names": [],
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/3f713f0f123c886d7ce59127e88d9c062f767183.png",
+    "website": "https://www.lexius.ai",
+    "all_locations": "San Francisco, CA, USA",
+    "long_description": "Lexius is checkout loss prevention software for retail. It matches what the camera over each lane sees against what the register rang up.\r\n\r\nAt self-checkout, Lexius pauses the sale when an item is missed, until the item is scanned.\r\n\r\nAt staffed lanes, it finds sweethearting and skip-scans, and writes up the case for the store's team, with the receipt and the video clip of each sale.\r\n\r\nIt runs on the cameras retailers already own.",
+    "one_liner": "Checkout loss prevention for retail",
+    "team_size": 3,
+    "industry": "B2B",
+    "subindustry": "B2B -> Retail",
+    "launched_at": 1766833804,
+    "tags": [
+      "SaaS",
+      "Security",
+      "Retail",
+      "AI"
+    ],
+    "tags_highlighted": [],
+    "top_company": false,
+    "isHiring": false,
+    "nonprofit": false,
+    "batch": "Winter 2026",
+    "status": "Active",
+    "industries": [
+      "B2B",
+      "Retail"
+    ],
+    "regions": [
+      "United States of America",
+      "America / Canada"
+    ],
+    "stage": "Early",
+    "partners": "Brad",
+    "app_video_public": false,
+    "demo_day_video_public": false,
+    "app_answers": null,
+    "question_answers": false,
+    "url": "https://www.ycombinator.com/companies/lexius",
+    "api": "https://yc-oss.github.io/api/batches/winter-2026/lexius.json"
+  },
+  {
     "id": 31098,
     "name": "10x Science",
     "slug": "10x-science",
@@ -48713,7 +48756,7 @@
     "all_locations": "New York City, NY, USA",
     "long_description": "Marble is the first AI-native operating system for the restaurant back-of-house. \r\n\r\nRestaurants, cafes and bars still run on a patchwork of disconnected point solutions, spreadsheets, clipboards and tribal knowledge, which costs the industry billions each year in stockouts, food waste, and lost profit. \r\n\r\nMarble replaces that entire stack with one system. Voice AI and computer vision capture real-time inventory levels 90% faster than manual counts, ML models forecast item-level demand at 97% accuracy, and AI agents run dozens of end-to-end workflows autonomously, from procurement and invoice reconciliation to scheduling, food prep, menu engineering, and more.",
     "one_liner": "The autonomous back-of-house for restaurants.",
-    "team_size": 3,
+    "team_size": 4,
     "industry": "B2B",
     "subindustry": "B2B",
     "launched_at": 1782079217,
