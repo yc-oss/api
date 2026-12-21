@@ -10519,8 +10519,8 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/2ea89d0878c367c79b3a58c19eb1323a648e3f38.png",
     "website": "https://baudlabs.ai",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "We are a team of ex-nvidia and amd engineers building the next-gen hardware purpose-built for large scale training and inference of media and world models",
-    "one_liner": "AI chips purpose-built for media and world models",
+    "long_description": "We are a team of ex-nvidia and amd engineers building the next-gen hardware purpose-built for large scale training and inference of world models and media generation",
+    "one_liner": "AI chips purpose-built for world models and media generation",
     "team_size": 4,
     "industry": "Industrials",
     "subindustry": "Industrials",
@@ -14019,6 +14019,54 @@
     "api": "https://yc-oss.github.io/api/batches/fall-2025/parametric.json"
   },
   {
+    "id": 30620,
+    "name": "Wye Power",
+    "slug": "wye-power",
+    "former_names": [
+      "Playdo.ai",
+      "Ghostship",
+      "Bidflow"
+    ],
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/7a8eeae9079ae55d422877a5ef89e29c35e1d2e1.png",
+    "website": "https://wyepower.co",
+    "all_locations": "New York City, NY, USA",
+    "long_description": "We're an AI-enabled, vertically integrated, power equipment manufacturer. We're starting with distribution transformers and moving into other highly bottlenecked equipment. America needs a better supply chain for the new industrial revolution: electrification and power grid, since lead times are causing huge bottlenecks with speed-to-power. We're here to change this.",
+    "one_liner": "AI-Enabled Power Equipment Manufacturer",
+    "team_size": 2,
+    "industry": "Industrials",
+    "subindustry": "Industrials -> Manufacturing and Robotics",
+    "launched_at": 1754285936,
+    "tags": [
+      "Hardware",
+      "Robotics",
+      "Supply Chain",
+      "Infrastructure",
+      "AI"
+    ],
+    "tags_highlighted": [],
+    "top_company": false,
+    "isHiring": false,
+    "nonprofit": false,
+    "batch": "Summer 2025",
+    "status": "Active",
+    "industries": [
+      "Industrials",
+      "Manufacturing and Robotics"
+    ],
+    "regions": [
+      "United States of America",
+      "America / Canada"
+    ],
+    "stage": "Early",
+    "partners": "Ankit",
+    "app_video_public": false,
+    "demo_day_video_public": false,
+    "app_answers": null,
+    "question_answers": false,
+    "url": "https://www.ycombinator.com/companies/wye-power",
+    "api": "https://yc-oss.github.io/api/batches/summer-2025/wye-power.json"
+  },
+  {
     "id": 30624,
     "name": "Verne Robotics",
     "slug": "verne-robotics",
@@ -16654,7 +16702,7 @@
     ],
     "tags_highlighted": [],
     "top_company": false,
-    "isHiring": true,
+    "isHiring": false,
     "nonprofit": false,
     "batch": "Winter 2026",
     "status": "Active",

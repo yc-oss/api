@@ -1,111 +1,97 @@
-# YC company changes for 2026-12-20
+# YC company changes for 2026-12-21
 
-- Previous total: 6422
+- Previous total: 6423
 - Current total: 6423
-- Added: 1
+- Added: 0
 - Removed: 0
-- Updated: 23
-
-## Added companies
-
-- [microsandbox](https://www.ycombinator.com/companies/microsandbox) (Spring 2027 — a computer for AI agents, wherever you need it.)
+- Updated: 17
 
 ## Updated companies
 
-### [Confident LIMS](https://www.ycombinator.com/companies/confident-lims)
+### [teaBOT](https://www.ycombinator.com/companies/teabot)
+
+- `regions`: ["Canada","United States of America","America / Canada","America / Canada","Remote","Partly Remote"] → ["Canada","United States of America","America / Canada","Remote","Partly Remote"]
+
+### [CocuSocial](https://www.ycombinator.com/companies/cocusocial)
+
+- `regions`: ["Canada","United States of America","America / Canada","America / Canada","Remote","Fully Remote"] → ["Canada","United States of America","America / Canada","Remote","Fully Remote"]
+
+### [Webiny](https://www.ycombinator.com/companies/webiny)
+
+- `regions`: ["Croatia","United Kingdom","Europe","Europe","Remote","Fully Remote"] → ["Croatia","United Kingdom","Europe","Remote","Fully Remote"]
+
+### [Recover](https://www.ycombinator.com/companies/recover)
 
 - `stage`: Early → Growth
 
-### [Verse Medical](https://www.ycombinator.com/companies/jetlenses)
+### [Stably AI (Orca)](https://www.ycombinator.com/companies/stably-ai-orca)
 
-- `stage`: Early → Growth
+- `tags`: ["Developer Tools","SaaS","DevOps","Web Development","AI"] → ["Developer Tools","Chatbot","Open Source","AI"]
+- `website`: http://onorca.dev/ → http://orca.dev
 
-### [Symplex](https://www.ycombinator.com/companies/symplex)
+### [Aragorn AI](https://www.ycombinator.com/companies/aragorn-ai)
 
-- `long_description`: • Acquired by Scale AI → • Acquired by Scale
+- `long_description`: We’re building a new way of working in People Ops for the AI era—one that starts by solving a painful problem no one talks about: HR data integrations. And f... → Aragorn is the AI-native People Data Platform that puts HR in control of its own data, with governed workforce analytics, agents that answer questions and ta...
+- `one_liner`: Operating system for HR in the AI era → AI-native People Data Platform: analytics, agents, and integrations
 
-### [Handoff](https://www.ycombinator.com/companies/handoff)
-
-- `stage`: Early → Growth
-
-### [Inspectify](https://www.ycombinator.com/companies/inspectify)
-
-- `stage`: Early → Growth
-
-### [Zepto](https://www.ycombinator.com/companies/zepto)
-
-- `stage`: Early → Growth
-
-### [Pesto](https://www.ycombinator.com/companies/pesto)
-
-- `stage`: Early → Growth
-
-### [QuotaBook](https://www.ycombinator.com/companies/quotabook)
-
-- `stage`: Early → Growth
-
-### [FrontPage](https://www.ycombinator.com/companies/frontpage)
+### [Miracle](https://www.ycombinator.com/companies/miracle)
 
 - `isHiring`: true → false
 
-### [Trigger.dev](https://www.ycombinator.com/companies/trigger-dev)
+### [Baud](https://www.ycombinator.com/companies/baud)
 
-- `stage`: Early → Growth
+- `long_description`: We are a team of ex-nvidia and amd engineers building the next-gen hardware purpose-built for large scale training and inference of media and world models → We are a team of ex-nvidia and amd engineers building the next-gen hardware purpose-built for large scale training and inference of world models and media ge...
+- `one_liner`: AI chips purpose-built for media and world models → AI chips purpose-built for world models and media generation
 
-### [Infinia](https://www.ycombinator.com/companies/infinia)
+### [Domu Technology Inc.](https://www.ycombinator.com/companies/domu-technology-inc)
 
-- `stage`: Early → Growth
+- `one_liner`: AI Agents for collections → AI Agents for financial services
+- `stage`: Growth → Early
+- `team_size`: 50 → 95
 
-### [Constant](https://www.ycombinator.com/companies/constant)
+### [Corgi](https://www.ycombinator.com/companies/corgi)
 
-- `long_description`: Institutional-grade AI, replicating a team of top analysts. → Institutional-grade AI coworkers for the buy-side.
+- `stage`: Growth → Early
+- `team_size`: 450 → 600
 
-### [ProSights](https://www.ycombinator.com/companies/prosights)
+### [Wye Power](https://www.ycombinator.com/companies/wye-power)
 
-- `long_description`: ProSights is a data services firm for finance and operations at PE-backed companies. It reconciles the data across a company's ERP, CRM and operating systems... → ProSights is the trusted AI value creation partner for portfolio companies of leading private equity firms, including Blackstone, Thoma Bravo, Vista, L Catte...
-- `one_liner`: Data services for finance and operations at PE-backed companies. → AI value creation partner for private equity
+- `api`: https://yc-oss.github.io/api/batches/summer-2025/bidflow.json → https://yc-oss.github.io/api/batches/summer-2025/wye-power.json
+- `former_names`: ["Playdo.ai","Ghostship"] → ["Playdo.ai","Ghostship","Bidflow"]
+- `industries`: ["Real Estate and Construction","Construction"] → ["Industrials","Manufacturing and Robotics"]
+- `industry`: Real Estate and Construction → Industrials
+- `long_description`: More coming soon... → We're an AI-enabled, vertically integrated, power equipment manufacturer. We're starting with distribution transformers and moving into other highly bottlene...
+- `name`: Bidflow → Wye Power
+- `one_liner`: Revolutionizing the Electrification Buildout → AI-Enabled Power Equipment Manufacturer
+- `slug`: bidflow → wye-power
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/fb5bdff2af780675e7950b4a0fb5dcad2dfdc802.png → https://bookface-images.s3.amazonaws.com/small_logos/7a8eeae9079ae55d422877a5ef89e29c35e1d2e1.png
+- `subindustry`: Real Estate and Construction -> Construction → Industrials -> Manufacturing and Robotics
+- `tags`: ["Construction","Supply Chain","Infrastructure"] → ["Hardware","Robotics","Supply Chain","Infrastructure","AI"]
+- `team_size`: 1 → 2
+- `url`: https://www.ycombinator.com/companies/bidflow → https://www.ycombinator.com/companies/wye-power
+- `website`: https://usebidflow.com → https://wyepower.co
 
-### [CommodityAI](https://www.ycombinator.com/companies/commodityai)
+### [Turnstone](https://www.ycombinator.com/companies/turnstone)
 
-- `stage`: Early → Growth
+- `website`: https://myturnstone.ai → https://turnstone.bot
 
-### [Avallon AI](https://www.ycombinator.com/companies/avallon-ai)
+### [VOYGR](https://www.ycombinator.com/companies/voygr)
 
-- `stage`: Early → Growth
+- `one_liner`: The real-world intelligence and action layer → Real-world place intelligence & actions
 
-### [Zephyr Fusion](https://www.ycombinator.com/companies/zephyr-fusion)
+### [Brumby](https://www.ycombinator.com/companies/brumby)
 
-- `team_size`: 2 → 8
+- `isHiring`: true → false
 
-### [Prescience, Inc.](https://www.ycombinator.com/companies/prescience-inc)
+### [tday.com](https://www.ycombinator.com/companies/tdaycom)
 
-- `team_size`: 5 → 6
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/11f7488d0548322a82b9ac20d3e104f6d320b6e9.png → https://bookface-images.s3.amazonaws.com/small_logos/a90d9708a4625cd02508dc82642cc0d2b2d7de55.png
 
-### [Lexius](https://www.ycombinator.com/companies/lexius)
+### [Parasma](https://www.ycombinator.com/companies/parasma)
 
-- `industries`: ["B2B","Security"] → ["B2B","Retail"]
-- `long_description`: Lexius turns existing security cameras into an AI security guard that detects, documents, and alerts incidents like shoplifting and slip-and-falls. Millions ... → Lexius is checkout loss prevention software for retail. It matches what the camera over each lane sees against what the register rang up. At self-checkout, L...
-- `one_liner`: AI for Corporate Security Cameras → Checkout loss prevention for retail
-- `subindustry`: B2B -> Security → B2B -> Retail
-- `tags`: [] → ["SaaS","Security","Retail","AI"]
+- `isHiring`: true → false
 
-### [Ergodex AI](https://www.ycombinator.com/companies/ergodex-ai)
+### [Phone Harness](https://www.ycombinator.com/companies/phone-harness)
 
-- `stage`: Early → Growth
-
-### [Marble](https://www.ycombinator.com/companies/joinmarble)
-
-- `team_size`: 3 → 4
-
-### [Elithia](https://www.ycombinator.com/companies/elithia)
-
-- `long_description`: Every time a car crash, workplace accident, or injury brings in lawyers or insurers, a doctor has to write a detailed medical expert opinion. Each one costs ... → Every time a car crash, workplace accident, or injury brings in lawyers or insurers, a doctor has to write a detailed medical expert opinion. Each one costs ...
-
-### [Vibe Robotics](https://www.ycombinator.com/companies/vibe-robotics)
-
-- `long_description`: Vibe Robotics builds robots for the work nobody should have to repeat. We’re starting in hotels. Every day, housekeeping teams move linens between floors, re... → Vibe Robotics builds robots for the work nobody should have to repeat. We’re starting in hotels. Every day, housekeeping teams move linens between floors, re...
-
-### [Phase Robotics](https://www.ycombinator.com/companies/phase-robotics)
-
-- `launched_at`: 1794369223 → 1797554362
+- `isHiring`: false → true
 

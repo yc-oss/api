@@ -1,67 +1,108 @@
 {
-  "generated_at": "2026-12-20T02:54:39.063Z",
+  "generated_at": "2026-12-21T03:13:14.114Z",
   "summary": {
-    "previous_total": 6422,
+    "previous_total": 6423,
     "current_total": 6423,
-    "added": 1,
+    "added": 0,
     "removed": 0,
-    "updated": 23
+    "updated": 17
   },
-  "added": [
-    {
-      "id": 31384,
-      "name": "microsandbox",
-      "slug": "microsandbox",
-      "former_names": [
-        "Super Rad Company (previously Zerocore AI)",
-        "Super Rad Company"
-      ],
-      "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/69b72505a52869639763c1ddb9d220f7d77bd84f.png",
-      "website": "https://microsandbox.dev",
-      "all_locations": "Remote",
-      "long_description": "microsandbox gives AI agents isolated, portable sandboxes behind one consistent API across macOS, Linux, Windows, browsers, mobile, our cloud, and self-hosted VPC or airgapped infrastructure.\r\n\r\nAs compute becomes a commodity, AI agents should use every ounce of compute available to them without having direct access to your devices. Run an agent inside a sandbox on your laptop, browser, or phone, and move its workload to the cloud or another machine whenever a task demands heavier compute, with zero code changes.\r\n\r\nSitting at the sandbox boundary gives enterprises a bird's-eye view of everything their agents do. Admins can enforce network policies, keep API keys off the sandbox, and apply the same controls everywhere an agent runs, alongside persistent storage and instant checkpoints.\r\n\r\nOur microVM runtime is open source (Apache-2.0, ~9.5k GitHub stars) with a CLI and Rust, TypeScript, Python, and Go SDKs.\r\n\r\nhttps://microsandbox.dev\r\nhttps://docs.microsandbox.dev",
-      "one_liner": "a computer for AI agents, wherever you need it.",
-      "team_size": 3,
-      "industry": "B2B",
-      "subindustry": "B2B -> Engineering, Product and Design",
-      "launched_at": 1797686972,
-      "tags": [
-        "Developer Tools",
-        "Open Source",
-        "Infrastructure"
-      ],
-      "tags_highlighted": [],
-      "top_company": false,
-      "isHiring": false,
-      "nonprofit": false,
-      "batch": "Spring 2027",
-      "status": "Active",
-      "industries": [
-        "B2B",
-        "Engineering, Product and Design"
-      ],
-      "regions": [
-        "Remote",
-        "Fully Remote"
-      ],
-      "stage": "Early",
-      "partners": "Grey",
-      "app_video_public": false,
-      "demo_day_video_public": false,
-      "app_answers": null,
-      "question_answers": false,
-      "url": "https://www.ycombinator.com/companies/microsandbox",
-      "api": "https://yc-oss.github.io/api/batches/spring-2027/microsandbox.json"
-    }
-  ],
+  "added": [],
   "removed": [],
   "updated": [
     {
-      "id": 889,
-      "name": "Confident LIMS",
-      "slug": "confident-lims",
+      "id": 864,
+      "name": "teaBOT",
+      "slug": "teabot",
       "batch": "Summer 2015",
-      "url": "https://www.ycombinator.com/companies/confident-lims",
+      "url": "https://www.ycombinator.com/companies/teabot",
+      "changed_fields": [
+        "regions"
+      ],
+      "changes": {
+        "regions": {
+          "before": [
+            "Canada",
+            "United States of America",
+            "America / Canada",
+            "America / Canada",
+            "Remote",
+            "Partly Remote"
+          ],
+          "after": [
+            "Canada",
+            "United States of America",
+            "America / Canada",
+            "Remote",
+            "Partly Remote"
+          ]
+        }
+      }
+    },
+    {
+      "id": 1615,
+      "name": "CocuSocial",
+      "slug": "cocusocial",
+      "batch": "Summer 2017",
+      "url": "https://www.ycombinator.com/companies/cocusocial",
+      "changed_fields": [
+        "regions"
+      ],
+      "changes": {
+        "regions": {
+          "before": [
+            "Canada",
+            "United States of America",
+            "America / Canada",
+            "America / Canada",
+            "Remote",
+            "Fully Remote"
+          ],
+          "after": [
+            "Canada",
+            "United States of America",
+            "America / Canada",
+            "Remote",
+            "Fully Remote"
+          ]
+        }
+      }
+    },
+    {
+      "id": 22533,
+      "name": "Webiny",
+      "slug": "webiny",
+      "batch": "Winter 2021",
+      "url": "https://www.ycombinator.com/companies/webiny",
+      "changed_fields": [
+        "regions"
+      ],
+      "changes": {
+        "regions": {
+          "before": [
+            "Croatia",
+            "United Kingdom",
+            "Europe",
+            "Europe",
+            "Remote",
+            "Fully Remote"
+          ],
+          "after": [
+            "Croatia",
+            "United Kingdom",
+            "Europe",
+            "Remote",
+            "Fully Remote"
+          ]
+        }
+      }
+    },
+    {
+      "id": 23432,
+      "name": "Recover",
+      "slug": "recover",
+      "batch": "Winter 2021",
+      "url": "https://www.ycombinator.com/companies/recover",
       "changed_fields": [
         "stage"
       ],
@@ -73,123 +114,64 @@
       }
     },
     {
-      "id": 1901,
-      "name": "Verse Medical",
-      "slug": "jetlenses",
-      "batch": "Summer 2018",
-      "url": "https://www.ycombinator.com/companies/jetlenses",
+      "id": 25342,
+      "name": "Stably AI (Orca)",
+      "slug": "stably-ai-orca",
+      "batch": "Winter 2022",
+      "url": "https://www.ycombinator.com/companies/stably-ai-orca",
       "changed_fields": [
-        "stage"
+        "tags",
+        "website"
       ],
       "changes": {
-        "stage": {
-          "before": "Early",
-          "after": "Growth"
+        "tags": {
+          "before": [
+            "Developer Tools",
+            "SaaS",
+            "DevOps",
+            "Web Development",
+            "AI"
+          ],
+          "after": [
+            "Developer Tools",
+            "Chatbot",
+            "Open Source",
+            "AI"
+          ]
+        },
+        "website": {
+          "before": "http://onorca.dev/",
+          "after": "http://orca.dev"
         }
       }
     },
     {
-      "id": 12549,
-      "name": "Symplex",
-      "slug": "symplex",
-      "batch": "Summer 2019",
-      "url": "https://www.ycombinator.com/companies/symplex",
+      "id": 26813,
+      "name": "Aragorn AI",
+      "slug": "aragorn-ai",
+      "batch": "Summer 2022",
+      "url": "https://www.ycombinator.com/companies/aragorn-ai",
       "changed_fields": [
-        "long_description"
+        "long_description",
+        "one_liner"
       ],
       "changes": {
         "long_description": {
-          "before": "• Acquired by Scale AI\r\n\r\n\r\n",
-          "after": "• Acquired by Scale\r\n\r\n\r\n"
+          "before": "We’re building a new way of working in People Ops for the AI era—one that starts by solving a painful problem no one talks about: HR data integrations. And from there, it grows into something far more powerful: personalized, agentic HR analysts that any team can create and deploy on their own.",
+          "after": "Aragorn is the AI-native People Data Platform that puts HR in control of its own data, with governed workforce analytics, agents that answer questions and take action, and integrations connecting every HR system underneath."
+        },
+        "one_liner": {
+          "before": "Operating system for HR in the AI era",
+          "after": "AI-native People Data Platform: analytics, agents, and integrations"
         }
       }
     },
     {
-      "id": 13121,
-      "name": "Handoff",
-      "slug": "handoff",
-      "batch": "Winter 2020",
-      "url": "https://www.ycombinator.com/companies/handoff",
-      "changed_fields": [
-        "stage"
-      ],
-      "changes": {
-        "stage": {
-          "before": "Early",
-          "after": "Growth"
-        }
-      }
-    },
-    {
-      "id": 22257,
-      "name": "Inspectify",
-      "slug": "inspectify",
-      "batch": "Summer 2020",
-      "url": "https://www.ycombinator.com/companies/inspectify",
-      "changed_fields": [
-        "stage"
-      ],
-      "changes": {
-        "stage": {
-          "before": "Early",
-          "after": "Growth"
-        }
-      }
-    },
-    {
-      "id": 22721,
-      "name": "Zepto",
-      "slug": "zepto",
-      "batch": "Winter 2021",
-      "url": "https://www.ycombinator.com/companies/zepto",
-      "changed_fields": [
-        "stage"
-      ],
-      "changes": {
-        "stage": {
-          "before": "Early",
-          "after": "Growth"
-        }
-      }
-    },
-    {
-      "id": 22722,
-      "name": "Pesto",
-      "slug": "pesto",
-      "batch": "Winter 2021",
-      "url": "https://www.ycombinator.com/companies/pesto",
-      "changed_fields": [
-        "stage"
-      ],
-      "changes": {
-        "stage": {
-          "before": "Early",
-          "after": "Growth"
-        }
-      }
-    },
-    {
-      "id": 22990,
-      "name": "QuotaBook",
-      "slug": "quotabook",
-      "batch": "Winter 2021",
-      "url": "https://www.ycombinator.com/companies/quotabook",
-      "changed_fields": [
-        "stage"
-      ],
-      "changes": {
-        "stage": {
-          "before": "Early",
-          "after": "Growth"
-        }
-      }
-    },
-    {
-      "id": 24038,
-      "name": "FrontPage",
-      "slug": "frontpage",
-      "batch": "Summer 2021",
-      "url": "https://www.ycombinator.com/companies/frontpage",
+      "id": 27671,
+      "name": "Miracle",
+      "slug": "miracle",
+      "batch": "Winter 2023",
+      "url": "https://www.ycombinator.com/companies/miracle",
       "changed_fields": [
         "isHiring"
       ],
@@ -201,262 +183,270 @@
       }
     },
     {
-      "id": 27680,
-      "name": "Trigger.dev",
-      "slug": "trigger-dev",
-      "batch": "Winter 2023",
-      "url": "https://www.ycombinator.com/companies/trigger-dev",
-      "changed_fields": [
-        "stage"
-      ],
-      "changes": {
-        "stage": {
-          "before": "Early",
-          "after": "Growth"
-        }
-      }
-    },
-    {
-      "id": 27957,
-      "name": "Infinia",
-      "slug": "infinia",
-      "batch": "Winter 2023",
-      "url": "https://www.ycombinator.com/companies/infinia",
-      "changed_fields": [
-        "stage"
-      ],
-      "changes": {
-        "stage": {
-          "before": "Early",
-          "after": "Growth"
-        }
-      }
-    },
-    {
-      "id": 28094,
-      "name": "Constant",
-      "slug": "constant",
-      "batch": "Winter 2023",
-      "url": "https://www.ycombinator.com/companies/constant",
-      "changed_fields": [
-        "long_description"
-      ],
-      "changes": {
-        "long_description": {
-          "before": "Institutional-grade AI, replicating a team of top analysts.",
-          "after": "Institutional-grade AI coworkers for the buy-side."
-        }
-      }
-    },
-    {
-      "id": 29398,
-      "name": "ProSights",
-      "slug": "prosights",
-      "batch": "Winter 2024",
-      "url": "https://www.ycombinator.com/companies/prosights",
+      "id": 28841,
+      "name": "Baud",
+      "slug": "baud",
+      "batch": "Summer 2026",
+      "url": "https://www.ycombinator.com/companies/baud",
       "changed_fields": [
         "long_description",
         "one_liner"
       ],
       "changes": {
         "long_description": {
-          "before": "ProSights is a data services firm for finance and operations at PE-backed companies. It reconciles the data across a company's ERP, CRM and operating systems, then builds the reporting, migrations and finance workflows that run on it. Typical engagements are job-level profitability across a roll-up's acquired businesses, consolidating acquired CRMs and ERPs after a deal, contract terms reconciled into Salesforce and ARR, and AP and bank reconciliation across subsidiaries. Clients include Thoma Bravo, Vista and Blackstone portfolio companies. The New York team combines private equity and consulting experience with senior engineers, and works inside the client's own systems, with every number traced to the record it came from.",
-          "after": "ProSights is the trusted AI value creation partner for portfolio companies of leading private equity firms, including Blackstone, Thoma Bravo, Vista, L Catterton, and more."
+          "before": "We are a team of ex-nvidia and amd engineers building the next-gen hardware purpose-built for large scale training and inference of media and world models",
+          "after": "We are a team of ex-nvidia and amd engineers building the next-gen hardware purpose-built for large scale training and inference of world models and media generation"
         },
         "one_liner": {
-          "before": "Data services for finance and operations at PE-backed companies.",
-          "after": "AI value creation partner for private equity"
+          "before": "AI chips purpose-built for media and world models",
+          "after": "AI chips purpose-built for world models and media generation"
         }
       }
     },
     {
-      "id": 29455,
-      "name": "CommodityAI",
-      "slug": "commodityai",
-      "batch": "Winter 2024",
-      "url": "https://www.ycombinator.com/companies/commodityai",
+      "id": 29572,
+      "name": "Domu Technology Inc.",
+      "slug": "domu-technology-inc",
+      "batch": "Summer 2024",
+      "url": "https://www.ycombinator.com/companies/domu-technology-inc",
       "changed_fields": [
-        "stage"
-      ],
-      "changes": {
-        "stage": {
-          "before": "Early",
-          "after": "Growth"
-        }
-      }
-    },
-    {
-      "id": 30415,
-      "name": "Avallon AI",
-      "slug": "avallon-ai",
-      "batch": "Spring 2025",
-      "url": "https://www.ycombinator.com/companies/avallon-ai",
-      "changed_fields": [
-        "stage"
-      ],
-      "changes": {
-        "stage": {
-          "before": "Early",
-          "after": "Growth"
-        }
-      }
-    },
-    {
-      "id": 31021,
-      "name": "Zephyr Fusion",
-      "slug": "zephyr-fusion",
-      "batch": "Fall 2025",
-      "url": "https://www.ycombinator.com/companies/zephyr-fusion",
-      "changed_fields": [
-        "team_size"
-      ],
-      "changes": {
-        "team_size": {
-          "before": 2,
-          "after": 8
-        }
-      }
-    },
-    {
-      "id": 31086,
-      "name": "Prescience, Inc.",
-      "slug": "prescience-inc",
-      "batch": "Summer 2026",
-      "url": "https://www.ycombinator.com/companies/prescience-inc",
-      "changed_fields": [
-        "team_size"
-      ],
-      "changes": {
-        "team_size": {
-          "before": 5,
-          "after": 6
-        }
-      }
-    },
-    {
-      "id": 31094,
-      "name": "Lexius",
-      "slug": "lexius",
-      "batch": "Winter 2026",
-      "url": "https://www.ycombinator.com/companies/lexius",
-      "changed_fields": [
-        "industries",
-        "long_description",
         "one_liner",
-        "subindustry",
-        "tags"
+        "stage",
+        "team_size"
       ],
       "changes": {
-        "industries": {
+        "one_liner": {
+          "before": "AI Agents for collections",
+          "after": "AI Agents for financial services "
+        },
+        "stage": {
+          "before": "Growth",
+          "after": "Early"
+        },
+        "team_size": {
+          "before": 50,
+          "after": 95
+        }
+      }
+    },
+    {
+      "id": 29646,
+      "name": "Corgi",
+      "slug": "corgi",
+      "batch": "Summer 2024",
+      "url": "https://www.ycombinator.com/companies/corgi",
+      "changed_fields": [
+        "stage",
+        "team_size"
+      ],
+      "changes": {
+        "stage": {
+          "before": "Growth",
+          "after": "Early"
+        },
+        "team_size": {
+          "before": 450,
+          "after": 600
+        }
+      }
+    },
+    {
+      "id": 30620,
+      "name": "Wye Power",
+      "slug": "wye-power",
+      "batch": "Summer 2025",
+      "url": "https://www.ycombinator.com/companies/wye-power",
+      "changed_fields": [
+        "api",
+        "former_names",
+        "industries",
+        "industry",
+        "long_description",
+        "name",
+        "one_liner",
+        "slug",
+        "small_logo_thumb_url",
+        "subindustry",
+        "tags",
+        "team_size",
+        "url",
+        "website"
+      ],
+      "changes": {
+        "api": {
+          "before": "https://yc-oss.github.io/api/batches/summer-2025/bidflow.json",
+          "after": "https://yc-oss.github.io/api/batches/summer-2025/wye-power.json"
+        },
+        "former_names": {
           "before": [
-            "B2B",
-            "Security"
+            "Playdo.ai",
+            "Ghostship"
           ],
           "after": [
-            "B2B",
-            "Retail"
+            "Playdo.ai",
+            "Ghostship",
+            "Bidflow"
           ]
         },
+        "industries": {
+          "before": [
+            "Real Estate and Construction",
+            "Construction"
+          ],
+          "after": [
+            "Industrials",
+            "Manufacturing and Robotics"
+          ]
+        },
+        "industry": {
+          "before": "Real Estate and Construction",
+          "after": "Industrials"
+        },
         "long_description": {
-          "before": "Lexius turns existing security cameras into an AI security guard that detects, documents, and alerts incidents like shoplifting and slip-and-falls.\r\n\r\nMillions of locations already have cameras but no intelligence. Replacing them costs $50K to $100K per site. Lexius upgrades every camera instantly, no rip and replace, no new hardware.\r\n\r\nReal-world camera systems are messy, fragmented, and decades old, and AI breaks on low-quality CCTV. The hard part isn’t the model, it’s making unreliable systems work at scale with accuracy high enough for real decisions.\r\n\r\nLexius starts with security and liability, and becomes the operating system for physical spaces.",
-          "after": "Lexius is checkout loss prevention software for retail. It matches what the camera over each lane sees against what the register rang up.\r\n\r\nAt self-checkout, Lexius pauses the sale when an item is missed, until the item is scanned.\r\n\r\nAt staffed lanes, it finds sweethearting and skip-scans, and writes up the case for the store's team, with the receipt and the video clip of each sale.\r\n\r\nIt runs on the cameras retailers already own."
+          "before": "More coming soon...",
+          "after": "We're an AI-enabled, vertically integrated, power equipment manufacturer. We're starting with distribution transformers and moving into other highly bottlenecked equipment. America needs a better supply chain for the new industrial revolution: electrification and power grid, since lead times are causing huge bottlenecks with speed-to-power. We're here to change this."
+        },
+        "name": {
+          "before": "Bidflow",
+          "after": "Wye Power"
         },
         "one_liner": {
-          "before": "AI for Corporate Security Cameras",
-          "after": "Checkout loss prevention for retail"
+          "before": "Revolutionizing the Electrification Buildout",
+          "after": "AI-Enabled Power Equipment Manufacturer"
+        },
+        "slug": {
+          "before": "bidflow",
+          "after": "wye-power"
+        },
+        "small_logo_thumb_url": {
+          "before": "https://bookface-images.s3.amazonaws.com/small_logos/fb5bdff2af780675e7950b4a0fb5dcad2dfdc802.png",
+          "after": "https://bookface-images.s3.amazonaws.com/small_logos/7a8eeae9079ae55d422877a5ef89e29c35e1d2e1.png"
         },
         "subindustry": {
-          "before": "B2B -> Security",
-          "after": "B2B -> Retail"
+          "before": "Real Estate and Construction -> Construction",
+          "after": "Industrials -> Manufacturing and Robotics"
         },
         "tags": {
-          "before": [],
+          "before": [
+            "Construction",
+            "Supply Chain",
+            "Infrastructure"
+          ],
           "after": [
-            "SaaS",
-            "Security",
-            "Retail",
+            "Hardware",
+            "Robotics",
+            "Supply Chain",
+            "Infrastructure",
             "AI"
           ]
-        }
-      }
-    },
-    {
-      "id": 31431,
-      "name": "Ergodex AI",
-      "slug": "ergodex-ai",
-      "batch": "Fall 2026",
-      "url": "https://www.ycombinator.com/companies/ergodex-ai",
-      "changed_fields": [
-        "stage"
-      ],
-      "changes": {
-        "stage": {
-          "before": "Early",
-          "after": "Growth"
-        }
-      }
-    },
-    {
-      "id": 32223,
-      "name": "Marble",
-      "slug": "joinmarble",
-      "batch": "Summer 2026",
-      "url": "https://www.ycombinator.com/companies/joinmarble",
-      "changed_fields": [
-        "team_size"
-      ],
-      "changes": {
+        },
         "team_size": {
-          "before": 3,
-          "after": 4
+          "before": 1,
+          "after": 2
+        },
+        "url": {
+          "before": "https://www.ycombinator.com/companies/bidflow",
+          "after": "https://www.ycombinator.com/companies/wye-power"
+        },
+        "website": {
+          "before": "https://usebidflow.com",
+          "after": "https://wyepower.co"
         }
       }
     },
     {
-      "id": 37237,
-      "name": "Elithia",
-      "slug": "elithia",
+      "id": 31244,
+      "name": "Turnstone",
+      "slug": "turnstone",
+      "batch": "Winter 2026",
+      "url": "https://www.ycombinator.com/companies/turnstone",
+      "changed_fields": [
+        "website"
+      ],
+      "changes": {
+        "website": {
+          "before": "https://myturnstone.ai",
+          "after": "https://turnstone.bot"
+        }
+      }
+    },
+    {
+      "id": 31271,
+      "name": "VOYGR",
+      "slug": "voygr",
+      "batch": "Winter 2026",
+      "url": "https://www.ycombinator.com/companies/voygr",
+      "changed_fields": [
+        "one_liner"
+      ],
+      "changes": {
+        "one_liner": {
+          "before": "The real-world intelligence and action layer",
+          "after": "Real-world place intelligence & actions"
+        }
+      }
+    },
+    {
+      "id": 31285,
+      "name": "Brumby",
+      "slug": "brumby",
+      "batch": "Winter 2026",
+      "url": "https://www.ycombinator.com/companies/brumby",
+      "changed_fields": [
+        "isHiring"
+      ],
+      "changes": {
+        "isHiring": {
+          "before": true,
+          "after": false
+        }
+      }
+    },
+    {
+      "id": 31455,
+      "name": "tday.com",
+      "slug": "tdaycom",
+      "batch": "Spring 2026",
+      "url": "https://www.ycombinator.com/companies/tdaycom",
+      "changed_fields": [
+        "small_logo_thumb_url"
+      ],
+      "changes": {
+        "small_logo_thumb_url": {
+          "before": "https://bookface-images.s3.amazonaws.com/small_logos/11f7488d0548322a82b9ac20d3e104f6d320b6e9.png",
+          "after": "https://bookface-images.s3.amazonaws.com/small_logos/a90d9708a4625cd02508dc82642cc0d2b2d7de55.png"
+        }
+      }
+    },
+    {
+      "id": 32134,
+      "name": "Parasma",
+      "slug": "parasma",
+      "batch": "Summer 2026",
+      "url": "https://www.ycombinator.com/companies/parasma",
+      "changed_fields": [
+        "isHiring"
+      ],
+      "changes": {
+        "isHiring": {
+          "before": true,
+          "after": false
+        }
+      }
+    },
+    {
+      "id": 37997,
+      "name": "Phone Harness",
+      "slug": "phone-harness",
       "batch": "Fall 2026",
-      "url": "https://www.ycombinator.com/companies/elithia",
+      "url": "https://www.ycombinator.com/companies/phone-harness",
       "changed_fields": [
-        "long_description"
+        "isHiring"
       ],
       "changes": {
-        "long_description": {
-          "before": "Every time a car crash, workplace accident, or injury brings in lawyers or insurers, a doctor has to write a detailed medical expert opinion. Each one costs about $5,000, and it happens nearly 3,000 times a day. That is a $5B wedge hiding in plain sight.\r\n\r\nElithia is building the AI-native expert opinion service for medical judgement that holds up in court.\r\n\r\n",
-          "after": "Every time a car crash, workplace accident, or injury brings in lawyers or insurers, a doctor has to write a detailed medical expert opinion. Each one costs about $5,000, and it happens nearly 3,000 times a day. \r\n\r\nElithia is the AI-native company for verified medical opinions. "
-        }
-      }
-    },
-    {
-      "id": 42459,
-      "name": "Vibe Robotics",
-      "slug": "vibe-robotics",
-      "batch": "Winter 2027",
-      "url": "https://www.ycombinator.com/companies/vibe-robotics",
-      "changed_fields": [
-        "long_description"
-      ],
-      "changes": {
-        "long_description": {
-          "before": "Vibe Robotics builds robots for the work nobody should have to repeat.\r\n\r\nWe’re starting in hotels. Every day, housekeeping teams move linens between floors, restock carts, and fold stacks of laundry before the next guests arrive. It’s physical work that has to get done every shift.\r\n\r\nOur first robot, Vibe 01, folds a hand towel fully autonomously in 23.8 seconds. It learned from just a few hundred human demonstrations. We’re piloting Vibe 01 at a Hilton property and working with hotels under the Marriott, Hilton, and IHG brands to bring it to more locations.\r\n\r\nFolding is the first job. Next are restocking housekeeping carts and moving linens between floors. We’re Archer, Daniel, and Katherine and we’re building robots that can learn to do routine physical work across industries.",
-          "after": "Vibe Robotics builds robots for the work nobody should have to repeat.\r\n\r\nWe’re starting in hotels. Every day, housekeeping teams move linens between floors, restock carts, and fold stacks of laundry before the next guests arrive. It’s physical work that has to get done every shift.\r\n\r\nOur first robot, Vibe 01, folds a hand towel fully autonomously in 23.8 seconds. It learned from just a few hundred human demonstrations. We’re piloting Vibe 01 at a Hilton property and working with hotels under the Marriott, Hilton, and IHG brands to bring it to more locations.\r\n\r\nFolding is the first job. Next are restocking housekeeping carts and moving linens between floors. We’re Archer, Daniel, Katherine, and Pranav and we’re building robots that can learn to do routine physical work across industries."
-        }
-      }
-    },
-    {
-      "id": 42653,
-      "name": "Phase Robotics",
-      "slug": "phase-robotics",
-      "batch": "Winter 2027",
-      "url": "https://www.ycombinator.com/companies/phase-robotics",
-      "changed_fields": [
-        "launched_at"
-      ],
-      "changes": {
-        "launched_at": {
-          "before": 1794369223,
-          "after": 1797554362
+        "isHiring": {
+          "before": false,
+          "after": true
         }
       }
     }
