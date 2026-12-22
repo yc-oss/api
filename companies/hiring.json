@@ -6098,7 +6098,7 @@
     "former_names": [],
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/10887edbd9771d54d34bdf7780c6f3cda92e7366.png",
     "website": "https://www.assemblyai.com",
-    "all_locations": "New York City, NY, USA; Remote",
+    "all_locations": "San Francisco, CA, USA; Remote",
     "long_description": "Today’s top Voice AI companies rely on AssemblyAI’s speech-to-text and speech understanding models to launch groundbreaking products fast and to scale with ease.",
     "one_liner": "The best way to build Voice AI apps",
     "team_size": 65,
@@ -8716,51 +8716,6 @@
     "question_answers": false,
     "url": "https://www.ycombinator.com/companies/oxygen",
     "api": "https://yc-oss.github.io/api/batches/summer-2018/oxygen.json"
-  },
-  {
-    "id": 2030,
-    "name": "Culdesac",
-    "slug": "culdesac",
-    "former_names": [],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/496d0ff1f20ae199837eebe1bfef35fa059329d0.png",
-    "website": "http://culdesac.com",
-    "all_locations": "San Francisco, CA, USA; Tempe, AZ, USA",
-    "long_description": "Culdesac designs, builds, and manages walkable communities. \r\n\r\nCuldesac is a real estate developer and property manager. We build neighborhoods that embrace community, open space, and mobility. We offer residential units at a variety of price points integrated with local retail, commercial uses, and open space for nature and public plazas.\r\n\r\nOur communities prioritize biking, walking, and transit over cars and parking. We partner with leading mobility companies to deliver convenient and affordable transportation services. This creates a vibrant urban lifestyle without the need for a private vehicle.\r\n\r\nRead more here > https://medium.com/culdesac/introducing-culdesac-3fbfe7c4219c",
-    "one_liner": "We build cities for people, not cars. ",
-    "team_size": 100,
-    "industry": "Real Estate and Construction",
-    "subindustry": "Real Estate and Construction -> Housing and Real Estate",
-    "launched_at": 1575871649,
-    "tags": [
-      "Real Estate",
-      "Housing",
-      "Proptech",
-      "ClimateTech"
-    ],
-    "tags_highlighted": [],
-    "top_company": false,
-    "isHiring": true,
-    "nonprofit": false,
-    "batch": "Summer 2018",
-    "status": "Active",
-    "industries": [
-      "Real Estate and Construction",
-      "Housing and Real Estate"
-    ],
-    "regions": [
-      "United States of America",
-      "America / Canada",
-      "Remote",
-      "Partly Remote"
-    ],
-    "stage": "Growth",
-    "partners": "Unspecified",
-    "app_video_public": false,
-    "demo_day_video_public": false,
-    "app_answers": null,
-    "question_answers": false,
-    "url": "https://www.ycombinator.com/companies/culdesac",
-    "api": "https://yc-oss.github.io/api/batches/summer-2018/culdesac.json"
   },
   {
     "id": 11895,
@@ -18484,16 +18439,18 @@
     "name": "Authologic",
     "slug": "authologic",
     "former_names": [],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/c3450b6c428a44cabbdb63fad99fdd8860317192.png",
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/a33654fc79a8d450fc1116e2a0a8b13040c14e60.png",
     "website": "https://authologic.com",
     "all_locations": "Warsaw, Masovian Voivodeship, Poland; Remote",
-    "long_description": "Authologic is an orchestration and aggregation layer for local KYC & AML methods. We allow businesses to check the identity of their clients online using video/biometrics, banking data, and government issued digital IDs. Our API  allows a flexible definition of verification scenarios based on the risk profile of the client or risk involved in the given process.",
-    "one_liner": "Stripe for online identity verification",
+    "long_description": "Authologic builds eID-native identity infrastructure that helps regulated businesses identify, onboard and authenticate their customers. Its single API connects 140+ identity methods across 250+ countries and territories, leading with electronic IDs (eIDs), bank IDs and digital wallets, and falling back to document and selfie checks. Authologic matches every customer to the most secure, best-converting and lowest-cost KYC / AML method available. It’s trusted by 100+ regulated customers, including eToro and Plus500. ",
+    "one_liner": "eID-native identity infrastructure for regulated businesses",
     "team_size": 44,
     "industry": "B2B",
     "subindustry": "B2B -> Engineering, Product and Design",
     "launched_at": 1616831029,
-    "tags": [],
+    "tags": [
+      "Compliance"
+    ],
     "tags_highlighted": [],
     "top_company": false,
     "isHiring": true,
@@ -32467,7 +32424,7 @@
       "America / Canada"
     ],
     "stage": "Early",
-    "partners": "Unspecified",
+    "partners": "Pete",
     "app_video_public": false,
     "demo_day_video_public": false,
     "app_answers": null,
@@ -35323,7 +35280,7 @@
       "Remote",
       "Partly Remote"
     ],
-    "stage": "Growth",
+    "stage": "Early",
     "partners": "Garry",
     "app_video_public": false,
     "demo_day_video_public": false,
@@ -37262,8 +37219,8 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/c3761b435e24919662b3cb0d2c5381a1f5398ba3.png",
     "website": "https://meticulate.ai/",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "Meticulate is an AI-native sales platform. We make it easy for sales teams to send stellar outbound messaging at scale. Instead of using boilerplate campaigns, Meticulate codifies your rules and strategies (e.g. “CFOs want to hear an ROI calc upfront”) and combines them with deep research to send custom sequences to every lead. We’re serving leading GTM teams today (incl OpenAI, Noda, ThreeKit), and are backed by leading AI investors: Y Combinator, Link, Cervin Ventures.",
-    "one_liner": "Making it easy for B2B sales teams to send stellar outbound",
+    "long_description": "Meticulate is building a continuously updated knowledge graph of the physical world.\r\n\r\nWe're indexing factories, power plants, mines, warehouses, and other industrial facilities, down to the individual pieces of equipment inside them, the people who operate them, and the projects underway at each site.\r\n\r\nAn extraordinary amount of this information exists online, buried in regulatory filings, engineering documents, government databases, and obscure corners of the internet. Until recently, the cost of collecting and structuring it at scale was prohibitively high.\r\n\r\nAI fundamentally changes that.\r\n\r\nWe're starting with industrial sales teams, who use Meticulate to uncover commercial opportunities by answering questions like:\r\n- Which manufacturing plants in the US are running a competitor's equipment that's more than 15 years old?\r\n- Which chemical plants are planning expansions in the next 12 months, and which contractors are involved?\r\n- Who's responsible for maintenance at every steel mill in the Midwest?\r\nWe make this intelligence accessible through our platform, APIs, and customers' own AI agents.\r\n\r\nWe're backed by Y Combinator, Link Ventures, and Cervin Ventures.",
+    "one_liner": "Indexing the physical world for AI agents, starting with industrial…",
     "team_size": 5,
     "industry": "B2B",
     "subindustry": "B2B",
@@ -39912,7 +39869,7 @@
       "United States of America",
       "America / Canada"
     ],
-    "stage": "Early",
+    "stage": "Growth",
     "partners": "Tom",
     "app_video_public": false,
     "demo_day_video_public": false,
@@ -40588,7 +40545,7 @@
       "United States of America",
       "America / Canada"
     ],
-    "stage": "Early",
+    "stage": "Growth",
     "partners": "Jared",
     "app_video_public": false,
     "demo_day_video_public": false,
@@ -41633,7 +41590,7 @@
       "United Kingdom",
       "Europe"
     ],
-    "stage": "Growth",
+    "stage": "Early",
     "partners": "Tom",
     "app_video_public": false,
     "demo_day_video_public": false,
@@ -43625,6 +43582,49 @@
     "api": "https://yc-oss.github.io/api/batches/summer-2024/merlin-ai.json"
   },
   {
+    "id": 29986,
+    "name": "Exin Therapeutics",
+    "slug": "exin-therapeutics",
+    "former_names": [
+      "EI Therapeutics"
+    ],
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/635299b51df3aa2c7acb4b5c679a9b0b74fdaf5b.png",
+    "website": "https://www.exintherapeutics.com/",
+    "all_locations": "San Francisco, CA, USA",
+    "long_description": "Scaling AI in biology requires vast amounts of experimental data that do not yet exist. This presents two fundamental challenges: determining which datasets to generate and building the experimental infrastructure to generate them at scale.\r\n\r\nIn neuroscience, many of the datasets needed to understand how therapeutic interventions affect neural circuits, cognition and behaviour must be generated in animal models.\r\n\r\nExin is building AI-native infrastructure for large-scale in vivo experimentation, enabling AI agents to design, execute and learn from experiments.\r\n\r\nWe're based in San Francisco and operate our own agent-driven in vivo research facility in Manila, Philippines. We've already used this infrastructure to advance our first paediatric epilepsy drug candidate through large-animal studies.\r\n\r\nOur goal is to fundamentally change the speed, scale and economics of in vivo biological discovery.",
+    "one_liner": "Agentic platform for predictive neuro drug discovery",
+    "team_size": 9,
+    "industry": "Healthcare",
+    "subindustry": "Healthcare -> Drug Discovery and Delivery",
+    "launched_at": 1736839155,
+    "tags": [
+      "AI-powered Drug Discovery",
+      "Neurotechnology"
+    ],
+    "tags_highlighted": [],
+    "top_company": false,
+    "isHiring": true,
+    "nonprofit": false,
+    "batch": "Winter 2025",
+    "status": "Active",
+    "industries": [
+      "Healthcare",
+      "Drug Discovery and Delivery"
+    ],
+    "regions": [
+      "United States of America",
+      "America / Canada"
+    ],
+    "stage": "Early",
+    "partners": "Jared",
+    "app_video_public": false,
+    "demo_day_video_public": false,
+    "app_answers": null,
+    "question_answers": false,
+    "url": "https://www.ycombinator.com/companies/exin-therapeutics",
+    "api": "https://yc-oss.github.io/api/batches/winter-2025/exin-therapeutics.json"
+  },
+  {
     "id": 29987,
     "name": "Syntra",
     "slug": "syntra",
@@ -44292,8 +44292,8 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/bcc702434416a96306d0394fd2a0226a38a87e98.png",
     "website": "https://www.ctgt.ai/",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "CTGT is an applied AI research laboratory fundamentally solving the alignment and reliability bottleneck for enterprise AI.\r\n\r\nFor enterprises, especially highly regulated industries, deploying Generative AI is historically a compromise between capability and catastrophic risk. Standard enterprise approaches, such as RAG, fine-tuning, and prompt engineering, operate at the wrong abstraction layer. They are inherently probabilistic, carry massive engineering overhead, and fail to deliver the mathematical certainty required by the Fortune 500.\r\n\r\nWe focus on the science of representation engineering and have productized mechanistic interpretability. By opening the \"black box\" of neural networks, CTGT has developed a proprietary architecture that intervenes directly at the model's representation layer. We convert complex corporate SOPs, SEC/FINRA regulations, and strict editorial rulebooks into machine-readable \"Policy as Code,\" enforcing deterministic constraints and defensible audit trails without requiring expensive model retraining.\r\n\r\nThe result is a step-function breakthrough in enterprise AI economics and capability. Our fundamental architecture allows organizations to run secure, self-hosted open-source models that mathematically match the reasoning and performance of frontier models. Benchmarks from our enterprise deployments demonstrate a 96.5% prevention of hallucinations, up to a 3.3× accuracy multiplier in complex domain-specific tasks, and an 80-90% reduction in human-in-the-loop manual review.\r\n\r\nBacked by an $8M seed round from Gradient Ventures (Google), General Catalyst, and Y Combinator, CTGT is currently deployed with Fortune 500 companies, including Tier-1 financial institutions and global media conglomerates, giving them the deterministic control necessary to deploy enterprise AI with zero margin for error.",
-    "one_liner": "The deterministic layer for frontier intelligence",
+    "long_description": "CTGT is an applied interpretability lab in San Francisco. We study what happens inside AI models and how they behave once deployed. Our product, the Policy Engine, enforces a company's own written rules on what its AI says and does.\r\n\r\nOur research is at https://www.ctgt.ai/research. We isolated the internal features tied to censorship in a distilled DeepSeek-R1 model and adjusted them at inference time, without retraining. LineageEval, covered by Semafor and The Washington Post, tested whether a model passes its political censorship to a student trained on its outputs. Concordance, our open-source tool covered by VentureBeat, traces why an AI pipeline gives different results from the same document. Our work on self-distillation for financial reasoning was a poster presentation at ICAIF 2026. We also organize LatentArena, an official IEEE SaTML 2027 competition where entrants try to get past safety monitors that read a model's internal representations.\r\n\r\nCTGT is backed by Gradient (Google's AI fund), General Catalyst and Y Combinator, with angels including François Chollet, Paul Graham and Mike Knoop. ",
+    "one_liner": "Applied interpretability lab for AI that has to follow rules",
     "team_size": 10,
     "industry": "B2B",
     "subindustry": "B2B -> Infrastructure",
@@ -51192,51 +51192,6 @@
     "api": "https://yc-oss.github.io/api/batches/summer-2025/deepgrove.json"
   },
   {
-    "id": 30659,
-    "name": "Proliferate",
-    "slug": "proliferate",
-    "former_names": [
-      "Keystone"
-    ],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/e9eb3892f113b924e1c5b9bdf6d120ba559a45ff.png",
-    "website": "https://proliferate.com?utm_source=yc&utm_medium=referral&utm_campaign=profile",
-    "all_locations": "San Francisco, CA, USA",
-    "long_description": "We're a dense, small team in SF building the open source platform for working with agents.",
-    "one_liner": "Do your life's work with agents",
-    "team_size": null,
-    "industry": "B2B",
-    "subindustry": "B2B -> Engineering, Product and Design",
-    "launched_at": 1749673205,
-    "tags": [
-      "Developer Tools",
-      "SaaS",
-      "B2B",
-      "AI"
-    ],
-    "tags_highlighted": [],
-    "top_company": false,
-    "isHiring": true,
-    "nonprofit": false,
-    "batch": "Summer 2025",
-    "status": "Active",
-    "industries": [
-      "B2B",
-      "Engineering, Product and Design"
-    ],
-    "regions": [
-      "United States of America",
-      "America / Canada"
-    ],
-    "stage": "Early",
-    "partners": "Diana",
-    "app_video_public": false,
-    "demo_day_video_public": false,
-    "app_answers": null,
-    "question_answers": false,
-    "url": "https://www.ycombinator.com/companies/proliferate",
-    "api": "https://yc-oss.github.io/api/batches/summer-2025/proliferate.json"
-  },
-  {
     "id": 30662,
     "name": "DeepAware AI (Robotics Center of Silicon Valley)",
     "slug": "deepaware-ai-robotics-center-of-silicon-valley",
@@ -51427,7 +51382,7 @@
     "one_liner": "AI Employees for Healthcare",
     "team_size": 5,
     "industry": "Healthcare",
-    "subindustry": "Healthcare",
+    "subindustry": "Healthcare -> Healthcare Services",
     "launched_at": 1753822608,
     "tags": [],
     "tags_highlighted": [],
@@ -51437,7 +51392,8 @@
     "batch": "Summer 2025",
     "status": "Active",
     "industries": [
-      "Healthcare"
+      "Healthcare",
+      "Healthcare Services"
     ],
     "regions": [
       "United States of America",
@@ -53819,7 +53775,7 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/400e4be5acfaa12735760bedcf4f0ad136f82137.png",
     "website": "https://nessielabs.com/",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "Nessie is shared context for all of your AI tools. It automatically syncs your conversations and agent sessions from ChatGPT, Claude, Claude Code, Codex, Cursor, Gemini, Perplexity and 20+ other tools into one place, so you, your team and your agents can search and build on everything you've worked through with AI.\r\n\r\nIf you use more than one AI tool, you know the problem. Claude doesn't know what you decided in ChatGPT. Codex doesn't know what Claude Code already tried. Every new session starts from zero. With Nessie, you can ask any agent what you decided about a project, what you already tried for a bug, or what a teammate concluded last week, and it answers from your actual history.\r\n\r\nInstall the app on Mac, Windows or Linux and connect your AI tools, plus meeting and note apps like Granola, Read AI, Plaud and Obsidian. Nessie keeps syncing in the background, and agents reach it through our MCP server, CLI and plugins.\r\n\r\nFor teams, Nessie turns everyone's AI work into shared knowledge. Share sessions with a teammate or the whole team, and every agent starts from what the team already knows: what was decided, what was tried, and why. Nessie is SOC 2 certified and runs as SaaS, on-prem or BYOC.\r\n\r\nFor leaders, Nessie is observability across every AI tool your team uses, not one vendor's dashboard. See which skills and workflows actually succeed, what each one costs, and who is getting results, then double down on what works. That's ROI measured on outcomes, not just tokens.\r\n\r\nWhere we're going: AI-native companies will run thousands of agents that are powerful but forget everything. Science has journals, law has case law, software has git; AI-native knowledge work has had nothing. Nessie is that shared memory, and it gets better as your company's own history grows.\r\n\r\nFounded by two Yale CS grads and former Amazon engineers in San Francisco. Backed by BoxGroup, Pioneer Fund, Y Combinator, Precursor, and more.",
+    "long_description": "Nessie is shared context for all of your AI tools. It automatically syncs your conversations and agent sessions from ChatGPT, Claude, Claude Code, Codex, Cursor, Gemini, Perplexity and 20+ other tools into one place, so you, your team and your agents can search and build on everything you've worked through with AI.\r\n\r\nIf you use more than one AI tool, you know the problem. Claude doesn't know what you decided in ChatGPT. Codex doesn't know what Claude Code already tried. Every new session starts from zero. With Nessie, you can ask any agent what you decided about a project, what you already tried for a bug, or what a teammate concluded last week, and it answers from your actual history.\r\n\r\nInstall the app on Mac, Windows or Linux and connect your AI tools, plus meeting and note apps like Granola, Read AI, Plaud and Obsidian. Nessie keeps syncing in the background, and agents reach it through our MCP server, CLI and plugins.\r\n\r\nFor teams, Nessie turns everyone's AI work into shared knowledge. Share sessions with a teammate or the whole team, and every agent starts from what the team already knows: what was decided, what was tried, and why. Nessie is SOC 2 certified and runs as SaaS, on-prem or BYOC.\r\n\r\nFor leaders, Nessie is observability across every AI tool your team uses, not one vendor's dashboard. See which skills and workflows actually succeed, what each one costs, and who is getting results, then double down on what works. That's ROI measured on outcomes, not just tokens.\r\n\r\nWhere we're going: AI-native companies will run thousands of agents that are powerful but forget everything. Science has journals, law has case law, software has git; AI-native knowledge work has had nothing. Nessie is that shared memory, and it gets better as your company's own history grows.\r\n\r\nFounded by two Yale CS grads and former Amazon engineers in San Francisco. Backed by ValueStream Ventures, BoxGroup, Pioneer Fund, Y Combinator, Precursor, and more.",
     "one_liner": "Shared context across ChatGPT, Claude, Codex, Cursor and more",
     "team_size": 2,
     "industry": "B2B",
@@ -59596,46 +59552,6 @@
     "api": "https://yc-oss.github.io/api/batches/spring-2026/gojiberry-ai.json"
   },
   {
-    "id": 31434,
-    "name": "Adialante",
-    "slug": "adialante",
-    "former_names": [],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/783d9149e0d4fcedf1d788091598886930e15376.png",
-    "website": "http://www.adialante.com",
-    "all_locations": "San Francisco, CA, USA",
-    "long_description": "We know how to improve cancer outcomes by 8x-10x: you catch it early. \r\n\r\nMRI is the most robust and powerful cancer-detection tool in the world, yet systems cost millions to purchase, take months to install, and require high levels of technical skill to operate. We've redesigned MRI from the ground up with new physics, algorithms, and hardware, all to bring cancer screening to the entire world. \r\n\r\nOur mobile MRI is an imaging clinic on wheels. No equipment to buy, no infrastructure needed. For a flat per-scan fee, any medical site can offer MRI cancer screening. Starting with prostate cancer. Then everything else.",
-    "one_liner": "Cancer screening without barriers",
-    "team_size": 4,
-    "industry": "Healthcare",
-    "subindustry": "Healthcare -> Diagnostics",
-    "launched_at": 1773702631,
-    "tags": [],
-    "tags_highlighted": [],
-    "top_company": false,
-    "isHiring": true,
-    "nonprofit": false,
-    "batch": "Spring 2026",
-    "status": "Active",
-    "industries": [
-      "Healthcare",
-      "Diagnostics"
-    ],
-    "regions": [
-      "United States of America",
-      "America / Canada",
-      "Remote",
-      "Partly Remote"
-    ],
-    "stage": "Early",
-    "partners": "Nicolas",
-    "app_video_public": false,
-    "demo_day_video_public": false,
-    "app_answers": null,
-    "question_answers": false,
-    "url": "https://www.ycombinator.com/companies/adialante",
-    "api": "https://yc-oss.github.io/api/batches/spring-2026/adialante.json"
-  },
-  {
     "id": 31441,
     "name": "Infera",
     "slug": "infera",
@@ -60278,6 +60194,46 @@
     "question_answers": false,
     "url": "https://www.ycombinator.com/companies/openwork",
     "api": "https://yc-oss.github.io/api/batches/spring-2026/openwork.json"
+  },
+  {
+    "id": 31511,
+    "name": "Arzana",
+    "slug": "arzana",
+    "former_names": [],
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/7f5c5f58137b685964885cb5b5bbb2e43b20cfda.png",
+    "website": "https://www.arzana.com/",
+    "all_locations": "New York City, NY, USA",
+    "long_description": "Arzana trains custom models on manufacturers' operational data to automate their quoting, order entry, invoicing, and other repetitive office work. We've saved our customers over $1.5M in avoided staff costs.\r\n\r\nIn the future, we'll expand into shop-floor automation, sending instructions to machinery and robots to produce the orders that our office agents processed. By 2035, we aim to fully automate 10,000 American factories.",
+    "one_liner": "Adaptive AI built for manufacturers",
+    "team_size": 15,
+    "industry": "B2B",
+    "subindustry": "B2B -> Operations",
+    "launched_at": 1773098013,
+    "tags": [],
+    "tags_highlighted": [],
+    "top_company": false,
+    "isHiring": true,
+    "nonprofit": false,
+    "batch": "Spring 2026",
+    "status": "Active",
+    "industries": [
+      "B2B",
+      "Operations"
+    ],
+    "regions": [
+      "United States of America",
+      "America / Canada",
+      "Remote",
+      "Partly Remote"
+    ],
+    "stage": "Early",
+    "partners": "Tom",
+    "app_video_public": false,
+    "demo_day_video_public": false,
+    "app_answers": null,
+    "question_answers": false,
+    "url": "https://www.ycombinator.com/companies/arzana",
+    "api": "https://yc-oss.github.io/api/batches/spring-2026/arzana.json"
   },
   {
     "id": 31513,
@@ -61278,7 +61234,7 @@
     ],
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/78b58d361b887533d84ef36e56f833ff7fd87c5c.png",
     "website": "https://www.getcoach.com/",
-    "all_locations": "San Francisco, CA, USA",
+    "all_locations": "Paris, Île-de-France, France",
     "long_description": "85% of all sales still happen face-to-face. Coach is how those get closed.\r\nOur AI turns in-depth sales conversation analysis into company knowledge and personalized coaching to help reps close more deals.",
     "one_liner": "The AI Coach for in person sales reps.",
     "team_size": 4,
@@ -61303,8 +61259,8 @@
       "Sales"
     ],
     "regions": [
-      "United States of America",
-      "America / Canada"
+      "France",
+      "Europe"
     ],
     "stage": "Early",
     "partners": "Jon",
@@ -62476,48 +62432,6 @@
     "api": "https://yc-oss.github.io/api/batches/summer-2026/praxis-robotics.json"
   },
   {
-    "id": 33048,
-    "name": "Pennant",
-    "slug": "pennant",
-    "former_names": [],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/7fbb4be6497bcd38a1210a0561cf3eb84422ab32.png",
-    "website": "https://www.getpennant.ai",
-    "all_locations": "New York City, NY, USA",
-    "long_description": "Led by former institutional proxy voters and technologists with a collective 20+ years of experience, Pennant gives institutional investors, public companies, and corporate advisors voting and governance intelligence to act on their own principles at scale.",
-    "one_liner": "The World Model for Corporate Governance",
-    "team_size": 2,
-    "industry": "Fintech",
-    "subindustry": "Fintech -> Asset Management",
-    "launched_at": 1786584832,
-    "tags": [
-      "Fintech",
-      "Investing",
-      "AI"
-    ],
-    "tags_highlighted": [],
-    "top_company": false,
-    "isHiring": true,
-    "nonprofit": false,
-    "batch": "Summer 2026",
-    "status": "Active",
-    "industries": [
-      "Fintech",
-      "Asset Management"
-    ],
-    "regions": [
-      "United States of America",
-      "America / Canada"
-    ],
-    "stage": "Early",
-    "partners": "Brad",
-    "app_video_public": false,
-    "demo_day_video_public": false,
-    "app_answers": null,
-    "question_answers": false,
-    "url": "https://www.ycombinator.com/companies/pennant",
-    "api": "https://yc-oss.github.io/api/batches/summer-2026/pennant.json"
-  },
-  {
     "id": 33053,
     "name": "Shiraz AI",
     "slug": "shiraz-ai",
@@ -63259,6 +63173,46 @@
     "api": "https://yc-oss.github.io/api/batches/fall-2026/adalat-ai.json"
   },
   {
+    "id": 34861,
+    "name": "Topos",
+    "slug": "topos",
+    "former_names": [],
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/07dc8cbe943d3786ff88a0ef85951aa9f324ee98.png",
+    "website": "https://www.toposlab.com",
+    "all_locations": "San Francisco, CA, USA",
+    "long_description": "We're an applied AI lab founded by two Harvard math dropouts, building agent swarms to achieve the next frontier of intelligence. ",
+    "one_liner": "Unleashing Swarms",
+    "team_size": 2,
+    "industry": "B2B",
+    "subindustry": "B2B",
+    "launched_at": 1792768801,
+    "tags": [
+      "Swarm AI",
+      "AI"
+    ],
+    "tags_highlighted": [],
+    "top_company": false,
+    "isHiring": true,
+    "nonprofit": false,
+    "batch": "Fall 2026",
+    "status": "Active",
+    "industries": [
+      "B2B"
+    ],
+    "regions": [
+      "United States of America",
+      "America / Canada"
+    ],
+    "stage": "Early",
+    "partners": "Charlie",
+    "app_video_public": false,
+    "demo_day_video_public": false,
+    "app_answers": null,
+    "question_answers": false,
+    "url": "https://www.ycombinator.com/companies/topos",
+    "api": "https://yc-oss.github.io/api/batches/fall-2026/topos.json"
+  },
+  {
     "id": 35025,
     "name": "Inflection Space Systems",
     "slug": "inflection-space-systems",
@@ -63347,6 +63301,50 @@
     "question_answers": false,
     "url": "https://www.ycombinator.com/companies/rhem-labs",
     "api": "https://yc-oss.github.io/api/batches/fall-2026/rhem-labs.json"
+  },
+  {
+    "id": 35128,
+    "name": "Talos",
+    "slug": "talos-us",
+    "former_names": [],
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/adf2f2d3e67de554b1df8a77cdc1d6dd943928ec.png",
+    "website": "https://www.talos-us.com/",
+    "all_locations": "Baltimore, MD, USA",
+    "long_description": "Talos builds an early-warning system for power grid and utility infrastructure by putting retrofittable sensors on critical equipment to detect catastrophic failures early. \r\n\r\nPower outages cost Americans over $120 billion last year. With the rising necessity of compute, data centers are being added to the grid at record pace, doubling their electricity demand in the past five years. The additional demand is overstressing a grid operating past its intended life span. \r\n\r\nUtilities need insights not just for specific assets, but across their entire plant. Power plants especially are built around an intertwined chain of assets: any issue in one could affect all others. Talos is an all-in-one system built to monitor a variety of equipment such as transformers, turbines, pumps, generators, poles, and more. Our system tracks changes throughout a plant, allowing us to correlate issues between assets and providing engineers with more insights into an issue. ",
+    "one_liner": "Predictive maintenance for critical grid infrastructure.",
+    "team_size": 3,
+    "industry": "Industrials",
+    "subindustry": "Industrials -> Energy",
+    "launched_at": 1787763466,
+    "tags": [
+      "Deep Learning",
+      "Hardware",
+      "IoT",
+      "Energy",
+      "AI"
+    ],
+    "tags_highlighted": [],
+    "top_company": false,
+    "isHiring": true,
+    "nonprofit": false,
+    "batch": "Fall 2026",
+    "status": "Active",
+    "industries": [
+      "Industrials",
+      "Energy"
+    ],
+    "regions": [
+      "United States of America",
+      "America / Canada"
+    ],
+    "stage": "Early",
+    "partners": "Kulveer",
+    "app_video_public": false,
+    "demo_day_video_public": false,
+    "app_answers": null,
+    "question_answers": false,
+    "url": "https://www.ycombinator.com/companies/talos-us",
+    "api": "https://yc-oss.github.io/api/batches/fall-2026/talos-us.json"
   },
   {
     "id": 35256,
