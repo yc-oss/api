@@ -1,190 +1,126 @@
-# YC company changes for 2026-12-22
+# YC company changes for 2026-12-23
 
 - Previous total: 6423
-- Current total: 6423
-- Added: 0
-- Removed: 0
-- Updated: 38
+- Current total: 6424
+- Added: 2
+- Removed: 1
+- Updated: 24
+
+## Added companies
+
+- [Satorus Group](https://www.ycombinator.com/companies/satorus-group) (Winter 2027 — AI-powered intelligence investigations for risk and security)
+- [SESA](https://www.ycombinator.com/companies/sesa) (Winter 2027 — AI requirements management for construction)
+
+## Removed companies
+
+- [Talking Computers](https://www.ycombinator.com/companies/talking-computers) (Winter 2026 — Real-time interaction models for voice agents)
 
 ## Updated companies
 
 ### [Heyzap](https://www.ycombinator.com/companies/heyzap)
 
-- `stage`: Growth → Early
-- `website`: http://heyzap.com → null
-
-### [Echo Locker](https://www.ycombinator.com/companies/echo-locker)
-
-- `website`: http://echolocker.com → null
+- `stage`: Early → Growth
 
 ### [Mezmo](https://www.ycombinator.com/companies/mezmo)
 
+- `stage`: Early → Growth
+
+### [Kinter](https://www.ycombinator.com/companies/kinter)
+
+- `isHiring`: false → true
+
+### [Inspectify](https://www.ycombinator.com/companies/inspectify)
+
 - `stage`: Growth → Early
-
-### [Scaphold.io](https://www.ycombinator.com/companies/scaphold-io)
-
-- `website`: https://scaphold.io → null
-
-### [AssemblyAI](https://www.ycombinator.com/companies/assemblyai)
-
-- `all_locations`: New York City, NY, USA; Remote → San Francisco, CA, USA; Remote
-
-### [Simetrik](https://www.ycombinator.com/companies/simetrik)
-
-- `one_liner`: No code enterprise SaaS for financial control automation. → AI-native financial control infrastructure for global enterprises.
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/b0a895f135f631aabe5318c58794b981ad90e26d.png → https://bookface-images.s3.amazonaws.com/small_logos/ae2c131d2c128c63e066618c878099e939126bbd.png
-
-### [Culdesac](https://www.ycombinator.com/companies/culdesac)
-
-- `isHiring`: true → false
 
 ### [Fintoc](https://www.ycombinator.com/companies/fintoc)
 
+- `stage`: Early → Growth
+
+### [AstroForge](https://www.ycombinator.com/companies/astroforge)
+
 - `stage`: Growth → Early
-- `team_size`: 60 → 120
-
-### [Authologic](https://www.ycombinator.com/companies/authologic)
-
-- `long_description`: Authologic is an orchestration and aggregation layer for local KYC & AML methods. We allow businesses to check the identity of their clients online using vid... → Authologic builds eID-native identity infrastructure that helps regulated businesses identify, onboard and authenticate their customers. Its single API conne...
-- `one_liner`: Stripe for online identity verification → eID-native identity infrastructure for regulated businesses
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/c3450b6c428a44cabbdb63fad99fdd8860317192.png → https://bookface-images.s3.amazonaws.com/small_logos/a33654fc79a8d450fc1116e2a0a8b13040c14e60.png
-- `tags`: [] → ["Compliance"]
 
 ### [Groundbox](https://www.ycombinator.com/companies/groundbox)
 
-- `api`: https://yc-oss.github.io/api/batches/winter-2022/groundmail.json → https://yc-oss.github.io/api/batches/winter-2022/groundbox.json
-- `former_names`: ["EXO Freight","Super Send","SuperSend","Ranla"] → ["EXO Freight","Super Send","SuperSend","Ranla","Groundmail"]
-- `industries`: ["B2B","Marketing"] → ["B2B","Engineering, Product and Design"]
-- `long_description`: Groundmail is email for apps and the agents that build and run them. Send sign-in codes, password resets and receipts from IPs kept separate from marketing m... → Groundbox runs your GitHub Actions jobs for 70% less than GitHub's runners and about twice as fast, billed by the second. You change one line in your workflo...
-- `name`: Groundmail → Groundbox
-- `one_liner`: Email for your app and your agents → GitHub Actions runners: 70% less than GitHub, about twice as fast
-- `slug`: groundmail → groundbox
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/a4f4ae559ddcb48e28bda7b41bd34e91608c107c.png → https://bookface-images.s3.amazonaws.com/small_logos/b885e9f1b9ca3d406ceb5c376fe5a3be8001b94d.png
-- `stage`: Growth → Early
-- `subindustry`: B2B -> Marketing → B2B -> Engineering, Product and Design
-- `tags`: ["B2B","Sales","Sales Enablement","Marketing"] → ["Developer Tools","B2B"]
-- `url`: https://www.ycombinator.com/companies/groundmail → https://www.ycombinator.com/companies/groundbox
-- `website`: https://groundmail.dev/ → https://groundbox.dev
-
-### [Clearest Health](https://www.ycombinator.com/companies/clearest-health)
-
-- `partners`: Unspecified → Pete
-
-### [Baserun](https://www.ycombinator.com/companies/baserun)
-
-- `status`: Active → Inactive
-
-### [Langdock](https://www.ycombinator.com/companies/langdock)
-
-- `team_size`: 65 → 70
-
-### [dili](https://www.ycombinator.com/companies/dili)
-
-- `stage`: Growth → Early
-
-### [Meticulate](https://www.ycombinator.com/companies/meticulate)
-
-- `long_description`: Meticulate is an AI-native sales platform. We make it easy for sales teams to send stellar outbound messaging at scale. Instead of using boilerplate campaign... → Meticulate is building a continuously updated knowledge graph of the physical world. We're indexing factories, power plants, mines, warehouses, and other ind...
-- `one_liner`: Making it easy for B2B sales teams to send stellar outbound → Indexing the physical world for AI agents, starting with industrial…
-
-### [Domu Technology Inc.](https://www.ycombinator.com/companies/domu-technology-inc)
-
 - `stage`: Early → Growth
 
-### [Corgi](https://www.ycombinator.com/companies/corgi)
+### [T3 Chat](https://www.ycombinator.com/companies/t3-chat)
+
+- `partners`: Garry → Brad
+
+### [Aragorn AI](https://www.ycombinator.com/companies/aragorn-ai)
+
+- `long_description`: Aragorn is the AI-native People Data Platform that puts HR in control of its own data, with governed workforce analytics, agents that answer questions and ta... → Aragorn connects the HR systems you already run into one governed model, so your analytics, your AI tools and every vendor feed work from the same data. An A...
+- `one_liner`: AI-native People Data Platform: analytics, agents, and integrations → The AI-native People Data Platform for workforce analytics
+
+### [Prosper](https://www.ycombinator.com/companies/prosper)
+
+- `long_description`: Prosper builds AI phone agents for healthcare providers. Our agents automate manual, time-intensive workflows like patient scheduling, balance reminders, cla... → Prosper AI is the AI workforce that turns patient demand into practice growth. It connects patient access and reimbursement across the front and back office—...
+- `one_liner`: AI Phone Agents for Healthcare Operations → AI that turns patient demand into revenue growth
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/dbf5a3fe66d78955d591f3cbd3eee3f1635749ff.png → https://bookface-images.s3.amazonaws.com/small_logos/d49aafb23b955a9e3cd38030a03b2ae5553d8cf8.png
+
+### [Numen](https://www.ycombinator.com/companies/numen)
+
+- `stage`: Growth → Early
+- `team_size`: 18 → 21
+
+### [dili](https://www.ycombinator.com/companies/dili)
 
 - `stage`: Early → Growth
 
 ### [Conveo](https://www.ycombinator.com/companies/conveo)
 
-- `stage`: Growth → Early
+- `stage`: Early → Growth
 
-### [Exin Therapeutics](https://www.ycombinator.com/companies/exin-therapeutics)
+### [Candor](https://www.ycombinator.com/companies/candor)
 
-- `isHiring`: false → true
-- `long_description`: We are developing therapies for disorders driven by dysfunctional neural circuits. To develop these therapies, we are building an agentic discovery platform ... → Scaling AI in biology requires vast amounts of experimental data that do not yet exist. This presents two fundamental challenges: determining which datasets ...
-- `one_liner`: Agentic platform for predictive neuro drug discovery + data foundry. → Agentic platform for predictive neuro drug discovery
+- `status`: Active → Inactive
 
-### [CTGT](https://www.ycombinator.com/companies/ctgt)
+### [Trim](https://www.ycombinator.com/companies/trim)
 
-- `long_description`: CTGT is an applied AI research laboratory fundamentally solving the alignment and reliability bottleneck for enterprise AI. For enterprises, especially highl... → CTGT is an applied interpretability lab in San Francisco. We study what happens inside AI models and how they behave once deployed. Our product, the Policy E...
-- `one_liner`: The deterministic layer for frontier intelligence → Applied interpretability lab for AI that has to follow rules
+- `long_description`: Trim is building a general intelligence AI model that can simulate real-world physical systems evolving over time. → Trim builds AI models that predict how real-world physical systems evolve over time.
+- `one_liner`: A foundation model for physics. → Looped transformers for physical world models
 
-### [Anana](https://www.ycombinator.com/companies/anana)
+### [Ambral](https://www.ycombinator.com/companies/ambral)
 
-- `long_description`: Anana is an AI workspace for hospitality commercial teams. It connects bookings, calls, chats, emails, market intelligence, and hotel knowledge so teams can ... → Anana is the agentic travel commerce infrastructure for hotels. We connect a hotel's live inventory, rates, policies, and PMS directly to AI personal assista...
-- `one_liner`: AI Workspace for Hospitality Commercial Teams → Agentic travel commerce for hotels
+- `isHiring`: true → false
+- `tags`: ["Developer Tools","Machine Learning","Open Source","AI"] → ["Developer Tools","Machine Learning","Reinforcement Learning","Open Source","AI"]
 
-### [Proliferate](https://www.ycombinator.com/companies/proliferate)
+### [Casco](https://www.ycombinator.com/companies/casco)
+
+- `all_locations`:  → San Francisco, CA, USA
+- `regions`: ["Unspecified"] → ["United States of America","America / Canada"]
+- `team_size`: 10 → 20
+
+### [Aspect](https://www.ycombinator.com/companies/aspect-inc)
 
 - `isHiring`: true → false
 
-### [Wedge](https://www.ycombinator.com/companies/wedge)
+### [Cumulus Labs](https://www.ycombinator.com/companies/cumulus-labs)
 
-- `industries`: ["Healthcare"] → ["Healthcare","Healthcare Services"]
-- `subindustry`: Healthcare → Healthcare -> Healthcare Services
+- `long_description`: Cumulus Labs is a GPU cloud. We own our GPUs and run everything under them ourselves, from the electricity to token. You can buy compute from us in whichever... → Cumulus Labs builds, owns and operates the GPU clusters behind our inference API. We manage the hardware, networking and storage, and write the software that...
+- `one_liner`: GPU cloud with SOTA inference SLAs → GPU cloud for inference and rentals, from rack to token
 
-### [Nessie](https://www.ycombinator.com/companies/nessie)
+### [Arga Labs](https://www.ycombinator.com/companies/arga-labs)
 
-- `long_description`: Nessie is shared context for all of your AI tools. It automatically syncs your conversations and agent sessions from ChatGPT, Claude, Claude Code, Codex, Cur... → Nessie is shared context for all of your AI tools. It automatically syncs your conversations and agent sessions from ChatGPT, Claude, Claude Code, Codex, Cur...
-
-### [Lexi](https://www.ycombinator.com/companies/lexi)
-
-- `all_locations`: San Francisco, CA, USA → New Delhi, DL, India
-- `regions`: ["United States of America","America / Canada","Remote","Partly Remote"] → ["India","South Asia","Remote","Partly Remote"]
-
-### [Rhizome AI](https://www.ycombinator.com/companies/rhizome-ai)
-
-- `long_description`: It takes 500,000 days of office work to bring a drug to market. We want to make it 5. To get there, we need agents doing most of the work. Today, our researc... → Rhizome AI is a regulatory and clinical strategy intelligence platform built for biotech, pharma, and medtech teams. Know what your regulator thinks before y...
-- `one_liner`: Agent Platform for Life Sciences → Regulatory & clinical strategy AI for biotech
-
-### [Chamber](https://www.ycombinator.com/companies/chamber)
-
-- `one_liner`: The AIOps Agent for ML Teams → Building the infra layer that makes fragmented GPU resources feel…
-
-### [Wideframe](https://www.ycombinator.com/companies/wideframe)
-
-- `all_locations`: Seattle, WA, USA → San Francisco, CA, USA
-- `one_liner`: We help video teams deliver better edits, faster. → AI video editor
-
-### [Most Robotic](https://www.ycombinator.com/companies/most-robotic)
-
-- `long_description`: Most Robotic is a robotics research lab testing physical AI in the real world. Led by an MIT computer scientist with robotics research experience at MIT's LI... → Most Robotic is a robotics research lab testing physical AI in the real world.
-
-### [Deep Interactions](https://www.ycombinator.com/companies/deep-interactions)
-
-- `team_size`: 6 → 4
-
-### [Adialante](https://www.ycombinator.com/companies/adialante)
-
-- `isHiring`: true → false
+- `team_size`: 6 → 7
 
 ### [tday.com](https://www.ycombinator.com/companies/tdaycom)
 
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/a90d9708a4625cd02508dc82642cc0d2b2d7de55.png → https://bookface-images.s3.amazonaws.com/small_logos/526569185d97f8e5f3beb4c6a38299198a40a0f6.png
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/526569185d97f8e5f3beb4c6a38299198a40a0f6.png → https://bookface-images.s3.amazonaws.com/small_logos/c9319e7ac5194ae6d0d4ff1a5fc910864ee76597.png
 
-### [Arzana](https://www.ycombinator.com/companies/arzana)
+### [Hubble](https://www.ycombinator.com/companies/hubble-ai)
 
-- `isHiring`: false → true
+- `long_description`: Hubble is a medical records retrieval API. A patient verifies their identity once, and Hubble retrieves their records from providers through TEFCA Individual... → Medical record retrieval made easy. Hubble pulls from networks and EHRs, then AI agents chase down the rest, all from a single authorization. Teams use Hubbl...
+- `one_liner`: AI-native retrieval engine for medical records → Medical record retrieval made easy
+- `team_size`: 2 → 4
 
-### [COACH](https://www.ycombinator.com/companies/ai-coach)
-
-- `all_locations`: San Francisco, CA, USA → Paris, Île-de-France, France
-- `regions`: ["United States of America","America / Canada"] → ["France","Europe"]
-
-### [Levocred AI](https://www.ycombinator.com/companies/levocred-ai)
-
-- `website`: https://levocred.com/ → https://levocred.com
-
-### [Pennant](https://www.ycombinator.com/companies/pennant)
-
-- `isHiring`: true → false
-
-### [Topos](https://www.ycombinator.com/companies/topos)
+### [Florin](https://www.ycombinator.com/companies/florin)
 
 - `isHiring`: false → true
 
-### [Talos](https://www.ycombinator.com/companies/talos-us)
+### [Verno](https://www.ycombinator.com/companies/verno)
 
 - `isHiring`: false → true
 
