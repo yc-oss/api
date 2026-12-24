@@ -4747,15 +4747,15 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/caf676672b230c36291913a0a2ddce1bd212e7b0.png",
     "website": "https://modelence.com",
     "all_locations": "San Francisco, CA, USA; Remote",
-    "long_description": "You built your product in a weekend and deployed to Vercel, Supabase, Railway or AWS. Now you need to figure out how to pick the right region, scale to multiple instances, add monitoring and alerts, and who to ping when something breaks… and you don't have a cloud engineer.\r\n\r\nWe spent a decade at our previous startup (CodeSignal), building a $500M platform while scaling to millions of users and customers like Meta & Netflix. Now we're standardizing how web applications are operated in production, so developers can build reliable production apps without becoming cloud infrastructure experts.\r\n\r\nModelence is a production cloud that's designed for enterprise-grade apps, abstracting away the infrastructure layer:\r\n- Deployments & hosting\r\n- Background jobs and persistence\r\n- File storage, real-time data and networking\r\n- Monitoring and alerts\r\n\r\nPlatforms like Vercel and Supabase are easy to start with, but most companies that start getting real customers eventually need a persistent backend where processes can run beyond just a few minutes at a time, unlike pure serverless. And low-level cloud platforms like AWS are meant to be operated by cloud engineers and are too complicated for engineers who want to focus on product rather than infra. Modelence is your managed backend infrastructure, built on decades of our experience operating web apps in the cloud.",
-    "one_liner": "Production infrastructure on autopilot",
+    "long_description": "Modelence is a managed AWS cloud on autopilot. You deploy your existing app as it is from Claude Code, Cursor or Codex, and Modelence runs your backend, databases and scheduled jobs.\r\n\r\nBuilding an app now takes a weekend, but running it in production still takes a cloud engineer. Someone has to pick the region, scale to multiple instances, set up monitoring and get pinged when something breaks. Modelence does that work for you:\r\n- Runs web apps, APIs and background workers, in Node.js or any language with a Dockerfile\r\n- Manages MongoDB, Postgres and Redis, with backups\r\n- Restarts what crashes and adds capacity under load, then tells you what it did\r\n\r\nWe spent a decade at our previous startup (CodeSignal), building a $500M platform while scaling to millions of users and customers like Meta & Netflix. We're now putting that experience into Modelence, so developers can run reliable production apps without becoming cloud infrastructure experts.\r\n\r\nTo try it, tell your coding agent: \"Deploy using modelence.com/skill.md\"",
+    "one_liner": "Managed AWS cloud on autopilot",
     "team_size": 3,
     "industry": "B2B",
     "subindustry": "B2B -> Infrastructure",
     "launched_at": 1752778004,
     "tags": [
       "Developer Tools",
-      "Open Source",
+      "Cloud Computing",
       "Infrastructure"
     ],
     "tags_highlighted": [],
@@ -5009,10 +5009,10 @@
     "former_names": [],
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/7d6cf9656ff81c358bc8acc1f8b0221e2f963a06.png",
     "website": "https://metorial.com",
-    "all_locations": "Vienna, Vienna, Austria; Remote",
-    "long_description": "Metorial is the MCP gateway and AI control plane for AI enablement, built on the Model Context Protocol (MCP). Your team logs in once with SSO and gets the MCP servers and Claude Skills their role allows, in whatever AI client they use. Every tool call goes into audit logs. LLM token usage and AI costs are tracked per user and team.\n\nCompanies use it to:\n- Roll out Claude or Cursor across the whole company\n- Share Skills between engineers and non-technical teams\n- Give internal agents scoped permissions\n- Find and block shadow AI\n- Handle AI governance and MCP security, and pass customer security reviews\n\nTeams building agents into their own product get the same platform: 1,000+ integrations for AI agents, per-user OAuth and managed MCP hosting, all through one SDK. It's an alternative to Composio.\n\n3.8k GitHub stars, and our MCP registry is open. SOC 2, GDPR, BAAs and on-prem available. Used by Tractive (at Bending Spoons), Super.com, Moonfire and Crunched.",
+    "all_locations": "San Francisco, CA, USA; Remote",
+    "long_description": "Metorial is the MCP gateway and AI control plane for AI enablement, built on the Model Context Protocol (MCP). Your team logs in once with SSO and gets the MCP servers and Claude Skills their role allows, in whatever AI client they use. Every tool call goes into audit logs. LLM token usage and AI costs are tracked per user and team.\r\n\r\nCompanies use it to:\r\n- Roll out Claude or Cursor across the whole company\r\n- Share Skills between engineers and non-technical teams\r\n- Give internal agents scoped permissions\r\n- Find and block shadow AI\r\n- Handle AI governance and MCP security, and pass customer security reviews\r\n\r\nTeams building agents into their own product get the same platform: 1,000+ integrations for AI agents, per-user OAuth and managed MCP hosting, all through one SDK. It's an alternative to Composio.\r\n\r\n3.8k GitHub stars, and our MCP registry is open. SOC 2, GDPR, BAAs and on-prem available. Used by Tractive (at Bending Spoons), Super.com, Moonfire and Crunched.",
     "one_liner": "MCP gateway and AI control plane: MCP servers, Claude Skills and AI…",
-    "team_size": 4,
+    "team_size": 8,
     "industry": "B2B",
     "subindustry": "B2B",
     "launched_at": 1759440132,
@@ -5032,8 +5032,8 @@
       "B2B"
     ],
     "regions": [
-      "Austria",
-      "Europe",
+      "United States of America",
+      "America / Canada",
       "Remote",
       "Fully Remote"
     ],
@@ -6217,8 +6217,8 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/0e1df31713b27449562aa73fde14116ccbd97cd2.png",
     "website": "https://www.shielded.com/",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "Shielded connects companies’ internal and external data to map market shifts, tariffs, and disruptions directly to suppliers, products, and margins. We turn those impacts into real-time decisions that grow and protect the business. ",
-    "one_liner": "We help Fortune 500 companies hedge their supply chain risk",
+    "long_description": "Shielded brings market data, research, and your exposures into one connected platform, enabling systematically optimized hedging and buying decisions within your mandate. \r\n\r\nWe help treasury and procurement teams secure certainty for the lowest cost, so they can manage an increasingly volatile world with confidence. ",
+    "one_liner": "Buy and hedge with confidence",
     "team_size": 3,
     "industry": "B2B",
     "subindustry": "B2B -> Finance and Accounting",
@@ -6653,7 +6653,7 @@
     "former_names": [],
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/44fee5cae005d704af84e7ed5ed7418d4ca0580c.png",
     "website": "https://decawork.ai/",
-    "all_locations": "San Francisco, CA, USA",
+    "all_locations": "Bengaluru, KA, India",
     "long_description": "An agent’s access should depend on the task it is doing. The same action can be appropriate for one task and wrong for another. Access decisions need to adapt in real time as the agent works, but companies can’t turn every business judgment into a fixed rules or have people manually approve every step.\r\n\r\nWe train small, company-specific models that approve AI actions in real time. They consider the company’s policies and interests, the agent’s current task, and its past actions to decide whether each proposed action should be allowed. Access is specific to the task at hand and reassessed as the agent works.\r\n\r\nCompanies will rent intelligence from AI labs or run open-source models to power their agents. They’ll own the models that keep their entire AI workforce acting in their interests. Decawork is building those models.",
     "one_liner": "Training company-specific models that approve AI actions.",
     "team_size": 2,
@@ -6677,8 +6677,8 @@
       "Infrastructure"
     ],
     "regions": [
-      "United States of America",
-      "America / Canada"
+      "India",
+      "South Asia"
     ],
     "stage": "Early",
     "partners": "Brad",

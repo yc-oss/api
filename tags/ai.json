@@ -3557,7 +3557,7 @@
       "United States of America",
       "America / Canada"
     ],
-    "stage": "Early",
+    "stage": "Growth",
     "partners": "Unspecified",
     "app_video_public": false,
     "demo_day_video_public": false,
@@ -15816,7 +15816,7 @@
     ],
     "tags_highlighted": [],
     "top_company": false,
-    "isHiring": false,
+    "isHiring": true,
     "nonprofit": false,
     "batch": "Summer 2021",
     "status": "Active",
@@ -17932,6 +17932,7 @@
     "regions": [
       "United States of America",
       "Canada",
+      "America / Canada",
       "America / Canada",
       "Remote",
       "Partly Remote"
@@ -20581,7 +20582,7 @@
     ],
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/03071ce3a07e973ab68f83899cdb6582b849d58e.png",
     "website": "https://www.refinetrain.ai/",
-    "all_locations": "San Francisco, CA, USA; Remote",
+    "all_locations": "Singapore, Singapore; Remote",
     "long_description": "We rewrite and optimise your internal documentation for AI, giving it deep enterprise context. This unlocks substantially better LLM results across all AI workflows.\r\n\r\nPROBLEM:\r\n--------------\r\n• AI teams struggle with LLM accuracy building AI workflows and agents because of messy, conflicting, fragmented internal knowledge.\r\n• Internal knowledge conflicts, uses undefined jargon and rely on unstated company assumptions & context.\r\n• LLMs are like Day 0 fresh hires – they can’t understand this documentation properly without someone explaining context to them.\r\n• Furthermore, vector search suffers from poorer retrieval accuracy when company context and terms are not present in a knowledge article\r\n\r\nWHAT WE DO\r\n-------------------\r\n• Clean & De-Conflict: Our AI agents read every doc, resolve contradictions, and builds content relationships.\r\n\r\n• Context Distillation: Our AI agents read & compare related docs, distills context and rewrites an LLM-optimised version of your internal documentation. Optional human-approval ensures 100% confidence in the output.\r\n\r\nTHE OUTCOME\r\n----------------------\r\n• Agents and chatbots that actually understand your enterprise context.\r\n• Retrieval that delivers precise, policy-aligned answers on the first try.\r\n• A living knowledge base that stays synchronized with every new doc revision.\r\n",
     "one_liner": "AI agents rewriting & optimising your internal documentation for LLMs",
     "team_size": 4,
@@ -20603,8 +20604,8 @@
       "Engineering, Product and Design"
     ],
     "regions": [
-      "United States of America",
-      "America / Canada",
+      "Singapore",
+      "Southeast Asia",
       "Remote",
       "Fully Remote"
     ],
@@ -29232,8 +29233,8 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/dc5c128914787f1ad09c34983b9c40c1200da598.png",
     "website": "https://dream3d.com",
     "all_locations": "New York City, NY, USA",
-    "long_description": "Dream3D is an AI research lab that builds tools to help humanity predict the future.",
-    "one_liner": "We build tools to help humanity predict the future.",
+    "long_description": "Dream3D is an AI research lab that builds models to predict the future.",
+    "one_liner": "We build models to predict the future.",
     "team_size": 3,
     "industry": "B2B",
     "subindustry": "B2B -> Engineering, Product and Design",
@@ -33113,7 +33114,7 @@
       "Remote",
       "Partly Remote"
     ],
-    "stage": "Early",
+    "stage": "Growth",
     "partners": "Nicolas",
     "app_video_public": false,
     "demo_day_video_public": false,
@@ -34383,7 +34384,7 @@
       "Remote",
       "Partly Remote"
     ],
-    "stage": "Early",
+    "stage": "Growth",
     "partners": "Ankit",
     "app_video_public": false,
     "demo_day_video_public": false,
@@ -35241,7 +35242,7 @@
     ],
     "tags_highlighted": [],
     "top_company": false,
-    "isHiring": true,
+    "isHiring": false,
     "nonprofit": false,
     "batch": "Summer 2023",
     "status": "Active",
@@ -50669,7 +50670,7 @@
       "Crypto / Web3"
     ],
     "top_company": false,
-    "isHiring": true,
+    "isHiring": false,
     "nonprofit": false,
     "batch": "Summer 2024",
     "status": "Active",
@@ -62716,7 +62717,7 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/d73d3d68555ca97a0b7fa88945cb6c577d872c4c.png",
     "website": "https://www.wafer.ai",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "Wafer builds AI agents that work as autonomous performance engineers, optimizing GPU kernels for AI inference. \r\n\r\nOur product is serverless and dedicated inference for the world’s fastest open source LLMs, achieved by Wafer's autonomous performance engineers. ",
+    "long_description": "Wafer builds AI agents that work as autonomous performance engineers, optimizing GPU kernels for AI inference. \n\nOur product is a serverless inference API for open models, billed per token, with Reserved Throughput: capacity committed in tokens per minute.",
     "one_liner": "AI that makes AI fast",
     "team_size": 21,
     "industry": "B2B",
@@ -64276,7 +64277,7 @@
     ],
     "tags_highlighted": [],
     "top_company": false,
-    "isHiring": true,
+    "isHiring": false,
     "nonprofit": false,
     "batch": "Summer 2025",
     "status": "Active",
@@ -68525,10 +68526,10 @@
     "former_names": [],
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/7d6cf9656ff81c358bc8acc1f8b0221e2f963a06.png",
     "website": "https://metorial.com",
-    "all_locations": "Vienna, Vienna, Austria; Remote",
-    "long_description": "Metorial is the MCP gateway and AI control plane for AI enablement, built on the Model Context Protocol (MCP). Your team logs in once with SSO and gets the MCP servers and Claude Skills their role allows, in whatever AI client they use. Every tool call goes into audit logs. LLM token usage and AI costs are tracked per user and team.\n\nCompanies use it to:\n- Roll out Claude or Cursor across the whole company\n- Share Skills between engineers and non-technical teams\n- Give internal agents scoped permissions\n- Find and block shadow AI\n- Handle AI governance and MCP security, and pass customer security reviews\n\nTeams building agents into their own product get the same platform: 1,000+ integrations for AI agents, per-user OAuth and managed MCP hosting, all through one SDK. It's an alternative to Composio.\n\n3.8k GitHub stars, and our MCP registry is open. SOC 2, GDPR, BAAs and on-prem available. Used by Tractive (at Bending Spoons), Super.com, Moonfire and Crunched.",
+    "all_locations": "San Francisco, CA, USA; Remote",
+    "long_description": "Metorial is the MCP gateway and AI control plane for AI enablement, built on the Model Context Protocol (MCP). Your team logs in once with SSO and gets the MCP servers and Claude Skills their role allows, in whatever AI client they use. Every tool call goes into audit logs. LLM token usage and AI costs are tracked per user and team.\r\n\r\nCompanies use it to:\r\n- Roll out Claude or Cursor across the whole company\r\n- Share Skills between engineers and non-technical teams\r\n- Give internal agents scoped permissions\r\n- Find and block shadow AI\r\n- Handle AI governance and MCP security, and pass customer security reviews\r\n\r\nTeams building agents into their own product get the same platform: 1,000+ integrations for AI agents, per-user OAuth and managed MCP hosting, all through one SDK. It's an alternative to Composio.\r\n\r\n3.8k GitHub stars, and our MCP registry is open. SOC 2, GDPR, BAAs and on-prem available. Used by Tractive (at Bending Spoons), Super.com, Moonfire and Crunched.",
     "one_liner": "MCP gateway and AI control plane: MCP servers, Claude Skills and AI…",
-    "team_size": 4,
+    "team_size": 8,
     "industry": "B2B",
     "subindustry": "B2B",
     "launched_at": 1759440132,
@@ -68548,8 +68549,8 @@
       "B2B"
     ],
     "regions": [
-      "Austria",
-      "Europe",
+      "United States of America",
+      "America / Canada",
       "Remote",
       "Fully Remote"
     ],
@@ -70180,7 +70181,7 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/74c9b33dec39ae88db50c30496502959820c2018.png",
     "website": "https://21st.dev",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "21st.dev is the largest React component registry for AI applications, used by 5M developers \r\nWe provide the building blocks to create agent-powered apps: UI components",
+    "long_description": "21st is a home for your taste. Get inspired by 13,000+ app screens, landing pages and launch videos, save what you love and say why, and your coding agent reads it before it designs. Compare directions on a free canvas and catch what's off before you ship. Works in Claude Code, Codex, Cursor and VS Code.",
     "one_liner": "Inspiration layer for software.",
     "team_size": 4,
     "industry": "B2B",
@@ -73055,6 +73056,51 @@
     "api": "https://yc-oss.github.io/api/batches/spring-2026/chert.json"
   },
   {
+    "id": 31373,
+    "name": "Atrisa",
+    "slug": "atrisa",
+    "former_names": [
+      "RefortifAI",
+      "Refortifai",
+      "Atrisa (formerly Refortifai)"
+    ],
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/4617548496dbefec602196f4a8fd1a7cc44bc632.png",
+    "website": "https://atrisa.ai",
+    "all_locations": "San Francisco, CA, USA",
+    "long_description": "AI Agents to build, debug and automate analog circuit design",
+    "one_liner": "AI Agents for Analog Circuit Design",
+    "team_size": 3,
+    "industry": "B2B",
+    "subindustry": "B2B -> Engineering, Product and Design",
+    "launched_at": 1774743443,
+    "tags": [
+      "Semiconductors",
+      "AI"
+    ],
+    "tags_highlighted": [],
+    "top_company": false,
+    "isHiring": true,
+    "nonprofit": false,
+    "batch": "Spring 2026",
+    "status": "Active",
+    "industries": [
+      "B2B",
+      "Engineering, Product and Design"
+    ],
+    "regions": [
+      "United States of America",
+      "America / Canada"
+    ],
+    "stage": "Early",
+    "partners": "Nicolas",
+    "app_video_public": false,
+    "demo_day_video_public": false,
+    "app_answers": null,
+    "question_answers": false,
+    "url": "https://www.ycombinator.com/companies/atrisa",
+    "api": "https://yc-oss.github.io/api/batches/spring-2026/atrisa.json"
+  },
+  {
     "id": 31375,
     "name": "Hub Labs",
     "slug": "hub-labs",
@@ -73345,7 +73391,7 @@
     "former_names": [],
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/53aa0a91ae4d729ccd50ea3870fa7f1887a5c006.png",
     "website": "https://userlens.io",
-    "all_locations": "San Francisco, CA, USA",
+    "all_locations": "Helsinki, Finland",
     "long_description": "Companies today are growing faster than ever with smaller teams. The best AI-native companies don’t just need more users - they need more of their users becoming power users. Userlens makes it possible for lean teams to drive product adoption proactively, at scale.\r\n\r\nUserlens is building the AI product adoption expert. Our goal is to help every user at every company get more value from the product they already use.\r\n\r\nMost teams still rely on onboarding flows, lifecycle emails, support docs, and reactive CSM outreach. Userlens breaks that ceiling. Lumi watches how users actually use your product, spots when they’re ready for the next feature, workflow, or habit, and nudges them at exactly the right moment.",
     "one_liner": "Let agents talk to your customers",
     "team_size": 4,
@@ -73369,8 +73415,8 @@
       "Productivity"
     ],
     "regions": [
-      "United States of America",
-      "America / Canada"
+      "Finland",
+      "Europe"
     ],
     "stage": "Early",
     "partners": "Andrew",
@@ -75675,11 +75721,11 @@
     "name": "Zomma",
     "slug": "zomma",
     "former_names": [],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/019855257e473ab4938156b12e16e4a3214a2f51.png",
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/7865e33f564474b8e7bbaec1116df389bad125ac.png",
     "website": "https://zommalabs.com",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "Zomma (zommalabs.com) implements backtested computer-use AI agents for financial services and regulated industries. Each agent operates directly inside your existing software with no API integration, proves accuracy and P&L impact on your past cases before go-live, and runs supervised in production.\r\n\r\nBuilt for critical work where mistakes or delays directly hit revenue and margin, from back-office billing and rate-break recovery to stalled account conversion and fee or claims leakage. Our forward-deployed engineers embed with your team to learn how the work is actually done, then take agents live in weeks and keep improving them in production, so your operations become AI-native without risking daily work. Our computer-use system scores 92% on OSWorld, a standard benchmark for computer-use agents. Deployed with automatic PII redaction, zero data retention, and no training on your data.",
-    "one_liner": "Backtested AI Agents for Financial Services",
+    "long_description": "Zomma (zommalabs.com) is verified computer use for enterprise software without usable APIs. Connect it to Claude, ChatGPT, Codex, or internal agent platforms to operate desktop apps, ERPs, internal tools, and finance, insurance, payroll, procurement, and supplier portals using the screen, scripts, and connected apps.\r\n\r\n- Learn and evaluate: Test workflows in a safe evaluation environment before go-live and across model or UI changes.\r\n- Run and verify: Call as a tool, reuse working scripts, check results, require approvals, and replay every step including scripts.\r\n- Security: SOC 2 compliant, vaulted credentials, PII redaction, and cloud or VPC deployment (BYOK).\r\n\r\nEnterprise teams can start building with Zomma's verified computer use tool today with API and MCP. Backed by Y Combinator.",
+    "one_liner": "Verified computer use for AI agents",
     "team_size": 5,
     "industry": "B2B",
     "subindustry": "B2B",
@@ -75720,7 +75766,7 @@
     "former_names": [],
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/b14c16514ac7654483b96e54e1bf49a45714e8f6.png",
     "website": "https://www.rex.inc",
-    "all_locations": "San Francisco, CA, USA",
+    "all_locations": "London, England, United Kingdom",
     "long_description": "Rex is a managed AI service for AR and order-to-cash. AI agents and finance experts run the work that delays payment, from collections, portals, disputes and remittances to the shared AR inbox, so cash keeps moving.\r\n\r\nOrder to cash is a $60B outsourced function because the work is too messy for traditional automation. Every customer has different context, exceptions do not follow clean rules, and the next step is often buried in emails, portals, handoffs, or someone’s memory. Rex agents run continuously in the background and resolve work to SLA standards so cash keeps moving. We're live with pre-IPO tech companies, managing  >$500m in receivables from F100 companies, cutting manual follow-up cycles from weeks to hours.\r\n\r\nWe founded Rex after spending four years building Sequence, an a16z-backed finance ops platform, from zero to Series A — where we saw firsthand that at-scale, O2C still runs on manual labour.\r\n\r\nRex is the #1 winner of the Vercel AI Accelerator out of 2,500 teams, selected by Guillermo Rauch and leaders from OpenAI, Anthropic, Browserbase and more.",
     "one_liner": "AI operations partner for enterprise order-to-cash ",
     "team_size": 2,
@@ -75744,8 +75790,8 @@
       "Finance and Accounting"
     ],
     "regions": [
-      "United States of America",
-      "America / Canada"
+      "United Kingdom",
+      "Europe"
     ],
     "stage": "Early",
     "partners": "Vivian",
@@ -78106,7 +78152,7 @@
     "former_names": [],
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/d3d83aa2013bbe6b22b37f316b294d0c717eea35.png",
     "website": "https://fabraix.com",
-    "all_locations": "San Francisco, CA, USA",
+    "all_locations": "London, England, United Kingdom",
     "long_description": "Fabraix builds state-of-the-art AI red-teaming agents that continuously detect security vulnerabilities in customer-facing AI. Our product, Nyx, has already found vulnerabilities in agents at dozens of Fortune 500 companies. \r\n\r\nAI agents can change more often than teams can test them. A new model, prompt, tool, permission, or data source can change what an agent does, even when the application code stays the same. And AI is also increasing how much software companies produce and how often it changes. We built Nyx to automate the work required to red-team AI agents. It is multi modal by design and interacts with the target indirectly through controlled replicas of SaaS products and websites that we maintain, placing malicious payloads in webpages, documents, files, messages, and tool outputs to test how an agent behaves under different conditions.\r\n\r\nWe're also the team behind ACE (Adversarial Cost to Exploit), a benchmark that measures AI security in terms of how much it costs attackers to break an AI system; providing a game-theoretic framework to understand how motivated a rational attacker would be in exploiting the system.",
     "one_liner": "The world's frontier hacker of AI agents.",
     "team_size": 6,
@@ -78129,8 +78175,8 @@
       "Security"
     ],
     "regions": [
-      "United States of America",
-      "America / Canada"
+      "United Kingdom",
+      "Europe"
     ],
     "stage": "Early",
     "partners": "Jon",
@@ -79330,7 +79376,7 @@
     "former_names": [],
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/44fee5cae005d704af84e7ed5ed7418d4ca0580c.png",
     "website": "https://decawork.ai/",
-    "all_locations": "San Francisco, CA, USA",
+    "all_locations": "Bengaluru, KA, India",
     "long_description": "An agent’s access should depend on the task it is doing. The same action can be appropriate for one task and wrong for another. Access decisions need to adapt in real time as the agent works, but companies can’t turn every business judgment into a fixed rules or have people manually approve every step.\r\n\r\nWe train small, company-specific models that approve AI actions in real time. They consider the company’s policies and interests, the agent’s current task, and its past actions to decide whether each proposed action should be allowed. Access is specific to the task at hand and reassessed as the agent works.\r\n\r\nCompanies will rent intelligence from AI labs or run open-source models to power their agents. They’ll own the models that keep their entire AI workforce acting in their interests. Decawork is building those models.",
     "one_liner": "Training company-specific models that approve AI actions.",
     "team_size": 2,
@@ -79354,8 +79400,8 @@
       "Infrastructure"
     ],
     "regions": [
-      "United States of America",
-      "America / Canada"
+      "India",
+      "South Asia"
     ],
     "stage": "Early",
     "partners": "Brad",
@@ -80645,15 +80691,17 @@
   },
   {
     "id": 33606,
-    "name": "Billow AI Labs",
-    "slug": "billow-ai-labs",
-    "former_names": [],
+    "name": "Billow",
+    "slug": "billow",
+    "former_names": [
+      "Billow AI Labs"
+    ],
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/2c42b391e7d2cf9beb71d20f5ce1ed2b4e77e77d.png",
     "website": "https://thebillow.ai/",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "Billow handles the work of Accounting and FP&A FTEs keeping teams compliant and audit-ready. We work within existing stacks (NetSuite, Coupa, and 80+ other systems) and complex spreadsheets, chasing down information and coordinating approvals across stakeholders. \r\n\r\nBuilt by repeat founders; Joan built and exited an accounting/ERP platform (45,000 businesses in 4 years) and Phil built Bloomberg's financial “brain” data infrastructure, and as CTO of a trading platform ($1B in volume). Advisors include CFOs, controllers, auditors from publicly-traded biopharma, and a Big-4 Accounting firm. ",
+    "long_description": "Billow handles your end-to-end accounting and taxes so you don't have to.\r\n\r\nSince YC, we've handled over $3B in books from pre-seed to public companies.\r\n\r\nBuilt by repeat founders: Joan built and exited an accounting/ERP platform (45,000 businesses in 4 years) backed by Stripe, Instacart, Meta, Google execs, and Phil built Bloomberg's financial \"brain\" data infrastructure and was CTO of a trading platform ($1B in volume).\r\n\r\nAdvisors include CFOs, controllers, auditors, and ex-Big 4 accounting firm operators.",
     "one_liner": "AI-native Accounting Firm that's killing Deloitte",
-    "team_size": 0,
+    "team_size": 5,
     "industry": "B2B",
     "subindustry": "B2B -> Finance and Accounting",
     "launched_at": 1784327267,
@@ -80683,8 +80731,8 @@
     "demo_day_video_public": false,
     "app_answers": null,
     "question_answers": false,
-    "url": "https://www.ycombinator.com/companies/billow-ai-labs",
-    "api": "https://yc-oss.github.io/api/batches/summer-2026/billow-ai-labs.json"
+    "url": "https://www.ycombinator.com/companies/billow",
+    "api": "https://yc-oss.github.io/api/batches/summer-2026/billow.json"
   },
   {
     "id": 33639,
@@ -84445,7 +84493,7 @@
     "former_names": [],
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/bbcd76441dee2bdb14c3fd289a0e0506402935ad.png",
     "website": "https://constor.ai",
-    "all_locations": "",
+    "all_locations": "San Francisco, CA, USA",
     "long_description": "",
     "one_liner": "AI native OS for the construction industry",
     "team_size": 3,
@@ -84468,7 +84516,8 @@
       "Construction"
     ],
     "regions": [
-      "Unspecified"
+      "United States of America",
+      "America / Canada"
     ],
     "stage": "Early",
     "partners": "Christopher",
@@ -86902,7 +86951,7 @@
     ],
     "tags_highlighted": [],
     "top_company": false,
-    "isHiring": true,
+    "isHiring": false,
     "nonprofit": false,
     "batch": "Winter 2027",
     "status": "Active",

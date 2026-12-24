@@ -8726,7 +8726,7 @@
     ],
     "tags_highlighted": [],
     "top_company": false,
-    "isHiring": false,
+    "isHiring": true,
     "nonprofit": false,
     "batch": "Summer 2021",
     "status": "Active",
@@ -9520,6 +9520,7 @@
     "regions": [
       "United States of America",
       "Canada",
+      "America / Canada",
       "America / Canada",
       "Remote",
       "Partly Remote"
@@ -22443,15 +22444,15 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/caf676672b230c36291913a0a2ddce1bd212e7b0.png",
     "website": "https://modelence.com",
     "all_locations": "San Francisco, CA, USA; Remote",
-    "long_description": "You built your product in a weekend and deployed to Vercel, Supabase, Railway or AWS. Now you need to figure out how to pick the right region, scale to multiple instances, add monitoring and alerts, and who to ping when something breaks… and you don't have a cloud engineer.\r\n\r\nWe spent a decade at our previous startup (CodeSignal), building a $500M platform while scaling to millions of users and customers like Meta & Netflix. Now we're standardizing how web applications are operated in production, so developers can build reliable production apps without becoming cloud infrastructure experts.\r\n\r\nModelence is a production cloud that's designed for enterprise-grade apps, abstracting away the infrastructure layer:\r\n- Deployments & hosting\r\n- Background jobs and persistence\r\n- File storage, real-time data and networking\r\n- Monitoring and alerts\r\n\r\nPlatforms like Vercel and Supabase are easy to start with, but most companies that start getting real customers eventually need a persistent backend where processes can run beyond just a few minutes at a time, unlike pure serverless. And low-level cloud platforms like AWS are meant to be operated by cloud engineers and are too complicated for engineers who want to focus on product rather than infra. Modelence is your managed backend infrastructure, built on decades of our experience operating web apps in the cloud.",
-    "one_liner": "Production infrastructure on autopilot",
+    "long_description": "Modelence is a managed AWS cloud on autopilot. You deploy your existing app as it is from Claude Code, Cursor or Codex, and Modelence runs your backend, databases and scheduled jobs.\r\n\r\nBuilding an app now takes a weekend, but running it in production still takes a cloud engineer. Someone has to pick the region, scale to multiple instances, set up monitoring and get pinged when something breaks. Modelence does that work for you:\r\n- Runs web apps, APIs and background workers, in Node.js or any language with a Dockerfile\r\n- Manages MongoDB, Postgres and Redis, with backups\r\n- Restarts what crashes and adds capacity under load, then tells you what it did\r\n\r\nWe spent a decade at our previous startup (CodeSignal), building a $500M platform while scaling to millions of users and customers like Meta & Netflix. We're now putting that experience into Modelence, so developers can run reliable production apps without becoming cloud infrastructure experts.\r\n\r\nTo try it, tell your coding agent: \"Deploy using modelence.com/skill.md\"",
+    "one_liner": "Managed AWS cloud on autopilot",
     "team_size": 3,
     "industry": "B2B",
     "subindustry": "B2B -> Infrastructure",
     "launched_at": 1752778004,
     "tags": [
       "Developer Tools",
-      "Open Source",
+      "Cloud Computing",
       "Infrastructure"
     ],
     "tags_highlighted": [],
