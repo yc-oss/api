@@ -893,14 +893,16 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/c9fbf6b23216653c383d7f0caea2def1b673a3a5.png",
     "website": "https://www.controlseat.com",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "Control Seat builds the hardware and software that helps industrial teams see, understand, and run their operations.\r\n\r\nOur platform creates one clear source of truth across the plant. It connects the systems teams already use, brings control, monitoring, history, and machine health together, and adds an intelligence layer that continuously watches for meaningful changes. Teams can understand what happened, catch problems earlier, and act before they become downtime.\r\n\r\nThe result is fewer surprises, faster decisions, and less time spent piecing together information across disconnected tools.\r\n\r\nWe work with manufacturers, utilities, energy companies, and other industrial operators modernizing existing facilities or building new ones.",
-    "one_liner": "AI that runs factories. ",
+    "long_description": "Control Seat helps maintenance teams at factories and utilities spot early signs of equipment failure and plan repairs before a breakdown.\r\n\r\nWe analyze data your plant already collects from PLCs, SCADA systems, and historians. For machines that need more coverage, our wireless sensors measure vibration, ultrasound, and temperature. You can use either source on its own or combine them.\r\n\r\nFor example, a pump might vibrate more because it’s working harder or because a bearing is wearing out. Our AI compares vibration with operating conditions like speed and flow to help tell the difference. Each alert shows the readings behind it, the likely cause, and what to inspect next.",
+    "one_liner": "Predictive maintenance on your plant data and sensors.",
     "team_size": 2,
     "industry": "Industrials",
     "subindustry": "Industrials",
     "launched_at": 1777448165,
     "tags": [
-      "Workflow Automation",
+      "Machine Learning",
+      "IoT",
+      "Manufacturing",
       "Monitoring",
       "Industrial"
     ],
@@ -6036,7 +6038,7 @@
     "former_names": [],
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/d3d83aa2013bbe6b22b37f316b294d0c717eea35.png",
     "website": "https://fabraix.com",
-    "all_locations": "London, England, United Kingdom",
+    "all_locations": "San Francisco, CA, USA",
     "long_description": "Fabraix builds state-of-the-art AI red-teaming agents that continuously detect security vulnerabilities in customer-facing AI. Our product, Nyx, has already found vulnerabilities in agents at dozens of Fortune 500 companies. \r\n\r\nAI agents can change more often than teams can test them. A new model, prompt, tool, permission, or data source can change what an agent does, even when the application code stays the same. And AI is also increasing how much software companies produce and how often it changes. We built Nyx to automate the work required to red-team AI agents. It is multi modal by design and interacts with the target indirectly through controlled replicas of SaaS products and websites that we maintain, placing malicious payloads in webpages, documents, files, messages, and tool outputs to test how an agent behaves under different conditions.\r\n\r\nWe're also the team behind ACE (Adversarial Cost to Exploit), a benchmark that measures AI security in terms of how much it costs attackers to break an AI system; providing a game-theoretic framework to understand how motivated a rational attacker would be in exploiting the system.",
     "one_liner": "The world's frontier hacker of AI agents.",
     "team_size": 6,
@@ -6059,8 +6061,8 @@
       "Security"
     ],
     "regions": [
-      "United Kingdom",
-      "Europe"
+      "United States of America",
+      "America / Canada"
     ],
     "stage": "Early",
     "partners": "Jon",
@@ -6949,21 +6951,22 @@
   },
   {
     "id": 32948,
-    "name": "Waybill",
-    "slug": "waybill",
-    "former_names": [],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/b91adedb53afabc881281324143485f1dc3c6674.png",
-    "website": "https://www.waybill.to/",
+    "name": "Kaju",
+    "slug": "kaju",
+    "former_names": [
+      "Waybill"
+    ],
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/fa8f73deff6e705a091b567ff0b3f2e78f1ce736.png",
+    "website": "https://hellokaju.com/",
     "all_locations": "Bengaluru, KA, India",
-    "long_description": "Hardware teams burn weeks on procurement. An engineer needs a part. Someone emails five distributors, chases quotes, gets an approval, wires the money, tracks a shipment across three carriers, clears customs, and then nobody knows where the box is or what's actually on the shelf.\r\n\r\nWaybill runs that entire loop. Send us a part, a spec, or a BOM. We source it, pull quotes, route approvals, pay the supplier, handle freight and customs, track it to your dock, and keep your stock count updated. \r\n\r\nTake your supply chain for granted.\r\n\r\nBuilt by a team that's seen it at LAT Aerospace and WareIQ (YC S20).",
-    "one_liner": "Agentic procurement & inventory for deep tech teams.",
+    "long_description": "Kaju is your proactive personal assistant, beautifully built for India.\r\nHe keeps track of what matters and helps you take the next step, before you have to ask.\r\n\r\nWe’re building Kaju around the apps, services and everyday habits that make life here work. Whether it’s finding the cheapest ride to work, getting groceries for a recipe, filling a prescription, sorting out an errand, planning a party, heading out, remembering a work follow-up, booking trips or paying bills, Kaju helps with all of this and so much more.\r\n\r\nAnd when it’s time to pay, it’s all on UPI. No sharing card OTPs with an AI agent.\r\n\r\nA little less to manage. A little more time for you.",
+    "one_liner": "A proactive personal companion built for India.",
     "team_size": 3,
-    "industry": "B2B",
-    "subindustry": "B2B -> Supply Chain and Logistics",
+    "industry": "Consumer",
+    "subindustry": "Consumer",
     "launched_at": 1786690936,
     "tags": [
-      "Logistics",
-      "Procurement",
+      "Consumer",
       "AI"
     ],
     "tags_highlighted": [],
@@ -6973,8 +6976,7 @@
     "batch": "Summer 2026",
     "status": "Active",
     "industries": [
-      "B2B",
-      "Supply Chain and Logistics"
+      "Consumer"
     ],
     "regions": [
       "India",
@@ -6986,8 +6988,8 @@
     "demo_day_video_public": false,
     "app_answers": null,
     "question_answers": false,
-    "url": "https://www.ycombinator.com/companies/waybill",
-    "api": "https://yc-oss.github.io/api/batches/summer-2026/waybill.json"
+    "url": "https://www.ycombinator.com/companies/kaju",
+    "api": "https://yc-oss.github.io/api/batches/summer-2026/kaju.json"
   },
   {
     "id": 32979,
@@ -7304,7 +7306,7 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/450cf955a0b5a1e301afe718484dd30ffb22fb67.png",
     "website": "https://provenmetal.com",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "ProvenMetal manufactures the fastest circuit boards in the United States.\r\n\r\nDomestic circuit board manufacturing is slow and expensive, and while reshoring is happening, the supply chain isn't there yet.\r\n\r\nWe automate the bottlenecks - part procurement, DFM review, and assembly - delivering circuit boards in days instead of weeks.\r\n",
+    "long_description": "ProvenMetal designs, manufactures, and assembles circuit boards, using physical AI to redefine design and manufacturing processes.",
     "one_liner": "AI-native electronics manufacturing for the American industrial base",
     "team_size": 4,
     "industry": "Industrials",
@@ -9310,10 +9312,10 @@
     "former_names": [],
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/fbf386dc8fa91340ed1cce1b80613f66e88ee12d.png",
     "website": "https://salemroboticsinc.com",
-    "all_locations": "San Francisco, CA, USA",
+    "all_locations": "Austin, TX, USA",
     "long_description": "Our software turns any robot we deploy into an everyday independent worker at your facility. They are able to walk sites, handle instruments, overcome obstacles, collect measurements, and generate auditable compliance records, replacing hours of mandatory manual surveys and inspections. Built by Los Alamos robotics veterans and deterministic-manipulation researchers, we started in nuclear and are already expanding to other hazardous industries.",
     "one_liner": "Deploying robots to replace workers in hazardous spaces",
-    "team_size": 2,
+    "team_size": 6,
     "industry": "Industrials",
     "subindustry": "Industrials -> Manufacturing and Robotics",
     "launched_at": 1783052221,
