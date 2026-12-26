@@ -1,109 +1,54 @@
-# YC company changes for 2026-12-25
+# YC company changes for 2026-12-26
 
 - Previous total: 6425
 - Current total: 6425
 - Added: 0
 - Removed: 0
-- Updated: 20
+- Updated: 8
 
 ## Updated companies
 
-### [Sleep Reset](https://www.ycombinator.com/companies/sleep-reset)
+### [Yezza](https://www.ycombinator.com/companies/yezza)
 
-- `stage`: Early → Growth
+- `all_locations`: Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia → Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia; Remote
+- `long_description`: Yezza makes it easy for small businesses in SE Asia to create storefronts on WhatsApp. Our MRR is $40K with $3M monthly GMV, from 1500 orders every day. We a... → Yezza is clinic management software that lets every clinic build its own features, dashboards, and workflow tools by talking to AI. It runs core operations f...
+- `one_liner`: Storefronts on WhatsApp in Southeast Asia → AI-customizable software for clinics.
+- `regions`: ["Malaysia","Southeast Asia","Remote","Partly Remote"] → ["Malaysia","Southeast Asia","Remote","Fully Remote"]
+- `tags`: ["SaaS","B2B","E-commerce"] → ["SaaS","Health Tech","B2B","AI"]
 
-### [CocuSocial](https://www.ycombinator.com/companies/cocusocial)
+### [Pair AI](https://www.ycombinator.com/companies/pair-ai)
 
-- `regions`: ["Canada","United States of America","America / Canada","America / Canada","Remote","Fully Remote"] → ["Canada","United States of America","America / Canada","Remote","Fully Remote"]
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/f8a08dbc0e0067d1983b3b85b2e3893f29d7f41f.png → https://bookface-images.s3.amazonaws.com/small_logos/ba5818716cbba184a25a51c21761c08f49ba60b6.png
 
-### [Beanstalk](https://www.ycombinator.com/companies/beanstalk)
-
-- `stage`: Early → Growth
-
-### [LiveFlow](https://www.ycombinator.com/companies/liveflow)
+### [Corgea](https://www.ycombinator.com/companies/corgea)
 
 - `isHiring`: true → false
-- `long_description`: LiveFlow is the unified AI-ERP & FP&A platform. We're on a mission to transform the $200B+ accounting & finance industry by replacing the fragmented, legacy ... → LiveFlow is the agentic accounting and FP&A platform for QuickBooks. Accounting firms and finance teams use LiveFlow for live financial reporting and multi-e...
-- `one_liner`: The Unified AI-ERP & FP&A Platform → The agentic accounting & FP&A platform for QuickBooks
+- `long_description`: Corgea is an autonomous application security platform that finds and validates vulnerabilities, then generates safe code fixes developers can apply in their ... → Corgea is an AI-native application security platform. It finds exploitable risk in code, dependencies, containers, and infrastructure, including the business...
+- `one_liner`: Corgea finds, and fixes insecure code and packages autonomously. → Finds, validates, and fixes vulnerabilities in code and packages
 
-### [HitPay](https://www.ycombinator.com/companies/hitpay)
+### [ProcIndex](https://www.ycombinator.com/companies/procindex)
+
+- `team_size`: 5 → 7
+
+### [Kita](https://www.ycombinator.com/companies/kita)
 
 - `isHiring`: false → true
 
-### [Sully](https://www.ycombinator.com/companies/sully)
+### [CodeWisp](https://www.ycombinator.com/companies/codewisp)
 
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/9050d789232441d310c7b2bc53166a978e1f735d.png → https://bookface-images.s3.amazonaws.com/small_logos/8c48d0b3ae6aa71bfc52b9c77ec8b9554b735c85.png
+- `all_locations`: San Francisco, CA, USA → San Francisco, CA, USA; Remote
+- `long_description`: CodeWisp lets anyone build and publish web games using plain-English prompts. Traditional game development requires learning complex engines, managing assets... → CodeWisp makes Petlings: Merge & Battle, a free pet merge game for iPhone, iPad and Android: https://playpetlings.com/
+- `one_liner`: Anyone can create real games with AI → Building hit mobile games.
+- `regions`: ["United States of America","America / Canada","Remote","Partly Remote"] → ["United States of America","America / Canada","Remote","Fully Remote"]
+- `tags`: [] → ["Consumer","Gaming","AI"]
+- `website`: https://codewisp.ai/ → https://playpetlings.com
 
-### [AstroForge](https://www.ycombinator.com/companies/astroforge)
+### [Sila](https://www.ycombinator.com/companies/sila)
 
-- `stage`: Early → Growth
+- `long_description`: Sila is the AI deployment company that puts agents to work across your entire business with Soah, a shared company workspace where your teams and agents work... → Sila is an AI deployment firm that partners with companies to make them AI-native across every team for outcomes through Soah, a company-wide agent workspace...
 
-### [SyntheticFi](https://www.ycombinator.com/companies/syntheticfi)
+### [Veeza AI](https://www.ycombinator.com/companies/veeza-ai)
 
-- `tags`: [] → ["Fintech","Finance","B2B","Lending","Trading"]
-
-### [Octolane AI](https://www.ycombinator.com/companies/octolane-ai)
-
-- `isHiring`: false → true
-
-### [Weel](https://www.ycombinator.com/companies/weel)
-
-- `one_liner`: GPS & dashcam smartphone app → AI-powered experts for SMBs, from advice to implementation
-
-### [Cifrato](https://www.ycombinator.com/companies/cifrato)
-
-- `website`: https://cifrato.ai → https://cifrato.co
-
-### [Text.ai](https://www.ycombinator.com/companies/text-ai)
-
-- `isHiring`: true → false
-
-### [Lexi](https://www.ycombinator.com/companies/lexi)
-
-- `long_description`: Lexi is an AI operating system for legal teams, law firms, and in-house counsel. It brings legal research, drafting, document review, contract redlining, cas... → Lexi (getlexi.io), legal AI by Lexi Pte. Ltd. Lexi is an AI operating system for legal teams, law firms, and in-house counsel. It brings legal research, draf...
-
-### [Control Seat](https://www.ycombinator.com/companies/control-seat)
-
-- `long_description`: Control Seat builds the hardware and software that helps industrial teams see, understand, and run their operations. Our platform creates one clear source of... → Control Seat helps maintenance teams at factories and utilities spot early signs of equipment failure and plan repairs before a breakdown. We analyze data yo...
-- `one_liner`: AI that runs factories. → Predictive maintenance on your plant data and sensors.
-- `tags`: ["Workflow Automation","Monitoring","Industrial"] → ["Machine Learning","IoT","Manufacturing","Monitoring","Industrial"]
-
-### [tday.com](https://www.ycombinator.com/companies/tdaycom)
-
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/7cedcfe6a24941e04021eee964d4a929a20752da.png → https://bookface-images.s3.amazonaws.com/small_logos/124fbe0bdb27520033252a99ae29e49ab9910571.png
-
-### [Probe](https://www.ycombinator.com/companies/probe)
-
-- `one_liner`: The Agent-Native Research Stack → The Research Platform for the Agentic Era
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/780b6c60b90925a2f3c887e2f124b2d6b927573b.png → https://bookface-images.s3.amazonaws.com/small_logos/a2efecfb1de0f041a755f6fc9dd2c6c5296607d5.png
-
-### [Fabraix](https://www.ycombinator.com/companies/fabraix)
-
-- `all_locations`: London, England, United Kingdom → San Francisco, CA, USA
-- `regions`: ["United Kingdom","Europe"] → ["United States of America","America / Canada"]
-
-### [Kaju](https://www.ycombinator.com/companies/kaju)
-
-- `api`: https://yc-oss.github.io/api/batches/summer-2026/waybill.json → https://yc-oss.github.io/api/batches/summer-2026/kaju.json
-- `former_names`: [] → ["Waybill"]
-- `industries`: ["B2B","Supply Chain and Logistics"] → ["Consumer"]
-- `industry`: B2B → Consumer
-- `long_description`: Hardware teams burn weeks on procurement. An engineer needs a part. Someone emails five distributors, chases quotes, gets an approval, wires the money, track... → Kaju is your proactive personal assistant, beautifully built for India. He keeps track of what matters and helps you take the next step, before you have to a...
-- `name`: Waybill → Kaju
-- `one_liner`: Agentic procurement & inventory for deep tech teams. → A proactive personal companion built for India.
-- `slug`: waybill → kaju
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/b91adedb53afabc881281324143485f1dc3c6674.png → https://bookface-images.s3.amazonaws.com/small_logos/fa8f73deff6e705a091b567ff0b3f2e78f1ce736.png
-- `subindustry`: B2B -> Supply Chain and Logistics → Consumer
-- `tags`: ["Logistics","Procurement","AI"] → ["Consumer","AI"]
-- `url`: https://www.ycombinator.com/companies/waybill → https://www.ycombinator.com/companies/kaju
-- `website`: https://www.waybill.to/ → https://hellokaju.com/
-
-### [ProvenMetal](https://www.ycombinator.com/companies/provenmetal)
-
-- `long_description`: ProvenMetal manufactures the fastest circuit boards in the United States. Domestic circuit board manufacturing is slow and expensive, and while reshoring is ... → ProvenMetal designs, manufactures, and assembles circuit boards, using physical AI to redefine design and manufacturing processes.
-
-### [Salem Robotics Inc](https://www.ycombinator.com/companies/salem-robotics-inc)
-
-- `all_locations`: San Francisco, CA, USA → Austin, TX, USA
-- `team_size`: 2 → 6
+- `long_description`: Billions of people need tourist visas to travel the world. We use AI agents to prepare applications, verify documents, secure appointments, and handle the vi... → Billions of people need tourist visas to travel the world. We use AI agents to prepare applications, verify documents, secure appointments, and handle the vi...
+- `team_size`: 2 → 3
 

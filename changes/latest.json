@@ -1,82 +1,92 @@
 {
-  "generated_at": "2026-12-25T03:55:28.236Z",
+  "generated_at": "2026-12-26T03:53:38.410Z",
   "summary": {
     "previous_total": 6425,
     "current_total": 6425,
     "added": 0,
     "removed": 0,
-    "updated": 20
+    "updated": 8
   },
   "added": [],
   "removed": [],
   "updated": [
     {
-      "id": 1455,
-      "name": "Sleep Reset",
-      "slug": "sleep-reset",
-      "batch": "Winter 2017",
-      "url": "https://www.ycombinator.com/companies/sleep-reset",
+      "id": 25359,
+      "name": "Yezza",
+      "slug": "yezza",
+      "batch": "Winter 2022",
+      "url": "https://www.ycombinator.com/companies/yezza",
       "changed_fields": [
-        "stage"
+        "all_locations",
+        "long_description",
+        "one_liner",
+        "regions",
+        "tags"
       ],
       "changes": {
-        "stage": {
-          "before": "Early",
-          "after": "Growth"
-        }
-      }
-    },
-    {
-      "id": 1615,
-      "name": "CocuSocial",
-      "slug": "cocusocial",
-      "batch": "Summer 2017",
-      "url": "https://www.ycombinator.com/companies/cocusocial",
-      "changed_fields": [
-        "regions"
-      ],
-      "changes": {
+        "all_locations": {
+          "before": "Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia",
+          "after": "Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia; Remote"
+        },
+        "long_description": {
+          "before": "Yezza makes it easy for small businesses in SE Asia to create storefronts on WhatsApp. Our MRR is $40K with $3M monthly GMV, from 1500 orders every day. We are profitable.\r\n\r\nNot only for selling goods & products, Yezza also built features to fit with many use cases in WhatsApp Commerce. For example, social media influencers use Yezza to deal with brands using WhatsApp. We found that customers also make table reservations through WhatsApp.\r\n\r\nMerchants pay us $12 per month & up to $0.25 per order. With 50M WhatsApp Business downloads in SE Asia, this creates a $7.2B market opportunity. Interestingly, a similar buying-via-WhatsApp behavior exists in Latin America & Africa.\r\n\r\nPreviously, we bootstrapped a tech-enabled travel company to $12M in annual revenue, by selling travel packages using WhatsApp. We built & used this product for 4 years in our previous company. During COVID19, we offshoot it to become a standalone business called Yezza.\r\n\r\nYezza is now backed by Y Combinator & angel who worked at Facebook/WhatsApp.",
+          "after": "Yezza is clinic management software that lets every clinic build its own features, dashboards, and workflow tools by talking to AI. It runs core operations from registration and appointments to billing and inventory, and connects to the tools clinics already use so every team works from one place.\r\n\r\nEvery clinic gets software built around how it actually works, without hiring developers or waiting on vendors."
+        },
+        "one_liner": {
+          "before": "Storefronts on WhatsApp in Southeast Asia",
+          "after": "AI-customizable software for clinics."
+        },
         "regions": {
           "before": [
-            "Canada",
-            "United States of America",
-            "America / Canada",
-            "America / Canada",
+            "Malaysia",
+            "Southeast Asia",
             "Remote",
-            "Fully Remote"
+            "Partly Remote"
           ],
           "after": [
-            "Canada",
-            "United States of America",
-            "America / Canada",
+            "Malaysia",
+            "Southeast Asia",
             "Remote",
             "Fully Remote"
+          ]
+        },
+        "tags": {
+          "before": [
+            "SaaS",
+            "B2B",
+            "E-commerce"
+          ],
+          "after": [
+            "SaaS",
+            "Health Tech",
+            "B2B",
+            "AI"
           ]
         }
       }
     },
     {
-      "id": 1730,
-      "name": "Beanstalk",
-      "slug": "beanstalk",
-      "batch": "Winter 2018",
-      "url": "https://www.ycombinator.com/companies/beanstalk",
+      "id": 27754,
+      "name": "Pair AI",
+      "slug": "pair-ai",
+      "batch": "Winter 2023",
+      "url": "https://www.ycombinator.com/companies/pair-ai",
       "changed_fields": [
-        "stage"
+        "small_logo_thumb_url"
       ],
       "changes": {
-        "stage": {
-          "before": "Early",
-          "after": "Growth"
+        "small_logo_thumb_url": {
+          "before": "https://bookface-images.s3.amazonaws.com/small_logos/f8a08dbc0e0067d1983b3b85b2e3893f29d7f41f.png",
+          "after": "https://bookface-images.s3.amazonaws.com/small_logos/ba5818716cbba184a25a51c21761c08f49ba60b6.png"
         }
       }
     },
     {
-      "id": 22906,
-      "name": "LiveFlow",
-      "slug": "liveflow",
-      "batch": "Winter 2021",
-      "url": "https://www.ycombinator.com/companies/liveflow",
+      "id": 28862,
+      "name": "Corgea",
+      "slug": "corgea",
+      "batch": "Summer 2023",
+      "url": "https://www.ycombinator.com/companies/corgea",
       "changed_fields": [
         "isHiring",
         "long_description",
@@ -88,389 +98,136 @@
           "after": false
         },
         "long_description": {
-          "before": "LiveFlow is the unified AI-ERP & FP&A platform.\r\n\r\nWe're on a mission to transform the $200B+ accounting & finance industry by replacing the fragmented, legacy finance stack with one intelligent system — eliminating the manual operational work for accounting & finance teams.\r\n\r\nServing +6,000 businesses. \r\n\r\nHQ in New York, with team members around the globe. ",
-          "after": "LiveFlow is the agentic accounting and FP&A platform for QuickBooks.\r\nAccounting firms and finance teams use LiveFlow for live financial reporting and multi-entity consolidation in Excel, Google Sheets and dashboards.\r\n\r\nNow AI agents can do the work too. LiveFlow connects Claude, ChatGPT and other agents to QuickBooks Online with two-way sync. Flow Control sets what each agent can see, change and approve, so only approved changes reach the books.\r\n\r\nMore than 5,000 companies are connected to LiveFlow.\r\n\r\nBacked by Valar Ventures, YC, Seedcamp, WndrCo and Moonfire.\r\n\r\nHQ in New York, with team members around the globe."
+          "before": "Corgea is an autonomous application security platform that finds and validates vulnerabilities, then generates safe code fixes developers can apply in their existing workflow. In production customers like Zapier and Yageo, see ~20% more true positives and ~90% fewer false positives (vs their prior tooling), reducing triage and speeding remediation without adding headcount.\r\n",
+          "after": "Corgea is an AI-native application security platform. It finds exploitable risk in code, dependencies, containers, and infrastructure, including the business logic and authentication flaws that traditional scanners miss. It then delivers fixes that developers can review in their existing workflow. Corgea also runs AI pentests that confirm what is exploitable in hours instead of weeks. Customers include Zapier and Yageo, and IDC has named Corgea an Innovator twice, in 2024 and 2026."
         },
         "one_liner": {
-          "before": "The Unified AI-ERP & FP&A Platform",
-          "after": "The agentic accounting & FP&A platform for QuickBooks"
+          "before": "Corgea finds, and fixes insecure code and packages autonomously. ",
+          "after": "Finds, validates, and fixes vulnerabilities in code and packages"
         }
       }
     },
     {
-      "id": 24539,
-      "name": "HitPay",
-      "slug": "hitpay",
-      "batch": "Summer 2021",
-      "url": "https://www.ycombinator.com/companies/hitpay",
+      "id": 30719,
+      "name": "ProcIndex",
+      "slug": "procindex",
+      "batch": "Summer 2025",
+      "url": "https://www.ycombinator.com/companies/procindex",
       "changed_fields": [
-        "isHiring"
-      ],
-      "changes": {
-        "isHiring": {
-          "before": false,
-          "after": true
-        }
-      }
-    },
-    {
-      "id": 24914,
-      "name": "Sully",
-      "slug": "sully",
-      "batch": "Summer 2021",
-      "url": "https://www.ycombinator.com/companies/sully",
-      "changed_fields": [
-        "small_logo_thumb_url"
-      ],
-      "changes": {
-        "small_logo_thumb_url": {
-          "before": "https://bookface-images.s3.amazonaws.com/small_logos/9050d789232441d310c7b2bc53166a978e1f735d.png",
-          "after": "https://bookface-images.s3.amazonaws.com/small_logos/8c48d0b3ae6aa71bfc52b9c77ec8b9554b735c85.png"
-        }
-      }
-    },
-    {
-      "id": 25262,
-      "name": "AstroForge",
-      "slug": "astroforge",
-      "batch": "Winter 2022",
-      "url": "https://www.ycombinator.com/companies/astroforge",
-      "changed_fields": [
-        "stage"
-      ],
-      "changes": {
-        "stage": {
-          "before": "Early",
-          "after": "Growth"
-        }
-      }
-    },
-    {
-      "id": 29026,
-      "name": "SyntheticFi",
-      "slug": "syntheticfi",
-      "batch": "Summer 2023",
-      "url": "https://www.ycombinator.com/companies/syntheticfi",
-      "changed_fields": [
-        "tags"
-      ],
-      "changes": {
-        "tags": {
-          "before": [],
-          "after": [
-            "Fintech",
-            "Finance",
-            "B2B",
-            "Lending",
-            "Trading"
-          ]
-        }
-      }
-    },
-    {
-      "id": 29294,
-      "name": "Octolane AI",
-      "slug": "octolane-ai",
-      "batch": "Winter 2024",
-      "url": "https://www.ycombinator.com/companies/octolane-ai",
-      "changed_fields": [
-        "isHiring"
-      ],
-      "changes": {
-        "isHiring": {
-          "before": false,
-          "after": true
-        }
-      }
-    },
-    {
-      "id": 29819,
-      "name": "Weel",
-      "slug": "weel",
-      "batch": "Summer 2024",
-      "url": "https://www.ycombinator.com/companies/weel",
-      "changed_fields": [
-        "one_liner"
-      ],
-      "changes": {
-        "one_liner": {
-          "before": "GPS & dashcam smartphone app",
-          "after": "AI-powered experts for SMBs, from advice to implementation"
-        }
-      }
-    },
-    {
-      "id": 30243,
-      "name": "Cifrato",
-      "slug": "cifrato",
-      "batch": "Winter 2025",
-      "url": "https://www.ycombinator.com/companies/cifrato",
-      "changed_fields": [
-        "website"
-      ],
-      "changes": {
-        "website": {
-          "before": "https://cifrato.ai",
-          "after": "https://cifrato.co"
-        }
-      }
-    },
-    {
-      "id": 30547,
-      "name": "Text.ai",
-      "slug": "text-ai",
-      "batch": "Spring 2025",
-      "url": "https://www.ycombinator.com/companies/text-ai",
-      "changed_fields": [
-        "isHiring"
-      ],
-      "changes": {
-        "isHiring": {
-          "before": true,
-          "after": false
-        }
-      }
-    },
-    {
-      "id": 30920,
-      "name": "Lexi",
-      "slug": "lexi",
-      "batch": "Fall 2025",
-      "url": "https://www.ycombinator.com/companies/lexi",
-      "changed_fields": [
-        "long_description"
-      ],
-      "changes": {
-        "long_description": {
-          "before": "Lexi is an AI operating system for legal teams, law firms, and in-house counsel. It brings legal research, drafting, document review, contract redlining, case workflows, translation, knowledge management, and AI associates into one secure platform.\r\n\r\nLexi is built for enterprise legal work with end-to-end security, role-based access controls, audit trails, encrypted document handling, private workspaces, and deployment options for sensitive legal environments. Legal teams use Lexi to process high-volume legal documents, find answers with verified citations, draft in their preferred style, review contracts, and manage legal workflows from intake to output.\r\n\r\nLexi has processed 5,000,000+ documents across 200,000+ cases for 200+ organizations and law firms, helping lawyers save 10+ hours every week and handle more matters without adding headcount.",
-          "after": "Lexi (getlexi.io), legal AI by Lexi Pte. Ltd. Lexi is an AI operating system for legal teams, law firms, and in-house counsel. It brings legal research, drafting, document review, contract redlining, case workflows, translation, knowledge management, and AI associates into one secure platform.\r\n\r\nLexi is built for enterprise legal work with end-to-end security, role-based access controls, audit trails, encrypted document handling, private workspaces, and deployment options for sensitive legal environments. Legal teams use Lexi to process high-volume legal documents, find answers with verified citations, draft in their preferred style, review contracts, and manage legal workflows from intake to output.\r\n\r\nLexi has processed 5,000,000+ documents across 200,000+ cases for 200+ organizations and law firms, helping lawyers save 10+ hours every week and handle more matters without adding headcount."
-        }
-      }
-    },
-    {
-      "id": 31261,
-      "name": "Control Seat",
-      "slug": "control-seat",
-      "batch": "Summer 2026",
-      "url": "https://www.ycombinator.com/companies/control-seat",
-      "changed_fields": [
-        "long_description",
-        "one_liner",
-        "tags"
-      ],
-      "changes": {
-        "long_description": {
-          "before": "Control Seat builds the hardware and software that helps industrial teams see, understand, and run their operations.\r\n\r\nOur platform creates one clear source of truth across the plant. It connects the systems teams already use, brings control, monitoring, history, and machine health together, and adds an intelligence layer that continuously watches for meaningful changes. Teams can understand what happened, catch problems earlier, and act before they become downtime.\r\n\r\nThe result is fewer surprises, faster decisions, and less time spent piecing together information across disconnected tools.\r\n\r\nWe work with manufacturers, utilities, energy companies, and other industrial operators modernizing existing facilities or building new ones.",
-          "after": "Control Seat helps maintenance teams at factories and utilities spot early signs of equipment failure and plan repairs before a breakdown.\r\n\r\nWe analyze data your plant already collects from PLCs, SCADA systems, and historians. For machines that need more coverage, our wireless sensors measure vibration, ultrasound, and temperature. You can use either source on its own or combine them.\r\n\r\nFor example, a pump might vibrate more because it’s working harder or because a bearing is wearing out. Our AI compares vibration with operating conditions like speed and flow to help tell the difference. Each alert shows the readings behind it, the likely cause, and what to inspect next."
-        },
-        "one_liner": {
-          "before": "AI that runs factories. ",
-          "after": "Predictive maintenance on your plant data and sensors."
-        },
-        "tags": {
-          "before": [
-            "Workflow Automation",
-            "Monitoring",
-            "Industrial"
-          ],
-          "after": [
-            "Machine Learning",
-            "IoT",
-            "Manufacturing",
-            "Monitoring",
-            "Industrial"
-          ]
-        }
-      }
-    },
-    {
-      "id": 31455,
-      "name": "tday.com",
-      "slug": "tdaycom",
-      "batch": "Spring 2026",
-      "url": "https://www.ycombinator.com/companies/tdaycom",
-      "changed_fields": [
-        "small_logo_thumb_url"
-      ],
-      "changes": {
-        "small_logo_thumb_url": {
-          "before": "https://bookface-images.s3.amazonaws.com/small_logos/7cedcfe6a24941e04021eee964d4a929a20752da.png",
-          "after": "https://bookface-images.s3.amazonaws.com/small_logos/124fbe0bdb27520033252a99ae29e49ab9910571.png"
-        }
-      }
-    },
-    {
-      "id": 31515,
-      "name": "Probe",
-      "slug": "probe",
-      "batch": "Spring 2026",
-      "url": "https://www.ycombinator.com/companies/probe",
-      "changed_fields": [
-        "one_liner",
-        "small_logo_thumb_url"
-      ],
-      "changes": {
-        "one_liner": {
-          "before": "The Agent-Native Research Stack",
-          "after": "The Research Platform for the Agentic Era"
-        },
-        "small_logo_thumb_url": {
-          "before": "https://bookface-images.s3.amazonaws.com/small_logos/780b6c60b90925a2f3c887e2f124b2d6b927573b.png",
-          "after": "https://bookface-images.s3.amazonaws.com/small_logos/a2efecfb1de0f041a755f6fc9dd2c6c5296607d5.png"
-        }
-      }
-    },
-    {
-      "id": 32624,
-      "name": "Fabraix",
-      "slug": "fabraix",
-      "batch": "Summer 2026",
-      "url": "https://www.ycombinator.com/companies/fabraix",
-      "changed_fields": [
-        "all_locations",
-        "regions"
-      ],
-      "changes": {
-        "all_locations": {
-          "before": "London, England, United Kingdom",
-          "after": "San Francisco, CA, USA"
-        },
-        "regions": {
-          "before": [
-            "United Kingdom",
-            "Europe"
-          ],
-          "after": [
-            "United States of America",
-            "America / Canada"
-          ]
-        }
-      }
-    },
-    {
-      "id": 32948,
-      "name": "Kaju",
-      "slug": "kaju",
-      "batch": "Summer 2026",
-      "url": "https://www.ycombinator.com/companies/kaju",
-      "changed_fields": [
-        "api",
-        "former_names",
-        "industries",
-        "industry",
-        "long_description",
-        "name",
-        "one_liner",
-        "slug",
-        "small_logo_thumb_url",
-        "subindustry",
-        "tags",
-        "url",
-        "website"
-      ],
-      "changes": {
-        "api": {
-          "before": "https://yc-oss.github.io/api/batches/summer-2026/waybill.json",
-          "after": "https://yc-oss.github.io/api/batches/summer-2026/kaju.json"
-        },
-        "former_names": {
-          "before": [],
-          "after": [
-            "Waybill"
-          ]
-        },
-        "industries": {
-          "before": [
-            "B2B",
-            "Supply Chain and Logistics"
-          ],
-          "after": [
-            "Consumer"
-          ]
-        },
-        "industry": {
-          "before": "B2B",
-          "after": "Consumer"
-        },
-        "long_description": {
-          "before": "Hardware teams burn weeks on procurement. An engineer needs a part. Someone emails five distributors, chases quotes, gets an approval, wires the money, tracks a shipment across three carriers, clears customs, and then nobody knows where the box is or what's actually on the shelf.\r\n\r\nWaybill runs that entire loop. Send us a part, a spec, or a BOM. We source it, pull quotes, route approvals, pay the supplier, handle freight and customs, track it to your dock, and keep your stock count updated. \r\n\r\nTake your supply chain for granted.\r\n\r\nBuilt by a team that's seen it at LAT Aerospace and WareIQ (YC S20).",
-          "after": "Kaju is your proactive personal assistant, beautifully built for India.\r\nHe keeps track of what matters and helps you take the next step, before you have to ask.\r\n\r\nWe’re building Kaju around the apps, services and everyday habits that make life here work. Whether it’s finding the cheapest ride to work, getting groceries for a recipe, filling a prescription, sorting out an errand, planning a party, heading out, remembering a work follow-up, booking trips or paying bills, Kaju helps with all of this and so much more.\r\n\r\nAnd when it’s time to pay, it’s all on UPI. No sharing card OTPs with an AI agent.\r\n\r\nA little less to manage. A little more time for you."
-        },
-        "name": {
-          "before": "Waybill",
-          "after": "Kaju"
-        },
-        "one_liner": {
-          "before": "Agentic procurement & inventory for deep tech teams.",
-          "after": "A proactive personal companion built for India."
-        },
-        "slug": {
-          "before": "waybill",
-          "after": "kaju"
-        },
-        "small_logo_thumb_url": {
-          "before": "https://bookface-images.s3.amazonaws.com/small_logos/b91adedb53afabc881281324143485f1dc3c6674.png",
-          "after": "https://bookface-images.s3.amazonaws.com/small_logos/fa8f73deff6e705a091b567ff0b3f2e78f1ce736.png"
-        },
-        "subindustry": {
-          "before": "B2B -> Supply Chain and Logistics",
-          "after": "Consumer"
-        },
-        "tags": {
-          "before": [
-            "Logistics",
-            "Procurement",
-            "AI"
-          ],
-          "after": [
-            "Consumer",
-            "AI"
-          ]
-        },
-        "url": {
-          "before": "https://www.ycombinator.com/companies/waybill",
-          "after": "https://www.ycombinator.com/companies/kaju"
-        },
-        "website": {
-          "before": "https://www.waybill.to/",
-          "after": "https://hellokaju.com/"
-        }
-      }
-    },
-    {
-      "id": 33017,
-      "name": "ProvenMetal",
-      "slug": "provenmetal",
-      "batch": "Summer 2026",
-      "url": "https://www.ycombinator.com/companies/provenmetal",
-      "changed_fields": [
-        "long_description"
-      ],
-      "changes": {
-        "long_description": {
-          "before": "ProvenMetal manufactures the fastest circuit boards in the United States.\r\n\r\nDomestic circuit board manufacturing is slow and expensive, and while reshoring is happening, the supply chain isn't there yet.\r\n\r\nWe automate the bottlenecks - part procurement, DFM review, and assembly - delivering circuit boards in days instead of weeks.\r\n",
-          "after": "ProvenMetal designs, manufactures, and assembles circuit boards, using physical AI to redefine design and manufacturing processes."
-        }
-      }
-    },
-    {
-      "id": 33408,
-      "name": "Salem Robotics Inc",
-      "slug": "salem-robotics-inc",
-      "batch": "Summer 2026",
-      "url": "https://www.ycombinator.com/companies/salem-robotics-inc",
-      "changed_fields": [
-        "all_locations",
         "team_size"
+      ],
+      "changes": {
+        "team_size": {
+          "before": 5,
+          "after": 7
+        }
+      }
+    },
+    {
+      "id": 31083,
+      "name": "Kita",
+      "slug": "kita",
+      "batch": "Winter 2026",
+      "url": "https://www.ycombinator.com/companies/kita",
+      "changed_fields": [
+        "isHiring"
+      ],
+      "changes": {
+        "isHiring": {
+          "before": false,
+          "after": true
+        }
+      }
+    },
+    {
+      "id": 31140,
+      "name": "CodeWisp",
+      "slug": "codewisp",
+      "batch": "Winter 2026",
+      "url": "https://www.ycombinator.com/companies/codewisp",
+      "changed_fields": [
+        "all_locations",
+        "long_description",
+        "one_liner",
+        "regions",
+        "tags",
+        "website"
       ],
       "changes": {
         "all_locations": {
           "before": "San Francisco, CA, USA",
-          "after": "Austin, TX, USA"
+          "after": "San Francisco, CA, USA; Remote"
+        },
+        "long_description": {
+          "before": "CodeWisp lets anyone build and publish web games using plain-English prompts.\r\n\r\nTraditional game development requires learning complex engines, managing assets and code, and following rigid workflows, making it slow and inaccessible for most people.\r\n\r\nWith CodeWisp, users describe the game they want. CodeWisp generates the game’s code, structure, and assets, and users can refine it with follow-up prompts. This makes it possible to go from idea to a playable web game in minutes, without prior game-development experience.\r\n\r\nCodeWisp also makes Petlings: Merge & Battle, a free pet merge game for iPhone, iPad and Android: https://playpetlings.com/",
+          "after": "CodeWisp makes Petlings: Merge & Battle, a free pet merge game for iPhone, iPad and Android: https://playpetlings.com/"
+        },
+        "one_liner": {
+          "before": "Anyone can create real games with AI",
+          "after": "Building hit mobile games."
+        },
+        "regions": {
+          "before": [
+            "United States of America",
+            "America / Canada",
+            "Remote",
+            "Partly Remote"
+          ],
+          "after": [
+            "United States of America",
+            "America / Canada",
+            "Remote",
+            "Fully Remote"
+          ]
+        },
+        "tags": {
+          "before": [],
+          "after": [
+            "Consumer",
+            "Gaming",
+            "AI"
+          ]
+        },
+        "website": {
+          "before": "https://codewisp.ai/",
+          "after": "https://playpetlings.com"
+        }
+      }
+    },
+    {
+      "id": 31254,
+      "name": "Sila",
+      "slug": "sila",
+      "batch": "Winter 2026",
+      "url": "https://www.ycombinator.com/companies/sila",
+      "changed_fields": [
+        "long_description"
+      ],
+      "changes": {
+        "long_description": {
+          "before": "Sila is the AI deployment company that puts agents to work across your entire business with Soah, a shared company workspace where your teams and agents work side by side to reach your most ambitious goals.\r\n\r\nWe become your long-term AI partner as the frontier advances, so your business accelerates with it. Our mission: bring superintelligence to every company that grows alongside your people and mission.",
+          "after": "Sila is an AI deployment firm that partners with companies to make them AI-native across every team for outcomes through Soah, a company-wide agent workspace\r\n\r\nOur mission is to bring frontier AI to every company in the world."
+        }
+      }
+    },
+    {
+      "id": 34761,
+      "name": "Veeza AI",
+      "slug": "veeza-ai",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/veeza-ai",
+      "changed_fields": [
+        "long_description",
+        "team_size"
+      ],
+      "changes": {
+        "long_description": {
+          "before": "Billions of people need tourist visas to travel the world. We use AI agents to prepare applications, verify documents, secure appointments, and handle the visa process end to end.\r\n",
+          "after": "Billions of people need tourist visas to travel the world. We use AI agents to prepare applications, verify documents, secure appointments, and handle the visa process end to end."
         },
         "team_size": {
           "before": 2,
-          "after": 6
+          "after": 3
         }
       }
     }
