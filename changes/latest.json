@@ -1,134 +1,21 @@
 {
-  "generated_at": "2026-12-26T03:53:38.410Z",
+  "generated_at": "2026-12-27T03:32:25.646Z",
   "summary": {
     "previous_total": 6425,
     "current_total": 6425,
     "added": 0,
     "removed": 0,
-    "updated": 8
+    "updated": 11
   },
   "added": [],
   "removed": [],
   "updated": [
     {
-      "id": 25359,
-      "name": "Yezza",
-      "slug": "yezza",
-      "batch": "Winter 2022",
-      "url": "https://www.ycombinator.com/companies/yezza",
-      "changed_fields": [
-        "all_locations",
-        "long_description",
-        "one_liner",
-        "regions",
-        "tags"
-      ],
-      "changes": {
-        "all_locations": {
-          "before": "Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia",
-          "after": "Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia; Remote"
-        },
-        "long_description": {
-          "before": "Yezza makes it easy for small businesses in SE Asia to create storefronts on WhatsApp. Our MRR is $40K with $3M monthly GMV, from 1500 orders every day. We are profitable.\r\n\r\nNot only for selling goods & products, Yezza also built features to fit with many use cases in WhatsApp Commerce. For example, social media influencers use Yezza to deal with brands using WhatsApp. We found that customers also make table reservations through WhatsApp.\r\n\r\nMerchants pay us $12 per month & up to $0.25 per order. With 50M WhatsApp Business downloads in SE Asia, this creates a $7.2B market opportunity. Interestingly, a similar buying-via-WhatsApp behavior exists in Latin America & Africa.\r\n\r\nPreviously, we bootstrapped a tech-enabled travel company to $12M in annual revenue, by selling travel packages using WhatsApp. We built & used this product for 4 years in our previous company. During COVID19, we offshoot it to become a standalone business called Yezza.\r\n\r\nYezza is now backed by Y Combinator & angel who worked at Facebook/WhatsApp.",
-          "after": "Yezza is clinic management software that lets every clinic build its own features, dashboards, and workflow tools by talking to AI. It runs core operations from registration and appointments to billing and inventory, and connects to the tools clinics already use so every team works from one place.\r\n\r\nEvery clinic gets software built around how it actually works, without hiring developers or waiting on vendors."
-        },
-        "one_liner": {
-          "before": "Storefronts on WhatsApp in Southeast Asia",
-          "after": "AI-customizable software for clinics."
-        },
-        "regions": {
-          "before": [
-            "Malaysia",
-            "Southeast Asia",
-            "Remote",
-            "Partly Remote"
-          ],
-          "after": [
-            "Malaysia",
-            "Southeast Asia",
-            "Remote",
-            "Fully Remote"
-          ]
-        },
-        "tags": {
-          "before": [
-            "SaaS",
-            "B2B",
-            "E-commerce"
-          ],
-          "after": [
-            "SaaS",
-            "Health Tech",
-            "B2B",
-            "AI"
-          ]
-        }
-      }
-    },
-    {
-      "id": 27754,
-      "name": "Pair AI",
-      "slug": "pair-ai",
-      "batch": "Winter 2023",
-      "url": "https://www.ycombinator.com/companies/pair-ai",
-      "changed_fields": [
-        "small_logo_thumb_url"
-      ],
-      "changes": {
-        "small_logo_thumb_url": {
-          "before": "https://bookface-images.s3.amazonaws.com/small_logos/f8a08dbc0e0067d1983b3b85b2e3893f29d7f41f.png",
-          "after": "https://bookface-images.s3.amazonaws.com/small_logos/ba5818716cbba184a25a51c21761c08f49ba60b6.png"
-        }
-      }
-    },
-    {
-      "id": 28862,
-      "name": "Corgea",
-      "slug": "corgea",
-      "batch": "Summer 2023",
-      "url": "https://www.ycombinator.com/companies/corgea",
-      "changed_fields": [
-        "isHiring",
-        "long_description",
-        "one_liner"
-      ],
-      "changes": {
-        "isHiring": {
-          "before": true,
-          "after": false
-        },
-        "long_description": {
-          "before": "Corgea is an autonomous application security platform that finds and validates vulnerabilities, then generates safe code fixes developers can apply in their existing workflow. In production customers like Zapier and Yageo, see ~20% more true positives and ~90% fewer false positives (vs their prior tooling), reducing triage and speeding remediation without adding headcount.\r\n",
-          "after": "Corgea is an AI-native application security platform. It finds exploitable risk in code, dependencies, containers, and infrastructure, including the business logic and authentication flaws that traditional scanners miss. It then delivers fixes that developers can review in their existing workflow. Corgea also runs AI pentests that confirm what is exploitable in hours instead of weeks. Customers include Zapier and Yageo, and IDC has named Corgea an Innovator twice, in 2024 and 2026."
-        },
-        "one_liner": {
-          "before": "Corgea finds, and fixes insecure code and packages autonomously. ",
-          "after": "Finds, validates, and fixes vulnerabilities in code and packages"
-        }
-      }
-    },
-    {
-      "id": 30719,
-      "name": "ProcIndex",
-      "slug": "procindex",
-      "batch": "Summer 2025",
-      "url": "https://www.ycombinator.com/companies/procindex",
-      "changed_fields": [
-        "team_size"
-      ],
-      "changes": {
-        "team_size": {
-          "before": 5,
-          "after": 7
-        }
-      }
-    },
-    {
-      "id": 31083,
-      "name": "Kita",
-      "slug": "kita",
-      "batch": "Winter 2026",
-      "url": "https://www.ycombinator.com/companies/kita",
+      "id": 22906,
+      "name": "LiveFlow",
+      "slug": "liveflow",
+      "batch": "Winter 2021",
+      "url": "https://www.ycombinator.com/companies/liveflow",
       "changed_fields": [
         "isHiring"
       ],
@@ -140,57 +27,111 @@
       }
     },
     {
-      "id": 31140,
-      "name": "CodeWisp",
-      "slug": "codewisp",
-      "batch": "Winter 2026",
-      "url": "https://www.ycombinator.com/companies/codewisp",
+      "id": 26476,
+      "name": "Pana",
+      "slug": "pana",
+      "batch": "Summer 2022",
+      "url": "https://www.ycombinator.com/companies/pana",
       "changed_fields": [
-        "all_locations",
-        "long_description",
-        "one_liner",
-        "regions",
-        "tags",
+        "team_size",
         "website"
       ],
       "changes": {
-        "all_locations": {
-          "before": "San Francisco, CA, USA",
-          "after": "San Francisco, CA, USA; Remote"
-        },
-        "long_description": {
-          "before": "CodeWisp lets anyone build and publish web games using plain-English prompts.\r\n\r\nTraditional game development requires learning complex engines, managing assets and code, and following rigid workflows, making it slow and inaccessible for most people.\r\n\r\nWith CodeWisp, users describe the game they want. CodeWisp generates the game’s code, structure, and assets, and users can refine it with follow-up prompts. This makes it possible to go from idea to a playable web game in minutes, without prior game-development experience.\r\n\r\nCodeWisp also makes Petlings: Merge & Battle, a free pet merge game for iPhone, iPad and Android: https://playpetlings.com/",
-          "after": "CodeWisp makes Petlings: Merge & Battle, a free pet merge game for iPhone, iPad and Android: https://playpetlings.com/"
-        },
-        "one_liner": {
-          "before": "Anyone can create real games with AI",
-          "after": "Building hit mobile games."
-        },
-        "regions": {
-          "before": [
-            "United States of America",
-            "America / Canada",
-            "Remote",
-            "Partly Remote"
-          ],
-          "after": [
-            "United States of America",
-            "America / Canada",
-            "Remote",
-            "Fully Remote"
-          ]
-        },
-        "tags": {
-          "before": [],
-          "after": [
-            "Consumer",
-            "Gaming",
-            "AI"
-          ]
+        "team_size": {
+          "before": 14,
+          "after": 25
         },
         "website": {
-          "before": "https://codewisp.ai/",
-          "after": "https://playpetlings.com"
+          "before": "http://Holapana.com",
+          "after": "https://joinpana.com"
+        }
+      }
+    },
+    {
+      "id": 28900,
+      "name": "HarnessRouter",
+      "slug": "harnessrouter",
+      "batch": "Summer 2023",
+      "url": "https://www.ycombinator.com/companies/harnessrouter",
+      "changed_fields": [
+        "isHiring"
+      ],
+      "changes": {
+        "isHiring": {
+          "before": false,
+          "after": true
+        }
+      }
+    },
+    {
+      "id": 29613,
+      "name": "ClaimSorted",
+      "slug": "claimsorted",
+      "batch": "Summer 2024",
+      "url": "https://www.ycombinator.com/companies/claimsorted",
+      "changed_fields": [
+        "small_logo_thumb_url"
+      ],
+      "changes": {
+        "small_logo_thumb_url": {
+          "before": "https://bookface-images.s3.amazonaws.com/small_logos/dfcd7979c97f774f10a38a9a706ca6f632e07d98.png",
+          "after": "https://bookface-images.s3.amazonaws.com/small_logos/ba184e02e0bac263dcf7441dd145e51eed9dcb15.png"
+        }
+      }
+    },
+    {
+      "id": 29741,
+      "name": "Dimely",
+      "slug": "dimely",
+      "batch": "Summer 2024",
+      "url": "https://www.ycombinator.com/companies/dimely",
+      "changed_fields": [
+        "long_description",
+        "one_liner"
+      ],
+      "changes": {
+        "long_description": {
+          "before": "Dimely helps accounting teams scale their order management & contract review workflows. Today fast-growing tech unicorns like Checkr and Airbyte get more coverage with less manual work by using Dimely’s AI agents to intelligently extract relevant details from core files like Order Forms, MSAs & POs, flag discrepancies, and then sync this information to core finance systems like NetSuite and Stripe.\r\n\r\nDimely leverages what finance and accounting teams love most, spreadsheets, for all its workflows so teams never feel out of place. Teams just replace their existing, siloed Excel spreadsheet with one that's connected and powered by AI. Teams love Dimely for its ease of use and intuitive user experience that saves them hundreds if not thousands of hours a month. ",
+          "after": "Dimely is a financial operations platform, starting with contract-to-cash. It reads signed contracts, order forms and amendments, and checks each invoice against them. Invoices that disagree with the contract are held for a reviewer, and approved ones post to your ERP or billing system.\n\nDimely is also a revenue subledger. It creates revenue schedules and drafts the journal entries that post to NetSuite, QuickBooks Online, Rillet or Campfire.\n\nFinance teams get notifications in Slack. Dimely works with the ERP and billing system you already have. Customers include Checkr, Airbyte, OneSignal and Forward Networks."
+        },
+        "one_liner": {
+          "before": "AI-Powered Spreadsheet for Billing Automation",
+          "after": "Financial operations platform, starting with contract-to-cash"
+        }
+      }
+    },
+    {
+      "id": 30939,
+      "name": "Expected Parrot",
+      "slug": "expected-parrot",
+      "batch": "Fall 2025",
+      "url": "https://www.ycombinator.com/companies/expected-parrot",
+      "changed_fields": [
+        "long_description",
+        "one_liner",
+        "tags"
+      ],
+      "changes": {
+        "long_description": {
+          "before": "Expected Parrot helps companies simulate their customers with AI agents to explore pricing, product, marketing, communications and other scenarios at scale. Our open-source library and no-code web app let you design custom agent personas and conduct interviews and surveys with them using LLMs of your choice to generate results and reports. Everything is cached and reproducible, and you can send the same surveys to human respondents to validate results in the same interface.",
+          "after": "Expected Parrot gives AI agents the tools to conduct rigorous empirical research into how people think, behave, and make decisions. Automate the process of analyzing your data, developing hypotheses, and designing and running studies that integrate AI simulations with real-world data collection. Use our Research Agent or connect your own."
+        },
+        "one_liner": {
+          "before": "Simulate your customers with AI agents",
+          "after": "Programmable research"
+        },
+        "tags": {
+          "before": [
+            "Generative AI",
+            "SaaS",
+            "Open Source"
+          ],
+          "after": [
+            "Generative AI",
+            "SaaS",
+            "Open Source",
+            "Market Research"
+          ]
         }
       }
     },
@@ -205,29 +146,133 @@
       ],
       "changes": {
         "long_description": {
-          "before": "Sila is the AI deployment company that puts agents to work across your entire business with Soah, a shared company workspace where your teams and agents work side by side to reach your most ambitious goals.\r\n\r\nWe become your long-term AI partner as the frontier advances, so your business accelerates with it. Our mission: bring superintelligence to every company that grows alongside your people and mission.",
-          "after": "Sila is an AI deployment firm that partners with companies to make them AI-native across every team for outcomes through Soah, a company-wide agent workspace\r\n\r\nOur mission is to bring frontier AI to every company in the world."
+          "before": "Sila is an AI deployment firm that partners with companies to make them AI-native across every team for outcomes through Soah, a company-wide agent workspace\r\n\r\nOur mission is to bring frontier AI to every company in the world.",
+          "after": "Sila is the AI deployment firm that helps companies become AI-native across every team with real outcomes through Soah, a company-wide agent workspace.\r\n\r\nOur mission is to bring frontier AI to every company in the world."
         }
       }
     },
     {
-      "id": 34761,
-      "name": "Veeza AI",
-      "slug": "veeza-ai",
-      "batch": "Fall 2026",
-      "url": "https://www.ycombinator.com/companies/veeza-ai",
+      "id": 31414,
+      "name": "Dreach",
+      "slug": "dreach",
+      "batch": "Spring 2026",
+      "url": "https://www.ycombinator.com/companies/dreach",
       "changed_fields": [
+        "industries",
         "long_description",
-        "team_size"
+        "one_liner",
+        "subindustry"
+      ],
+      "changes": {
+        "industries": {
+          "before": [
+            "B2B",
+            "Sales"
+          ],
+          "after": [
+            "B2B",
+            "Recruiting and Talent"
+          ]
+        },
+        "long_description": {
+          "before": "See which companies are about to hire before the job is posted, and which of your people fit. \r\n\r\nDreach writes the order, texts the screen and preps the submittal, sending only what you set it to. \r\n\r\nYour team makes the calls.",
+          "after": "Staffing firms pay for a separate ATS, CRM, dialer, timesheet tool and payroll. Dreach replaces them with one AI-native system, from the first client call to payroll. We move a firm over free, in 2 weeks."
+        },
+        "one_liner": {
+          "before": "Match your candidates to companies about to hire",
+          "after": "One AI-native system to run a whole staffing firm"
+        },
+        "subindustry": {
+          "before": "B2B -> Sales",
+          "after": "B2B -> Recruiting and Talent"
+        }
+      }
+    },
+    {
+      "id": 31923,
+      "name": "tash",
+      "slug": "tash",
+      "batch": "Summer 2026",
+      "url": "https://www.ycombinator.com/companies/tash",
+      "changed_fields": [
+        "long_description"
       ],
       "changes": {
         "long_description": {
-          "before": "Billions of people need tourist visas to travel the world. We use AI agents to prepare applications, verify documents, secure appointments, and handle the visa process end to end.\r\n",
-          "after": "Billions of people need tourist visas to travel the world. We use AI agents to prepare applications, verify documents, secure appointments, and handle the visa process end to end."
+          "before": "tash is building the investment platform for sports and trading cards. We create professionally constructed portfolios of iconic, investment-grade cards, giving investors exposure to the asset class without the hassle of selecting, buying, storing, and selling individual cards.\r\n\r\nTrading card investing remains fragmented, opaque, and difficult to access. tash is building the infrastructure to make the asset class simpler, more transparent, and professionally managed. We are currently pursuing SEC qualification to launch regulated investment offerings backed by trading cards.",
+          "after": "tash (www.tradetash.com) is building financial markets for collectibles, starting with trading cards.\r\n\r\nCollectibles represent a global asset class, yet investing in them still requires sourcing, authenticating, storing, and selling individual assets. For most investors, gaining diversified exposure to these markets remains difficult.\r\n\r\nWe're building index-based investment products backed by physical collectibles, allowing investors to gain exposure to entire markets through a single investment."
+        }
+      }
+    },
+    {
+      "id": 32523,
+      "name": "Elite",
+      "slug": "elite",
+      "batch": "Summer 2026",
+      "url": "https://www.ycombinator.com/companies/elite",
+      "changed_fields": [
+        "industries",
+        "industry",
+        "long_description",
+        "one_liner",
+        "subindustry",
+        "tags"
+      ],
+      "changes": {
+        "industries": {
+          "before": [
+            "Healthcare",
+            "Healthcare IT"
+          ],
+          "after": [
+            "B2B",
+            "Engineering, Product and Design"
+          ]
         },
-        "team_size": {
-          "before": 2,
-          "after": 3
+        "industry": {
+          "before": "Healthcare",
+          "after": "B2B"
+        },
+        "long_description": {
+          "before": "Elite builds AI voice agents that run the front office for healthcare practices. Elite answers every patient call instantly and finishes the job inside the practice's EHR: scheduling, triage, referrals, refills, eligibility, intake, and billing, across voice, SMS, and web, around the clock.\r\n\r\nFront offices are drowning in phone volume, so patients wait on hold, calls go unanswered, and staff get pulled away from care. Elite picks up every call, resolves the routine ones end to end, and escalates anything complex to the team with full context. It ships knowing the scheduling protocols of 18 specialties and writes back to more than 19 EHRs including Epic, athenahealth, eClinicalWorks, and ModMed. There is no rip-and-replace, it goes live in days, and every resolved patient interaction is what we charge for.\r\n\r\nOur starting point is healthcare. The mission is to rebuild the critical industries America runs on, including government, finance, insurance, and manufacturing, by deploying AI agents into the slow, manual workflows at their core.",
+          "after": "We use Super Intelligence to rebuild entire industries, starting with government and healthcare.\r\n\r\nIn government, we're working to bring down America's debt and make the country the strongest it's ever been.\r\n\r\nIn healthcare, we're rebuilding the entire system, from hospitals and clinics to insurance and drugs, to bring down the cost of care. We're bringing healthcare back to patients and doctors by simplifying everything in between."
+        },
+        "one_liner": {
+          "before": "Healthcare AI",
+          "after": "Super Intelligence for government and healthcare"
+        },
+        "subindustry": {
+          "before": "Healthcare -> Healthcare IT",
+          "after": "B2B -> Engineering, Product and Design"
+        },
+        "tags": {
+          "before": [
+            "Healthcare",
+            "AI"
+          ],
+          "after": [
+            "Generative AI",
+            "Machine Learning",
+            "GovTech",
+            "Healthcare",
+            "AI"
+          ]
+        }
+      }
+    },
+    {
+      "id": 38358,
+      "name": "Plyxl",
+      "slug": "plyxl",
+      "batch": "Winter 2027",
+      "url": "https://www.ycombinator.com/companies/plyxl",
+      "changed_fields": [
+        "small_logo_thumb_url"
+      ],
+      "changes": {
+        "small_logo_thumb_url": {
+          "before": "https://bookface-images.s3.amazonaws.com/small_logos/d045ed1ec007df6a4cc76a08db7ac94f6e13b0c1.png",
+          "after": "https://bookface-images.s3.amazonaws.com/small_logos/1d919311af903d8f70b507de81174c060b8f389a.png"
         }
       }
     }

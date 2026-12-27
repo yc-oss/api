@@ -47736,7 +47736,7 @@
     ],
     "tags_highlighted": [],
     "top_company": false,
-    "isHiring": false,
+    "isHiring": true,
     "nonprofit": false,
     "batch": "Winter 2021",
     "status": "Active",
@@ -84847,7 +84847,7 @@
     ],
     "tags_highlighted": [],
     "top_company": false,
-    "isHiring": false,
+    "isHiring": true,
     "nonprofit": false,
     "batch": "Summer 2023",
     "status": "Active",
@@ -99460,8 +99460,8 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/a3c0ebb7e9cc188d3721bc8e308ed808091559dc.png",
     "website": "https://dimely.com/",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "Dimely helps accounting teams scale their order management & contract review workflows. Today fast-growing tech unicorns like Checkr and Airbyte get more coverage with less manual work by using Dimely’s AI agents to intelligently extract relevant details from core files like Order Forms, MSAs & POs, flag discrepancies, and then sync this information to core finance systems like NetSuite and Stripe.\r\n\r\nDimely leverages what finance and accounting teams love most, spreadsheets, for all its workflows so teams never feel out of place. Teams just replace their existing, siloed Excel spreadsheet with one that's connected and powered by AI. Teams love Dimely for its ease of use and intuitive user experience that saves them hundreds if not thousands of hours a month. ",
-    "one_liner": "AI-Powered Spreadsheet for Billing Automation",
+    "long_description": "Dimely is a financial operations platform, starting with contract-to-cash. It reads signed contracts, order forms and amendments, and checks each invoice against them. Invoices that disagree with the contract are held for a reviewer, and approved ones post to your ERP or billing system.\n\nDimely is also a revenue subledger. It creates revenue schedules and drafts the journal entries that post to NetSuite, QuickBooks Online, Rillet or Campfire.\n\nFinance teams get notifications in Slack. Dimely works with the ERP and billing system you already have. Customers include Checkr, Airbyte, OneSignal and Forward Networks.",
+    "one_liner": "Financial operations platform, starting with contract-to-cash",
     "team_size": 4,
     "industry": "B2B",
     "subindustry": "B2B -> Finance and Accounting",
@@ -121242,8 +121242,8 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/fb8df693185d3d01a607d26dc392fa6f5307be2a.png",
     "website": "https://www.expectedparrot.com",
     "all_locations": "Boston, MA, USA",
-    "long_description": "Expected Parrot helps companies simulate their customers with AI agents to explore pricing, product, marketing, communications and other scenarios at scale. Our open-source library and no-code web app let you design custom agent personas and conduct interviews and surveys with them using LLMs of your choice to generate results and reports. Everything is cached and reproducible, and you can send the same surveys to human respondents to validate results in the same interface.",
-    "one_liner": "Simulate your customers with AI agents",
+    "long_description": "Expected Parrot gives AI agents the tools to conduct rigorous empirical research into how people think, behave, and make decisions. Automate the process of analyzing your data, developing hypotheses, and designing and running studies that integrate AI simulations with real-world data collection. Use our Research Agent or connect your own.",
+    "one_liner": "Programmable research",
     "team_size": 5,
     "industry": "B2B",
     "subindustry": "B2B",
@@ -121251,7 +121251,8 @@
     "tags": [
       "Generative AI",
       "SaaS",
-      "Open Source"
+      "Open Source",
+      "Market Research"
     ],
     "tags_highlighted": [],
     "top_company": false,
@@ -127401,7 +127402,7 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/d5b574a54a6e48e7220dd587013751189dd89a6f.png",
     "website": "https://silahq.com",
     "all_locations": "New York City, NY, USA",
-    "long_description": "Sila is an AI deployment firm that partners with companies to make them AI-native across every team for outcomes through Soah, a company-wide agent workspace\r\n\r\nOur mission is to bring frontier AI to every company in the world.",
+    "long_description": "Sila is the AI deployment firm that helps companies become AI-native across every team with real outcomes through Soah, a company-wide agent workspace.\r\n\r\nOur mission is to bring frontier AI to every company in the world.",
     "one_liner": "",
     "team_size": 2,
     "industry": "B2B",
@@ -130111,11 +130112,11 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/8eec4067ada1ceb62324834a6da7831196618472.png",
     "website": "https://dreach.ai",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "See which companies are about to hire before the job is posted, and which of your people fit. \r\n\r\nDreach writes the order, texts the screen and preps the submittal, sending only what you set it to. \r\n\r\nYour team makes the calls.",
-    "one_liner": "Match your candidates to companies about to hire",
+    "long_description": "Staffing firms pay for a separate ATS, CRM, dialer, timesheet tool and payroll. Dreach replaces them with one AI-native system, from the first client call to payroll. We move a firm over free, in 2 weeks.",
+    "one_liner": "One AI-native system to run a whole staffing firm",
     "team_size": 5,
     "industry": "B2B",
-    "subindustry": "B2B -> Sales",
+    "subindustry": "B2B -> Recruiting and Talent",
     "launched_at": 1777049103,
     "tags": [
       "B2B",
@@ -130131,7 +130132,7 @@
     "status": "Active",
     "industries": [
       "B2B",
-      "Sales"
+      "Recruiting and Talent"
     ],
     "regions": [
       "United States of America",
@@ -135648,6 +135649,53 @@
     "question_answers": false,
     "url": "https://www.ycombinator.com/companies/peer",
     "api": "https://yc-oss.github.io/api/batches/summer-2026/peer.json"
+  },
+  {
+    "id": 32523,
+    "name": "Elite",
+    "slug": "elite",
+    "former_names": [
+      "Stratum",
+      "Stratum Industries"
+    ],
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/950a2e88427ff9cd0ec85f5da8c2e8bd7d8333df.png",
+    "website": "https://elitehq.ai/",
+    "all_locations": "San Francisco, CA, USA",
+    "long_description": "We use Super Intelligence to rebuild entire industries, starting with government and healthcare.\r\n\r\nIn government, we're working to bring down America's debt and make the country the strongest it's ever been.\r\n\r\nIn healthcare, we're rebuilding the entire system, from hospitals and clinics to insurance and drugs, to bring down the cost of care. We're bringing healthcare back to patients and doctors by simplifying everything in between.",
+    "one_liner": "Super Intelligence for government and healthcare",
+    "team_size": 2,
+    "industry": "B2B",
+    "subindustry": "B2B -> Engineering, Product and Design",
+    "launched_at": 1785365250,
+    "tags": [
+      "Generative AI",
+      "Machine Learning",
+      "GovTech",
+      "Healthcare",
+      "AI"
+    ],
+    "tags_highlighted": [],
+    "top_company": false,
+    "isHiring": false,
+    "nonprofit": false,
+    "batch": "Summer 2026",
+    "status": "Active",
+    "industries": [
+      "B2B",
+      "Engineering, Product and Design"
+    ],
+    "regions": [
+      "United States of America",
+      "America / Canada"
+    ],
+    "stage": "Early",
+    "partners": "Jared",
+    "app_video_public": false,
+    "demo_day_video_public": false,
+    "app_answers": null,
+    "question_answers": false,
+    "url": "https://www.ycombinator.com/companies/elite",
+    "api": "https://yc-oss.github.io/api/batches/summer-2026/elite.json"
   },
   {
     "id": 32526,
@@ -142471,7 +142519,7 @@
       "Plyxl",
       "PLYXL"
     ],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/d045ed1ec007df6a4cc76a08db7ac94f6e13b0c1.png",
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/1d919311af903d8f70b507de81174c060b8f389a.png",
     "website": "https://plyxl.com/",
     "all_locations": "San Francisco, CA, USA",
     "long_description": "Most small manufacturers run on spreadsheets because off the shelf ERPs don't fit how they work and take months to implement. Plyxl builds each company its own ERP from its real data and workflows, live in weeks for a fraction of the cost.",
