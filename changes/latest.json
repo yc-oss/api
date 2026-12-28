@@ -1,21 +1,109 @@
 {
-  "generated_at": "2026-12-27T03:32:25.646Z",
+  "generated_at": "2026-12-28T03:57:21.331Z",
   "summary": {
     "previous_total": 6425,
-    "current_total": 6425,
-    "added": 0,
+    "current_total": 6426,
+    "added": 1,
     "removed": 0,
-    "updated": 11
+    "updated": 14
   },
-  "added": [],
+  "added": [
+    {
+      "id": 44860,
+      "name": "Torque",
+      "slug": "torque",
+      "former_names": [],
+      "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/cebfafbae9f5eef551a27e0ee2f8854bc732b1bb.png",
+      "website": "https://trytorque.ai",
+      "all_locations": "San Francisco, CA, USA",
+      "long_description": "Torque is building the Operating System for Automotive Service.\r\n\r\nOur headsets capture technicians as they work, giving our agents the context to understand every repair and automate entire service workflows.\r\n\r\nWe're already working with leading automotive groups in the US to change how dealership service works fundamentally.\r\n\r\nThis is the first step towards dealerships that run themselves. With Torque, dealerships can service more vehicles, make better use of their teams, and grow revenue.",
+      "one_liner": "Supercharging Service Lanes",
+      "team_size": 0,
+      "industry": "B2B",
+      "subindustry": "B2B",
+      "launched_at": 1796779523,
+      "tags": [
+        "Hardware",
+        "B2B",
+        "AI",
+        "Automotive"
+      ],
+      "tags_highlighted": [],
+      "top_company": false,
+      "isHiring": false,
+      "nonprofit": false,
+      "batch": "Winter 2027",
+      "status": "Active",
+      "industries": [
+        "B2B"
+      ],
+      "regions": [
+        "United States of America",
+        "America / Canada"
+      ],
+      "stage": "Early",
+      "partners": "Raphael",
+      "app_video_public": false,
+      "demo_day_video_public": false,
+      "app_answers": null,
+      "question_answers": false,
+      "url": "https://www.ycombinator.com/companies/torque",
+      "api": "https://yc-oss.github.io/api/batches/winter-2027/torque.json"
+    }
+  ],
   "removed": [],
   "updated": [
     {
-      "id": 22906,
-      "name": "LiveFlow",
-      "slug": "liveflow",
-      "batch": "Winter 2021",
-      "url": "https://www.ycombinator.com/companies/liveflow",
+      "id": 833,
+      "name": "Tab",
+      "slug": "tab",
+      "batch": "Winter 2015",
+      "url": "https://www.ycombinator.com/companies/tab",
+      "changed_fields": [
+        "all_locations"
+      ],
+      "changes": {
+        "all_locations": {
+          "before": "London, England, United Kingdom",
+          "after": "Boston, England, United Kingdom; London, England, United Kingdom"
+        }
+      }
+    },
+    {
+      "id": 24787,
+      "name": "Squire.ai",
+      "slug": "squire-ai",
+      "batch": "Summer 2021",
+      "url": "https://www.ycombinator.com/companies/squire-ai",
+      "changed_fields": [
+        "regions"
+      ],
+      "changes": {
+        "regions": {
+          "before": [
+            "United States of America",
+            "Canada",
+            "America / Canada",
+            "America / Canada",
+            "Remote",
+            "Partly Remote"
+          ],
+          "after": [
+            "United States of America",
+            "Canada",
+            "America / Canada",
+            "Remote",
+            "Partly Remote"
+          ]
+        }
+      }
+    },
+    {
+      "id": 25573,
+      "name": "Zorba",
+      "slug": "zorba",
+      "batch": "Winter 2022",
+      "url": "https://www.ycombinator.com/companies/zorba",
       "changed_fields": [
         "isHiring"
       ],
@@ -27,32 +115,11 @@
       }
     },
     {
-      "id": 26476,
-      "name": "Pana",
-      "slug": "pana",
-      "batch": "Summer 2022",
-      "url": "https://www.ycombinator.com/companies/pana",
-      "changed_fields": [
-        "team_size",
-        "website"
-      ],
-      "changes": {
-        "team_size": {
-          "before": 14,
-          "after": 25
-        },
-        "website": {
-          "before": "http://Holapana.com",
-          "after": "https://joinpana.com"
-        }
-      }
-    },
-    {
-      "id": 28900,
-      "name": "HarnessRouter",
-      "slug": "harnessrouter",
-      "batch": "Summer 2023",
-      "url": "https://www.ycombinator.com/companies/harnessrouter",
+      "id": 25613,
+      "name": "Gauss",
+      "slug": "gauss",
+      "batch": "Winter 2022",
+      "url": "https://www.ycombinator.com/companies/gauss",
       "changed_fields": [
         "isHiring"
       ],
@@ -64,143 +131,140 @@
       }
     },
     {
-      "id": 29613,
-      "name": "ClaimSorted",
-      "slug": "claimsorted",
-      "batch": "Summer 2024",
-      "url": "https://www.ycombinator.com/companies/claimsorted",
-      "changed_fields": [
-        "small_logo_thumb_url"
-      ],
-      "changes": {
-        "small_logo_thumb_url": {
-          "before": "https://bookface-images.s3.amazonaws.com/small_logos/dfcd7979c97f774f10a38a9a706ca6f632e07d98.png",
-          "after": "https://bookface-images.s3.amazonaws.com/small_logos/ba184e02e0bac263dcf7441dd145e51eed9dcb15.png"
-        }
-      }
-    },
-    {
-      "id": 29741,
-      "name": "Dimely",
-      "slug": "dimely",
-      "batch": "Summer 2024",
-      "url": "https://www.ycombinator.com/companies/dimely",
+      "id": 27754,
+      "name": "Pair AI",
+      "slug": "pair-ai",
+      "batch": "Winter 2023",
+      "url": "https://www.ycombinator.com/companies/pair-ai",
       "changed_fields": [
         "long_description",
         "one_liner"
       ],
       "changes": {
         "long_description": {
-          "before": "Dimely helps accounting teams scale their order management & contract review workflows. Today fast-growing tech unicorns like Checkr and Airbyte get more coverage with less manual work by using Dimely’s AI agents to intelligently extract relevant details from core files like Order Forms, MSAs & POs, flag discrepancies, and then sync this information to core finance systems like NetSuite and Stripe.\r\n\r\nDimely leverages what finance and accounting teams love most, spreadsheets, for all its workflows so teams never feel out of place. Teams just replace their existing, siloed Excel spreadsheet with one that's connected and powered by AI. Teams love Dimely for its ease of use and intuitive user experience that saves them hundreds if not thousands of hours a month. ",
-          "after": "Dimely is a financial operations platform, starting with contract-to-cash. It reads signed contracts, order forms and amendments, and checks each invoice against them. Invoices that disagree with the contract are held for a reviewer, and approved ones post to your ERP or billing system.\n\nDimely is also a revenue subledger. It creates revenue schedules and drafts the journal entries that post to NetSuite, QuickBooks Online, Rillet or Campfire.\n\nFinance teams get notifications in Slack. Dimely works with the ERP and billing system you already have. Customers include Checkr, Airbyte, OneSignal and Forward Networks."
+          "before": "Pair AI is Shopify for knowledge products. We empower creators, educators, and experts to launch addicting mobile-first video courses and provide AI-assisted coaching services at scale. Our platform is a one-stop shop to seamlessly monetize what you know! We make learning as fun and engaging as watching a TikTok.",
+          "after": "Pair identifies what financial markets are mispricing. Our AI models the dependencies between companies, industries, and technologies to forecast the second-order effects of economic, geopolitical, and technological changes. We uncover investment opportunities hidden several degrees away from the headlines."
         },
         "one_liner": {
-          "before": "AI-Powered Spreadsheet for Billing Automation",
-          "after": "Financial operations platform, starting with contract-to-cash"
+          "before": "Reimagining education with short form video and AI",
+          "after": "World Model of the Global Economy"
         }
       }
     },
     {
-      "id": 30939,
-      "name": "Expected Parrot",
-      "slug": "expected-parrot",
+      "id": 30066,
+      "name": "Unusual",
+      "slug": "unusual",
+      "batch": "Fall 2024",
+      "url": "https://www.ycombinator.com/companies/unusual",
+      "changed_fields": [
+        "long_description"
+      ],
+      "changes": {
+        "long_description": {
+          "before": "Unusual is a research-driven growth consultancy that helps companies build a program to win AI recommendations at scale. \r\n\r\nWinning AI recommendations requires more than visibility (AEO/GEO). It requires understanding how AI makes decisions and why it holds the beliefs that it does, and then giving agents the tools and infrastructure they need to engage with businesses. We help growth teams at Change.org, Remitly, and Monarch engage and convert agents at scale.\r\n\r\nOur methodology centers on applying black-box interpretability techniques to AI agents like ChatGPT and Claude to understand how they form opinions about a brand and its competitors. Seeing the *why* behind each opinion gives us the ability to create targeted interventions that change them.",
+          "after": "Unusual is the complete platform to market to and win the AI audience. We help marketing teams go beyond AEO to understand why AI recommends competitors and how to change that.\r\n\r\nBuyers now ask ChatGPT, Claude, Gemini and newer agents what to buy. Those models read, weigh the evidence and form beliefs about products. We study those beliefs, find the argument and proof that would change them, test it in simulation, and measure what moved once our clients publish.\r\n\r\nWe also help agents use a company's site. AgentDesk answers their questions, Agent Analytics shows which pages they open, and an agent knowledge base gives them what they need to decide.\r\n\r\nChange.org, Remitly and Monarch work with us. Our cofounder Will Jack has studied how AI models form beliefs since 2014."
+        }
+      }
+    },
+    {
+      "id": 30177,
+      "name": "Bild AI",
+      "slug": "bild-ai",
+      "batch": "Winter 2025",
+      "url": "https://www.ycombinator.com/companies/bild-ai",
+      "changed_fields": [
+        "small_logo_thumb_url"
+      ],
+      "changes": {
+        "small_logo_thumb_url": {
+          "before": "https://bookface-images.s3.amazonaws.com/small_logos/8e9f3a32db39a8212bb016c786d67f53ed0bf27c.png",
+          "after": "https://bookface-images.s3.amazonaws.com/small_logos/16182113bf7b48bcd2a7cf79b6af90024f8ebc99.png"
+        }
+      }
+    },
+    {
+      "id": 30981,
+      "name": "Freeport Markets",
+      "slug": "freeport-markets",
       "batch": "Fall 2025",
-      "url": "https://www.ycombinator.com/companies/expected-parrot",
+      "url": "https://www.ycombinator.com/companies/freeport-markets",
       "changed_fields": [
         "long_description",
         "one_liner",
-        "tags"
+        "small_logo_thumb_url"
       ],
       "changes": {
         "long_description": {
-          "before": "Expected Parrot helps companies simulate their customers with AI agents to explore pricing, product, marketing, communications and other scenarios at scale. Our open-source library and no-code web app let you design custom agent personas and conduct interviews and surveys with them using LLMs of your choice to generate results and reports. Everything is cached and reproducible, and you can send the same surveys to human respondents to validate results in the same interface.",
-          "after": "Expected Parrot gives AI agents the tools to conduct rigorous empirical research into how people think, behave, and make decisions. Automate the process of analyzing your data, developing hypotheses, and designing and running studies that integrate AI simulations with real-world data collection. Use our Research Agent or connect your own."
+          "before": "Freeport is a trading platform for pre-IPO shares, equities, crypto, and perpetual futures. Our AI analysts turn trusted social and financial media into a real-time feed of market-moving news and actionable trade ideas.",
+          "after": "Trade fractional options 24/7, even on weekends. Go long or short on stocks and pre-IPO markets through perpetual futures. Freeport offers up to 50× leverage on select markets.\r\n\r\nWhen news breaks after hours, Freeport’s AI alerts show you which companies it could affect. You can go from the headline to the trade on your phone.\r\n\r\nBacked by Y Combinator."
         },
         "one_liner": {
-          "before": "Simulate your customers with AI agents",
-          "after": "Programmable research"
+          "before": "Trade Anything",
+          "after": "Fractional options 24/7. Stock and pre-IPO perpetual futures."
         },
-        "tags": {
-          "before": [
-            "Generative AI",
-            "SaaS",
-            "Open Source"
-          ],
-          "after": [
-            "Generative AI",
-            "SaaS",
-            "Open Source",
-            "Market Research"
-          ]
+        "small_logo_thumb_url": {
+          "before": "https://bookface-images.s3.amazonaws.com/small_logos/7785e7f2104cbe8c0fd7a9462d42a9b03d5aeb86.png",
+          "after": "https://bookface-images.s3.amazonaws.com/small_logos/1aee748422a7ac43551f7f97b04e8173e63d6cb7.png"
         }
       }
     },
     {
-      "id": 31254,
-      "name": "Sila",
-      "slug": "sila",
+      "id": 31167,
+      "name": "Stilta",
+      "slug": "stilta",
       "batch": "Winter 2026",
-      "url": "https://www.ycombinator.com/companies/sila",
+      "url": "https://www.ycombinator.com/companies/stilta",
       "changed_fields": [
-        "long_description"
+        "isHiring"
       ],
       "changes": {
-        "long_description": {
-          "before": "Sila is an AI deployment firm that partners with companies to make them AI-native across every team for outcomes through Soah, a company-wide agent workspace\r\n\r\nOur mission is to bring frontier AI to every company in the world.",
-          "after": "Sila is the AI deployment firm that helps companies become AI-native across every team with real outcomes through Soah, a company-wide agent workspace.\r\n\r\nOur mission is to bring frontier AI to every company in the world."
+        "isHiring": {
+          "before": false,
+          "after": true
         }
       }
     },
     {
-      "id": 31414,
-      "name": "Dreach",
-      "slug": "dreach",
-      "batch": "Spring 2026",
-      "url": "https://www.ycombinator.com/companies/dreach",
+      "id": 31268,
+      "name": "Cova",
+      "slug": "cova",
+      "batch": "Summer 2026",
+      "url": "https://www.ycombinator.com/companies/cova",
       "changed_fields": [
-        "industries",
-        "long_description",
-        "one_liner",
-        "subindustry"
+        "website"
       ],
       "changes": {
-        "industries": {
+        "website": {
+          "before": "https://cova.care/",
+          "after": "https://carewithcova.com/"
+        }
+      }
+    },
+    {
+      "id": 31584,
+      "name": "CONUS",
+      "slug": "conus",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/conus",
+      "changed_fields": [
+        "all_locations",
+        "regions"
+      ],
+      "changes": {
+        "all_locations": {
+          "before": "Cologne, NRW, Germany",
+          "after": "San Francisco, CA, USA"
+        },
+        "regions": {
           "before": [
-            "B2B",
-            "Sales"
+            "Germany",
+            "Europe"
           ],
           "after": [
-            "B2B",
-            "Recruiting and Talent"
+            "United States of America",
+            "America / Canada"
           ]
-        },
-        "long_description": {
-          "before": "See which companies are about to hire before the job is posted, and which of your people fit. \r\n\r\nDreach writes the order, texts the screen and preps the submittal, sending only what you set it to. \r\n\r\nYour team makes the calls.",
-          "after": "Staffing firms pay for a separate ATS, CRM, dialer, timesheet tool and payroll. Dreach replaces them with one AI-native system, from the first client call to payroll. We move a firm over free, in 2 weeks."
-        },
-        "one_liner": {
-          "before": "Match your candidates to companies about to hire",
-          "after": "One AI-native system to run a whole staffing firm"
-        },
-        "subindustry": {
-          "before": "B2B -> Sales",
-          "after": "B2B -> Recruiting and Talent"
-        }
-      }
-    },
-    {
-      "id": 31923,
-      "name": "tash",
-      "slug": "tash",
-      "batch": "Summer 2026",
-      "url": "https://www.ycombinator.com/companies/tash",
-      "changed_fields": [
-        "long_description"
-      ],
-      "changes": {
-        "long_description": {
-          "before": "tash is building the investment platform for sports and trading cards. We create professionally constructed portfolios of iconic, investment-grade cards, giving investors exposure to the asset class without the hassle of selecting, buying, storing, and selling individual cards.\r\n\r\nTrading card investing remains fragmented, opaque, and difficult to access. tash is building the infrastructure to make the asset class simpler, more transparent, and professionally managed. We are currently pursuing SEC qualification to launch regulated investment offerings backed by trading cards.",
-          "after": "tash (www.tradetash.com) is building financial markets for collectibles, starting with trading cards.\r\n\r\nCollectibles represent a global asset class, yet investing in them still requires sourcing, authenticating, storing, and selling individual assets. For most investors, gaining diversified exposure to these markets remains difficult.\r\n\r\nWe're building index-based investment products backed by physical collectibles, allowing investors to gain exposure to entire markets through a single investment."
         }
       }
     },
@@ -211,68 +275,81 @@
       "batch": "Summer 2026",
       "url": "https://www.ycombinator.com/companies/elite",
       "changed_fields": [
-        "industries",
-        "industry",
         "long_description",
         "one_liner",
-        "subindustry",
-        "tags"
+        "website"
       ],
       "changes": {
-        "industries": {
-          "before": [
-            "Healthcare",
-            "Healthcare IT"
-          ],
-          "after": [
-            "B2B",
-            "Engineering, Product and Design"
-          ]
-        },
-        "industry": {
-          "before": "Healthcare",
-          "after": "B2B"
-        },
         "long_description": {
-          "before": "Elite builds AI voice agents that run the front office for healthcare practices. Elite answers every patient call instantly and finishes the job inside the practice's EHR: scheduling, triage, referrals, refills, eligibility, intake, and billing, across voice, SMS, and web, around the clock.\r\n\r\nFront offices are drowning in phone volume, so patients wait on hold, calls go unanswered, and staff get pulled away from care. Elite picks up every call, resolves the routine ones end to end, and escalates anything complex to the team with full context. It ships knowing the scheduling protocols of 18 specialties and writes back to more than 19 EHRs including Epic, athenahealth, eClinicalWorks, and ModMed. There is no rip-and-replace, it goes live in days, and every resolved patient interaction is what we charge for.\r\n\r\nOur starting point is healthcare. The mission is to rebuild the critical industries America runs on, including government, finance, insurance, and manufacturing, by deploying AI agents into the slow, manual workflows at their core.",
-          "after": "We use Super Intelligence to rebuild entire industries, starting with government and healthcare.\r\n\r\nIn government, we're working to bring down America's debt and make the country the strongest it's ever been.\r\n\r\nIn healthcare, we're rebuilding the entire system, from hospitals and clinics to insurance and drugs, to bring down the cost of care. We're bringing healthcare back to patients and doctors by simplifying everything in between."
+          "before": "We use Super Intelligence to rebuild entire industries, starting with government and healthcare.\r\n\r\nIn government, we're working to bring down America's debt and make the country the strongest it's ever been.\r\n\r\nIn healthcare, we're rebuilding the entire system, from hospitals and clinics to insurance and drugs, to bring down the cost of care. We're bringing healthcare back to patients and doctors by simplifying everything in between.",
+          "after": "Rebuilding critical American industries using Super Intelligence, starting with government and healthcare. In government, we're working to bring down America's debt and make the country the strongest it's ever been. In healthcare, we're rebuilding the entire system, from hospitals and clinics to insurance and drugs, to bring down the cost of care. We're bringing healthcare back to patients and doctors by simplifying everything in between."
         },
         "one_liner": {
-          "before": "Healthcare AI",
-          "after": "Super Intelligence for government and healthcare"
+          "before": "Super Intelligence for government and healthcare",
+          "after": "SuperIntelligence for government and healthcare"
         },
-        "subindustry": {
-          "before": "Healthcare -> Healthcare IT",
-          "after": "B2B -> Engineering, Product and Design"
-        },
-        "tags": {
-          "before": [
-            "Healthcare",
-            "AI"
-          ],
-          "after": [
-            "Generative AI",
-            "Machine Learning",
-            "GovTech",
-            "Healthcare",
-            "AI"
-          ]
+        "website": {
+          "before": "https://elitehq.ai/",
+          "after": "https://elitecompany.co/"
         }
       }
     },
     {
-      "id": 38358,
-      "name": "Plyxl",
-      "slug": "plyxl",
-      "batch": "Winter 2027",
-      "url": "https://www.ycombinator.com/companies/plyxl",
+      "id": 34861,
+      "name": "Swarmageddon",
+      "slug": "swarmageddon",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/swarmageddon",
       "changed_fields": [
-        "small_logo_thumb_url"
+        "api",
+        "former_names",
+        "name",
+        "slug",
+        "url",
+        "website"
       ],
       "changes": {
-        "small_logo_thumb_url": {
-          "before": "https://bookface-images.s3.amazonaws.com/small_logos/d045ed1ec007df6a4cc76a08db7ac94f6e13b0c1.png",
-          "after": "https://bookface-images.s3.amazonaws.com/small_logos/1d919311af903d8f70b507de81174c060b8f389a.png"
+        "api": {
+          "before": "https://yc-oss.github.io/api/batches/fall-2026/topos.json",
+          "after": "https://yc-oss.github.io/api/batches/fall-2026/swarmageddon.json"
+        },
+        "former_names": {
+          "before": [],
+          "after": [
+            "Topos"
+          ]
+        },
+        "name": {
+          "before": "Topos",
+          "after": "Swarmageddon"
+        },
+        "slug": {
+          "before": "topos",
+          "after": "swarmageddon"
+        },
+        "url": {
+          "before": "https://www.ycombinator.com/companies/topos",
+          "after": "https://www.ycombinator.com/companies/swarmageddon"
+        },
+        "website": {
+          "before": "https://www.toposlab.com",
+          "after": "https://www.swarmageddon.ai"
+        }
+      }
+    },
+    {
+      "id": 42090,
+      "name": "Fluid",
+      "slug": "fluid",
+      "batch": "Winter 2027",
+      "url": "https://www.ycombinator.com/companies/fluid",
+      "changed_fields": [
+        "one_liner"
+      ],
+      "changes": {
+        "one_liner": {
+          "before": "Portable, stateful compute for AI workloads",
+          "after": "The best GPU VMs for AI agents"
         }
       }
     }

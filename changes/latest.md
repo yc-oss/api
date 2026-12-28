@@ -1,66 +1,81 @@
-# YC company changes for 2026-12-27
+# YC company changes for 2026-12-28
 
 - Previous total: 6425
-- Current total: 6425
-- Added: 0
+- Current total: 6426
+- Added: 1
 - Removed: 0
-- Updated: 11
+- Updated: 14
+
+## Added companies
+
+- [Torque](https://www.ycombinator.com/companies/torque) (Winter 2027 — Supercharging Service Lanes)
 
 ## Updated companies
 
-### [LiveFlow](https://www.ycombinator.com/companies/liveflow)
+### [Tab](https://www.ycombinator.com/companies/tab)
+
+- `all_locations`: London, England, United Kingdom → Boston, England, United Kingdom; London, England, United Kingdom
+
+### [Squire.ai](https://www.ycombinator.com/companies/squire-ai)
+
+- `regions`: ["United States of America","Canada","America / Canada","America / Canada","Remote","Partly Remote"] → ["United States of America","Canada","America / Canada","Remote","Partly Remote"]
+
+### [Zorba](https://www.ycombinator.com/companies/zorba)
 
 - `isHiring`: false → true
 
-### [Pana](https://www.ycombinator.com/companies/pana)
-
-- `team_size`: 14 → 25
-- `website`: http://Holapana.com → https://joinpana.com
-
-### [HarnessRouter](https://www.ycombinator.com/companies/harnessrouter)
+### [Gauss](https://www.ycombinator.com/companies/gauss)
 
 - `isHiring`: false → true
 
-### [ClaimSorted](https://www.ycombinator.com/companies/claimsorted)
+### [Pair AI](https://www.ycombinator.com/companies/pair-ai)
 
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/dfcd7979c97f774f10a38a9a706ca6f632e07d98.png → https://bookface-images.s3.amazonaws.com/small_logos/ba184e02e0bac263dcf7441dd145e51eed9dcb15.png
+- `long_description`: Pair AI is Shopify for knowledge products. We empower creators, educators, and experts to launch addicting mobile-first video courses and provide AI-assisted... → Pair identifies what financial markets are mispricing. Our AI models the dependencies between companies, industries, and technologies to forecast the second-...
+- `one_liner`: Reimagining education with short form video and AI → World Model of the Global Economy
 
-### [Dimely](https://www.ycombinator.com/companies/dimely)
+### [Unusual](https://www.ycombinator.com/companies/unusual)
 
-- `long_description`: Dimely helps accounting teams scale their order management & contract review workflows. Today fast-growing tech unicorns like Checkr and Airbyte get more cov... → Dimely is a financial operations platform, starting with contract-to-cash. It reads signed contracts, order forms and amendments, and checks each invoice aga...
-- `one_liner`: AI-Powered Spreadsheet for Billing Automation → Financial operations platform, starting with contract-to-cash
+- `long_description`: Unusual is a research-driven growth consultancy that helps companies build a program to win AI recommendations at scale. Winning AI recommendations requires ... → Unusual is the complete platform to market to and win the AI audience. We help marketing teams go beyond AEO to understand why AI recommends competitors and ...
 
-### [Expected Parrot](https://www.ycombinator.com/companies/expected-parrot)
+### [Bild AI](https://www.ycombinator.com/companies/bild-ai)
 
-- `long_description`: Expected Parrot helps companies simulate their customers with AI agents to explore pricing, product, marketing, communications and other scenarios at scale. ... → Expected Parrot gives AI agents the tools to conduct rigorous empirical research into how people think, behave, and make decisions. Automate the process of a...
-- `one_liner`: Simulate your customers with AI agents → Programmable research
-- `tags`: ["Generative AI","SaaS","Open Source"] → ["Generative AI","SaaS","Open Source","Market Research"]
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/8e9f3a32db39a8212bb016c786d67f53ed0bf27c.png → https://bookface-images.s3.amazonaws.com/small_logos/16182113bf7b48bcd2a7cf79b6af90024f8ebc99.png
 
-### [Sila](https://www.ycombinator.com/companies/sila)
+### [Freeport Markets](https://www.ycombinator.com/companies/freeport-markets)
 
-- `long_description`: Sila is an AI deployment firm that partners with companies to make them AI-native across every team for outcomes through Soah, a company-wide agent workspace... → Sila is the AI deployment firm that helps companies become AI-native across every team with real outcomes through Soah, a company-wide agent workspace. Our m...
+- `long_description`: Freeport is a trading platform for pre-IPO shares, equities, crypto, and perpetual futures. Our AI analysts turn trusted social and financial media into a re... → Trade fractional options 24/7, even on weekends. Go long or short on stocks and pre-IPO markets through perpetual futures. Freeport offers up to 50× leverage...
+- `one_liner`: Trade Anything → Fractional options 24/7. Stock and pre-IPO perpetual futures.
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/7785e7f2104cbe8c0fd7a9462d42a9b03d5aeb86.png → https://bookface-images.s3.amazonaws.com/small_logos/1aee748422a7ac43551f7f97b04e8173e63d6cb7.png
 
-### [Dreach](https://www.ycombinator.com/companies/dreach)
+### [Stilta](https://www.ycombinator.com/companies/stilta)
 
-- `industries`: ["B2B","Sales"] → ["B2B","Recruiting and Talent"]
-- `long_description`: See which companies are about to hire before the job is posted, and which of your people fit. Dreach writes the order, texts the screen and preps the submitt... → Staffing firms pay for a separate ATS, CRM, dialer, timesheet tool and payroll. Dreach replaces them with one AI-native system, from the first client call to...
-- `one_liner`: Match your candidates to companies about to hire → One AI-native system to run a whole staffing firm
-- `subindustry`: B2B -> Sales → B2B -> Recruiting and Talent
+- `isHiring`: false → true
 
-### [tash](https://www.ycombinator.com/companies/tash)
+### [Cova](https://www.ycombinator.com/companies/cova)
 
-- `long_description`: tash is building the investment platform for sports and trading cards. We create professionally constructed portfolios of iconic, investment-grade cards, giv... → tash (www.tradetash.com) is building financial markets for collectibles, starting with trading cards. Collectibles represent a global asset class, yet invest...
+- `website`: https://cova.care/ → https://carewithcova.com/
+
+### [CONUS](https://www.ycombinator.com/companies/conus)
+
+- `all_locations`: Cologne, NRW, Germany → San Francisco, CA, USA
+- `regions`: ["Germany","Europe"] → ["United States of America","America / Canada"]
 
 ### [Elite](https://www.ycombinator.com/companies/elite)
 
-- `industries`: ["Healthcare","Healthcare IT"] → ["B2B","Engineering, Product and Design"]
-- `industry`: Healthcare → B2B
-- `long_description`: Elite builds AI voice agents that run the front office for healthcare practices. Elite answers every patient call instantly and finishes the job inside the p... → We use Super Intelligence to rebuild entire industries, starting with government and healthcare. In government, we're working to bring down America's debt an...
-- `one_liner`: Healthcare AI → Super Intelligence for government and healthcare
-- `subindustry`: Healthcare -> Healthcare IT → B2B -> Engineering, Product and Design
-- `tags`: ["Healthcare","AI"] → ["Generative AI","Machine Learning","GovTech","Healthcare","AI"]
+- `long_description`: We use Super Intelligence to rebuild entire industries, starting with government and healthcare. In government, we're working to bring down America's debt an... → Rebuilding critical American industries using Super Intelligence, starting with government and healthcare. In government, we're working to bring down America...
+- `one_liner`: Super Intelligence for government and healthcare → SuperIntelligence for government and healthcare
+- `website`: https://elitehq.ai/ → https://elitecompany.co/
 
-### [Plyxl](https://www.ycombinator.com/companies/plyxl)
+### [Swarmageddon](https://www.ycombinator.com/companies/swarmageddon)
 
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/d045ed1ec007df6a4cc76a08db7ac94f6e13b0c1.png → https://bookface-images.s3.amazonaws.com/small_logos/1d919311af903d8f70b507de81174c060b8f389a.png
+- `api`: https://yc-oss.github.io/api/batches/fall-2026/topos.json → https://yc-oss.github.io/api/batches/fall-2026/swarmageddon.json
+- `former_names`: [] → ["Topos"]
+- `name`: Topos → Swarmageddon
+- `slug`: topos → swarmageddon
+- `url`: https://www.ycombinator.com/companies/topos → https://www.ycombinator.com/companies/swarmageddon
+- `website`: https://www.toposlab.com → https://www.swarmageddon.ai
+
+### [Fluid](https://www.ycombinator.com/companies/fluid)
+
+- `one_liner`: Portable, stateful compute for AI workloads → The best GPU VMs for AI agents
 
