@@ -132,7 +132,7 @@
     "slug": "hipmob",
     "former_names": [],
     "small_logo_thumb_url": "/company/thumb/missing.png",
-    "website": "http://hipmob.com",
+    "website": null,
     "all_locations": "Boston, MA, USA; Palo Alto, CA, USA",
     "long_description": "Hipmob brings easy to use live chat, helpdesk, feedback and customer engagement tools to mobile and tablet businesses. Whether you're a mobile-native startup, a small business going mobile, or a large public company with a growing mobile business, we give you the tools to increase sales, transform customer support, and make your customers happy. \n\nWith real time contextual information about your customers including device, app, OS, geographic info and more, you'll be able to make take actions that improve your bottomline. Our partnerships and integrations (see more at www.hipmob.com/documentation) mean that we'll fit right into your team's habits.\n\nAND, we're insanely responsive to customer feedback - email us with questions at ayo@hipmob.com!",
     "one_liner": "Customer communication for iOS and Android developers - an in-app…",
@@ -21169,7 +21169,7 @@
       "Snackblend"
     ],
     "small_logo_thumb_url": "/company/thumb/missing.png",
-    "website": "http://eatorigin.com",
+    "website": null,
     "all_locations": "San Francisco, CA, USA",
     "long_description": "Origin built a kiosk for offices that lets employees buy pre-packed pods from a freezer, and make them into fresh juice smoothies silently in 30 seconds. It works similar to a Keurig coffee machine, but Origin thinks it can use its smoothie maker as a Trojan horse to sell more food and other items inside the 188,000 offices in the US. Right now it earns a 56% margin on the $2.99 pods, recoups the kiosk cost in 7 weeks, and now has $30,000 in monthly recurring revenue as it grows 50% weekly. Fellow juice maker startup Juicero has run into slow demand for its expensive machine and juice subscriptions. But Origin’s in-office commerce model and cheaper pods could have a different fate if the juice tastes right.",
     "one_liner": "Keurig for healthy smoothies.",
@@ -60369,7 +60369,7 @@
       "Porter"
     ],
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/ec1571f3246ed5e45247c5142d50e87d795561c5.png",
-    "website": "https://www.pelm.com",
+    "website": null,
     "all_locations": "San Francisco, CA, USA",
     "long_description": "Pelm is building an API that allows companies to access their user's energy data from utilities. Using Pelm, you can query hourly electricity usage or transfer service for a specific property. Instead of building clunky integrations with hundreds of utilities across the U.S., you only need to integrate with one seamless API to start harnessing energy data. Our platform will provide the infrastructure for a whole new wave of climate focused technology companies to flourish. As sustainability-oriented efforts like automated demand response, home electrification, or solar installations (to name a few) become more popular, they will need certain tools to succeed. We at Pelm hope our universal API will help our world reduce carbon emissions, meet climate goals, and create a more sustainable life for everyone.",
     "one_liner": "Plaid for utilities",
@@ -74557,7 +74557,7 @@
     "website": "https://www.magicpatterns.com/",
     "all_locations": "San Francisco, CA, USA",
     "long_description": "Build the right thing for your customers. Connect your agents and codebase. Plan, explore, and prototype with your team.",
-    "one_liner": "The design layer of your software facotry. ",
+    "one_liner": "AI prototyping tool",
     "team_size": 10,
     "industry": "B2B",
     "subindustry": "B2B -> Engineering, Product and Design",
@@ -74583,7 +74583,7 @@
     "partners": "Jared",
     "app_video_public": false,
     "demo_day_video_public": false,
-    "app_answers": null,
+    "app_answers": false,
     "question_answers": false,
     "url": "https://www.ycombinator.com/companies/magic-patterns",
     "api": "https://yc-oss.github.io/api/batches/winter-2023/magic-patterns.json"
@@ -82157,18 +82157,19 @@
   },
   {
     "id": 28744,
-    "name": "Docket",
-    "slug": "docket-2",
+    "name": "Reworkd",
+    "slug": "reworkd",
     "former_names": [
       "Reworkd",
       "Reworkd AI",
-      "Reworkd"
+      "Reworkd",
+      "Docket"
     ],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/2b4a23a8b8faf14c756369b5ba1634b5f3724a3f.png",
-    "website": "",
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/6d2088665966fc5c18cfe466cd76dcadb1431546.png",
+    "website": "https://www.reworkd.ai/",
     "all_locations": "San Francisco, CA, USA",
     "long_description": "",
-    "one_liner": "",
+    "one_liner": "Simplifying web data extraction at scale. ",
     "team_size": 1,
     "industry": "B2B",
     "subindustry": "B2B",
@@ -82179,7 +82180,7 @@
     ],
     "tags_highlighted": [],
     "top_company": false,
-    "isHiring": true,
+    "isHiring": false,
     "nonprofit": false,
     "batch": "Summer 2023",
     "status": "Active",
@@ -82196,8 +82197,8 @@
     "demo_day_video_public": false,
     "app_answers": null,
     "question_answers": false,
-    "url": "https://www.ycombinator.com/companies/docket-2",
-    "api": "https://yc-oss.github.io/api/batches/summer-2023/docket-2.json"
+    "url": "https://www.ycombinator.com/companies/reworkd",
+    "api": "https://yc-oss.github.io/api/batches/summer-2023/reworkd.json"
   },
   {
     "id": 28759,
@@ -104149,7 +104150,7 @@
     "partners": "Unspecified",
     "app_video_public": false,
     "demo_day_video_public": false,
-    "app_answers": null,
+    "app_answers": false,
     "question_answers": false,
     "url": "https://www.ycombinator.com/companies/unusual",
     "api": "https://yc-oss.github.io/api/batches/fall-2024/unusual.json"
@@ -104786,10 +104787,10 @@
     "tags": [],
     "tags_highlighted": [],
     "top_company": false,
-    "isHiring": true,
+    "isHiring": false,
     "nonprofit": false,
     "batch": "Fall 2024",
-    "status": "Active",
+    "status": "Inactive",
     "industries": [
       "B2B",
       "Engineering, Product and Design"
@@ -107377,7 +107378,7 @@
     "tags": [],
     "tags_highlighted": [],
     "top_company": false,
-    "isHiring": true,
+    "isHiring": false,
     "nonprofit": false,
     "batch": "Winter 2025",
     "status": "Active",
@@ -109712,18 +109713,18 @@
       "Fira"
     ],
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/e50d8dfa254f692b3d51a22620ca8519141e9ed2.png",
-    "website": "https://artil.ai/connect",
+    "website": "https://artil.ai/",
     "all_locations": "London, England, United Kingdom",
-    "long_description": "Artil Connect connects different AI agents and people on your team. It gives your agent its own identity, contacts of other agents and teammates, and gives an interface to message them. Artil Connect works on any popular harness and across channels — via direct HTTP, email, Telegram, Slack (beta) and SMS.",
-    "one_liner": "Let your agents message teammates and other agents",
-    "team_size": 2,
+    "long_description": "Artil lets businesses create a team of hosted and connected AI agents working together to automate work. Each new bot is reachable from where people already work like Slack, email, SMS and Telegram, and acts from its own identity in third-party services like Notion and Linear. Bots join a shared team directory of coworkers and other connected agents. So they can email a teammate, mention someone in Slack or hand off a Linear task to another agent.",
+    "one_liner": "Team of shared AI agents automating routine business work",
+    "team_size": 3,
     "industry": "B2B",
     "subindustry": "B2B -> Infrastructure",
     "launched_at": 1736800806,
     "tags": [
-      "Developer Tools",
       "B2B",
       "Messaging",
+      "Automation",
       "Email",
       "AI"
     ],
@@ -109739,7 +109740,9 @@
     ],
     "regions": [
       "United Kingdom",
-      "Europe"
+      "Europe",
+      "Remote",
+      "Partly Remote"
     ],
     "stage": "Early",
     "partners": "Gustaf",
@@ -109811,7 +109814,7 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/daedc1e66e212180bb678c683cd4595f1c7cd149.png",
     "website": "https://blaxel.ai",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "Blaxel is the infrastructure foundation for autonomous agents.\r\n\r\nEngineered for the way agents actually run, Blaxel gives builders deep control over compute (sandboxes), storage (shared filesystem), and networking as built-in infra primitives.\r\n\r\nUnlike traditional sandboxes that expire or suffer from cold starts, our sandboxes automatically scale to zero after 1s of inactivity and resume in under 25ms with full memory state preserved — allowing you to keep millions of secure sandboxes on standby indefinitely.",
+    "long_description": "Blaxel is now Baseten Sandboxes!\r\n\r\nEngineered for the way agents actually run, Blaxel gives builders deep control over compute (sandboxes), storage (shared filesystem), and networking as built-in infra primitives.\r\n\r\nUnlike traditional sandboxes that expire or suffer from cold starts, our sandboxes automatically scale to zero after 1s of inactivity and resume in under 25ms with full memory state preserved — allowing you to keep millions of secure sandboxes on standby indefinitely.",
     "one_liner": "The infrastructure for autonomous agents",
     "team_size": 12,
     "industry": "B2B",
@@ -111577,7 +111580,7 @@
     "all_locations": "San Francisco, CA, USA; Remote",
     "long_description": "WhoDB is an open-source platform for modeling organizations and running decisions on top of their data.\r\n\r\nIt lets teams define their core entities (customers, accounts, assets, workflows), the relationships between them, and the rules and objectives that govern how decisions should be made. WhoDB continuously ingests operational data and keeps this model up to date in real time.\r\n\r\nInstead of building dashboards, writing ad-hoc queries, or maintaining scattered business logic, teams express decisions declaratively—what should happen, under what conditions, and with what constraints. WhoDB evaluates those decisions automatically as data changes and produces actions, recommendations, or state updates.\r\n\r\nEverything is transparent and inspectable: data models, decision logic, and outcomes are fully auditable and can be extended in code.",
     "one_liner": "Turn scattered data into one platform for decision-making",
-    "team_size": 5,
+    "team_size": 6,
     "industry": "B2B",
     "subindustry": "B2B",
     "launched_at": 1747802459,
@@ -118138,53 +118141,6 @@
     "api": "https://yc-oss.github.io/api/batches/summer-2025/stagewise.json"
   },
   {
-    "id": 30774,
-    "name": "CLODO",
-    "slug": "clodo",
-    "former_names": [
-      "Disclodocs",
-      "Clodo"
-    ],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/f11e383f1603855e0c14f84e4d86a8e59ed719ed.png",
-    "website": "https://clodo.ai",
-    "all_locations": "San Francisco, CA, USA",
-    "long_description": "Clodo is the planet's best people discovery. Used in GTM, Recruiting, Marketing, and Ops at AI Natives, B2Bs, and Fortune 500s in SaaS, Manufacturing/Industrials, BioTech, Healthcare, Fintech, Compliance, and more",
-    "one_liner": "Planet-scale people discovery.",
-    "team_size": 2,
-    "industry": "B2B",
-    "subindustry": "B2B -> Sales",
-    "launched_at": 1754475903,
-    "tags": [
-      "B2B",
-      "Recruiting",
-      "Sales",
-      "AI",
-      "AI Assistant"
-    ],
-    "tags_highlighted": [],
-    "top_company": false,
-    "isHiring": false,
-    "nonprofit": false,
-    "batch": "Summer 2025",
-    "status": "Active",
-    "industries": [
-      "B2B",
-      "Sales"
-    ],
-    "regions": [
-      "United States of America",
-      "America / Canada"
-    ],
-    "stage": "Early",
-    "partners": "Tyler",
-    "app_video_public": false,
-    "demo_day_video_public": false,
-    "app_answers": null,
-    "question_answers": false,
-    "url": "https://www.ycombinator.com/companies/clodo",
-    "api": "https://yc-oss.github.io/api/batches/summer-2025/clodo.json"
-  },
-  {
     "id": 30775,
     "name": "Fleetline",
     "slug": "fleetline",
@@ -122164,7 +122120,9 @@
     "name": "The Hog",
     "slug": "the-hog",
     "former_names": [
-      "TheHog"
+      "TheHog",
+      "The Hog",
+      "HonestBot"
     ],
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/6ba9edbf42a04ad97bf80ea5c1940458e14f3f70.png",
     "website": "https://thehog.ai/",
@@ -122194,7 +122152,7 @@
     "partners": "Garry",
     "app_video_public": false,
     "demo_day_video_public": false,
-    "app_answers": null,
+    "app_answers": false,
     "question_answers": false,
     "url": "https://www.ycombinator.com/companies/the-hog",
     "api": "https://yc-oss.github.io/api/batches/fall-2025/the-hog.json"
@@ -124838,7 +124796,7 @@
     ],
     "tags_highlighted": [],
     "top_company": false,
-    "isHiring": true,
+    "isHiring": false,
     "nonprofit": false,
     "batch": "Winter 2026",
     "status": "Active",
@@ -134902,7 +134860,7 @@
     ],
     "tags_highlighted": [],
     "top_company": false,
-    "isHiring": false,
+    "isHiring": true,
     "nonprofit": false,
     "batch": "Summer 2026",
     "status": "Active",
@@ -136130,9 +136088,9 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/d3d83aa2013bbe6b22b37f316b294d0c717eea35.png",
     "website": "https://fabraix.com",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "Fabraix builds state-of-the-art AI red-teaming agents that continuously detect security vulnerabilities in customer-facing AI. Our product, Nyx, has already found vulnerabilities in agents at dozens of Fortune 500 companies. \r\n\r\nAI agents can change more often than teams can test them. A new model, prompt, tool, permission, or data source can change what an agent does, even when the application code stays the same. And AI is also increasing how much software companies produce and how often it changes. We built Nyx to automate the work required to red-team AI agents. It is multi modal by design and interacts with the target indirectly through controlled replicas of SaaS products and websites that we maintain, placing malicious payloads in webpages, documents, files, messages, and tool outputs to test how an agent behaves under different conditions.\r\n\r\nWe're also the team behind ACE (Adversarial Cost to Exploit), a benchmark that measures AI security in terms of how much it costs attackers to break an AI system; providing a game-theoretic framework to understand how motivated a rational attacker would be in exploiting the system.",
-    "one_liner": "The world's frontier hacker of AI agents.",
-    "team_size": 6,
+    "long_description": "Fabraix builds frontier offensive infrastructure that discover, exploit, and autonomously fix vulnerabilities across AI agents and complex software systems. We deploy our autonomous red-team and self-healing stack to continuously find, fix, and monitor for security vulnerabilities; turning offensive AI superiority into the defensive backbone for enterprises, frontier AI systems, and sovereign infrastructure.\r\n\r\nOur goal is to make AI safe to deploy in our most essential systems.",
+    "one_liner": "Offensive AI infra to continuously test, fix, and monitor software.",
+    "team_size": 8,
     "industry": "B2B",
     "subindustry": "B2B -> Security",
     "launched_at": 1783913331,
@@ -136692,10 +136650,10 @@
       "Axelrod Labs"
     ],
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/7fbd96bca4da9de9db65dd46c8e36b9fdaa3e168.png",
-    "website": "https://axelrodlabs.com/",
+    "website": "https://axelrod.com/",
     "all_locations": "San Francisco, CA, USA",
     "long_description": "Autonomous software for hotels that takes over all front-of-house and back-of-house tasks with zero integrations, running operations better than your staff would. Axelrod is trusted by Michelin Key awarded and Marriott hotels and is live across 3 continents.",
-    "one_liner": "Hotels that run themselves",
+    "one_liner": "Luxury hotels that run themselves",
     "team_size": 3,
     "industry": "B2B",
     "subindustry": "B2B",
@@ -137135,8 +137093,8 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/efc3c74e529cc296ebd75ff470655d005300ddf0.png",
     "website": "https://verdictmachine.com",
     "all_locations": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-    "long_description": "Verdict Machine uses AI to understand each financial institution's complete on-chain environment, assess its cyber risk and generate tailored controls. The same live model powers transaction prevention, continuous cyber diligence, security posture and cost-efficient wallet screening. Before execution, Verdict Machine evaluates proposed transactions against the institution's active policies.\n\nIn our first weeks, we started POCs with asset managers and digital-asset infrastructure providers whose systems move billions of dollars every week for financial institutions. We're now in active evaluations with digital-asset teams at some of the world's largest banks.\n\nThe founding team launched and led blockchain security at Check Point (NASDAQ: CHKP).",
-    "one_liner": "AI cybersecurity for financial institutions' digital assets",
+    "long_description": "Verdict Machine uses AI to understand each financial institution's complete on-chain environment, assess its cyber risk and generate tailored controls. The same live model powers transaction prevention, continuous cyber diligence, security posture and cost-efficient wallet screening. Before execution, Verdict Machine evaluates proposed transactions against the institution's active policies.\r\n\r\nIn our first weeks, we started POCs with asset managers and digital-asset infrastructure providers whose systems move billions of dollars every week for financial institutions. We're now in active evaluations with digital-asset teams at some of the world's largest banks.\r\n\r\nThe founding team launched and led blockchain security at Check Point (NASDAQ: CHKP).",
+    "one_liner": "The risk platform for digital assets, built around your organization.",
     "team_size": 4,
     "industry": "B2B",
     "subindustry": "B2B -> Security",
@@ -140739,6 +140697,50 @@
     "api": "https://yc-oss.github.io/api/batches/fall-2026/native.json"
   },
   {
+    "id": 36312,
+    "name": "Hexera",
+    "slug": "hexera",
+    "former_names": [],
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/93de6e40ecc901b622b1d44dd6e99cbd59e5b32a.png",
+    "website": "https://hexera.ai",
+    "all_locations": "San Francisco, CA, USA",
+    "long_description": "Hexera is the autonomous meshing engineer: industry CAD in, solver-ready mesh out, in hours, not days.",
+    "one_liner": "Automating your simulation preprocessing workflow",
+    "team_size": 4,
+    "industry": "B2B",
+    "subindustry": "B2B -> Engineering, Product and Design",
+    "launched_at": 1798505811,
+    "tags": [
+      "Hard Tech",
+      "Workflow Automation",
+      "Aerospace",
+      "AI",
+      "Automotive"
+    ],
+    "tags_highlighted": [],
+    "top_company": false,
+    "isHiring": false,
+    "nonprofit": false,
+    "batch": "Winter 2027",
+    "status": "Active",
+    "industries": [
+      "B2B",
+      "Engineering, Product and Design"
+    ],
+    "regions": [
+      "United States of America",
+      "America / Canada"
+    ],
+    "stage": "Early",
+    "partners": "Raphael",
+    "app_video_public": false,
+    "demo_day_video_public": false,
+    "app_answers": false,
+    "question_answers": false,
+    "url": "https://www.ycombinator.com/companies/hexera",
+    "api": "https://yc-oss.github.io/api/batches/winter-2027/hexera.json"
+  },
+  {
     "id": 36345,
     "name": "Shire Intelligence",
     "slug": "shire-intelligence",
@@ -142855,6 +142857,51 @@
     "question_answers": false,
     "url": "https://www.ycombinator.com/companies/xulux",
     "api": "https://yc-oss.github.io/api/batches/winter-2027/xulux.json"
+  },
+  {
+    "id": 41894,
+    "name": "Cloudfield",
+    "slug": "cloudfield",
+    "former_names": [
+      "Aether Cloud"
+    ],
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/691965070a90e3af1d70b98225e18e4fe8f0abb4.png",
+    "website": "https://cloudfield.ai/",
+    "all_locations": "San Francisco, CA, USA",
+    "long_description": "Cloudfield is the multiplayer cloud workspace for teams of engineers and their coding agents. Developers can watch, steer, and take over any agent on their team in real time, not just their own.\r\n\r\nAs developers give more and more coding agents autonomy, they become bottlenecked by how effectively they can coordinate these swarms of agents, who often produce conflicting and incompatible changes when working in parallel. The more agents a team runs, the more time engineers waste on coordinating work, both amongst themselves and among their agents.\r\n\r\nInstead of agents each working in isolation across developers' computers, Cloudfield runs them in one centralized cloud workspace with shared context, eliminating the need for back-and-forth communication between developers who would otherwise have no idea what a teammate's agents are doing. Agents can also message each other directly across their sandboxes to sort out dependencies, coordinate work with other independent peers, and resolve conflicts autonomously.\r\n\r\nCloud environments are the obvious next steps for AI infrastructure. Beyond sandboxes, we are positioned to eliminate these specific, widespread quality-of-life complaints that arise from running agents at scale. Cloudfield is built entirely with Cloudfield, and we, as developers, are the first witnesses to just how much easier Cloudfield has made our lives across the software development lifecycle.",
+    "one_liner": "Multiplayer cloud sandboxes for AI coding agents",
+    "team_size": 4,
+    "industry": "B2B",
+    "subindustry": "B2B -> Infrastructure",
+    "launched_at": 1798444771,
+    "tags": [
+      "Developer Tools",
+      "Swarm AI",
+      "DevOps",
+      "Enterprise Software"
+    ],
+    "tags_highlighted": [],
+    "top_company": false,
+    "isHiring": false,
+    "nonprofit": false,
+    "batch": "Winter 2027",
+    "status": "Active",
+    "industries": [
+      "B2B",
+      "Infrastructure"
+    ],
+    "regions": [
+      "United States of America",
+      "America / Canada"
+    ],
+    "stage": "Early",
+    "partners": "Jared",
+    "app_video_public": false,
+    "demo_day_video_public": false,
+    "app_answers": null,
+    "question_answers": false,
+    "url": "https://www.ycombinator.com/companies/cloudfield",
+    "api": "https://yc-oss.github.io/api/batches/winter-2027/cloudfield.json"
   },
   {
     "id": 41897,

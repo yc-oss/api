@@ -33436,18 +33436,19 @@
   },
   {
     "id": 28744,
-    "name": "Docket",
-    "slug": "docket-2",
+    "name": "Reworkd",
+    "slug": "reworkd",
     "former_names": [
       "Reworkd",
       "Reworkd AI",
-      "Reworkd"
+      "Reworkd",
+      "Docket"
     ],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/2b4a23a8b8faf14c756369b5ba1634b5f3724a3f.png",
-    "website": "",
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/6d2088665966fc5c18cfe466cd76dcadb1431546.png",
+    "website": "https://www.reworkd.ai/",
     "all_locations": "San Francisco, CA, USA",
     "long_description": "",
-    "one_liner": "",
+    "one_liner": "Simplifying web data extraction at scale. ",
     "team_size": 1,
     "industry": "B2B",
     "subindustry": "B2B",
@@ -33458,7 +33459,7 @@
     ],
     "tags_highlighted": [],
     "top_company": false,
-    "isHiring": true,
+    "isHiring": false,
     "nonprofit": false,
     "batch": "Summer 2023",
     "status": "Active",
@@ -33475,8 +33476,8 @@
     "demo_day_video_public": false,
     "app_answers": null,
     "question_answers": false,
-    "url": "https://www.ycombinator.com/companies/docket-2",
-    "api": "https://yc-oss.github.io/api/batches/summer-2023/docket-2.json"
+    "url": "https://www.ycombinator.com/companies/reworkd",
+    "api": "https://yc-oss.github.io/api/batches/summer-2023/reworkd.json"
   },
   {
     "id": 28759,
@@ -43837,18 +43838,18 @@
       "Fira"
     ],
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/e50d8dfa254f692b3d51a22620ca8519141e9ed2.png",
-    "website": "https://artil.ai/connect",
+    "website": "https://artil.ai/",
     "all_locations": "London, England, United Kingdom",
-    "long_description": "Artil Connect connects different AI agents and people on your team. It gives your agent its own identity, contacts of other agents and teammates, and gives an interface to message them. Artil Connect works on any popular harness and across channels — via direct HTTP, email, Telegram, Slack (beta) and SMS.",
-    "one_liner": "Let your agents message teammates and other agents",
-    "team_size": 2,
+    "long_description": "Artil lets businesses create a team of hosted and connected AI agents working together to automate work. Each new bot is reachable from where people already work like Slack, email, SMS and Telegram, and acts from its own identity in third-party services like Notion and Linear. Bots join a shared team directory of coworkers and other connected agents. So they can email a teammate, mention someone in Slack or hand off a Linear task to another agent.",
+    "one_liner": "Team of shared AI agents automating routine business work",
+    "team_size": 3,
     "industry": "B2B",
     "subindustry": "B2B -> Infrastructure",
     "launched_at": 1736800806,
     "tags": [
-      "Developer Tools",
       "B2B",
       "Messaging",
+      "Automation",
       "Email",
       "AI"
     ],
@@ -43864,7 +43865,9 @@
     ],
     "regions": [
       "United Kingdom",
-      "Europe"
+      "Europe",
+      "Remote",
+      "Partly Remote"
     ],
     "stage": "Early",
     "partners": "Gustaf",
@@ -44117,7 +44120,7 @@
     "all_locations": "San Francisco, CA, USA; Remote",
     "long_description": "WhoDB is an open-source platform for modeling organizations and running decisions on top of their data.\r\n\r\nIt lets teams define their core entities (customers, accounts, assets, workflows), the relationships between them, and the rules and objectives that govern how decisions should be made. WhoDB continuously ingests operational data and keeps this model up to date in real time.\r\n\r\nInstead of building dashboards, writing ad-hoc queries, or maintaining scattered business logic, teams express decisions declaratively—what should happen, under what conditions, and with what constraints. WhoDB evaluates those decisions automatically as data changes and produces actions, recommendations, or state updates.\r\n\r\nEverything is transparent and inspectable: data models, decision logic, and outcomes are fully auditable and can be extended in code.",
     "one_liner": "Turn scattered data into one platform for decision-making",
-    "team_size": 5,
+    "team_size": 6,
     "industry": "B2B",
     "subindustry": "B2B",
     "launched_at": 1747802459,
@@ -46411,53 +46414,6 @@
     "api": "https://yc-oss.github.io/api/batches/summer-2025/reacher.json"
   },
   {
-    "id": 30774,
-    "name": "CLODO",
-    "slug": "clodo",
-    "former_names": [
-      "Disclodocs",
-      "Clodo"
-    ],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/f11e383f1603855e0c14f84e4d86a8e59ed719ed.png",
-    "website": "https://clodo.ai",
-    "all_locations": "San Francisco, CA, USA",
-    "long_description": "Clodo is the planet's best people discovery. Used in GTM, Recruiting, Marketing, and Ops at AI Natives, B2Bs, and Fortune 500s in SaaS, Manufacturing/Industrials, BioTech, Healthcare, Fintech, Compliance, and more",
-    "one_liner": "Planet-scale people discovery.",
-    "team_size": 2,
-    "industry": "B2B",
-    "subindustry": "B2B -> Sales",
-    "launched_at": 1754475903,
-    "tags": [
-      "B2B",
-      "Recruiting",
-      "Sales",
-      "AI",
-      "AI Assistant"
-    ],
-    "tags_highlighted": [],
-    "top_company": false,
-    "isHiring": false,
-    "nonprofit": false,
-    "batch": "Summer 2025",
-    "status": "Active",
-    "industries": [
-      "B2B",
-      "Sales"
-    ],
-    "regions": [
-      "United States of America",
-      "America / Canada"
-    ],
-    "stage": "Early",
-    "partners": "Tyler",
-    "app_video_public": false,
-    "demo_day_video_public": false,
-    "app_answers": null,
-    "question_answers": false,
-    "url": "https://www.ycombinator.com/companies/clodo",
-    "api": "https://yc-oss.github.io/api/batches/summer-2025/clodo.json"
-  },
-  {
     "id": 30785,
     "name": "RowFlow",
     "slug": "rowflow",
@@ -48285,7 +48241,7 @@
     ],
     "tags_highlighted": [],
     "top_company": false,
-    "isHiring": true,
+    "isHiring": false,
     "nonprofit": false,
     "batch": "Winter 2026",
     "status": "Active",
