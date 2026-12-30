@@ -5666,7 +5666,7 @@
     "isHiring": false,
     "nonprofit": false,
     "batch": "Summer 2019",
-    "status": "Active",
+    "status": "Acquired",
     "industries": [
       "B2B"
     ],
@@ -18132,7 +18132,7 @@
     ],
     "tags_highlighted": [],
     "top_company": false,
-    "isHiring": true,
+    "isHiring": false,
     "nonprofit": false,
     "batch": "Summer 2021",
     "status": "Active",
@@ -24843,49 +24843,6 @@
     "question_answers": false,
     "url": "https://www.ycombinator.com/companies/fresh-factory",
     "api": "https://yc-oss.github.io/api/batches/winter-2022/fresh-factory.json"
-  },
-  {
-    "id": 26277,
-    "name": "CrediBook",
-    "slug": "credibook",
-    "former_names": [],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/eb805ecba168243d2e3eea815c494ceb319e9267.png",
-    "website": "https://credibook.com/",
-    "all_locations": "Jakarta, Jakarta, Indonesia",
-    "long_description": "CrediBook digitizes the MSMEs' supply chain, from wholesale to retail, through online wholesale and bookkeeping operation system.\r\n\r\nOur online wholesale platform CrediMart aims to create an efficient inventory-sourcing. We provide online-ordering, Buy Now Pay Later (BNPL) payment method, and logistic support. We help our wholesale partners earn an additional daily income stream by 50%.\r\n\r\nOur bookkeeping app CrediBook also enables MSMEs generate financial report in less than 5 minutes and proven to speed up users’ micro-loans process from financial institutions.\r\nCrediBook strives to encourage more MSMEs to benefit digitalization from easy and efficient platforms that meet their needs.",
-    "one_liner": "Faire for Indonesia",
-    "team_size": 53,
-    "industry": "B2B",
-    "subindustry": "B2B -> Retail",
-    "launched_at": 1641636205,
-    "tags": [
-      "B2B",
-      "E-commerce"
-    ],
-    "tags_highlighted": [],
-    "top_company": false,
-    "isHiring": false,
-    "nonprofit": false,
-    "batch": "Winter 2022",
-    "status": "Active",
-    "industries": [
-      "B2B",
-      "Retail"
-    ],
-    "regions": [
-      "Indonesia",
-      "Southeast Asia",
-      "Remote",
-      "Partly Remote"
-    ],
-    "stage": "Early",
-    "partners": "Gustaf",
-    "app_video_public": false,
-    "demo_day_video_public": false,
-    "app_answers": null,
-    "question_answers": false,
-    "url": "https://www.ycombinator.com/companies/credibook",
-    "api": "https://yc-oss.github.io/api/batches/winter-2022/credibook.json"
   },
   {
     "id": 26505,
@@ -45754,7 +45711,7 @@
     "slug": "ghosteye",
     "former_names": [],
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/5e189bef77c95ad81a23c2a379e641dd9f19e141.png",
-    "website": "https://ghosteye.ai",
+    "website": "https://ghosteye.com",
     "all_locations": "New York City, NY, USA",
     "long_description": "GhostEye’s agentic workforce security platform continuously prioritizes risky employees, tests beyond engagement, trains beyond awareness, and validates that your defenses are improving.",
     "one_liner": "Agentic Workforce Security",
@@ -48988,6 +48945,53 @@
     "api": "https://yc-oss.github.io/api/batches/fall-2026/godhands.json"
   },
   {
+    "id": 31384,
+    "name": "microsandbox",
+    "slug": "microsandbox",
+    "former_names": [
+      "Super Rad Company (previously Zerocore AI)",
+      "Super Rad Company"
+    ],
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/69b72505a52869639763c1ddb9d220f7d77bd84f.png",
+    "website": "https://microsandbox.dev",
+    "all_locations": "Remote",
+    "long_description": "microsandbox gives AI agents isolated, portable sandboxes behind one consistent API across macOS, Linux, Windows, browsers, mobile, our cloud, and self-hosted VPC or airgapped infrastructure.\r\n\r\nAs compute becomes a commodity, AI agents should use every ounce of compute available to them without having direct access to your devices. Run an agent inside a sandbox on your laptop, browser, or phone, and move its workload to the cloud or another machine whenever a task demands heavier compute, with zero code changes.\r\n\r\nSitting at the sandbox boundary gives enterprises a bird's-eye view of everything their agents do. Admins can enforce network policies, keep API keys off the sandbox, and apply the same controls everywhere an agent runs, alongside persistent storage and instant checkpoints.\r\n\r\nOur microVM runtime is open source (Apache-2.0, ~9.5k GitHub stars) with a CLI and Rust, TypeScript, Python, and Go SDKs.\r\n\r\nhttps://microsandbox.dev\r\nhttps://docs.microsandbox.dev",
+    "one_liner": "a computer for AI agents, wherever you need it.",
+    "team_size": 3,
+    "industry": "B2B",
+    "subindustry": "B2B -> Engineering, Product and Design",
+    "launched_at": 1797686972,
+    "tags": [
+      "Developer Tools",
+      "B2B",
+      "Open Source",
+      "Cloud Computing",
+      "Infrastructure"
+    ],
+    "tags_highlighted": [],
+    "top_company": false,
+    "isHiring": false,
+    "nonprofit": false,
+    "batch": "Spring 2027",
+    "status": "Active",
+    "industries": [
+      "B2B",
+      "Engineering, Product and Design"
+    ],
+    "regions": [
+      "Remote",
+      "Fully Remote"
+    ],
+    "stage": "Early",
+    "partners": "Grey",
+    "app_video_public": false,
+    "demo_day_video_public": false,
+    "app_answers": null,
+    "question_answers": false,
+    "url": "https://www.ycombinator.com/companies/microsandbox",
+    "api": "https://yc-oss.github.io/api/batches/spring-2027/microsandbox.json"
+  },
+  {
     "id": 31407,
     "name": "Sherpa",
     "slug": "sherpa",
@@ -49123,7 +49127,7 @@
     "former_names": [
       "Drip"
     ],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/8eec4067ada1ceb62324834a6da7831196618472.png",
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/204bd26382d65720227c58c1ecb1d71ebadd2cbe.png",
     "website": "https://dreach.ai",
     "all_locations": "San Francisco, CA, USA",
     "long_description": "Staffing firms pay for a separate ATS, CRM, dialer, timesheet tool and payroll. Dreach replaces them with one AI-native system, from the first client call to payroll. We move a firm over free, in 2 weeks.",
@@ -49477,8 +49481,8 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/a2efecfb1de0f041a755f6fc9dd2c6c5296607d5.png",
     "website": "https://useprobe.ai/",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "Probe is building the agent-native research stack.\r\n\r\nOur goal is simple: help AI/ML teams run better experiments, faster. We believe research will drive progress and everyone deserves to have their own personalized lab that iterates faster than ever before. \r\n\r\nProbe brings core research tools, shared context from past experiments, and visibility into each run together in one platform. Helping teams spend less time setting up infrastructure, supervising agents, catching teammates up and more time testing ideas.\r\n\r\nBuilt for helping research labs experiment faster while keeping every researcher and agent aligned, and helping AI/ML teams setup a research capability without building a lab’s infrastructure first.",
-    "one_liner": "The Research Platform for the Agentic Era",
+    "long_description": "Probe is the agent-native ML experiment tracker.\r\n\r\n• Semantic memory: Probe captures what an agent tried and why. Before starting a new run, agents can query Probe to see what the team has already tested and what failed - cutting repeat dead ends, compounding research progress, and reducing wasted compute.\r\n\r\n• Built for 1000x more runs: High-speed logging, performant querying, and an intuitive dashboard designed to keep up as agent-driven experimentation volume grows over 1000x what was previously possible.\r\n\r\n• First-class RL support: Alongside standard training and SFT, drill straight from aggregate curves into individual rollouts and episodes to see how models evolve across RL environment tasks over time.\r\n\r\n• Agent-optimized tooling: Purpose-built CLI, MCP, and skills that let agents pull full-fidelity data and run complex analysis without flooding their context window - \"thin harness fat skills\".\r\n\r\n• Compute observability: Track live GPU utilization and machine health alongside every run to catch wasted compute, flag failing runs, and alert your team or agents when paid GPUs sit idle.\r\n\r\nUnlike W&B, MLflow, and Comet - which were designed for humans logging runs by hand - Probe is built for teams using agents to drive their ML work.",
+    "one_liner": "Agent-Native Experiment Tracker",
     "team_size": null,
     "industry": "B2B",
     "subindustry": "B2B -> Engineering, Product and Design",
@@ -50744,7 +50748,7 @@
       "Vendo"
     ],
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/7505a6a55a850d54a7b75a5750c0282f58f9001f.png",
-    "website": "https://heygradon.com/",
+    "website": "https://gradon.ai/",
     "all_locations": "San Francisco, CA, USA",
     "long_description": "Gradon is Legora for the firms that design the world's buildings and infrastructure. Every road, bridge, water system and building starts with engineers, and there aren't nearly enough of them for everything the world needs to build. \r\n\r\nGradon works across every workflow and tool an engineering firm runs on, from CAD design and calculations to full plan sets, and firms using it today have decreased average project times by more than 75%. We're building the platform that makes every engineer a 10x engineer, and with it, how the world gets built.",
     "one_liner": "Legora for AEC (Architecture, Engineering, & Construction) firms",

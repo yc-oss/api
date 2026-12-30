@@ -15,7 +15,7 @@ review what YC changed without digging through the full repository diff.
 
 API endpoint: https://yc-oss.github.io/api/meta.json
 
-- Last updated: December 29, 2026 at 5:20 AM
+- Last updated: December 30, 2026 at 4:14 AM
 - Companies: 6429
 - Batches: 52
 - Industries: 59
@@ -119,11 +119,11 @@ API endpoint: https://yc-oss.github.io/api/meta.json
 | Asset Management                | 57    | https://yc-oss.github.io/api/industries/asset-management.json               |
 | Automotive                      | 23    | https://yc-oss.github.io/api/industries/automotive.json                     |
 | Aviation and Space              | 69    | https://yc-oss.github.io/api/industries/aviation-and-space.json             |
-| B2B                             | 3263  | https://yc-oss.github.io/api/industries/b2b.json                            |
+| B2B                             | 3262  | https://yc-oss.github.io/api/industries/b2b.json                            |
 | Banking and Exchange            | 73    | https://yc-oss.github.io/api/industries/banking-and-exchange.json           |
 | Climate                         | 53    | https://yc-oss.github.io/api/industries/climate.json                        |
 | Construction                    | 53    | https://yc-oss.github.io/api/industries/construction.json                   |
-| Consumer                        | 893   | https://yc-oss.github.io/api/industries/consumer.json                       |
+| Consumer                        | 894   | https://yc-oss.github.io/api/industries/consumer.json                       |
 | Consumer Electronics            | 52    | https://yc-oss.github.io/api/industries/consumer-electronics.json           |
 | Consumer Finance                | 91    | https://yc-oss.github.io/api/industries/consumer-finance.json               |
 | Consumer Health and Wellness    | 124   | https://yc-oss.github.io/api/industries/consumer-health-and-wellness.json   |
@@ -162,7 +162,7 @@ API endpoint: https://yc-oss.github.io/api/meta.json
 | Productivity                    | 230   | https://yc-oss.github.io/api/industries/productivity.json                   |
 | Real Estate and Construction    | 166   | https://yc-oss.github.io/api/industries/real-estate-and-construction.json   |
 | Recruiting and Talent           | 79    | https://yc-oss.github.io/api/industries/recruiting-and-talent.json          |
-| Retail                          | 127   | https://yc-oss.github.io/api/industries/retail.json                         |
+| Retail                          | 126   | https://yc-oss.github.io/api/industries/retail.json                         |
 | Sales                           | 132   | https://yc-oss.github.io/api/industries/sales.json                          |
 | Security                        | 126   | https://yc-oss.github.io/api/industries/security.json                       |
 | Social                          | 108   | https://yc-oss.github.io/api/industries/social.json                         |
@@ -188,7 +188,7 @@ API endpoint: https://yc-oss.github.io/api/meta.json
 | Advertising                                            | 53    | https://yc-oss.github.io/api/tags/advertising.json                                           |
 | Aerospace                                              | 55    | https://yc-oss.github.io/api/tags/aerospace.json                                             |
 | Agriculture                                            | 33    | https://yc-oss.github.io/api/tags/agriculture.json                                           |
-| AI                                                     | 1936  | https://yc-oss.github.io/api/tags/ai.json                                                    |
+| AI                                                     | 1937  | https://yc-oss.github.io/api/tags/ai.json                                                    |
 | AI Assistant                                           | 171   | https://yc-oss.github.io/api/tags/ai-assistant.json                                          |
 | AI-Enhanced Learning                                   | 47    | https://yc-oss.github.io/api/tags/ai-enhanced-learning.json                                  |
 | AI-powered Drug Discovery                              | 43    | https://yc-oss.github.io/api/tags/ai-powered-drug-discovery.json                             |
@@ -242,7 +242,7 @@ API endpoint: https://yc-oss.github.io/api/meta.json
 | Clean Meat                                             | 1     | https://yc-oss.github.io/api/tags/clean-meat.json                                            |
 | Climate                                                | 144   | https://yc-oss.github.io/api/tags/climate.json                                               |
 | ClimateTech                                            | 31    | https://yc-oss.github.io/api/tags/climatetech.json                                           |
-| Cloud Computing                                        | 65    | https://yc-oss.github.io/api/tags/cloud-computing.json                                       |
+| Cloud Computing                                        | 66    | https://yc-oss.github.io/api/tags/cloud-computing.json                                       |
 | Cloud Gaming                                           | 2     | https://yc-oss.github.io/api/tags/cloud-gaming.json                                          |
 | Cloud Workload Protection                              | 5     | https://yc-oss.github.io/api/tags/cloud-workload-protection.json                             |
 | Coding Bootcamps                                       | 2     | https://yc-oss.github.io/api/tags/coding-bootcamps.json                                      |
@@ -253,7 +253,7 @@ API endpoint: https://yc-oss.github.io/api/meta.json
 | Computational Storage                                  | 1     | https://yc-oss.github.io/api/tags/computational-storage.json                                 |
 | Computer Vision                                        | 84    | https://yc-oss.github.io/api/tags/computer-vision.json                                       |
 | Construction                                           | 79    | https://yc-oss.github.io/api/tags/construction.json                                          |
-| Consumer                                               | 264   | https://yc-oss.github.io/api/tags/consumer.json                                              |
+| Consumer                                               | 265   | https://yc-oss.github.io/api/tags/consumer.json                                              |
 | Consumer Finance                                       | 36    | https://yc-oss.github.io/api/tags/consumer-finance.json                                      |
 | Consumer Health Services                               | 107   | https://yc-oss.github.io/api/tags/consumer-health-services.json                              |
 | Consumer Products                                      | 15    | https://yc-oss.github.io/api/tags/consumer-products.json                                     |
