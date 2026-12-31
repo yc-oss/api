@@ -22054,7 +22054,7 @@
       "ambral"
     ],
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/c1261383b7f5f7d5fcba63a49453bf6d9148fcfc.png",
-    "website": "https://www.ambral.com/",
+    "website": "https://measuredintelligence.ai/",
     "all_locations": "New York City, NY, USA",
     "long_description": "Your AI agents should work better and cost less. Ambral finds where they fail in production, optimizes their performance, then moves each task to the fastest, cheapest model that meets your quality bar. Where it pays off, we train specialist models on your own work.\r\n\r\nIt takes one line of code to connect, and multi-billion dollar enterprises have used Ambral to reduce inference costs by over 70% while improving their performance.\r\n\r\nTeam: \r\nSam (CEO): 2x founder. Led AI at Everly Health and early PM at Wonder (now valued at $9bn). \r\n\r\nJack (CTO): Ex-SpaceX Flight Software Special Projects.",
     "one_liner": "Evaluate, fine-tune, and serve AI models on your workloads.",
@@ -25993,8 +25993,8 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/69b72505a52869639763c1ddb9d220f7d77bd84f.png",
     "website": "https://microsandbox.dev",
     "all_locations": "Remote",
-    "long_description": "microsandbox gives AI agents isolated, portable sandboxes behind one consistent API across macOS, Linux, Windows, browsers, mobile, our cloud, and self-hosted VPC or airgapped infrastructure.\r\n\r\nAs compute becomes a commodity, AI agents should use every ounce of compute available to them without having direct access to your devices. Run an agent inside a sandbox on your laptop, browser, or phone, and move its workload to the cloud or another machine whenever a task demands heavier compute, with zero code changes.\r\n\r\nSitting at the sandbox boundary gives enterprises a bird's-eye view of everything their agents do. Admins can enforce network policies, keep API keys off the sandbox, and apply the same controls everywhere an agent runs, alongside persistent storage and instant checkpoints.\r\n\r\nOur microVM runtime is open source (Apache-2.0, ~9.5k GitHub stars) with a CLI and Rust, TypeScript, Python, and Go SDKs.\r\n\r\nhttps://microsandbox.dev\r\nhttps://docs.microsandbox.dev",
-    "one_liner": "a computer for AI agents, wherever you need it.",
+    "long_description": "microsandbox gives AI agents lightweight VMs through one API across desktop, mobile, browsers, our hosted cloud, and your own infrastructure.\r\n\r\nAs AI agents move into everyday work, many tasks need to run on-device to protect sensitive data or access local files, while others need more computing power than a device can provide. We believe agent infrastructure won't be cloud-only: the same workload should run safely on any device and scale to the cloud whenever you need it, without changing code.\r\n\r\nFor enterprises in particular, microsandbox's consistent sandbox boundary offers visibility and control across every platform, from employee devices to VPCs and air-gapped environments. Restrict network access and keep API keys outside the sandbox.\r\n\r\nOur hosted cloud and enterprise products are built on our open-source runtime (9.7k GitHub stars).\r\n\r\nhttps://microsandbox.dev",
+    "one_liner": "a computer for every AI agent, anywhere",
     "team_size": 3,
     "industry": "B2B",
     "subindustry": "B2B -> Engineering, Product and Design",
@@ -28225,5 +28225,49 @@
     "question_answers": false,
     "url": "https://www.ycombinator.com/companies/protoflow-ai",
     "api": "https://yc-oss.github.io/api/batches/winter-2027/protoflow-ai.json"
+  },
+  {
+    "id": 46971,
+    "name": "Paradigm Machines",
+    "slug": "paradigm-machines",
+    "former_names": [
+      "Paradigm Machines, Inc."
+    ],
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/828e291cb46072dbd98fa440a4ed2aaffc36205a.png",
+    "website": "https://www.paradigmmachines.ai/",
+    "all_locations": "San Francisco, CA, USA",
+    "long_description": "Paradigm Machines builds AI that predicts how people will watch a video before it goes live.\r\n\r\nBrands spend heavily on video ads, but usually only find out what viewers missed after they've paid to run them. Our first model, Orion, is trained on 1,000 hours of eye-tracking data. Upload a video and tell Orion what you want viewers to notice, such as the product, the offer or the logo. It predicts where they'll look, moment by moment, and flags what they're likely to miss, so you can fix the edit before spending on ads.\r\n\r\nWe're starting with video ads. AI can now generate almost unlimited video, but it can't tell which parts a person will actually notice. We're building the models that can.",
+    "one_liner": "Foundation models of human instinct.",
+    "team_size": 2,
+    "industry": "B2B",
+    "subindustry": "B2B -> Engineering, Product and Design",
+    "launched_at": 1798643323,
+    "tags": [
+      "Deep Learning",
+      "Design",
+      "Design Tools"
+    ],
+    "tags_highlighted": [],
+    "top_company": false,
+    "isHiring": false,
+    "nonprofit": false,
+    "batch": "Winter 2027",
+    "status": "Active",
+    "industries": [
+      "B2B",
+      "Engineering, Product and Design"
+    ],
+    "regions": [
+      "United States of America",
+      "America / Canada"
+    ],
+    "stage": "Early",
+    "partners": "Harshita",
+    "app_video_public": false,
+    "demo_day_video_public": false,
+    "app_answers": null,
+    "question_answers": false,
+    "url": "https://www.ycombinator.com/companies/paradigm-machines",
+    "api": "https://yc-oss.github.io/api/batches/winter-2027/paradigm-machines.json"
   }
 ]

@@ -1,112 +1,153 @@
-# YC company changes for 2026-12-30
+# YC company changes for 2026-12-31
 
 - Previous total: 6429
-- Current total: 6429
-- Added: 0
+- Current total: 6430
+- Added: 1
 - Removed: 0
-- Updated: 21
+- Updated: 31
+
+## Added companies
+
+- [Paradigm Machines](https://www.ycombinator.com/companies/paradigm-machines) (Winter 2027 — Foundation models of human instinct.)
 
 ## Updated companies
 
-### [DataNitro](https://www.ycombinator.com/companies/datanitro)
+### [Mino Games](https://www.ycombinator.com/companies/mino-games)
 
-- `small_logo_thumb_url`: /company/thumb/missing.png → https://bookface-images.s3.amazonaws.com/small_logos/c5201311350410fce9dda0c7f63c95c8421858c5.png
+- `regions`: ["United States of America","Canada","America / Canada"] → ["United States of America","Canada","America / Canada","America / Canada"]
 
-### [Kenota (formerly ExVivo Labs)](https://www.ycombinator.com/companies/kenota)
+### [Strikingly](https://www.ycombinator.com/companies/strikingly)
 
-- `stage`: Early → Growth
+- `all_locations`: Shanghai, Shanghai, China; Shanghai, China → Taipei, Taiwan; Shanghai, China
+- `regions`: ["China","East Asia","Remote","Partly Remote"] → ["Taiwan","China","East Asia","Remote","Partly Remote"]
 
-### [Superorder](https://www.ycombinator.com/companies/superorder)
+### [Easol](https://www.ycombinator.com/companies/easol)
 
-- `status`: Active → Acquired
+- `regions`: ["United Kingdom","Portugal","United States of America","Europe","America / Canada","Remote","Partly Remote"] → ["United Kingdom","Portugal","United States of America","Europe","Europe","America / Canada","Remote","Partly Remote"]
 
-### [GetDot](https://www.ycombinator.com/companies/getdot)
+### [In The Room](https://www.ycombinator.com/companies/in-the-room)
 
-- `isHiring`: true → false
+- `all_locations`: Miami, FL, USA; Remote → Blythewood, SC, USA; Remote
 
-### [The Breakaway](https://www.ycombinator.com/companies/the-breakaway)
-
-- `status`: Active → Acquired
-
-### [IOMETE](https://www.ycombinator.com/companies/iomete)
+### [Zuddl](https://www.ycombinator.com/companies/zuddl)
 
 - `isHiring`: true → false
 
-### [Forevr](https://www.ycombinator.com/companies/forevr)
+### [Dill](https://www.ycombinator.com/companies/dill)
 
-- `api`: https://yc-oss.github.io/api/batches/winter-2022/credibook.json → https://yc-oss.github.io/api/batches/winter-2022/forevr.json
-- `app_answers`: null → false
-- `former_names`: [] → ["CrediBook"]
-- `industries`: ["B2B","Retail"] → ["Consumer"]
-- `industry`: B2B → Consumer
-- `long_description`: CrediBook digitizes the MSMEs' supply chain, from wholesale to retail, through online wholesale and bookkeeping operation system. Our online wholesale platfo... → Forevr helps couples in Indonesia plan their wedding. They enter their city, guest count, budget, date and style once, matching vendors send offers, and they...
-- `name`: CrediBook → Forevr
-- `one_liner`: Faire for Indonesia → AI-assisted wedding planner for couples in Indonesia
-- `slug`: credibook → forevr
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/eb805ecba168243d2e3eea815c494ceb319e9267.png → https://bookface-images.s3.amazonaws.com/small_logos/268643585e91158047bfdf48696c382bf72e4ff1.png
-- `subindustry`: B2B -> Retail → Consumer
-- `tags`: ["B2B","E-commerce"] → ["Consumer","AI"]
-- `team_size`: 53 → 20
-- `url`: https://www.ycombinator.com/companies/credibook → https://www.ycombinator.com/companies/forevr
-- `website`: https://credibook.com/ → https://www.forevrtime.com/
+- `isHiring`: true → false
+
+### [Yoneda Labs](https://www.ycombinator.com/companies/yoneda-labs)
+
+- `isHiring`: false → true
+
+### [Elevate](https://www.ycombinator.com/companies/elevate-2)
+
+- `all_locations`: New York City, NY, USA → New York City, NY, USA; Remote
+- `long_description`: Elevate is bringing AI to private equity-backed roll-ups. For example, one of our customers is Guardian Restoration Partners, which is backed by Alpine Inves... → Elevate is the execution layer for services businesses that grow by acquisition: HVAC, pest control, accounting, fire safety, restoration and more. We bring ...
+- `one_liner`: Automated AI data integrations for roll-ups → The execution layer for services businesses
+- `regions`: ["United States of America","America / Canada","Remote","Partly Remote"] → ["United States of America","America / Canada","Remote","Fully Remote"]
+- `team_size`: 10 → 12
 
 ### [FINNY AI](https://www.ycombinator.com/companies/finny-ai)
 
-- `stage`: Growth → Early
+- `stage`: Early → Growth
 
-### [Sharpe](https://www.ycombinator.com/companies/sharpe)
-
-- `status`: Active → Inactive
-
-### [Sonatoria](https://www.ycombinator.com/companies/sonatoria)
+### [Moonset Health](https://www.ycombinator.com/companies/moonset-health)
 
 - `isHiring`: true → false
-- `status`: Active → Inactive
+
+### [Ambral](https://www.ycombinator.com/companies/ambral)
+
+- `website`: https://www.ambral.com/ → https://measuredintelligence.ai/
+
+### [Kaelio](https://www.ycombinator.com/companies/kaelio)
+
+- `all_locations`:  → San Francisco, CA, USA
+- `regions`: ["Unspecified"] → ["United States of America","America / Canada"]
+
+### [Klavis AI](https://www.ycombinator.com/companies/klavis-ai)
+
+- `team_size`: 5 → 6
+
+### [chrt](https://www.ycombinator.com/companies/chrt)
+
+- `long_description`: chrt is a logistics platform for time-critical shipping. We enable businesses to deliver their most critical items same-day. Time-Critical Logistics is a $30... → chrt is a platform for time-critical logistics operated by AI agents. We enable businesses to deliver their most critical items same-day and operate all aspe...
+- `one_liner`: chrt is a logistics platform for time-critical shipping → a platform for time-critical logistics operated by AI agents
+
+### [Prox](https://www.ycombinator.com/companies/prox)
+
+- `long_description`: Robotics deployment for critical industries. → Prox is developing rotary joint actuators for companies building humanoids, quadrupeds, and robotic arms. These actuators are the powered joints that move ro...
+- `one_liner`: Robotics deployment for critical industries. → We're building US-made actuators for robots.
+
+### [Wye Power](https://www.ycombinator.com/companies/wye-power)
+
+- `long_description`: We're an AI-enabled, vertically integrated, power equipment manufacturer. We're starting with distribution transformers and moving into other highly bottlene... → Supplying the infrastructure America needs to power the future.
+- `one_liner`: AI-Enabled Power Equipment Manufacturer → The Modern Power Equipment Supplier
+- `tags`: ["Hardware","Robotics","Supply Chain","Infrastructure","AI"] → ["Hardware","Supply Chain","Energy","Infrastructure","AI"]
 
 ### [Intelligence](https://www.ycombinator.com/companies/intelligence)
 
-- `stage`: Growth → Early
+- `stage`: Early → Growth
 
-### [GhostEye](https://www.ycombinator.com/companies/ghosteye)
+### [Bravi](https://www.ycombinator.com/companies/bravi)
 
-- `website`: https://ghosteye.ai → https://ghosteye.com
+- `isHiring`: true → false
 
-### [Synthetic Sciences](https://www.ycombinator.com/companies/synthetic-sciences)
+### [Cova](https://www.ycombinator.com/companies/cova)
 
-- `team_size`: 4 → 8
-
-### [Pocket](https://www.ycombinator.com/companies/pocket)
-
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/e7b4a695b429eabb8374b32ddca5ea66043822a7.png → https://bookface-images.s3.amazonaws.com/small_logos/561ccc50382f35faf34c917fe776f46105f6702b.png
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/f5957b2978f1b449f3a1df378e82a5b36cad3c98.png → https://bookface-images.s3.amazonaws.com/small_logos/bb5a605eaf2d1a651a7e23d35802abc7834b3439.png
 
 ### [microsandbox](https://www.ycombinator.com/companies/microsandbox)
 
-- `tags`: ["Developer Tools","Open Source","Infrastructure"] → ["Developer Tools","B2B","Open Source","Cloud Computing","Infrastructure"]
-
-### [Dreach](https://www.ycombinator.com/companies/dreach)
-
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/8eec4067ada1ceb62324834a6da7831196618472.png → https://bookface-images.s3.amazonaws.com/small_logos/204bd26382d65720227c58c1ecb1d71ebadd2cbe.png
+- `long_description`: microsandbox gives AI agents isolated, portable sandboxes behind one consistent API across macOS, Linux, Windows, browsers, mobile, our cloud, and self-hoste... → microsandbox gives AI agents lightweight VMs through one API across desktop, mobile, browsers, our hosted cloud, and your own infrastructure. As AI agents mo...
+- `one_liner`: a computer for AI agents, wherever you need it. → a computer for every AI agent, anywhere
 
 ### [tday.com](https://www.ycombinator.com/companies/tdaycom)
 
-- `app_answers`: null → false
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/124fbe0bdb27520033252a99ae29e49ab9910571.png → https://bookface-images.s3.amazonaws.com/small_logos/b4b5e86be0cbbe6fd31d16f9ca5b932c2d12ae5f.png
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/b4b5e86be0cbbe6fd31d16f9ca5b932c2d12ae5f.png → https://bookface-images.s3.amazonaws.com/small_logos/b011877ff82302a48af1ddcc2d19506c8a4911f7.png
 
-### [Probe](https://www.ycombinator.com/companies/probe)
+### [Trident](https://www.ycombinator.com/companies/trident)
 
-- `long_description`: Probe is building the agent-native research stack. Our goal is simple: help AI/ML teams run better experiments, faster. We believe research will drive progre... → Probe is the agent-native ML experiment tracker. • Semantic memory: Probe captures what an agent tried and why. Before starting a new run, agents can query P...
-- `one_liner`: The Research Platform for the Agentic Era → Agent-Native Experiment Tracker
+- `one_liner`: Autonomous offensive security agents. The best defense is offense → Autonomous security agents
 
-### [Gradon](https://www.ycombinator.com/companies/gradon)
+### [Rote](https://www.ycombinator.com/companies/rote)
 
-- `website`: https://heygradon.com/ → https://gradon.ai/
+- `website`: https://tryrote.com/ → 
 
-### [Asakana](https://www.ycombinator.com/companies/asakana)
+### [Callbook AI](https://www.ycombinator.com/companies/callbook-ai)
+
+- `all_locations`: San Francisco, CA, USA; Remote → Bogotá, Bogota, Colombia; Remote
+- `regions`: ["United States of America","America / Canada","Remote","Fully Remote"] → ["Colombia","Latin America","Remote","Fully Remote"]
+
+### [Hilstart](https://www.ycombinator.com/companies/hilstart)
+
+- `all_locations`: San Francisco, CA, USA → Auckland, New Zealand
+- `regions`: ["United States of America","America / Canada"] → ["New Zealand","Oceania"]
+
+### [Lamb Labs](https://www.ycombinator.com/companies/lamb-labs)
+
+- `all_locations`: San Francisco, CA, USA → London, England, United Kingdom
+- `regions`: ["United States of America","America / Canada"] → ["United Kingdom","Europe"]
+
+### [Skymerse](https://www.ycombinator.com/companies/skymerse)
+
+- `all_locations`: San Francisco, CA, USA → Warsaw, Masovian Voivodeship, Poland
+- `regions`: ["United States of America","America / Canada"] → ["Poland","Europe"]
+
+### [Perit.AI](https://www.ycombinator.com/companies/peritai)
 
 - `isHiring`: false → true
-- `long_description`: Founded by Yudai (CEO), who worked at a seafood distributor and McKinsey, and Ben (CTO), who built web agents at Google and contributed to the first Gemini c... → Food distributors still run their back office by hand. Orders come in by text, email, voicemail and fax, and someone retypes each one into the ERP. Asakana's...
 
-### [Latent](https://www.ycombinator.com/companies/trylatent)
+### [Spine](https://www.ycombinator.com/companies/spine)
 
-- `isHiring`: false → true
+- `all_locations`: San Francisco, CA, USA → Los Angeles, CA, USA
+
+### [Decent](https://www.ycombinator.com/companies/decent-com)
+
+- `long_description`: Decent is the health insurance brokerage that uses AI to make health plans cheaper and better year-round. We compare every way to cover your team, show what ... → Decent is an AI-native health insurance broker for US startups and small businesses with 2 to 500 employees. We compare fully insured, level funded, PEO and ...
+
+### [Asterline](https://www.ycombinator.com/companies/asterline)
+
+- `long_description`: Asterline develops AI systems for autonomous quantitative research. We equip agents with extensive data, computational resources, and specialized infrastruct... → Asterline develops AI systems for autonomous quantitative research. We equip agents with specialized infrastructure, extensive data, and computational resour...
 

@@ -564,6 +564,7 @@
     "regions": [
       "United States of America",
       "Canada",
+      "America / Canada",
       "America / Canada"
     ],
     "stage": "Growth",
@@ -15134,52 +15135,6 @@
     "question_answers": false,
     "url": "https://www.ycombinator.com/companies/inspectify",
     "api": "https://yc-oss.github.io/api/batches/summer-2020/inspectify.json"
-  },
-  {
-    "id": 22266,
-    "name": "Zuddl",
-    "slug": "zuddl",
-    "former_names": [
-      "Joyn"
-    ],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/39914914665584b0e13b0afdeecde0ad6a4b0de1.png",
-    "website": "http://www.zuddl.com",
-    "all_locations": "San Francisco, CA, USA; TS, India; Remote",
-    "long_description": "Zuddl is a modular platform for events and webinars that helps event marketers plan and execute events that drive growth. Event teams from global organizations like Microsoft, Google, ServiceNow, Zylo, Postman, TransPerfect and the United Nations trust Zuddl. Our modular approach to event management lets B2B marketers and conferences organizers decide which components they need to build the perfect event and scale their event program. Zuddl is an outcome-oriented platform with a focus on flexibility, and is more partner, less vendor.\r\n\r\nFUNDING\r\n\r\nZuddl being a part Y-Combinator 2020 batch has raised $13.35 million in Series A funding led by Alpha Wave Incubation and Qualcomm Ventures with participation from our existing investors GrowX ventures and Waveform Ventures.\r\n\r\n\r\n",
-    "one_liner": "Zuddl is a modular platform for events and webinars that helps event…",
-    "team_size": 120,
-    "industry": "B2B",
-    "subindustry": "B2B",
-    "launched_at": 1598095349,
-    "tags": [
-      "SaaS",
-      "B2B"
-    ],
-    "tags_highlighted": [],
-    "top_company": false,
-    "isHiring": true,
-    "nonprofit": false,
-    "batch": "Summer 2020",
-    "status": "Active",
-    "industries": [
-      "B2B"
-    ],
-    "regions": [
-      "United States of America",
-      "India",
-      "America / Canada",
-      "South Asia",
-      "Remote",
-      "Fully Remote"
-    ],
-    "stage": "Growth",
-    "partners": "Harj",
-    "app_video_public": false,
-    "demo_day_video_public": false,
-    "app_answers": null,
-    "question_answers": false,
-    "url": "https://www.ycombinator.com/companies/zuddl",
-    "api": "https://yc-oss.github.io/api/batches/summer-2020/zuddl.json"
   },
   {
     "id": 22272,
@@ -31377,48 +31332,6 @@
     "api": "https://yc-oss.github.io/api/batches/winter-2023/rivet.json"
   },
   {
-    "id": 28092,
-    "name": "Dill",
-    "slug": "dill",
-    "former_names": [
-      "Lux"
-    ],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/6354365dd8a078eedfebf117d50c6ac01a2401b6.png",
-    "website": "https://usedill.com/",
-    "all_locations": "San Francisco, CA, USA",
-    "long_description": "Dill is the leading credit-to-cash platform purpose-built for construction suppliers, including plumbing, HVAC, electrical, industrial, and building material distributors. Credit and AR teams get one platform for customer credit and accounts receivable, connected to the ERP they already use.\r\n\r\nProduct lines include: credit applications, payments, cash application, and collections.\r\n \r\nDill works with all distribution ERPs, including Epicor Prophet 21, Epicor Eclipse, Infor, and Distribution One, and is a solution partner of buying groups including AD, BLUE HAWK, and CDG. Customers go live in 2 to 6 weeks. Dill is backed by Y Combinator.",
-    "one_liner": "Dill is the leading credit-to-cash platform for construction…",
-    "team_size": null,
-    "industry": "B2B",
-    "subindustry": "B2B -> Finance and Accounting",
-    "launched_at": 1676868805,
-    "tags": [],
-    "tags_highlighted": [],
-    "top_company": false,
-    "isHiring": true,
-    "nonprofit": false,
-    "batch": "Winter 2023",
-    "status": "Active",
-    "industries": [
-      "B2B",
-      "Finance and Accounting"
-    ],
-    "regions": [
-      "United States of America",
-      "America / Canada",
-      "Remote",
-      "Partly Remote"
-    ],
-    "stage": "Early",
-    "partners": "Brad",
-    "app_video_public": false,
-    "demo_day_video_public": false,
-    "app_answers": null,
-    "question_answers": false,
-    "url": "https://www.ycombinator.com/companies/dill",
-    "api": "https://yc-oss.github.io/api/batches/winter-2023/dill.json"
-  },
-  {
     "id": 28094,
     "name": "Constant",
     "slug": "constant",
@@ -37266,6 +37179,46 @@
     "api": "https://yc-oss.github.io/api/batches/winter-2024/trellis-ai.json"
   },
   {
+    "id": 29304,
+    "name": "Yoneda Labs",
+    "slug": "yoneda-labs",
+    "former_names": [
+      "ReAgentAI",
+      "YonedaLabs"
+    ],
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/c10f34a325093d728fffd476eb7def2906b4ba52.png",
+    "website": "https://www.yonedalabs.com",
+    "all_locations": "San Francisco, CA, USA",
+    "long_description": "Yoneda Labs provides software to help chemists optimise reactions. When chemists make a drug or a material, we help them figure out the best reaction parameters such as temperature, concentration and catalyst.\r\n\r\nWhen Jan was working at chemical labs, he experienced the struggle of spending weeks guessing reaction conditions. We then started experimenting with ML to speed up the process.\r\n\r\nNow, as a team of three friends from the University of Cambridge, we’ve spent the last month combining our domain expertise in Computer Science, Machine Learning and Chemistry to develop state of the art models for reaction optimisation.\r\n\r\nAlthough ML is becoming well established in other fields, current chemical models generalise poorly and require lots of programming experience. We make our models easily accessible to chemists in the lab.\r\n\r\nFinding the right conditions quickly allows pharmaceutical companies to test more drugs, and finding better optima makes manufacturing process cheaper and more environmentally friendly.",
+    "one_liner": "Foundation Model for Chemical Manufacturing",
+    "team_size": 3,
+    "industry": "B2B",
+    "subindustry": "B2B",
+    "launched_at": 1704421366,
+    "tags": [],
+    "tags_highlighted": [],
+    "top_company": false,
+    "isHiring": true,
+    "nonprofit": false,
+    "batch": "Winter 2024",
+    "status": "Active",
+    "industries": [
+      "B2B"
+    ],
+    "regions": [
+      "United States of America",
+      "America / Canada"
+    ],
+    "stage": "Early",
+    "partners": "Jared",
+    "app_video_public": false,
+    "demo_day_video_public": false,
+    "app_answers": null,
+    "question_answers": false,
+    "url": "https://www.ycombinator.com/companies/yoneda-labs",
+    "api": "https://yc-oss.github.io/api/batches/winter-2024/yoneda-labs.json"
+  },
+  {
     "id": 29308,
     "name": "atopile",
     "slug": "atopile",
@@ -41167,10 +41120,10 @@
     ],
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/de959e87a5bda5b32dabf7dc904953d947ff5842.png",
     "website": "https://www.useelevate.dev/",
-    "all_locations": "New York City, NY, USA",
-    "long_description": "Elevate is bringing AI to private equity-backed roll-ups. \r\n\r\nFor example, one of our customers is Guardian Restoration Partners, which is backed by Alpine Investors, the leading roll-up focused private equity firm. In three months, we integrated 10 acquisitions and enabled them to pilot AI agents built on top of our data warehouse. \r\n\r\nWe know this problem personally. Before Elevate, Scott was a Vice President at a $15B private equity firm where he was leading a roll-up. Steve and Jeff are both software engineers with backgrounds across finance, big tech, and start-ups. The founding team has been friends for over a decade from their Duke undergraduate days. ",
-    "one_liner": "Automated AI data integrations for roll-ups",
-    "team_size": 10,
+    "all_locations": "New York City, NY, USA; Remote",
+    "long_description": "Elevate is the execution layer for services businesses that grow by acquisition: HVAC, pest control, accounting, fire safety, restoration and more.\r\n\r\nWe bring each new acquisition onto the parent company's systems, build one warehouse across every business, and run AI agents on top that do real finance and operations work. Teams can ask Claude about their business on live data and get answers they trust.",
+    "one_liner": "The execution layer for services businesses",
+    "team_size": 12,
     "industry": "B2B",
     "subindustry": "B2B",
     "launched_at": 1718146562,
@@ -41194,7 +41147,7 @@
       "United States of America",
       "America / Canada",
       "Remote",
-      "Partly Remote"
+      "Fully Remote"
     ],
     "stage": "Early",
     "partners": "Harj",
@@ -41849,7 +41802,7 @@
       "United States of America",
       "America / Canada"
     ],
-    "stage": "Early",
+    "stage": "Growth",
     "partners": "Jon",
     "app_video_public": false,
     "demo_day_video_public": false,
@@ -43965,48 +43918,6 @@
     "question_answers": false,
     "url": "https://www.ycombinator.com/companies/durate",
     "api": "https://yc-oss.github.io/api/batches/fall-2024/durate.json"
-  },
-  {
-    "id": 30029,
-    "name": "Moonset Health",
-    "slug": "moonset-health",
-    "former_names": [
-      "Summed AI"
-    ],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/a0e73c4d8c73910405ffe3b999578c9cd45ed9dd.png",
-    "website": "https://www.moonsethealth.com/",
-    "all_locations": "Seattle, WA, USA",
-    "long_description": "",
-    "one_liner": "AI for Post-Acute Senior Care (Hospice, Home Health, Skilled Nursing…",
-    "team_size": 6,
-    "industry": "B2B",
-    "subindustry": "B2B -> Sales",
-    "launched_at": 1731882747,
-    "tags": [],
-    "tags_highlighted": [],
-    "top_company": false,
-    "isHiring": true,
-    "nonprofit": false,
-    "batch": "Fall 2024",
-    "status": "Active",
-    "industries": [
-      "B2B",
-      "Sales"
-    ],
-    "regions": [
-      "United States of America",
-      "America / Canada",
-      "Remote",
-      "Partly Remote"
-    ],
-    "stage": "Early",
-    "partners": "Pete",
-    "app_video_public": false,
-    "demo_day_video_public": false,
-    "app_answers": null,
-    "question_answers": false,
-    "url": "https://www.ycombinator.com/companies/moonset-health",
-    "api": "https://yc-oss.github.io/api/batches/fall-2024/moonset-health.json"
   },
   {
     "id": 30030,
@@ -49289,7 +49200,7 @@
     "all_locations": "",
     "long_description": "Klavis AI builds RL environments and high-quality training data at scale for frontier AI labs.",
     "one_liner": "RL environments and training data for frontier AI labs",
-    "team_size": 5,
+    "team_size": 6,
     "industry": "B2B",
     "subindustry": "B2B",
     "launched_at": 1744314522,
@@ -54054,49 +53965,6 @@
     "api": "https://yc-oss.github.io/api/batches/summer-2026/sunflower.json"
   },
   {
-    "id": 30917,
-    "name": "Bravi",
-    "slug": "bravi",
-    "former_names": [],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/293f67239064e77044472c7d1555aed47f6899c7.png",
-    "website": "https://www.bravi.app/",
-    "all_locations": "New York City, NY, USA",
-    "long_description": "Bravi helps manufacturers of windows, doors, and other home improvement products turn fragmented technical and commercial data into tools their teams can use instantly. \r\n\r\nOur AI platform helps sales, customer service, and field teams answer technical questions, configure complex products, generate quotes, and retrieve order information by connecting to existing documentation, catalogs, ERP, CRM, and pricing systems.\r\n\r\nBravi is already live with leading installers and manufacturers across Europe and the US, turning missed demand into revenue.",
-    "one_liner": "AI operating system for home improvement manufacturers",
-    "team_size": 8,
-    "industry": "B2B",
-    "subindustry": "B2B",
-    "launched_at": 1759871932,
-    "tags": [
-      "B2B",
-      "Manufacturing",
-      "Automation",
-      "Home Services",
-      "AI Assistant"
-    ],
-    "tags_highlighted": [],
-    "top_company": false,
-    "isHiring": true,
-    "nonprofit": false,
-    "batch": "Fall 2025",
-    "status": "Active",
-    "industries": [
-      "B2B"
-    ],
-    "regions": [
-      "United States of America",
-      "America / Canada"
-    ],
-    "stage": "Early",
-    "partners": "Nicolas",
-    "app_video_public": false,
-    "demo_day_video_public": false,
-    "app_answers": null,
-    "question_answers": true,
-    "url": "https://www.ycombinator.com/companies/bravi",
-    "api": "https://yc-oss.github.io/api/batches/fall-2025/bravi.json"
-  },
-  {
     "id": 30918,
     "name": "ComplyDo",
     "slug": "complydo",
@@ -57869,7 +57737,7 @@
     "former_names": [
       "Omnition"
     ],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/f5957b2978f1b449f3a1df378e82a5b36cad3c98.png",
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/bb5a605eaf2d1a651a7e23d35802abc7834b3439.png",
     "website": "https://carewithcova.com/",
     "all_locations": "New York City, NY, USA",
     "long_description": "Millions of Americans already care for someone they love. We're building a world where they can get paid for it, with the technology to make the process simple, the support to help them provide better care, and a model that gives more back to those doing the real work.",
@@ -62380,7 +62248,7 @@
     ],
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/c5ba47505a760393e85b91acdb4b3933cf8df0a7.png",
     "website": "http://lamb-labs.com",
-    "all_locations": "San Francisco, CA, USA",
+    "all_locations": "London, England, United Kingdom",
     "long_description": "Lamb Labs is building Model Processing Units (MPUs), custom AI chips that hardcode LLM weights directly into silicon. Rather than adapting general-purpose processors to run AI models, we're rethinking how LLMs are implemented in hardware to make inference dramatically faster and more energy-efficient.\r\n",
     "one_liner": "Lightning fast chips with hardcoded AI models",
     "team_size": 0,
@@ -62403,8 +62271,8 @@
       "B2B"
     ],
     "regions": [
-      "United States of America",
-      "America / Canada"
+      "United Kingdom",
+      "Europe"
     ],
     "stage": "Early",
     "partners": "Tyler",
@@ -63939,6 +63807,45 @@
     "api": "https://yc-oss.github.io/api/batches/fall-2026/vouchwealth.json"
   },
   {
+    "id": 36741,
+    "name": "Perit.AI",
+    "slug": "peritai",
+    "former_names": [],
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/a35e9e2f6026717a2640d1e01b9215eaff2d4310.png",
+    "website": "https://www.perit.ai/",
+    "all_locations": "San Francisco, CA, USA",
+    "long_description": "Perit is a training-data company for frontier AI labs. Everything we deliver is recorded, transcribed, labelled and graded by people who actually do the job: ex-contact-centre QA leads, claims handlers, ward clerks and shopkeepers, recruited for the sector and locale each program needs.\r\n\r\nWhat we deliver:\r\n\r\n- Voice and speech data: 4,000+ hours of audio delivered across 9 locales, transcribed verbatim and word-aligned, with 95%+ QA-sample accuracy.\r\n- RL environments and benchmarks: speech-to-speech RL environments plus coding and RL task sets, currently 100 RL tasks per week and scalable to 2,000.\r\n- Embodied data for robotics: egocentric video, depth, teleoperation and handheld-gripper demonstrations recorded in real homes, shops and workplaces.\r\n- Data collection and annotation: video, image and text collected to spec, and annotation of any data type on our own Foundry workspace.\r\n\r\nEvery batch ships with a quality report, consent references and a reviewer chain. We work with almost all frontier labs and have quickly gotten past $11M in revenue.\r\n\r\nFounded by 2x YC founders Kshitij Dixit (Zeo, YC W20) and Poorva Dixit (ex-Google Cloud AI, Uber, Atlassian), with a deep IIT network of researchers at top labs.",
+    "one_liner": "Expert-collected voice and RL training data for frontier AI labs",
+    "team_size": 47,
+    "industry": "B2B",
+    "subindustry": "B2B",
+    "launched_at": 1789597716,
+    "tags": [
+      "Data Labeling"
+    ],
+    "tags_highlighted": [],
+    "top_company": false,
+    "isHiring": true,
+    "nonprofit": false,
+    "batch": "Fall 2026",
+    "status": "Active",
+    "industries": [
+      "B2B"
+    ],
+    "regions": [
+      "United States of America",
+      "America / Canada"
+    ],
+    "stage": "Early",
+    "partners": "Christopher",
+    "app_video_public": false,
+    "demo_day_video_public": false,
+    "app_answers": null,
+    "question_answers": false,
+    "url": "https://www.ycombinator.com/companies/peritai",
+    "api": "https://yc-oss.github.io/api/batches/fall-2026/peritai.json"
+  },
+  {
     "id": 36974,
     "name": "Epsilab",
     "slug": "epsilab-com",
@@ -64077,7 +63984,7 @@
     "former_names": [],
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/e227fdb2c6620d1b088142bc179befd86c865fee.png",
     "website": "https://www.joinspine.ai/",
-    "all_locations": "San Francisco, CA, USA",
+    "all_locations": "Los Angeles, CA, USA",
     "long_description": "Spine runs benefits, payroll, and compliance for startups for free.\r\n\r\nWe do the work by giving teams dedicated senior HR and benefits specialists who operate on top of their existing HRIS (Rippling, Deel, Gusto, ADP). We help companies find better-fit, more cost-effective health plans - reducing healthcare costs by around 15% on average - while running payroll, handling compliance, managing open enrollment, and supporting employees directly in Slack.\r\n\r\n30+ startups already use Spine to lower healthcare costs and take hours of back-office work off their teams. Learn more at joinspine.ai or email onur@joinspine.ai",
     "one_liner": "We run benefits, payroll & compliance for startups, for free",
     "team_size": 0,

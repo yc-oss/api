@@ -1,0 +1,722 @@
+{
+  "generated_at": "2026-12-31T04:25:16.791Z",
+  "summary": {
+    "previous_total": 6429,
+    "current_total": 6430,
+    "added": 1,
+    "removed": 0,
+    "updated": 31
+  },
+  "added": [
+    {
+      "id": 46971,
+      "name": "Paradigm Machines",
+      "slug": "paradigm-machines",
+      "former_names": [
+        "Paradigm Machines, Inc."
+      ],
+      "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/828e291cb46072dbd98fa440a4ed2aaffc36205a.png",
+      "website": "https://www.paradigmmachines.ai/",
+      "all_locations": "San Francisco, CA, USA",
+      "long_description": "Paradigm Machines builds AI that predicts how people will watch a video before it goes live.\r\n\r\nBrands spend heavily on video ads, but usually only find out what viewers missed after they've paid to run them. Our first model, Orion, is trained on 1,000 hours of eye-tracking data. Upload a video and tell Orion what you want viewers to notice, such as the product, the offer or the logo. It predicts where they'll look, moment by moment, and flags what they're likely to miss, so you can fix the edit before spending on ads.\r\n\r\nWe're starting with video ads. AI can now generate almost unlimited video, but it can't tell which parts a person will actually notice. We're building the models that can.",
+      "one_liner": "Foundation models of human instinct.",
+      "team_size": 2,
+      "industry": "B2B",
+      "subindustry": "B2B -> Engineering, Product and Design",
+      "launched_at": 1798643323,
+      "tags": [
+        "Deep Learning",
+        "Design",
+        "Design Tools"
+      ],
+      "tags_highlighted": [],
+      "top_company": false,
+      "isHiring": false,
+      "nonprofit": false,
+      "batch": "Winter 2027",
+      "status": "Active",
+      "industries": [
+        "B2B",
+        "Engineering, Product and Design"
+      ],
+      "regions": [
+        "United States of America",
+        "America / Canada"
+      ],
+      "stage": "Early",
+      "partners": "Harshita",
+      "app_video_public": false,
+      "demo_day_video_public": false,
+      "app_answers": null,
+      "question_answers": false,
+      "url": "https://www.ycombinator.com/companies/paradigm-machines",
+      "api": "https://yc-oss.github.io/api/batches/winter-2027/paradigm-machines.json"
+    }
+  ],
+  "removed": [],
+  "updated": [
+    {
+      "id": 164,
+      "name": "Mino Games",
+      "slug": "mino-games",
+      "batch": "Winter 2011",
+      "url": "https://www.ycombinator.com/companies/mino-games",
+      "changed_fields": [
+        "regions"
+      ],
+      "changes": {
+        "regions": {
+          "before": [
+            "United States of America",
+            "Canada",
+            "America / Canada"
+          ],
+          "after": [
+            "United States of America",
+            "Canada",
+            "America / Canada",
+            "America / Canada"
+          ]
+        }
+      }
+    },
+    {
+      "id": 491,
+      "name": "Strikingly",
+      "slug": "strikingly",
+      "batch": "Winter 2013",
+      "url": "https://www.ycombinator.com/companies/strikingly",
+      "changed_fields": [
+        "all_locations",
+        "regions"
+      ],
+      "changes": {
+        "all_locations": {
+          "before": "Shanghai, Shanghai, China; Shanghai, China",
+          "after": "Taipei, Taiwan; Shanghai, China"
+        },
+        "regions": {
+          "before": [
+            "China",
+            "East Asia",
+            "Remote",
+            "Partly Remote"
+          ],
+          "after": [
+            "Taiwan",
+            "China",
+            "East Asia",
+            "Remote",
+            "Partly Remote"
+          ]
+        }
+      }
+    },
+    {
+      "id": 1946,
+      "name": "Easol",
+      "slug": "easol",
+      "batch": "Summer 2018",
+      "url": "https://www.ycombinator.com/companies/easol",
+      "changed_fields": [
+        "regions"
+      ],
+      "changes": {
+        "regions": {
+          "before": [
+            "United Kingdom",
+            "Portugal",
+            "United States of America",
+            "Europe",
+            "America / Canada",
+            "Remote",
+            "Partly Remote"
+          ],
+          "after": [
+            "United Kingdom",
+            "Portugal",
+            "United States of America",
+            "Europe",
+            "Europe",
+            "America / Canada",
+            "Remote",
+            "Partly Remote"
+          ]
+        }
+      }
+    },
+    {
+      "id": 12062,
+      "name": "In The Room",
+      "slug": "in-the-room",
+      "batch": "Winter 2019",
+      "url": "https://www.ycombinator.com/companies/in-the-room",
+      "changed_fields": [
+        "all_locations"
+      ],
+      "changes": {
+        "all_locations": {
+          "before": "Miami, FL, USA; Remote",
+          "after": "Blythewood, SC, USA; Remote"
+        }
+      }
+    },
+    {
+      "id": 22266,
+      "name": "Zuddl",
+      "slug": "zuddl",
+      "batch": "Summer 2020",
+      "url": "https://www.ycombinator.com/companies/zuddl",
+      "changed_fields": [
+        "isHiring"
+      ],
+      "changes": {
+        "isHiring": {
+          "before": true,
+          "after": false
+        }
+      }
+    },
+    {
+      "id": 28092,
+      "name": "Dill",
+      "slug": "dill",
+      "batch": "Winter 2023",
+      "url": "https://www.ycombinator.com/companies/dill",
+      "changed_fields": [
+        "isHiring"
+      ],
+      "changes": {
+        "isHiring": {
+          "before": true,
+          "after": false
+        }
+      }
+    },
+    {
+      "id": 29304,
+      "name": "Yoneda Labs",
+      "slug": "yoneda-labs",
+      "batch": "Winter 2024",
+      "url": "https://www.ycombinator.com/companies/yoneda-labs",
+      "changed_fields": [
+        "isHiring"
+      ],
+      "changes": {
+        "isHiring": {
+          "before": false,
+          "after": true
+        }
+      }
+    },
+    {
+      "id": 29676,
+      "name": "Elevate",
+      "slug": "elevate-2",
+      "batch": "Summer 2024",
+      "url": "https://www.ycombinator.com/companies/elevate-2",
+      "changed_fields": [
+        "all_locations",
+        "long_description",
+        "one_liner",
+        "regions",
+        "team_size"
+      ],
+      "changes": {
+        "all_locations": {
+          "before": "New York City, NY, USA",
+          "after": "New York City, NY, USA; Remote"
+        },
+        "long_description": {
+          "before": "Elevate is bringing AI to private equity-backed roll-ups. \r\n\r\nFor example, one of our customers is Guardian Restoration Partners, which is backed by Alpine Investors, the leading roll-up focused private equity firm. In three months, we integrated 10 acquisitions and enabled them to pilot AI agents built on top of our data warehouse. \r\n\r\nWe know this problem personally. Before Elevate, Scott was a Vice President at a $15B private equity firm where he was leading a roll-up. Steve and Jeff are both software engineers with backgrounds across finance, big tech, and start-ups. The founding team has been friends for over a decade from their Duke undergraduate days. ",
+          "after": "Elevate is the execution layer for services businesses that grow by acquisition: HVAC, pest control, accounting, fire safety, restoration and more.\r\n\r\nWe bring each new acquisition onto the parent company's systems, build one warehouse across every business, and run AI agents on top that do real finance and operations work. Teams can ask Claude about their business on live data and get answers they trust."
+        },
+        "one_liner": {
+          "before": "Automated AI data integrations for roll-ups",
+          "after": "The execution layer for services businesses"
+        },
+        "regions": {
+          "before": [
+            "United States of America",
+            "America / Canada",
+            "Remote",
+            "Partly Remote"
+          ],
+          "after": [
+            "United States of America",
+            "America / Canada",
+            "Remote",
+            "Fully Remote"
+          ]
+        },
+        "team_size": {
+          "before": 10,
+          "after": 12
+        }
+      }
+    },
+    {
+      "id": 29735,
+      "name": "FINNY AI",
+      "slug": "finny-ai",
+      "batch": "Summer 2024",
+      "url": "https://www.ycombinator.com/companies/finny-ai",
+      "changed_fields": [
+        "stage"
+      ],
+      "changes": {
+        "stage": {
+          "before": "Early",
+          "after": "Growth"
+        }
+      }
+    },
+    {
+      "id": 30029,
+      "name": "Moonset Health",
+      "slug": "moonset-health",
+      "batch": "Fall 2024",
+      "url": "https://www.ycombinator.com/companies/moonset-health",
+      "changed_fields": [
+        "isHiring"
+      ],
+      "changes": {
+        "isHiring": {
+          "before": true,
+          "after": false
+        }
+      }
+    },
+    {
+      "id": 30362,
+      "name": "Ambral",
+      "slug": "ambral",
+      "batch": "Summer 2025",
+      "url": "https://www.ycombinator.com/companies/ambral",
+      "changed_fields": [
+        "website"
+      ],
+      "changes": {
+        "website": {
+          "before": "https://www.ambral.com/",
+          "after": "https://measuredintelligence.ai/"
+        }
+      }
+    },
+    {
+      "id": 30437,
+      "name": "Kaelio",
+      "slug": "kaelio",
+      "batch": "Spring 2025",
+      "url": "https://www.ycombinator.com/companies/kaelio",
+      "changed_fields": [
+        "all_locations",
+        "regions"
+      ],
+      "changes": {
+        "all_locations": {
+          "before": "",
+          "after": "San Francisco, CA, USA"
+        },
+        "regions": {
+          "before": [
+            "Unspecified"
+          ],
+          "after": [
+            "United States of America",
+            "America / Canada"
+          ]
+        }
+      }
+    },
+    {
+      "id": 30506,
+      "name": "Klavis AI",
+      "slug": "klavis-ai",
+      "batch": "Spring 2025",
+      "url": "https://www.ycombinator.com/companies/klavis-ai",
+      "changed_fields": [
+        "team_size"
+      ],
+      "changes": {
+        "team_size": {
+          "before": 5,
+          "after": 6
+        }
+      }
+    },
+    {
+      "id": 30526,
+      "name": "chrt",
+      "slug": "chrt",
+      "batch": "Spring 2025",
+      "url": "https://www.ycombinator.com/companies/chrt",
+      "changed_fields": [
+        "long_description",
+        "one_liner"
+      ],
+      "changes": {
+        "long_description": {
+          "before": "chrt is a logistics platform for time-critical shipping. We enable businesses to deliver their most critical items same-day.\r\n\r\nTime-Critical Logistics is a $30B market growing at a 20% CAGR driven by growth in American healthcare and manufacturing.\r\n\r\nBusinesses that place time-critical orders are enterprises who have urgent items they need to deliver ASAP. These orders are critical in nature and often require white glove service -- think therapeutic treatments for healthcare providers or specialized equipment for manufacturers. \r\n\r\nchrt builds the software for forwarders and professional couriers who pick up and deliver these orders. Couriers use chrt to coordinate and track their shipments, including a driver app and fleet management tools. Forwarders use chrt to dispatch couriers, book flights, and track time-critical orders from start to finish. Shippers use chrt to place these orders with their providers and to monitor everything. \r\n\r\nIn addition, we also sell physical tracking devices that can be used to track valuable cargo or assets.\r\n\r\nThis gives us full control of the shipment and allows us to provide shippers with end-to-end tracking. It also allows us to intervene early if we notice something is going wrong.\r\n\r\nWe’re software engineers that became friends years ago at McKinsey. Kyle is an expert in Time-Critical Logistics, having led strategy at a leader in the space. Aaron is an expert at designing and implementing AI systems to handle complex coordination. We were shipping code together on nights and weekends for years before chrt; now we’re also shipping freight.",
+          "after": "chrt is a platform for time-critical logistics operated by AI agents. We enable businesses to deliver their most critical items same-day and operate all aspects of the order on their behalf, from order placement to invoice.\r\n\r\nTime-Critical Logistics is a $30B market growing at a 20% CAGR driven by growth in American healthcare and manufacturing.\r\n\r\nBusinesses that place time-critical orders are enterprises who have urgent items they need to deliver ASAP. These orders are critical in nature and often require white glove service -- think therapeutic treatments for healthcare providers or specialized equipment for manufacturers. \r\n\r\nchrt builds the software for shippers, forwarders, and professional couriers who pick up and deliver these orders. Couriers use chrt to coordinate and track their shipments, including a driver app and fleet management tools. Forwarders use chrt to dispatch couriers, book flights, and track time-critical orders from start to finish. Shippers use chrt to place these orders with their providers and to monitor everything. \r\n\r\nIn addition, we also sell physical tracking devices that can be used to track valuable cargo or assets.\r\n\r\nThis gives us full control of the shipment and allows us to provide shippers with end-to-end tracking. It also allows our AI agents to intervene early if we notice something is going wrong.\r\n\r\nWe’re software engineers that became friends years ago at McKinsey. Kyle is an expert in Time-Critical Logistics, having led strategy at a leader in the space. Aaron is an expert at designing and implementing AI systems to handle complex coordination. We were shipping code together on nights and weekends for years before chrt; now we’re also shipping freight."
+        },
+        "one_liner": {
+          "before": "chrt is a logistics platform for time-critical shipping",
+          "after": "a platform for time-critical logistics operated by AI agents"
+        }
+      }
+    },
+    {
+      "id": 30592,
+      "name": "Prox",
+      "slug": "prox",
+      "batch": "Fall 2025",
+      "url": "https://www.ycombinator.com/companies/prox",
+      "changed_fields": [
+        "long_description",
+        "one_liner"
+      ],
+      "changes": {
+        "long_description": {
+          "before": "Robotics deployment for critical industries.",
+          "after": "Prox is developing rotary joint actuators for companies building humanoids, quadrupeds, and robotic arms. These actuators are the powered joints that move robots.\n\nWe're setting up an autonomous factory in Hawthorne, California, to assemble and test these actuators in the US, giving robotics teams a domestic supplier.\n\nWe're currently doing actuator R&D and talking with robotics teams about the specifications their robots need. In December 2026, we visited Shenzhen to study how robotic actuators are manufactured, so we can apply what we learned to our own factory."
+        },
+        "one_liner": {
+          "before": "Robotics deployment for critical industries.",
+          "after": "We're building US-made actuators for robots."
+        }
+      }
+    },
+    {
+      "id": 30620,
+      "name": "Wye Power",
+      "slug": "wye-power",
+      "batch": "Summer 2025",
+      "url": "https://www.ycombinator.com/companies/wye-power",
+      "changed_fields": [
+        "long_description",
+        "one_liner",
+        "tags"
+      ],
+      "changes": {
+        "long_description": {
+          "before": "We're an AI-enabled, vertically integrated, power equipment manufacturer. We're starting with distribution transformers and moving into other highly bottlenecked equipment. America needs a better supply chain for the new industrial revolution: electrification and power grid, since lead times are causing huge bottlenecks with speed-to-power. We're here to change this.",
+          "after": "Supplying the infrastructure America needs to power the future."
+        },
+        "one_liner": {
+          "before": "AI-Enabled Power Equipment Manufacturer",
+          "after": "The Modern Power Equipment Supplier"
+        },
+        "tags": {
+          "before": [
+            "Hardware",
+            "Robotics",
+            "Supply Chain",
+            "Infrastructure",
+            "AI"
+          ],
+          "after": [
+            "Hardware",
+            "Supply Chain",
+            "Energy",
+            "Infrastructure",
+            "AI"
+          ]
+        }
+      }
+    },
+    {
+      "id": 30637,
+      "name": "Intelligence",
+      "slug": "intelligence",
+      "batch": "Summer 2025",
+      "url": "https://www.ycombinator.com/companies/intelligence",
+      "changed_fields": [
+        "stage"
+      ],
+      "changes": {
+        "stage": {
+          "before": "Early",
+          "after": "Growth"
+        }
+      }
+    },
+    {
+      "id": 30917,
+      "name": "Bravi",
+      "slug": "bravi",
+      "batch": "Fall 2025",
+      "url": "https://www.ycombinator.com/companies/bravi",
+      "changed_fields": [
+        "isHiring"
+      ],
+      "changes": {
+        "isHiring": {
+          "before": true,
+          "after": false
+        }
+      }
+    },
+    {
+      "id": 31268,
+      "name": "Cova",
+      "slug": "cova",
+      "batch": "Summer 2026",
+      "url": "https://www.ycombinator.com/companies/cova",
+      "changed_fields": [
+        "small_logo_thumb_url"
+      ],
+      "changes": {
+        "small_logo_thumb_url": {
+          "before": "https://bookface-images.s3.amazonaws.com/small_logos/f5957b2978f1b449f3a1df378e82a5b36cad3c98.png",
+          "after": "https://bookface-images.s3.amazonaws.com/small_logos/bb5a605eaf2d1a651a7e23d35802abc7834b3439.png"
+        }
+      }
+    },
+    {
+      "id": 31384,
+      "name": "microsandbox",
+      "slug": "microsandbox",
+      "batch": "Spring 2027",
+      "url": "https://www.ycombinator.com/companies/microsandbox",
+      "changed_fields": [
+        "long_description",
+        "one_liner"
+      ],
+      "changes": {
+        "long_description": {
+          "before": "microsandbox gives AI agents isolated, portable sandboxes behind one consistent API across macOS, Linux, Windows, browsers, mobile, our cloud, and self-hosted VPC or airgapped infrastructure.\r\n\r\nAs compute becomes a commodity, AI agents should use every ounce of compute available to them without having direct access to your devices. Run an agent inside a sandbox on your laptop, browser, or phone, and move its workload to the cloud or another machine whenever a task demands heavier compute, with zero code changes.\r\n\r\nSitting at the sandbox boundary gives enterprises a bird's-eye view of everything their agents do. Admins can enforce network policies, keep API keys off the sandbox, and apply the same controls everywhere an agent runs, alongside persistent storage and instant checkpoints.\r\n\r\nOur microVM runtime is open source (Apache-2.0, ~9.5k GitHub stars) with a CLI and Rust, TypeScript, Python, and Go SDKs.\r\n\r\nhttps://microsandbox.dev\r\nhttps://docs.microsandbox.dev",
+          "after": "microsandbox gives AI agents lightweight VMs through one API across desktop, mobile, browsers, our hosted cloud, and your own infrastructure.\r\n\r\nAs AI agents move into everyday work, many tasks need to run on-device to protect sensitive data or access local files, while others need more computing power than a device can provide. We believe agent infrastructure won't be cloud-only: the same workload should run safely on any device and scale to the cloud whenever you need it, without changing code.\r\n\r\nFor enterprises in particular, microsandbox's consistent sandbox boundary offers visibility and control across every platform, from employee devices to VPCs and air-gapped environments. Restrict network access and keep API keys outside the sandbox.\r\n\r\nOur hosted cloud and enterprise products are built on our open-source runtime (9.7k GitHub stars).\r\n\r\nhttps://microsandbox.dev"
+        },
+        "one_liner": {
+          "before": "a computer for AI agents, wherever you need it.",
+          "after": "a computer for every AI agent, anywhere"
+        }
+      }
+    },
+    {
+      "id": 31455,
+      "name": "tday.com",
+      "slug": "tdaycom",
+      "batch": "Spring 2026",
+      "url": "https://www.ycombinator.com/companies/tdaycom",
+      "changed_fields": [
+        "small_logo_thumb_url"
+      ],
+      "changes": {
+        "small_logo_thumb_url": {
+          "before": "https://bookface-images.s3.amazonaws.com/small_logos/b4b5e86be0cbbe6fd31d16f9ca5b932c2d12ae5f.png",
+          "after": "https://bookface-images.s3.amazonaws.com/small_logos/b011877ff82302a48af1ddcc2d19506c8a4911f7.png"
+        }
+      }
+    },
+    {
+      "id": 31537,
+      "name": "Trident",
+      "slug": "trident",
+      "batch": "Summer 2026",
+      "url": "https://www.ycombinator.com/companies/trident",
+      "changed_fields": [
+        "one_liner"
+      ],
+      "changes": {
+        "one_liner": {
+          "before": "Autonomous offensive security agents. The best defense is offense",
+          "after": "Autonomous security agents"
+        }
+      }
+    },
+    {
+      "id": 32165,
+      "name": "Rote",
+      "slug": "rote",
+      "batch": "Winter 2027",
+      "url": "https://www.ycombinator.com/companies/rote",
+      "changed_fields": [
+        "website"
+      ],
+      "changes": {
+        "website": {
+          "before": "https://tryrote.com/",
+          "after": ""
+        }
+      }
+    },
+    {
+      "id": 32288,
+      "name": "Callbook AI",
+      "slug": "callbook-ai",
+      "batch": "Summer 2026",
+      "url": "https://www.ycombinator.com/companies/callbook-ai",
+      "changed_fields": [
+        "all_locations",
+        "regions"
+      ],
+      "changes": {
+        "all_locations": {
+          "before": "San Francisco, CA, USA; Remote",
+          "after": "Bogotá, Bogota, Colombia; Remote"
+        },
+        "regions": {
+          "before": [
+            "United States of America",
+            "America / Canada",
+            "Remote",
+            "Fully Remote"
+          ],
+          "after": [
+            "Colombia",
+            "Latin America",
+            "Remote",
+            "Fully Remote"
+          ]
+        }
+      }
+    },
+    {
+      "id": 32585,
+      "name": "Hilstart",
+      "slug": "hilstart",
+      "batch": "Summer 2026",
+      "url": "https://www.ycombinator.com/companies/hilstart",
+      "changed_fields": [
+        "all_locations",
+        "regions"
+      ],
+      "changes": {
+        "all_locations": {
+          "before": "San Francisco, CA, USA",
+          "after": "Auckland, New Zealand"
+        },
+        "regions": {
+          "before": [
+            "United States of America",
+            "America / Canada"
+          ],
+          "after": [
+            "New Zealand",
+            "Oceania"
+          ]
+        }
+      }
+    },
+    {
+      "id": 33054,
+      "name": "Lamb Labs",
+      "slug": "lamb-labs",
+      "batch": "Summer 2026",
+      "url": "https://www.ycombinator.com/companies/lamb-labs",
+      "changed_fields": [
+        "all_locations",
+        "regions"
+      ],
+      "changes": {
+        "all_locations": {
+          "before": "San Francisco, CA, USA",
+          "after": "London, England, United Kingdom"
+        },
+        "regions": {
+          "before": [
+            "United States of America",
+            "America / Canada"
+          ],
+          "after": [
+            "United Kingdom",
+            "Europe"
+          ]
+        }
+      }
+    },
+    {
+      "id": 33111,
+      "name": "Skymerse",
+      "slug": "skymerse",
+      "batch": "Summer 2026",
+      "url": "https://www.ycombinator.com/companies/skymerse",
+      "changed_fields": [
+        "all_locations",
+        "regions"
+      ],
+      "changes": {
+        "all_locations": {
+          "before": "San Francisco, CA, USA",
+          "after": "Warsaw, Masovian Voivodeship, Poland"
+        },
+        "regions": {
+          "before": [
+            "United States of America",
+            "America / Canada"
+          ],
+          "after": [
+            "Poland",
+            "Europe"
+          ]
+        }
+      }
+    },
+    {
+      "id": 36741,
+      "name": "Perit.AI",
+      "slug": "peritai",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/peritai",
+      "changed_fields": [
+        "isHiring"
+      ],
+      "changes": {
+        "isHiring": {
+          "before": false,
+          "after": true
+        }
+      }
+    },
+    {
+      "id": 37236,
+      "name": "Spine",
+      "slug": "spine",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/spine",
+      "changed_fields": [
+        "all_locations"
+      ],
+      "changes": {
+        "all_locations": {
+          "before": "San Francisco, CA, USA",
+          "after": "Los Angeles, CA, USA"
+        }
+      }
+    },
+    {
+      "id": 37274,
+      "name": "Decent",
+      "slug": "decent-com",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/decent-com",
+      "changed_fields": [
+        "long_description"
+      ],
+      "changes": {
+        "long_description": {
+          "before": "Decent is the health insurance brokerage that uses AI to make health plans cheaper and better year-round. We compare every way to cover your team, show what each one costs, and then our AI agents keep improving your plan all year. We're paid by insurance companies, so we're free to you.\r\n\r\nIn 60 days, two of us signed 30 clients and hit $610K in annualized revenue, up from near zero at the start of YC. We've saved clients 27% versus their renewals, and our AI agents already do 82% of the work from quote to card.",
+          "after": "Decent is an AI-native health insurance broker for US startups and small businesses with 2 to 500 employees. We compare fully insured, level funded, PEO and ICHRA plans, show what each one costs, and then our AI agents keep improving your plan all year. The insurance company, PEO or plan administrator you choose pays us, so you don't pay a fee. As of December 2026, Nick is licensed to sell health insurance in Washington, DC, and every state except Alaska, Kentucky, North Dakota and Vermont."
+        }
+      }
+    },
+    {
+      "id": 42980,
+      "name": "Asterline",
+      "slug": "asterline",
+      "batch": "Winter 2027",
+      "url": "https://www.ycombinator.com/companies/asterline",
+      "changed_fields": [
+        "long_description"
+      ],
+      "changes": {
+        "long_description": {
+          "before": "Asterline develops AI systems for autonomous quantitative research. We equip agents with extensive data, computational resources, and specialized infrastructure to discover and exploit market inefficiencies.",
+          "after": "Asterline develops AI systems for autonomous quantitative research. We equip agents with specialized infrastructure, extensive data, and computational resources to originate and operate high-frequency trading strategies."
+        }
+      }
+    }
+  ]
+}
