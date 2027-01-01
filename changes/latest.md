@@ -1,153 +1,69 @@
-# YC company changes for 2026-12-31
+# YC company changes for 2027-01-01
 
-- Previous total: 6429
+- Previous total: 6430
 - Current total: 6430
 - Added: 1
-- Removed: 0
-- Updated: 31
+- Removed: 1
+- Updated: 11
 
 ## Added companies
 
-- [Paradigm Machines](https://www.ycombinator.com/companies/paradigm-machines) (Winter 2027 — Foundation models of human instinct.)
+- [Loandock](https://www.ycombinator.com/companies/loandock) (Winter 2027 — Loandock is an AI mortgage processor)
+
+## Removed companies
+
+- [Modus](https://www.ycombinator.com/companies/modus) (Summer 2024 — Unlock revenue per employee with AI-powered headcount management)
 
 ## Updated companies
 
-### [Mino Games](https://www.ycombinator.com/companies/mino-games)
-
-- `regions`: ["United States of America","Canada","America / Canada"] → ["United States of America","Canada","America / Canada","America / Canada"]
-
-### [Strikingly](https://www.ycombinator.com/companies/strikingly)
-
-- `all_locations`: Shanghai, Shanghai, China; Shanghai, China → Taipei, Taiwan; Shanghai, China
-- `regions`: ["China","East Asia","Remote","Partly Remote"] → ["Taiwan","China","East Asia","Remote","Partly Remote"]
-
-### [Easol](https://www.ycombinator.com/companies/easol)
-
-- `regions`: ["United Kingdom","Portugal","United States of America","Europe","America / Canada","Remote","Partly Remote"] → ["United Kingdom","Portugal","United States of America","Europe","Europe","America / Canada","Remote","Partly Remote"]
-
-### [In The Room](https://www.ycombinator.com/companies/in-the-room)
-
-- `all_locations`: Miami, FL, USA; Remote → Blythewood, SC, USA; Remote
-
-### [Zuddl](https://www.ycombinator.com/companies/zuddl)
-
-- `isHiring`: true → false
-
-### [Dill](https://www.ycombinator.com/companies/dill)
-
-- `isHiring`: true → false
-
-### [Yoneda Labs](https://www.ycombinator.com/companies/yoneda-labs)
+### [Shoptiques](https://www.ycombinator.com/companies/shoptiques)
 
 - `isHiring`: false → true
 
-### [Elevate](https://www.ycombinator.com/companies/elevate-2)
+### [Recall.ai](https://www.ycombinator.com/companies/recall-ai)
 
-- `all_locations`: New York City, NY, USA → New York City, NY, USA; Remote
-- `long_description`: Elevate is bringing AI to private equity-backed roll-ups. For example, one of our customers is Guardian Restoration Partners, which is backed by Alpine Inves... → Elevate is the execution layer for services businesses that grow by acquisition: HVAC, pest control, accounting, fire safety, restoration and more. We bring ...
-- `one_liner`: Automated AI data integrations for roll-ups → The execution layer for services businesses
-- `regions`: ["United States of America","America / Canada","Remote","Partly Remote"] → ["United States of America","America / Canada","Remote","Fully Remote"]
-- `team_size`: 10 → 12
+- `long_description`: Recall.ai is the API to get recordings, transcripts, and metadata from meetings. We offer several form factors to capture this data: 1. Meetings bots 2. A de... → Recall.ai is the API that turns human conversation into data AI can use. We offer several products to capture this data: 1. A meeting bot API 2. A desktop re...
+- `one_liner`: The API to get recordings, transcripts, and metadata from meetings → API that turns human conversation into data AI can use
+- `team_size`: 30 → 40
 
-### [FINNY AI](https://www.ycombinator.com/companies/finny-ai)
+### [Dimely](https://www.ycombinator.com/companies/dimely)
 
-- `stage`: Early → Growth
+- `long_description`: Dimely is a financial operations platform, starting with contract-to-cash. It reads signed contracts, order forms and amendments, and checks each invoice aga... → Accounting work is spread across contracts, files, your CRM, billing tools and your ERP. Dimely connects to those systems, pulls the data together, and does ...
+- `one_liner`: Financial operations platform, starting with contract-to-cash → AI that does the accounting work between your contracts and your ERP
 
-### [Moonset Health](https://www.ycombinator.com/companies/moonset-health)
+### [Fuse AI](https://www.ycombinator.com/companies/fuse-ai)
 
-- `isHiring`: true → false
+- `long_description`: FuseAI is the AI-native sales platform for modern revenue teams. Built for high-performance outbound, FuseAI consolidates your entire GTM stack - data, enric... → Fuse is the AI-native sales platform for modern revenue teams. Built for high-performance outbound, Fuse streamlines your GTM stack - data, enrichment, multi...
 
-### [Ambral](https://www.ycombinator.com/companies/ambral)
+### [Almond](https://www.ycombinator.com/companies/almond-2)
 
-- `website`: https://www.ambral.com/ → https://measuredintelligence.ai/
+- `team_size`: 6 → 9
 
-### [Kaelio](https://www.ycombinator.com/companies/kaelio)
+### [Sila](https://www.ycombinator.com/companies/sila)
 
-- `all_locations`:  → San Francisco, CA, USA
-- `regions`: ["Unspecified"] → ["United States of America","America / Canada"]
-
-### [Klavis AI](https://www.ycombinator.com/companies/klavis-ai)
-
-- `team_size`: 5 → 6
-
-### [chrt](https://www.ycombinator.com/companies/chrt)
-
-- `long_description`: chrt is a logistics platform for time-critical shipping. We enable businesses to deliver their most critical items same-day. Time-Critical Logistics is a $30... → chrt is a platform for time-critical logistics operated by AI agents. We enable businesses to deliver their most critical items same-day and operate all aspe...
-- `one_liner`: chrt is a logistics platform for time-critical shipping → a platform for time-critical logistics operated by AI agents
-
-### [Prox](https://www.ycombinator.com/companies/prox)
-
-- `long_description`: Robotics deployment for critical industries. → Prox is developing rotary joint actuators for companies building humanoids, quadrupeds, and robotic arms. These actuators are the powered joints that move ro...
-- `one_liner`: Robotics deployment for critical industries. → We're building US-made actuators for robots.
-
-### [Wye Power](https://www.ycombinator.com/companies/wye-power)
-
-- `long_description`: We're an AI-enabled, vertically integrated, power equipment manufacturer. We're starting with distribution transformers and moving into other highly bottlene... → Supplying the infrastructure America needs to power the future.
-- `one_liner`: AI-Enabled Power Equipment Manufacturer → The Modern Power Equipment Supplier
-- `tags`: ["Hardware","Robotics","Supply Chain","Infrastructure","AI"] → ["Hardware","Supply Chain","Energy","Infrastructure","AI"]
-
-### [Intelligence](https://www.ycombinator.com/companies/intelligence)
-
-- `stage`: Early → Growth
-
-### [Bravi](https://www.ycombinator.com/companies/bravi)
-
-- `isHiring`: true → false
-
-### [Cova](https://www.ycombinator.com/companies/cova)
-
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/f5957b2978f1b449f3a1df378e82a5b36cad3c98.png → https://bookface-images.s3.amazonaws.com/small_logos/bb5a605eaf2d1a651a7e23d35802abc7834b3439.png
-
-### [microsandbox](https://www.ycombinator.com/companies/microsandbox)
-
-- `long_description`: microsandbox gives AI agents isolated, portable sandboxes behind one consistent API across macOS, Linux, Windows, browsers, mobile, our cloud, and self-hoste... → microsandbox gives AI agents lightweight VMs through one API across desktop, mobile, browsers, our hosted cloud, and your own infrastructure. As AI agents mo...
-- `one_liner`: a computer for AI agents, wherever you need it. → a computer for every AI agent, anywhere
+- `long_description`: Sila is the AI deployment firm that helps companies become AI-native across every team with real outcomes through Soah, a company-wide agent workspace. Our m... → Sila is the AI deployment company that makes companies AI-native, with real outcomes through Soah, our company-wide agent workspace. Our mission is to bring ...
 
 ### [tday.com](https://www.ycombinator.com/companies/tdaycom)
 
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/b4b5e86be0cbbe6fd31d16f9ca5b932c2d12ae5f.png → https://bookface-images.s3.amazonaws.com/small_logos/b011877ff82302a48af1ddcc2d19506c8a4911f7.png
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/b011877ff82302a48af1ddcc2d19506c8a4911f7.png → https://bookface-images.s3.amazonaws.com/small_logos/e735ab17020f9808b939f882978feb19cbaf13dc.png
 
-### [Trident](https://www.ycombinator.com/companies/trident)
+### [Probe](https://www.ycombinator.com/companies/probe)
 
-- `one_liner`: Autonomous offensive security agents. The best defense is offense → Autonomous security agents
+- `long_description`: Probe is the agent-native ML experiment tracker. • Semantic memory: Probe captures what an agent tried and why. Before starting a new run, agents can query P... → Today's ML infrastructure was built for humans. Probe is building tools for researchers working alongside thousands of AI agents, starting with an experiment...
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/a2efecfb1de0f041a755f6fc9dd2c6c5296607d5.png → https://bookface-images.s3.amazonaws.com/small_logos/151c68e5e331734bd668486aa8aabb9d920c1581.png
 
-### [Rote](https://www.ycombinator.com/companies/rote)
+### [Mogura](https://www.ycombinator.com/companies/mogura)
 
-- `website`: https://tryrote.com/ → 
-
-### [Callbook AI](https://www.ycombinator.com/companies/callbook-ai)
-
-- `all_locations`: San Francisco, CA, USA; Remote → Bogotá, Bogota, Colombia; Remote
-- `regions`: ["United States of America","America / Canada","Remote","Fully Remote"] → ["Colombia","Latin America","Remote","Fully Remote"]
-
-### [Hilstart](https://www.ycombinator.com/companies/hilstart)
-
-- `all_locations`: San Francisco, CA, USA → Auckland, New Zealand
-- `regions`: ["United States of America","America / Canada"] → ["New Zealand","Oceania"]
-
-### [Lamb Labs](https://www.ycombinator.com/companies/lamb-labs)
-
-- `all_locations`: San Francisco, CA, USA → London, England, United Kingdom
-- `regions`: ["United States of America","America / Canada"] → ["United Kingdom","Europe"]
-
-### [Skymerse](https://www.ycombinator.com/companies/skymerse)
-
-- `all_locations`: San Francisco, CA, USA → Warsaw, Masovian Voivodeship, Poland
-- `regions`: ["United States of America","America / Canada"] → ["Poland","Europe"]
-
-### [Perit.AI](https://www.ycombinator.com/companies/peritai)
-
-- `isHiring`: false → true
-
-### [Spine](https://www.ycombinator.com/companies/spine)
-
-- `all_locations`: San Francisco, CA, USA → Los Angeles, CA, USA
+- `long_description`: Mogura is an answer engine optimization (AEO) company. More people now ask ChatGPT, Claude and Gemini what to buy, and the answer often leaves a brand out or... → Mogura builds AI solutions for businesses: agents that do daily work, coding agents, workspaces shared by people and agents, and secure access to your tools....
+- `one_liner`: Get your product discovered and chosen by AI agents → AI solutions and agents for your business
+- `tags`: ["B2B","Marketing"] → ["B2B","AI"]
 
 ### [Decent](https://www.ycombinator.com/companies/decent-com)
 
-- `long_description`: Decent is the health insurance brokerage that uses AI to make health plans cheaper and better year-round. We compare every way to cover your team, show what ... → Decent is an AI-native health insurance broker for US startups and small businesses with 2 to 500 employees. We compare fully insured, level funded, PEO and ...
+- `one_liner`: Your health plan should get better year-round. Not just once a year. → Health insurance broker for startups and small businesses
 
-### [Asterline](https://www.ycombinator.com/companies/asterline)
+### [Before Health](https://www.ycombinator.com/companies/before-health)
 
-- `long_description`: Asterline develops AI systems for autonomous quantitative research. We equip agents with extensive data, computational resources, and specialized infrastruct... → Asterline develops AI systems for autonomous quantitative research. We equip agents with specialized infrastructure, extensive data, and computational resour...
+- `long_description`:  → Before Health is building the last wearable you will ever need. There are thousands of things that explain your health that no one platform measures, like th...
+- `one_liner`: Building the last wearable. → Building the last wearable you'll ever need.
 
