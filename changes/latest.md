@@ -1,69 +1,88 @@
-# YC company changes for 2027-01-01
+# YC company changes for 2027-01-02
 
 - Previous total: 6430
-- Current total: 6430
-- Added: 1
+- Current total: 6429
+- Added: 0
 - Removed: 1
-- Updated: 11
-
-## Added companies
-
-- [Loandock](https://www.ycombinator.com/companies/loandock) (Winter 2027 — Loandock is an AI mortgage processor)
+- Updated: 14
 
 ## Removed companies
 
-- [Modus](https://www.ycombinator.com/companies/modus) (Summer 2024 — Unlock revenue per employee with AI-powered headcount management)
+- [Wingman Law](https://www.ycombinator.com/companies/wingman-law) (Fall 2026 — AI-native personal injury law firm)
 
 ## Updated companies
 
-### [Shoptiques](https://www.ycombinator.com/companies/shoptiques)
+### [Mino Games](https://www.ycombinator.com/companies/mino-games)
 
-- `isHiring`: false → true
+- `regions`: ["United States of America","Canada","America / Canada","America / Canada"] → ["United States of America","Canada","America / Canada"]
 
-### [Recall.ai](https://www.ycombinator.com/companies/recall-ai)
+### [Easol](https://www.ycombinator.com/companies/easol)
 
-- `long_description`: Recall.ai is the API to get recordings, transcripts, and metadata from meetings. We offer several form factors to capture this data: 1. Meetings bots 2. A de... → Recall.ai is the API that turns human conversation into data AI can use. We offer several products to capture this data: 1. A meeting bot API 2. A desktop re...
-- `one_liner`: The API to get recordings, transcripts, and metadata from meetings → API that turns human conversation into data AI can use
-- `team_size`: 30 → 40
+- `regions`: ["United Kingdom","Portugal","United States of America","Europe","Europe","America / Canada","Remote","Partly Remote"] → ["United Kingdom","Portugal","United States of America","Europe","America / Canada","Remote","Partly Remote"]
 
-### [Dimely](https://www.ycombinator.com/companies/dimely)
+### [Whalesync](https://www.ycombinator.com/companies/whalesync)
 
-- `long_description`: Dimely is a financial operations platform, starting with contract-to-cash. It reads signed contracts, order forms and amendments, and checks each invoice aga... → Accounting work is spread across contracts, files, your CRM, billing tools and your ERP. Dimely connects to those systems, pulls the data together, and does ...
-- `one_liner`: Financial operations platform, starting with contract-to-cash → AI that does the accounting work between your contracts and your ERP
+- `isHiring`: true → false
 
-### [Fuse AI](https://www.ycombinator.com/companies/fuse-ai)
+### [Million](https://www.ycombinator.com/companies/million)
 
-- `long_description`: FuseAI is the AI-native sales platform for modern revenue teams. Built for high-performance outbound, FuseAI consolidates your entire GTM stack - data, enric... → Fuse is the AI-native sales platform for modern revenue teams. Built for high-performance outbound, Fuse streamlines your GTM stack - data, enrichment, multi...
+- `long_description`: Remember the first time you hit and your code actually worked? Something that didn't exist before, now alive on your screen. Today, coding agents can do that... → Million builds evaluations and RL environments for frontier AI labs. We focus on the subjective side of software, like frontend, design, and 3D, where qualit...
+- `one_liner`: Tools for agent verification → Research and data to advance frontier models at creative work
+- `regions`: ["United States of America","America / Canada","Remote","Partly Remote"] → ["United States of America","America / Canada"]
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/cf5c5c98069c0ec6b53c093dd68742e6a1c17ae9.png → https://bookface-images.s3.amazonaws.com/small_logos/d52a5d1476738e58cfdd6b87cba5fdb0454da804.png
+- `tags`: ["AI"] → ["Data Engineering","AI","ML"]
+- `team_size`: 5 → 4
 
-### [Almond](https://www.ycombinator.com/companies/almond-2)
+### [Galini](https://www.ycombinator.com/companies/galini)
 
-- `team_size`: 6 → 9
+- `long_description`: Galini guardrails-as-a-service filter harmful inputs and outputs based on company policies and industry regulations. We make it easy for enterprises to creat... → Galini builds AI systems that grow revenue and EBITDA at PE-backed companies with $150M–$1B in revenue. Recent results: - Automated ~70% of the product logis...
+- `one_liner`: Compliance guardrails-as-a-service for AI applications → We build AI systems that grow revenue and EBITDA at PE-backed…
+- `tags`: ["SaaS","B2B","Compliance","Enterprise","AI"] → ["B2B","Workflow Automation","Enterprise","Automation","AI"]
 
-### [Sila](https://www.ycombinator.com/companies/sila)
+### [Prescience, Inc.](https://www.ycombinator.com/companies/prescience-inc)
 
-- `long_description`: Sila is the AI deployment firm that helps companies become AI-native across every team with real outcomes through Soah, a company-wide agent workspace. Our m... → Sila is the AI deployment company that makes companies AI-native, with real outcomes through Soah, our company-wide agent workspace. Our mission is to bring ...
+- `one_liner`: Superintelligent health insurance that keeps employees healthy → Health insurance built for the age of abundant intelligence
+
+### [AGI Deployment Company](https://www.ycombinator.com/companies/agi-deployment-company)
+
+- `team_size`: 3 → 6
 
 ### [tday.com](https://www.ycombinator.com/companies/tdaycom)
 
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/b011877ff82302a48af1ddcc2d19506c8a4911f7.png → https://bookface-images.s3.amazonaws.com/small_logos/e735ab17020f9808b939f882978feb19cbaf13dc.png
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/e735ab17020f9808b939f882978feb19cbaf13dc.png → https://bookface-images.s3.amazonaws.com/small_logos/3186438cbd33f4d36357bb737175581472ad3007.png
 
-### [Probe](https://www.ycombinator.com/companies/probe)
+### [YouArt](https://www.ycombinator.com/companies/youart)
 
-- `long_description`: Probe is the agent-native ML experiment tracker. • Semantic memory: Probe captures what an agent tried and why. Before starting a new run, agents can query P... → Today's ML infrastructure was built for humans. Probe is building tools for researchers working alongside thousands of AI agents, starting with an experiment...
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/a2efecfb1de0f041a755f6fc9dd2c6c5296607d5.png → https://bookface-images.s3.amazonaws.com/small_logos/151c68e5e331734bd668486aa8aabb9d920c1581.png
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/b7bf5ef49531e304338226fa7947782386f95b91.png → https://bookface-images.s3.amazonaws.com/small_logos/715c73590ea49927522335dc18e274d2f4cde64a.png
 
-### [Mogura](https://www.ycombinator.com/companies/mogura)
+### [GBrain](https://www.ycombinator.com/companies/gbrain)
 
-- `long_description`: Mogura is an answer engine optimization (AEO) company. More people now ask ChatGPT, Claude and Gemini what to buy, and the answer often leaves a brand out or... → Mogura builds AI solutions for businesses: agents that do daily work, coding agents, workspaces shared by people and agents, and secure access to your tools....
-- `one_liner`: Get your product discovered and chosen by AI agents → AI solutions and agents for your business
-- `tags`: ["B2B","Marketing"] → ["B2B","AI"]
+- `long_description`: Like ChatGPT or Claude, but it runs in the cloud, remembers everything you give it, and comes loaded with skills. Hand it a job tonight and read the answer i... → GBrain gives Claude, ChatGPT, Grok and your other AI agents one shared, up-to-date memory, whether it's just you or your whole team. You can try to build thi...
+- `one_liner`: A personal or team assistant that works while you sleep → Shared memory for your agents and your team
 
-### [Decent](https://www.ycombinator.com/companies/decent-com)
+### [EdotEnv](https://www.ycombinator.com/companies/edotenv)
 
-- `one_liner`: Your health plan should get better year-round. Not just once a year. → Health insurance broker for startups and small businesses
+- `isHiring`: false → true
 
-### [Before Health](https://www.ycombinator.com/companies/before-health)
+### [Dock](https://www.ycombinator.com/companies/dock)
 
-- `long_description`:  → Before Health is building the last wearable you will ever need. There are thousands of things that explain your health that no one platform measures, like th...
-- `one_liner`: Building the last wearable. → Building the last wearable you'll ever need.
+- `tags`: ["B2B","AI"] → ["Swarm AI","B2B","AI"]
+
+### [OffWire](https://www.ycombinator.com/companies/offwire)
+
+- `api`: https://yc-oss.github.io/api/batches/summer-2026/coarena.json → https://yc-oss.github.io/api/batches/summer-2026/offwire.json
+- `former_names`: ["Coasty"] → ["Coasty","CoArena"]
+- `long_description`: CoArena is a live arena where anyone can use the world's top computer-use models racing two of them on the same real computer task and judging which one did ... → OffWire lets developers run uncensored versions of GLM, DeepSeek, Kimi and Qwen through one API. We don’t add a topic filter. On routes with zero data retent...
+- `name`: CoArena → OffWire
+- `one_liner`: The biggest crowdsourced benchmark for Computer-Use → Private inference API for uncensored open models
+- `question_answers`: false → true
+- `slug`: coarena → offwire
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/1543623e6506eaf893b1c43e614688a6b2a32bda.png → https://bookface-images.s3.amazonaws.com/small_logos/a7ac275b4d9fbe72ef0371da0bf978873705d9d7.png
+- `tags`: ["AIOps","Machine Learning","Reinforcement Learning","Data Labeling","AI"] → ["Developer Tools","Machine Learning","API","Infrastructure","AI"]
+- `url`: https://www.ycombinator.com/companies/coarena → https://www.ycombinator.com/companies/offwire
+- `website`: http://coarena.ai → https://offwire.ai
+
+### [Torque](https://www.ycombinator.com/companies/torque)
+
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/cebfafbae9f5eef551a27e0ee2f8854bc732b1bb.png → https://bookface-images.s3.amazonaws.com/small_logos/43f6609b59bdb8cb813addadcb8cbe954c90bdd6.png
 

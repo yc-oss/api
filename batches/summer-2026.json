@@ -457,7 +457,7 @@
     "website": "https://www.getprescience.com/",
     "all_locations": "San Francisco, CA, USA",
     "long_description": "Prescience is the preeminent health benefits platform for the world's most ambitious companies. We save employers 20-50% on health insurance while offering best-in-industry health benefits: www.getprescience.com\r\n\r\nAbout us:\r\nPrescience is building a new healthcare system for America. We train AI systems to: create, operate, insure, and deliver healthcare for employer health plans. Prescience Time Machine – an AlphaGo-like system – steers patients towards “Move 37 health trajectories” that deliver dramatic cost savings for employers. Rishab Jain and Aditya Jain, M.D. are serial entrepreneurs and brothers from Harvard & Harvard Medical School with backgrounds in machine learning and medicine. We believe abundant intelligence will bring an opportunity to fundamentally rebuild the $4.5T healthcare industry around proactive (prescient) health and wellness.",
-    "one_liner": "Superintelligent health insurance that keeps employees healthy",
+    "one_liner": "Health insurance built for the age of abundant intelligence",
     "team_size": 6,
     "industry": "Healthcare",
     "subindustry": "Healthcare",
@@ -4942,7 +4942,7 @@
     ],
     "tags_highlighted": [],
     "top_company": false,
-    "isHiring": false,
+    "isHiring": true,
     "nonprofit": false,
     "batch": "Summer 2026",
     "status": "Active",
@@ -8352,6 +8352,7 @@
     "subindustry": "B2B",
     "launched_at": 1785286566,
     "tags": [
+      "Swarm AI",
       "B2B",
       "AI"
     ],
@@ -9661,25 +9662,26 @@
   },
   {
     "id": 33738,
-    "name": "CoArena",
-    "slug": "coarena",
+    "name": "OffWire",
+    "slug": "offwire",
     "former_names": [
-      "Coasty"
+      "Coasty",
+      "CoArena"
     ],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/1543623e6506eaf893b1c43e614688a6b2a32bda.png",
-    "website": "http://coarena.ai",
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/a7ac275b4d9fbe72ef0371da0bf978873705d9d7.png",
+    "website": "https://offwire.ai",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "CoArena is a live arena where anyone can use the world's top computer-use models racing two of them on the same real computer task and judging which one did it better. Every battle becomes something the AI labs can't build themselves, an honest test of their agents on real work, and the data to make them better.",
-    "one_liner": "The biggest crowdsourced benchmark for Computer-Use",
+    "long_description": "OffWire lets developers run uncensored versions of GLM, DeepSeek, Kimi and Qwen through one API. We don’t add a topic filter. On routes with zero data retention, we process prompts and replies in memory and never save them or use them for training.\r\n\r\nUse the OpenAI or Anthropic SDK, or connect tools like Claude Code, Codex and Cline. Pay per token with no subscription required.",
+    "one_liner": "Private inference API for uncensored open models",
     "team_size": 2,
     "industry": "B2B",
     "subindustry": "B2B -> Engineering, Product and Design",
     "launched_at": 1782294083,
     "tags": [
-      "AIOps",
+      "Developer Tools",
       "Machine Learning",
-      "Reinforcement Learning",
-      "Data Labeling",
+      "API",
+      "Infrastructure",
       "AI"
     ],
     "tags_highlighted": [],
@@ -9701,9 +9703,9 @@
     "app_video_public": false,
     "demo_day_video_public": false,
     "app_answers": null,
-    "question_answers": false,
-    "url": "https://www.ycombinator.com/companies/coarena",
-    "api": "https://yc-oss.github.io/api/batches/summer-2026/coarena.json"
+    "question_answers": true,
+    "url": "https://www.ycombinator.com/companies/offwire",
+    "api": "https://yc-oss.github.io/api/batches/summer-2026/offwire.json"
   },
   {
     "id": 33805,

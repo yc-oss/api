@@ -1,212 +1,257 @@
 {
-  "generated_at": "2027-01-01T04:42:33.300Z",
+  "generated_at": "2027-01-02T04:07:48.577Z",
   "summary": {
     "previous_total": 6430,
-    "current_total": 6430,
-    "added": 1,
+    "current_total": 6429,
+    "added": 0,
     "removed": 1,
-    "updated": 11
+    "updated": 14
   },
-  "added": [
+  "added": [],
+  "removed": [
     {
-      "id": 41757,
-      "name": "Loandock",
-      "slug": "loandock",
-      "former_names": [],
-      "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/c44d7e5d034857f3555c24c7795ec80817447438.png",
-      "website": "https://loandock.com/",
-      "all_locations": "Miami, FL, USA",
-      "long_description": "Loandock builds Clara, an AI loan processor for mortgage brokers and lenders. Clara works on each loan from contract to close, 24/7, inside the systems the lender already uses.\r\n\r\nShe prepares the file, collects and verifies documents, submits the loan to the lender and works through the conditions that come back. She coordinates with borrowers, loan officers, title and insurance by text and email, and has her own phone number and email address. The lender makes the final credit decision.\r\n\r\nWe are Dhruv Sekhawat and Arnav Jha, engineers and licensed loan officers. We spent about two years embedded at multiple mortgage companies as processors and loan officers, and built Clara to do the work we did by hand.",
-      "one_liner": "Loandock is an AI mortgage processor",
-      "team_size": 3,
-      "industry": "Fintech",
-      "subindustry": "Fintech -> Credit and Lending",
-      "launched_at": 1798745495,
+      "id": 31198,
+      "name": "Wingman Law",
+      "slug": "wingman-law",
+      "former_names": [
+        "Haven Law",
+        "Helios Law"
+      ],
+      "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/2127606306fa68c80f746873e01b87bbfb011128.png",
+      "website": "https://www.wingmanlaw.com",
+      "all_locations": "San Francisco, CA, USA",
+      "long_description": "Wingman Law is an AI-native personal injury law firm. Attorneys lead a team of AI agents to recover compensation for people injured in accidents. We are solving the human bottle neck in personal injury. \r\n\r\n",
+      "one_liner": "AI-native personal injury law firm",
+      "team_size": 2,
+      "industry": "B2B",
+      "subindustry": "B2B -> Legal",
+      "launched_at": 1793035947,
       "tags": [
-        "AIOps",
-        "Fintech",
-        "SaaS"
+        "Generative AI",
+        "Legal",
+        "LegalTech"
       ],
       "tags_highlighted": [],
       "top_company": false,
-      "isHiring": false,
+      "isHiring": true,
       "nonprofit": false,
-      "batch": "Winter 2027",
+      "batch": "Fall 2026",
       "status": "Active",
       "industries": [
-        "Fintech",
-        "Credit and Lending"
+        "B2B",
+        "Legal"
       ],
       "regions": [
         "United States of America",
         "America / Canada"
       ],
       "stage": "Early",
-      "partners": "Brad",
+      "partners": "Gustaf",
       "app_video_public": false,
       "demo_day_video_public": false,
       "app_answers": null,
       "question_answers": false,
-      "url": "https://www.ycombinator.com/companies/loandock",
-      "api": "https://yc-oss.github.io/api/batches/winter-2027/loandock.json"
-    }
-  ],
-  "removed": [
-    {
-      "id": 29704,
-      "name": "Modus",
-      "slug": "modus",
-      "former_names": [],
-      "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/8658330ee98ad5bd743668f353f13f0f8106bd38.png",
-      "website": "https://himodus.com",
-      "all_locations": "Austin, TX, USA; Remote",
-      "long_description": "Modus helps companies hire and retain only the people they need instead of becoming bloated messes. Modus connects your HRIS, ATS, and analyzes extensive data across your organization so leaders can detect, inspect, and correct their workforce plans - without relying on spreadsheets or complex systems. \r\n \r\nLin experienced these challenges firsthand as a VP BizOps at HashiCorp, scaling from 100 employees to IPO, while Chris and Amar faced similar issues scaling 40+ person teams as a fractional CTO. They’re motivated by the belief that companies should have the least number of employees possible. ",
-      "one_liner": "Unlock revenue per employee with AI-powered headcount management",
-      "team_size": 3,
-      "industry": "B2B",
-      "subindustry": "B2B",
-      "launched_at": 1723584667,
-      "tags": [
-        "Finance",
-        "B2B",
-        "HR Tech",
-        "Operations",
-        "AI"
-      ],
-      "tags_highlighted": [],
-      "top_company": false,
-      "isHiring": false,
-      "nonprofit": false,
-      "batch": "Summer 2024",
-      "status": "Active",
-      "industries": [
-        "B2B"
-      ],
-      "regions": [
-        "United States of America",
-        "America / Canada",
-        "Remote",
-        "Fully Remote"
-      ],
-      "stage": "Early",
-      "partners": "Garry",
-      "app_video_public": false,
-      "demo_day_video_public": false,
-      "app_answers": null,
-      "question_answers": true,
-      "url": "https://www.ycombinator.com/companies/modus",
-      "api": "https://yc-oss.github.io/api/batches/summer-2024/modus.json"
+      "url": "https://www.ycombinator.com/companies/wingman-law",
+      "api": "https://yc-oss.github.io/api/batches/fall-2026/wingman-law.json"
     }
   ],
   "updated": [
     {
-      "id": 31,
-      "name": "Shoptiques",
-      "slug": "shoptiques",
-      "batch": "Winter 2012",
-      "url": "https://www.ycombinator.com/companies/shoptiques",
+      "id": 164,
+      "name": "Mino Games",
+      "slug": "mino-games",
+      "batch": "Winter 2011",
+      "url": "https://www.ycombinator.com/companies/mino-games",
+      "changed_fields": [
+        "regions"
+      ],
+      "changes": {
+        "regions": {
+          "before": [
+            "United States of America",
+            "Canada",
+            "America / Canada",
+            "America / Canada"
+          ],
+          "after": [
+            "United States of America",
+            "Canada",
+            "America / Canada"
+          ]
+        }
+      }
+    },
+    {
+      "id": 1946,
+      "name": "Easol",
+      "slug": "easol",
+      "batch": "Summer 2018",
+      "url": "https://www.ycombinator.com/companies/easol",
+      "changed_fields": [
+        "regions"
+      ],
+      "changes": {
+        "regions": {
+          "before": [
+            "United Kingdom",
+            "Portugal",
+            "United States of America",
+            "Europe",
+            "Europe",
+            "America / Canada",
+            "Remote",
+            "Partly Remote"
+          ],
+          "after": [
+            "United Kingdom",
+            "Portugal",
+            "United States of America",
+            "Europe",
+            "America / Canada",
+            "Remote",
+            "Partly Remote"
+          ]
+        }
+      }
+    },
+    {
+      "id": 24384,
+      "name": "Whalesync",
+      "slug": "whalesync",
+      "batch": "Summer 2021",
+      "url": "https://www.ycombinator.com/companies/whalesync",
       "changed_fields": [
         "isHiring"
       ],
       "changes": {
         "isHiring": {
-          "before": false,
-          "after": true
+          "before": true,
+          "after": false
         }
       }
     },
     {
-      "id": 13519,
-      "name": "Recall.ai",
-      "slug": "recall-ai",
-      "batch": "Winter 2020",
-      "url": "https://www.ycombinator.com/companies/recall-ai",
+      "id": 29516,
+      "name": "Million",
+      "slug": "million",
+      "batch": "Winter 2024",
+      "url": "https://www.ycombinator.com/companies/million",
       "changed_fields": [
         "long_description",
         "one_liner",
+        "regions",
+        "small_logo_thumb_url",
+        "tags",
         "team_size"
       ],
       "changes": {
         "long_description": {
-          "before": "Recall.ai is the API to get recordings, transcripts, and metadata from meetings. We offer several form factors to capture this data: \r\n1. Meetings bots\r\n2. A desktop recording SDK\r\n3. A mobile recording SDK\r\n\r\nWe integrate with meeting platforms like Zoom, Google Meet, Microsoft Teams, and more, as well as in-person meetings.\r\n\r\nOver 3000 companies rely on our API today to process millions of hours of meeting data. We provide stable infrastructure that typically takes engineering teams 6+ months of time to build, and help our customers get up and running in days instead of months.",
-          "after": "Recall.ai is the API that turns human conversation into data AI can use. We offer several products to capture this data: \r\n1. A meeting bot API\r\n2. A desktop recording SDK\r\n3. A mobile recording SDK\r\n\r\nWe integrate with meeting platforms like Zoom, Google Meet, Microsoft Teams, and more, as well as in-person meetings.\r\n\r\nOver 3000 companies rely on our API today to process millions of hours of meeting data. We provide stable infrastructure that typically takes engineering teams 6+ months of time to build, and help our customers get up and running in days instead of months."
+          "before": "Remember the first time you hit  and your code actually worked? Something that didn't exist before, now alive on your screen.\r\n\r\nToday, coding agents can do that, orders of magnitude faster. But their verification is shallow at best. The faster agents generate code, the wider the gap grows. Nothing verifies software at the speed agents ship code.\r\n\r\nWe believe verification unlocks long-horizon coding agents: agents that run for days and prove their work as they go.",
+          "after": "Million builds evaluations and RL environments for frontier AI labs. We focus on the subjective side of software, like frontend, design, and 3D, where quality comes down to judgment and where models still fall short.\r\n\r\nModels have gotten good at narrow, verifiable coding tasks. They still struggle when \"correct\" is a matter of judgment. We find the gap between what a model seems to do well and what it actually does well, then turn it into rigorous tasks and environments labs can train and measure against.\r\n\r\nBefore Million, we built open-source tools used by millions of developers, including Million.js, React Scan, and React Doctor. "
         },
         "one_liner": {
-          "before": "The API to get recordings, transcripts, and metadata from meetings",
-          "after": "API that turns human conversation into data AI can use"
+          "before": "Tools for agent verification",
+          "after": "Research and data to advance frontier models at creative work"
+        },
+        "regions": {
+          "before": [
+            "United States of America",
+            "America / Canada",
+            "Remote",
+            "Partly Remote"
+          ],
+          "after": [
+            "United States of America",
+            "America / Canada"
+          ]
+        },
+        "small_logo_thumb_url": {
+          "before": "https://bookface-images.s3.amazonaws.com/small_logos/cf5c5c98069c0ec6b53c093dd68742e6a1c17ae9.png",
+          "after": "https://bookface-images.s3.amazonaws.com/small_logos/d52a5d1476738e58cfdd6b87cba5fdb0454da804.png"
+        },
+        "tags": {
+          "before": [
+            "AI"
+          ],
+          "after": [
+            "Data Engineering",
+            "AI",
+            "ML"
+          ]
         },
         "team_size": {
-          "before": 30,
-          "after": 40
+          "before": 5,
+          "after": 4
         }
       }
     },
     {
-      "id": 29741,
-      "name": "Dimely",
-      "slug": "dimely",
-      "batch": "Summer 2024",
-      "url": "https://www.ycombinator.com/companies/dimely",
+      "id": 30018,
+      "name": "Galini",
+      "slug": "galini",
+      "batch": "Fall 2024",
+      "url": "https://www.ycombinator.com/companies/galini",
       "changed_fields": [
         "long_description",
+        "one_liner",
+        "tags"
+      ],
+      "changes": {
+        "long_description": {
+          "before": "Galini guardrails-as-a-service filter harmful inputs and outputs based on company policies and industry regulations. We make it easy for enterprises to create, test, deploy and refine guardrails.\r\nWith Galini, product and engineering leaders enjoy peace of mind knowing their AI apps are compliant at run-time, and save $1-10M in costs from avoiding in-house build",
+          "after": "Galini builds AI systems that grow revenue and EBITDA at PE-backed companies with $150M–$1B in revenue.\n\nRecent results:\n- Automated ~70% of the product logistics function at an FDA-regulated business, with 99%+ accuracy\n- Freed up 20%+ of sales capacity at a B2B company, or 8+ hours per rep per week\n\nWe work with CEOs and COOs to choose the highest-value problem and agree on a KPI. Then we build the solution, put it into production and work with their teams until it's used daily. Part of our fee can be tied to that KPI.\n\nHow we work:\n- Working prototype within 1 month, production within a quarter\n- Clients own everything we build, in their own cloud and GitHub\n- We're vendor-agnostic and train client teams to take over\n- Clients work directly with the founders (ex-McKinsey, Bridgewater and Morgan Stanley)"
+        },
+        "one_liner": {
+          "before": "Compliance guardrails-as-a-service for AI applications",
+          "after": "We build AI systems that grow revenue and EBITDA at PE-backed…"
+        },
+        "tags": {
+          "before": [
+            "SaaS",
+            "B2B",
+            "Compliance",
+            "Enterprise",
+            "AI"
+          ],
+          "after": [
+            "B2B",
+            "Workflow Automation",
+            "Enterprise",
+            "Automation",
+            "AI"
+          ]
+        }
+      }
+    },
+    {
+      "id": 31086,
+      "name": "Prescience, Inc.",
+      "slug": "prescience-inc",
+      "batch": "Summer 2026",
+      "url": "https://www.ycombinator.com/companies/prescience-inc",
+      "changed_fields": [
         "one_liner"
       ],
       "changes": {
-        "long_description": {
-          "before": "Dimely is a financial operations platform, starting with contract-to-cash. It reads signed contracts, order forms and amendments, and checks each invoice against them. Invoices that disagree with the contract are held for a reviewer, and approved ones post to your ERP or billing system.\n\nDimely is also a revenue subledger. It creates revenue schedules and drafts the journal entries that post to NetSuite, QuickBooks Online, Rillet or Campfire.\n\nFinance teams get notifications in Slack. Dimely works with the ERP and billing system you already have. Customers include Checkr, Airbyte, OneSignal and Forward Networks.",
-          "after": "Accounting work is spread across contracts, files, your CRM, billing tools and your ERP. Dimely connects to those systems, pulls the data together, and does the work across them.\n\nIt reviews contracts and amendments for ASC 606, prepares invoices, builds revenue schedules, drafts journal entries, and finds where the numbers don't match. Approved work goes back into the systems you already use, including NetSuite, QuickBooks Online, Rillet and Campfire.\n\nEvery number traces back to its source. Dimely follows your accounting policies, shows you what needs attention, and lets you decide what a person approves.\n\nDimely does the work and catches the mistakes, so finance teams close faster with numbers they can back up. Customers include Checkr, Airbyte, OneSignal and Forward Networks."
-        },
         "one_liner": {
-          "before": "Financial operations platform, starting with contract-to-cash",
-          "after": "AI that does the accounting work between your contracts and your ERP"
+          "before": "Superintelligent health insurance that keeps employees healthy",
+          "after": "Health insurance built for the age of abundant intelligence"
         }
       }
     },
     {
-      "id": 30301,
-      "name": "Fuse AI",
-      "slug": "fuse-ai",
-      "batch": "Winter 2025",
-      "url": "https://www.ycombinator.com/companies/fuse-ai",
-      "changed_fields": [
-        "long_description"
-      ],
-      "changes": {
-        "long_description": {
-          "before": "FuseAI is the AI-native sales platform for modern revenue teams.\r\n\r\nBuilt for high-performance outbound, FuseAI consolidates your entire GTM stack - data, enrichment, multi-channel automation, real-time buying signals, and AI-driven execution  into one seamless system.\r\n\r\nWith powerful integrations and intelligent workflows, FuseAI doesn’t just help you run campaigns. It turns every signal into pipeline, and every rep into a top performer.",
-          "after": "Fuse is the AI-native sales platform for modern revenue teams.\r\n\r\nBuilt for high-performance outbound, Fuse streamlines your GTM stack - data, enrichment, multi-channel automation, real-time buying signals, and AI-driven execution into one seamless system.\r\n\r\nWith powerful integrations and intelligent workflows, Fuse doesn’t just help you run campaigns. It turns every signal into pipeline, and every rep into a top performer. \r\n\r\nThe average company sees a 2-3x increase in pipeline vs. legacy tooling. "
-        }
-      }
-    },
-    {
-      "id": 30430,
-      "name": "Almond",
-      "slug": "almond-2",
-      "batch": "Spring 2025",
-      "url": "https://www.ycombinator.com/companies/almond-2",
+      "id": 31440,
+      "name": "AGI Deployment Company",
+      "slug": "agi-deployment-company",
+      "batch": "Spring 2026",
+      "url": "https://www.ycombinator.com/companies/agi-deployment-company",
       "changed_fields": [
         "team_size"
       ],
       "changes": {
         "team_size": {
-          "before": 6,
-          "after": 9
-        }
-      }
-    },
-    {
-      "id": 31254,
-      "name": "Sila",
-      "slug": "sila",
-      "batch": "Winter 2026",
-      "url": "https://www.ycombinator.com/companies/sila",
-      "changed_fields": [
-        "long_description"
-      ],
-      "changes": {
-        "long_description": {
-          "before": "Sila is the AI deployment firm that helps companies become AI-native across every team with real outcomes through Soah, a company-wide agent workspace.\r\n\r\nOur mission is to bring frontier AI to every company in the world.",
-          "after": "Sila is the AI deployment company that makes companies AI-native, with real outcomes through Soah, our company-wide agent workspace. \r\n\r\nOur mission is to bring frontier AI to every company in the world."
+          "before": 3,
+          "after": 6
         }
       }
     },
@@ -221,58 +266,81 @@
       ],
       "changes": {
         "small_logo_thumb_url": {
-          "before": "https://bookface-images.s3.amazonaws.com/small_logos/b011877ff82302a48af1ddcc2d19506c8a4911f7.png",
-          "after": "https://bookface-images.s3.amazonaws.com/small_logos/e735ab17020f9808b939f882978feb19cbaf13dc.png"
+          "before": "https://bookface-images.s3.amazonaws.com/small_logos/e735ab17020f9808b939f882978feb19cbaf13dc.png",
+          "after": "https://bookface-images.s3.amazonaws.com/small_logos/3186438cbd33f4d36357bb737175581472ad3007.png"
         }
       }
     },
     {
-      "id": 31515,
-      "name": "Probe",
-      "slug": "probe",
+      "id": 31517,
+      "name": "YouArt",
+      "slug": "youart",
       "batch": "Spring 2026",
-      "url": "https://www.ycombinator.com/companies/probe",
+      "url": "https://www.ycombinator.com/companies/youart",
       "changed_fields": [
-        "long_description",
         "small_logo_thumb_url"
       ],
       "changes": {
-        "long_description": {
-          "before": "Probe is the agent-native ML experiment tracker.\r\n\r\n• Semantic memory: Probe captures what an agent tried and why. Before starting a new run, agents can query Probe to see what the team has already tested and what failed - cutting repeat dead ends, compounding research progress, and reducing wasted compute.\r\n\r\n• Built for 1000x more runs: High-speed logging, performant querying, and an intuitive dashboard designed to keep up as agent-driven experimentation volume grows over 1000x what was previously possible.\r\n\r\n• First-class RL support: Alongside standard training and SFT, drill straight from aggregate curves into individual rollouts and episodes to see how models evolve across RL environment tasks over time.\r\n\r\n• Agent-optimized tooling: Purpose-built CLI, MCP, and skills that let agents pull full-fidelity data and run complex analysis without flooding their context window - \"thin harness fat skills\".\r\n\r\n• Compute observability: Track live GPU utilization and machine health alongside every run to catch wasted compute, flag failing runs, and alert your team or agents when paid GPUs sit idle.\r\n\r\nUnlike W&B, MLflow, and Comet - which were designed for humans logging runs by hand - Probe is built for teams using agents to drive their ML work.",
-          "after": "Today's ML infrastructure was built for humans. Probe is building tools for researchers working alongside thousands of AI agents, starting with an experiment tracker.\r\n\r\n• 𝗕𝘂𝗶𝗹𝘁 𝗳𝗼𝗿 𝟭,𝟬𝟬𝟬𝘅 the experiment volume previously possible.\r\n• 𝗥𝗲𝘀𝗲𝗮𝗿𝗰𝗵 𝗺𝗲𝗺𝗼𝗿𝘆: Agents learn from past experiments instead of repeating costly mistakes.\r\n• 𝗡𝗮𝘁𝗶𝘃𝗲 𝗥𝗟 𝘀𝘂𝗽𝗽𝗼𝗿𝘁: Go from training curves to individual rollouts and episodes.\r\n• 𝗔𝗴𝗲𝗻𝘁-𝗼𝗽𝘁𝗶𝗺𝗶𝘇𝗲𝗱 𝗖𝗟𝗜, 𝗠𝗖𝗣, 𝗮𝗻𝗱 𝘀𝗸𝗶𝗹𝗹𝘀.\r\n• 𝗖𝗼𝗺𝗽𝘂𝘁𝗲 𝗼𝗯𝘀𝗲𝗿𝘃𝗮𝗯𝗶𝗹𝗶𝘁𝘆: Catch failing runs and idle GPUs in real time, saving time and money."
-        },
         "small_logo_thumb_url": {
-          "before": "https://bookface-images.s3.amazonaws.com/small_logos/a2efecfb1de0f041a755f6fc9dd2c6c5296607d5.png",
-          "after": "https://bookface-images.s3.amazonaws.com/small_logos/151c68e5e331734bd668486aa8aabb9d920c1581.png"
+          "before": "https://bookface-images.s3.amazonaws.com/small_logos/b7bf5ef49531e304338226fa7947782386f95b91.png",
+          "after": "https://bookface-images.s3.amazonaws.com/small_logos/715c73590ea49927522335dc18e274d2f4cde64a.png"
         }
       }
     },
     {
-      "id": 35391,
-      "name": "Mogura",
-      "slug": "mogura",
-      "batch": "Fall 2026",
-      "url": "https://www.ycombinator.com/companies/mogura",
+      "id": 31572,
+      "name": "GBrain",
+      "slug": "gbrain",
+      "batch": "Spring 2026",
+      "url": "https://www.ycombinator.com/companies/gbrain",
       "changed_fields": [
         "long_description",
-        "one_liner",
-        "tags"
+        "one_liner"
       ],
       "changes": {
         "long_description": {
-          "before": "Mogura is an answer engine optimization (AEO) company. More people now ask ChatGPT, Claude and Gemini what to buy, and the answer often leaves a brand out or gets it wrong. We measure what those assistants say about you, find out why, and fix it.\r\n\r\nWe also run Mogura Labs, where we build Biz, an AI agent that runs small businesses on its own. It's how we learn what agents actually do when nobody is steering them.",
-          "after": "Mogura builds AI solutions for businesses: agents that do daily work, coding agents, workspaces shared by people and agents, and secure access to your tools.\r\n\r\nWe also run Mogura Labs, where we build an AI agent that runs small businesses on its own. It's how we learn what agents actually do when nobody is steering them."
+          "before": "Like ChatGPT or Claude, but it runs in the cloud, remembers everything you give it, and comes loaded with skills. Hand it a job tonight and read the answer in the morning. Use it on your own, or with your whole team.",
+          "after": "GBrain gives Claude, ChatGPT, Grok and your other AI agents one shared, up-to-date memory, whether it's just you or your whole team.\n\nYou can try to build this yourself, but it breaks fast. Every agent saves things differently, so you get contradictions, duplicate pages and answers that are out of date. We handle the hard parts:\n\n- Getting everything in: we bring in your email, meetings and docs without burning through tokens.\n- Enforcing the rules: every agent follows the same guidelines, so one of them can't make a mess of everyone's memory.\n- Hosting: we run it and keep it running, so you're not the one fixing it when something breaks.\n- Team permissions: your agents can work across everyone's connected tools, like email and calendar, and you control who can access what.\n- Easy rollout: one person sets it up, and the rest of the team just connects the AI they already use."
         },
         "one_liner": {
-          "before": "Get your product discovered and chosen by AI agents",
-          "after": "AI solutions and agents for your business"
-        },
+          "before": "A personal or team assistant that works while you sleep",
+          "after": "Shared memory for your agents and your team"
+        }
+      }
+    },
+    {
+      "id": 32484,
+      "name": "EdotEnv",
+      "slug": "edotenv",
+      "batch": "Summer 2026",
+      "url": "https://www.ycombinator.com/companies/edotenv",
+      "changed_fields": [
+        "isHiring"
+      ],
+      "changes": {
+        "isHiring": {
+          "before": false,
+          "after": true
+        }
+      }
+    },
+    {
+      "id": 33248,
+      "name": "Dock",
+      "slug": "dock",
+      "batch": "Summer 2026",
+      "url": "https://www.ycombinator.com/companies/dock",
+      "changed_fields": [
+        "tags"
+      ],
+      "changes": {
         "tags": {
           "before": [
             "B2B",
-            "Marketing"
+            "AI"
           ],
           "after": [
+            "Swarm AI",
             "B2B",
             "AI"
           ]
@@ -280,39 +348,101 @@
       }
     },
     {
-      "id": 37274,
-      "name": "Decent",
-      "slug": "decent-com",
-      "batch": "Fall 2026",
-      "url": "https://www.ycombinator.com/companies/decent-com",
+      "id": 33738,
+      "name": "OffWire",
+      "slug": "offwire",
+      "batch": "Summer 2026",
+      "url": "https://www.ycombinator.com/companies/offwire",
       "changed_fields": [
-        "one_liner"
+        "api",
+        "former_names",
+        "long_description",
+        "name",
+        "one_liner",
+        "question_answers",
+        "slug",
+        "small_logo_thumb_url",
+        "tags",
+        "url",
+        "website"
       ],
       "changes": {
+        "api": {
+          "before": "https://yc-oss.github.io/api/batches/summer-2026/coarena.json",
+          "after": "https://yc-oss.github.io/api/batches/summer-2026/offwire.json"
+        },
+        "former_names": {
+          "before": [
+            "Coasty"
+          ],
+          "after": [
+            "Coasty",
+            "CoArena"
+          ]
+        },
+        "long_description": {
+          "before": "CoArena is a live arena where anyone can use the world's top computer-use models racing two of them on the same real computer task and judging which one did it better. Every battle becomes something the AI labs can't build themselves, an honest test of their agents on real work, and the data to make them better.",
+          "after": "OffWire lets developers run uncensored versions of GLM, DeepSeek, Kimi and Qwen through one API. We don’t add a topic filter. On routes with zero data retention, we process prompts and replies in memory and never save them or use them for training.\r\n\r\nUse the OpenAI or Anthropic SDK, or connect tools like Claude Code, Codex and Cline. Pay per token with no subscription required."
+        },
+        "name": {
+          "before": "CoArena",
+          "after": "OffWire"
+        },
         "one_liner": {
-          "before": "Your health plan should get better year-round. Not just once a year.",
-          "after": "Health insurance broker for startups and small businesses"
+          "before": "The biggest crowdsourced benchmark for Computer-Use",
+          "after": "Private inference API for uncensored open models"
+        },
+        "question_answers": {
+          "before": false,
+          "after": true
+        },
+        "slug": {
+          "before": "coarena",
+          "after": "offwire"
+        },
+        "small_logo_thumb_url": {
+          "before": "https://bookface-images.s3.amazonaws.com/small_logos/1543623e6506eaf893b1c43e614688a6b2a32bda.png",
+          "after": "https://bookface-images.s3.amazonaws.com/small_logos/a7ac275b4d9fbe72ef0371da0bf978873705d9d7.png"
+        },
+        "tags": {
+          "before": [
+            "AIOps",
+            "Machine Learning",
+            "Reinforcement Learning",
+            "Data Labeling",
+            "AI"
+          ],
+          "after": [
+            "Developer Tools",
+            "Machine Learning",
+            "API",
+            "Infrastructure",
+            "AI"
+          ]
+        },
+        "url": {
+          "before": "https://www.ycombinator.com/companies/coarena",
+          "after": "https://www.ycombinator.com/companies/offwire"
+        },
+        "website": {
+          "before": "http://coarena.ai",
+          "after": "https://offwire.ai"
         }
       }
     },
     {
-      "id": 44067,
-      "name": "Before Health",
-      "slug": "before-health",
+      "id": 44860,
+      "name": "Torque",
+      "slug": "torque",
       "batch": "Winter 2027",
-      "url": "https://www.ycombinator.com/companies/before-health",
+      "url": "https://www.ycombinator.com/companies/torque",
       "changed_fields": [
-        "long_description",
-        "one_liner"
+        "small_logo_thumb_url"
       ],
       "changes": {
-        "long_description": {
-          "before": "",
-          "after": "Before Health is building the last wearable you will ever need. \r\nThere are thousands of things that explain your health that no one platform measures, like the air around you, the sunlight you get, your medical history and labs, what you eat, or what’s in your sweat, to name a few. We’re getting them all. The more of a life we measure, and the more lives we measure, the more of health we can explain. And the more we can explain, the longer people can live. \r\n\r\nWe’re a small, well-funded team in San Francisco, and we’re hiring."
-        },
-        "one_liner": {
-          "before": "Building the last wearable.",
-          "after": "Building the last wearable you'll ever need."
+        "small_logo_thumb_url": {
+          "before": "https://bookface-images.s3.amazonaws.com/small_logos/cebfafbae9f5eef551a27e0ee2f8854bc732b1bb.png",
+          "after": "https://bookface-images.s3.amazonaws.com/small_logos/43f6609b59bdb8cb813addadcb8cbe954c90bdd6.png"
         }
       }
     }

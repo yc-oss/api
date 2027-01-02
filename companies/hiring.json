@@ -606,7 +606,6 @@
     "regions": [
       "United States of America",
       "Canada",
-      "America / Canada",
       "America / Canada"
     ],
     "stage": "Growth",
@@ -20836,54 +20835,6 @@
     "api": "https://yc-oss.github.io/api/batches/summer-2021/formance.json"
   },
   {
-    "id": 24384,
-    "name": "Whalesync",
-    "slug": "whalesync",
-    "former_names": [
-      "Whaleform Inc. (product is Whalesync)"
-    ],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/859ce6355b2e4ff52655c420f97fbe51b3849528.png",
-    "website": "https://www.whalesync.com/?utm_source=ycombinator&utm_medium=directory&utm_campaign=listing&utm_content=website",
-    "all_locations": "Saint Petersburg, FL, USA; Remote",
-    "long_description": "Whalesync is a two-way data sync tool for business teams. It keeps records consistent between CRMs such as HubSpot, Salesforce, Attio, and Pipedrive, databases such as Postgres and Supabase, workspaces such as Airtable, Google Sheets, and Notion, and websites built on Webflow, WordPress, or Wix. When a record is created, edited, or deleted in one app, Whalesync makes the same change in the other, so each team can work in the tool it prefers without copying data by hand.\r\n\r\nIts Live Export feature keeps a read-only copy of data from apps like Shopify, QuickBooks, Stripe, and HubSpot in Google Sheets, Airtable, Notion, or Supabase for reporting and AI. Syncs are set up in minutes without code, or by an AI assistant through Whalesync's MCP server, and keep running without maintenance.\r\n\r\nIts customer stories include Webflow, Descript, and Material Security. Every plan starts with a free trial.\r\n\r\nWhalesync launched in Y Combinator's Summer 2021 batch.",
-    "one_liner": "Two-way sync for your CRM, spreadsheets, database, and website",
-    "team_size": 5,
-    "industry": "B2B",
-    "subindustry": "B2B -> Marketing",
-    "launched_at": 1626201713,
-    "tags": [
-      "SaaS",
-      "Workflow Automation",
-      "No-code",
-      "Data Engineering",
-      "Automation"
-    ],
-    "tags_highlighted": [],
-    "top_company": false,
-    "isHiring": true,
-    "nonprofit": false,
-    "batch": "Summer 2021",
-    "status": "Active",
-    "industries": [
-      "B2B",
-      "Marketing"
-    ],
-    "regions": [
-      "United States of America",
-      "America / Canada",
-      "Remote",
-      "Fully Remote"
-    ],
-    "stage": "Early",
-    "partners": "Aaron",
-    "app_video_public": false,
-    "demo_day_video_public": false,
-    "app_answers": null,
-    "question_answers": false,
-    "url": "https://www.ycombinator.com/companies/whalesync",
-    "api": "https://yc-oss.github.io/api/batches/summer-2021/whalesync.json"
-  },
-  {
     "id": 24391,
     "name": "CoLoop",
     "slug": "coloop",
@@ -39696,17 +39647,19 @@
       "Million",
       "Same"
     ],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/cf5c5c98069c0ec6b53c093dd68742e6a1c17ae9.png",
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/d52a5d1476738e58cfdd6b87cba5fdb0454da804.png",
     "website": "https://million.dev",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "Remember the first time you hit  and your code actually worked? Something that didn't exist before, now alive on your screen.\r\n\r\nToday, coding agents can do that, orders of magnitude faster. But their verification is shallow at best. The faster agents generate code, the wider the gap grows. Nothing verifies software at the speed agents ship code.\r\n\r\nWe believe verification unlocks long-horizon coding agents: agents that run for days and prove their work as they go.",
-    "one_liner": "Tools for agent verification",
-    "team_size": 5,
+    "long_description": "Million builds evaluations and RL environments for frontier AI labs. We focus on the subjective side of software, like frontend, design, and 3D, where quality comes down to judgment and where models still fall short.\r\n\r\nModels have gotten good at narrow, verifiable coding tasks. They still struggle when \"correct\" is a matter of judgment. We find the gap between what a model seems to do well and what it actually does well, then turn it into rigorous tasks and environments labs can train and measure against.\r\n\r\nBefore Million, we built open-source tools used by millions of developers, including Million.js, React Scan, and React Doctor. ",
+    "one_liner": "Research and data to advance frontier models at creative work",
+    "team_size": 4,
     "industry": "B2B",
     "subindustry": "B2B -> Engineering, Product and Design",
     "launched_at": 1703896590,
     "tags": [
-      "AI"
+      "Data Engineering",
+      "AI",
+      "ML"
     ],
     "tags_highlighted": [],
     "top_company": false,
@@ -39720,9 +39673,7 @@
     ],
     "regions": [
       "United States of America",
-      "America / Canada",
-      "Remote",
-      "Partly Remote"
+      "America / Canada"
     ],
     "stage": "Early",
     "partners": "Jared",
@@ -55648,7 +55599,7 @@
     "website": "https://www.getprescience.com/",
     "all_locations": "San Francisco, CA, USA",
     "long_description": "Prescience is the preeminent health benefits platform for the world's most ambitious companies. We save employers 20-50% on health insurance while offering best-in-industry health benefits: www.getprescience.com\r\n\r\nAbout us:\r\nPrescience is building a new healthcare system for America. We train AI systems to: create, operate, insure, and deliver healthcare for employer health plans. Prescience Time Machine – an AlphaGo-like system – steers patients towards “Move 37 health trajectories” that deliver dramatic cost savings for employers. Rishab Jain and Aditya Jain, M.D. are serial entrepreneurs and brothers from Harvard & Harvard Medical School with backgrounds in machine learning and medicine. We believe abundant intelligence will bring an opportunity to fundamentally rebuild the $4.5T healthcare industry around proactive (prescient) health and wellness.",
-    "one_liner": "Superintelligent health insurance that keeps employees healthy",
+    "one_liner": "Health insurance built for the age of abundant intelligence",
     "team_size": 6,
     "industry": "Healthcare",
     "subindustry": "Healthcare",
@@ -56989,51 +56940,6 @@
     "question_answers": false,
     "url": "https://www.ycombinator.com/companies/9-mothers-corporation",
     "api": "https://yc-oss.github.io/api/batches/spring-2026/9-mothers-corporation.json"
-  },
-  {
-    "id": 31198,
-    "name": "Wingman Law",
-    "slug": "wingman-law",
-    "former_names": [
-      "Haven Law",
-      "Helios Law"
-    ],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/2127606306fa68c80f746873e01b87bbfb011128.png",
-    "website": "https://www.wingmanlaw.com",
-    "all_locations": "San Francisco, CA, USA",
-    "long_description": "Wingman Law is an AI-native personal injury law firm. Attorneys lead a team of AI agents to recover compensation for people injured in accidents. We are solving the human bottle neck in personal injury. \r\n\r\n",
-    "one_liner": "AI-native personal injury law firm",
-    "team_size": 2,
-    "industry": "B2B",
-    "subindustry": "B2B -> Legal",
-    "launched_at": 1793035947,
-    "tags": [
-      "Generative AI",
-      "Legal",
-      "LegalTech"
-    ],
-    "tags_highlighted": [],
-    "top_company": false,
-    "isHiring": true,
-    "nonprofit": false,
-    "batch": "Fall 2026",
-    "status": "Active",
-    "industries": [
-      "B2B",
-      "Legal"
-    ],
-    "regions": [
-      "United States of America",
-      "America / Canada"
-    ],
-    "stage": "Early",
-    "partners": "Gustaf",
-    "app_video_public": false,
-    "demo_day_video_public": false,
-    "app_answers": null,
-    "question_answers": false,
-    "url": "https://www.ycombinator.com/companies/wingman-law",
-    "api": "https://yc-oss.github.io/api/batches/fall-2026/wingman-law.json"
   },
   {
     "id": 31205,
@@ -61338,6 +61244,45 @@
     "question_answers": false,
     "url": "https://www.ycombinator.com/companies/screenpipe",
     "api": "https://yc-oss.github.io/api/batches/summer-2026/screenpipe.json"
+  },
+  {
+    "id": 32484,
+    "name": "EdotEnv",
+    "slug": "edotenv",
+    "former_names": [],
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/a53586c9aacc3d5c0003f5bde0beb3535a3613f6.png",
+    "website": "https://edotenv.com",
+    "all_locations": "San Francisco, CA, USA",
+    "long_description": "We are a B2B quant finance data and environment provider.",
+    "one_liner": "Building quant finance environments and services",
+    "team_size": 2,
+    "industry": "B2B",
+    "subindustry": "B2B",
+    "launched_at": 1786503507,
+    "tags": [
+      "Fintech"
+    ],
+    "tags_highlighted": [],
+    "top_company": false,
+    "isHiring": true,
+    "nonprofit": false,
+    "batch": "Summer 2026",
+    "status": "Active",
+    "industries": [
+      "B2B"
+    ],
+    "regions": [
+      "United States of America",
+      "America / Canada"
+    ],
+    "stage": "Early",
+    "partners": "Jared",
+    "app_video_public": false,
+    "demo_day_video_public": false,
+    "app_answers": null,
+    "question_answers": false,
+    "url": "https://www.ycombinator.com/companies/edotenv",
+    "api": "https://yc-oss.github.io/api/batches/summer-2026/edotenv.json"
   },
   {
     "id": 32521,

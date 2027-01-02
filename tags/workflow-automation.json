@@ -708,7 +708,7 @@
     ],
     "tags_highlighted": [],
     "top_company": false,
-    "isHiring": true,
+    "isHiring": false,
     "nonprofit": false,
     "batch": "Summer 2021",
     "status": "Active",
@@ -2339,6 +2339,53 @@
     "api": "https://yc-oss.github.io/api/batches/summer-2024/formula-insight.json"
   },
   {
+    "id": 30018,
+    "name": "Galini",
+    "slug": "galini",
+    "former_names": [
+      "SyncedTeam"
+    ],
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/0265bae051699223c11948f14b6032d7772f3b7a.png",
+    "website": "https://www.galini.ai/",
+    "all_locations": "San Francisco, CA, USA; Remote",
+    "long_description": "Galini builds AI systems that grow revenue and EBITDA at PE-backed companies with $150M–$1B in revenue.\n\nRecent results:\n- Automated ~70% of the product logistics function at an FDA-regulated business, with 99%+ accuracy\n- Freed up 20%+ of sales capacity at a B2B company, or 8+ hours per rep per week\n\nWe work with CEOs and COOs to choose the highest-value problem and agree on a KPI. Then we build the solution, put it into production and work with their teams until it's used daily. Part of our fee can be tied to that KPI.\n\nHow we work:\n- Working prototype within 1 month, production within a quarter\n- Clients own everything we build, in their own cloud and GitHub\n- We're vendor-agnostic and train client teams to take over\n- Clients work directly with the founders (ex-McKinsey, Bridgewater and Morgan Stanley)",
+    "one_liner": "We build AI systems that grow revenue and EBITDA at PE-backed…",
+    "team_size": 2,
+    "industry": "B2B",
+    "subindustry": "B2B",
+    "launched_at": 1730260242,
+    "tags": [
+      "B2B",
+      "Workflow Automation",
+      "Enterprise",
+      "Automation",
+      "AI"
+    ],
+    "tags_highlighted": [],
+    "top_company": false,
+    "isHiring": false,
+    "nonprofit": false,
+    "batch": "Fall 2024",
+    "status": "Active",
+    "industries": [
+      "B2B"
+    ],
+    "regions": [
+      "United States of America",
+      "America / Canada",
+      "Remote",
+      "Fully Remote"
+    ],
+    "stage": "Early",
+    "partners": "Diana",
+    "app_video_public": false,
+    "demo_day_video_public": false,
+    "app_answers": null,
+    "question_answers": false,
+    "url": "https://www.ycombinator.com/companies/galini",
+    "api": "https://yc-oss.github.io/api/batches/fall-2024/galini.json"
+  },
+  {
     "id": 30075,
     "name": "Tiny",
     "slug": "tiny",
@@ -3072,8 +3119,8 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/f7bf7b8a84de5df5cb99d1a5f1024ec159e9c14d.png",
     "website": "https://gbrain.io",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "Like ChatGPT or Claude, but it runs in the cloud, remembers everything you give it, and comes loaded with skills. Hand it a job tonight and read the answer in the morning. Use it on your own, or with your whole team.",
-    "one_liner": "A personal or team assistant that works while you sleep",
+    "long_description": "GBrain gives Claude, ChatGPT, Grok and your other AI agents one shared, up-to-date memory, whether it's just you or your whole team.\n\nYou can try to build this yourself, but it breaks fast. Every agent saves things differently, so you get contradictions, duplicate pages and answers that are out of date. We handle the hard parts:\n\n- Getting everything in: we bring in your email, meetings and docs without burning through tokens.\n- Enforcing the rules: every agent follows the same guidelines, so one of them can't make a mess of everyone's memory.\n- Hosting: we run it and keep it running, so you're not the one fixing it when something breaks.\n- Team permissions: your agents can work across everyone's connected tools, like email and calendar, and you control who can access what.\n- Easy rollout: one person sets it up, and the rest of the team just connects the AI they already use.",
+    "one_liner": "Shared memory for your agents and your team",
     "team_size": 3,
     "industry": "B2B",
     "subindustry": "B2B -> Productivity",

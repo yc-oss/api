@@ -6512,7 +6512,6 @@
     "regions": [
       "United States of America",
       "Canada",
-      "America / Canada",
       "America / Canada"
     ],
     "stage": "Growth",
@@ -67712,7 +67711,6 @@
       "United Kingdom",
       "Portugal",
       "United States of America",
-      "Europe",
       "Europe",
       "America / Canada",
       "Remote",
@@ -131787,7 +131785,7 @@
     ],
     "tags_highlighted": [],
     "top_company": false,
-    "isHiring": true,
+    "isHiring": false,
     "nonprofit": false,
     "batch": "Summer 2021",
     "status": "Active",
@@ -201759,17 +201757,19 @@
       "Million",
       "Same"
     ],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/cf5c5c98069c0ec6b53c093dd68742e6a1c17ae9.png",
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/d52a5d1476738e58cfdd6b87cba5fdb0454da804.png",
     "website": "https://million.dev",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "Remember the first time you hit  and your code actually worked? Something that didn't exist before, now alive on your screen.\r\n\r\nToday, coding agents can do that, orders of magnitude faster. But their verification is shallow at best. The faster agents generate code, the wider the gap grows. Nothing verifies software at the speed agents ship code.\r\n\r\nWe believe verification unlocks long-horizon coding agents: agents that run for days and prove their work as they go.",
-    "one_liner": "Tools for agent verification",
-    "team_size": 5,
+    "long_description": "Million builds evaluations and RL environments for frontier AI labs. We focus on the subjective side of software, like frontend, design, and 3D, where quality comes down to judgment and where models still fall short.\r\n\r\nModels have gotten good at narrow, verifiable coding tasks. They still struggle when \"correct\" is a matter of judgment. We find the gap between what a model seems to do well and what it actually does well, then turn it into rigorous tasks and environments labs can train and measure against.\r\n\r\nBefore Million, we built open-source tools used by millions of developers, including Million.js, React Scan, and React Doctor. ",
+    "one_liner": "Research and data to advance frontier models at creative work",
+    "team_size": 4,
     "industry": "B2B",
     "subindustry": "B2B -> Engineering, Product and Design",
     "launched_at": 1703896590,
     "tags": [
-      "AI"
+      "Data Engineering",
+      "AI",
+      "ML"
     ],
     "tags_highlighted": [],
     "top_company": false,
@@ -201783,9 +201783,7 @@
     ],
     "regions": [
       "United States of America",
-      "America / Canada",
-      "Remote",
-      "Partly Remote"
+      "America / Canada"
     ],
     "stage": "Early",
     "partners": "Jared",
@@ -213226,17 +213224,17 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/0265bae051699223c11948f14b6032d7772f3b7a.png",
     "website": "https://www.galini.ai/",
     "all_locations": "San Francisco, CA, USA; Remote",
-    "long_description": "Galini guardrails-as-a-service filter harmful inputs and outputs based on company policies and industry regulations. We make it easy for enterprises to create, test, deploy and refine guardrails.\r\nWith Galini, product and engineering leaders enjoy peace of mind knowing their AI apps are compliant at run-time, and save $1-10M in costs from avoiding in-house build",
-    "one_liner": "Compliance guardrails-as-a-service for AI applications",
+    "long_description": "Galini builds AI systems that grow revenue and EBITDA at PE-backed companies with $150M–$1B in revenue.\n\nRecent results:\n- Automated ~70% of the product logistics function at an FDA-regulated business, with 99%+ accuracy\n- Freed up 20%+ of sales capacity at a B2B company, or 8+ hours per rep per week\n\nWe work with CEOs and COOs to choose the highest-value problem and agree on a KPI. Then we build the solution, put it into production and work with their teams until it's used daily. Part of our fee can be tied to that KPI.\n\nHow we work:\n- Working prototype within 1 month, production within a quarter\n- Clients own everything we build, in their own cloud and GitHub\n- We're vendor-agnostic and train client teams to take over\n- Clients work directly with the founders (ex-McKinsey, Bridgewater and Morgan Stanley)",
+    "one_liner": "We build AI systems that grow revenue and EBITDA at PE-backed…",
     "team_size": 2,
     "industry": "B2B",
     "subindustry": "B2B",
     "launched_at": 1730260242,
     "tags": [
-      "SaaS",
       "B2B",
-      "Compliance",
+      "Workflow Automation",
       "Enterprise",
+      "Automation",
       "AI"
     ],
     "tags_highlighted": [],
@@ -245821,7 +245819,7 @@
     "website": "https://www.getprescience.com/",
     "all_locations": "San Francisco, CA, USA",
     "long_description": "Prescience is the preeminent health benefits platform for the world's most ambitious companies. We save employers 20-50% on health insurance while offering best-in-industry health benefits: www.getprescience.com\r\n\r\nAbout us:\r\nPrescience is building a new healthcare system for America. We train AI systems to: create, operate, insure, and deliver healthcare for employer health plans. Prescience Time Machine – an AlphaGo-like system – steers patients towards “Move 37 health trajectories” that deliver dramatic cost savings for employers. Rishab Jain and Aditya Jain, M.D. are serial entrepreneurs and brothers from Harvard & Harvard Medical School with backgrounds in machine learning and medicine. We believe abundant intelligence will bring an opportunity to fundamentally rebuild the $4.5T healthcare industry around proactive (prescient) health and wellness.",
-    "one_liner": "Superintelligent health insurance that keeps employees healthy",
+    "one_liner": "Health insurance built for the age of abundant intelligence",
     "team_size": 6,
     "industry": "Healthcare",
     "subindustry": "Healthcare",
@@ -249851,51 +249849,6 @@
     "question_answers": false,
     "url": "https://www.ycombinator.com/companies/inventoryquant",
     "api": "https://yc-oss.github.io/api/batches/winter-2026/inventoryquant.json"
-  },
-  {
-    "id": 31198,
-    "name": "Wingman Law",
-    "slug": "wingman-law",
-    "former_names": [
-      "Haven Law",
-      "Helios Law"
-    ],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/2127606306fa68c80f746873e01b87bbfb011128.png",
-    "website": "https://www.wingmanlaw.com",
-    "all_locations": "San Francisco, CA, USA",
-    "long_description": "Wingman Law is an AI-native personal injury law firm. Attorneys lead a team of AI agents to recover compensation for people injured in accidents. We are solving the human bottle neck in personal injury. \r\n\r\n",
-    "one_liner": "AI-native personal injury law firm",
-    "team_size": 2,
-    "industry": "B2B",
-    "subindustry": "B2B -> Legal",
-    "launched_at": 1793035947,
-    "tags": [
-      "Generative AI",
-      "Legal",
-      "LegalTech"
-    ],
-    "tags_highlighted": [],
-    "top_company": false,
-    "isHiring": true,
-    "nonprofit": false,
-    "batch": "Fall 2026",
-    "status": "Active",
-    "industries": [
-      "B2B",
-      "Legal"
-    ],
-    "regions": [
-      "United States of America",
-      "America / Canada"
-    ],
-    "stage": "Early",
-    "partners": "Gustaf",
-    "app_video_public": false,
-    "demo_day_video_public": false,
-    "app_answers": null,
-    "question_answers": false,
-    "url": "https://www.ycombinator.com/companies/wingman-law",
-    "api": "https://yc-oss.github.io/api/batches/fall-2026/wingman-law.json"
   },
   {
     "id": 31199,
@@ -257376,7 +257329,7 @@
     "all_locations": "San Francisco, CA, USA",
     "long_description": "We rebuild the companies that are most critical to our economy and hardest to displace around general intelligence.",
     "one_liner": "Diffusing AI into healthcare",
-    "team_size": 3,
+    "team_size": 6,
     "industry": "B2B",
     "subindustry": "B2B -> Operations",
     "launched_at": 1775605248,
@@ -257915,7 +257868,7 @@
       "markup.one",
       "tday"
     ],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/e735ab17020f9808b939f882978feb19cbaf13dc.png",
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/3186438cbd33f4d36357bb737175581472ad3007.png",
     "website": "https://tday.com",
     "all_locations": "San Francisco, CA, USA",
     "long_description": "Most features ship without a demo video. A good one takes hours to script, record, retake, voice and edit. Ask for a demo in one line from Claude Code, Cursor or Codex. Your coding agent records your real app on your machine, localhost included, and tday adds the voice, cursor, zooms, captions and your brand. Edit any narration line, then use it in your launch, docs or changelog. Web, desktop, terminal, iPhone and Android apps. Your code never leaves your machine. Free for 5 saved demos.",
@@ -259831,7 +259784,7 @@
     "name": "YouArt",
     "slug": "youart",
     "former_names": [],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/b7bf5ef49531e304338226fa7947782386f95b91.png",
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/715c73590ea49927522335dc18e274d2f4cde64a.png",
     "website": "https://youart.ai",
     "all_locations": "San Francisco, CA, USA",
     "long_description": "YouArt is your AI creative teammate that lives on your computer.",
@@ -261479,8 +261432,8 @@
     "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/f7bf7b8a84de5df5cb99d1a5f1024ec159e9c14d.png",
     "website": "https://gbrain.io",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "Like ChatGPT or Claude, but it runs in the cloud, remembers everything you give it, and comes loaded with skills. Hand it a job tonight and read the answer in the morning. Use it on your own, or with your whole team.",
-    "one_liner": "A personal or team assistant that works while you sleep",
+    "long_description": "GBrain gives Claude, ChatGPT, Grok and your other AI agents one shared, up-to-date memory, whether it's just you or your whole team.\n\nYou can try to build this yourself, but it breaks fast. Every agent saves things differently, so you get contradictions, duplicate pages and answers that are out of date. We handle the hard parts:\n\n- Getting everything in: we bring in your email, meetings and docs without burning through tokens.\n- Enforcing the rules: every agent follows the same guidelines, so one of them can't make a mess of everyone's memory.\n- Hosting: we run it and keep it running, so you're not the one fixing it when something breaks.\n- Team permissions: your agents can work across everyone's connected tools, like email and calendar, and you control who can access what.\n- Easy rollout: one person sets it up, and the rest of the team just connects the AI they already use.",
+    "one_liner": "Shared memory for your agents and your team",
     "team_size": 3,
     "industry": "B2B",
     "subindustry": "B2B -> Productivity",
@@ -265206,7 +265159,7 @@
     ],
     "tags_highlighted": [],
     "top_company": false,
-    "isHiring": false,
+    "isHiring": true,
     "nonprofit": false,
     "batch": "Summer 2026",
     "status": "Active",
@@ -268956,6 +268909,7 @@
     "subindustry": "B2B",
     "launched_at": 1785286566,
     "tags": [
+      "Swarm AI",
       "B2B",
       "AI"
     ],
@@ -270574,25 +270528,26 @@
   },
   {
     "id": 33738,
-    "name": "CoArena",
-    "slug": "coarena",
+    "name": "OffWire",
+    "slug": "offwire",
     "former_names": [
-      "Coasty"
+      "Coasty",
+      "CoArena"
     ],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/1543623e6506eaf893b1c43e614688a6b2a32bda.png",
-    "website": "http://coarena.ai",
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/a7ac275b4d9fbe72ef0371da0bf978873705d9d7.png",
+    "website": "https://offwire.ai",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "CoArena is a live arena where anyone can use the world's top computer-use models racing two of them on the same real computer task and judging which one did it better. Every battle becomes something the AI labs can't build themselves, an honest test of their agents on real work, and the data to make them better.",
-    "one_liner": "The biggest crowdsourced benchmark for Computer-Use",
+    "long_description": "OffWire lets developers run uncensored versions of GLM, DeepSeek, Kimi and Qwen through one API. We don’t add a topic filter. On routes with zero data retention, we process prompts and replies in memory and never save them or use them for training.\r\n\r\nUse the OpenAI or Anthropic SDK, or connect tools like Claude Code, Codex and Cline. Pay per token with no subscription required.",
+    "one_liner": "Private inference API for uncensored open models",
     "team_size": 2,
     "industry": "B2B",
     "subindustry": "B2B -> Engineering, Product and Design",
     "launched_at": 1782294083,
     "tags": [
-      "AIOps",
+      "Developer Tools",
       "Machine Learning",
-      "Reinforcement Learning",
-      "Data Labeling",
+      "API",
+      "Infrastructure",
       "AI"
     ],
     "tags_highlighted": [],
@@ -270614,9 +270569,9 @@
     "app_video_public": false,
     "demo_day_video_public": false,
     "app_answers": null,
-    "question_answers": false,
-    "url": "https://www.ycombinator.com/companies/coarena",
-    "api": "https://yc-oss.github.io/api/batches/summer-2026/coarena.json"
+    "question_answers": true,
+    "url": "https://www.ycombinator.com/companies/offwire",
+    "api": "https://yc-oss.github.io/api/batches/summer-2026/offwire.json"
   },
   {
     "id": 33804,
@@ -281001,7 +280956,7 @@
     "name": "Torque",
     "slug": "torque",
     "former_names": [],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/cebfafbae9f5eef551a27e0ee2f8854bc732b1bb.png",
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/43f6609b59bdb8cb813addadcb8cbe954c90bdd6.png",
     "website": "https://trytorque.ai",
     "all_locations": "San Francisco, CA, USA",
     "long_description": "Torque is building the Operating System for Automotive Service.\r\n\r\nOur headsets capture technicians as they work, giving our agents the context to understand every repair and automate entire service workflows.\r\n\r\nWe're already working with leading automotive groups in the US to change how dealership service works fundamentally.\r\n\r\nThis is the first step towards dealerships that run themselves. With Torque, dealerships can service more vehicles, make better use of their teams, and grow revenue.",

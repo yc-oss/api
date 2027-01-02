@@ -18463,17 +18463,19 @@
       "Million",
       "Same"
     ],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/cf5c5c98069c0ec6b53c093dd68742e6a1c17ae9.png",
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/d52a5d1476738e58cfdd6b87cba5fdb0454da804.png",
     "website": "https://million.dev",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "Remember the first time you hit  and your code actually worked? Something that didn't exist before, now alive on your screen.\r\n\r\nToday, coding agents can do that, orders of magnitude faster. But their verification is shallow at best. The faster agents generate code, the wider the gap grows. Nothing verifies software at the speed agents ship code.\r\n\r\nWe believe verification unlocks long-horizon coding agents: agents that run for days and prove their work as they go.",
-    "one_liner": "Tools for agent verification",
-    "team_size": 5,
+    "long_description": "Million builds evaluations and RL environments for frontier AI labs. We focus on the subjective side of software, like frontend, design, and 3D, where quality comes down to judgment and where models still fall short.\r\n\r\nModels have gotten good at narrow, verifiable coding tasks. They still struggle when \"correct\" is a matter of judgment. We find the gap between what a model seems to do well and what it actually does well, then turn it into rigorous tasks and environments labs can train and measure against.\r\n\r\nBefore Million, we built open-source tools used by millions of developers, including Million.js, React Scan, and React Doctor. ",
+    "one_liner": "Research and data to advance frontier models at creative work",
+    "team_size": 4,
     "industry": "B2B",
     "subindustry": "B2B -> Engineering, Product and Design",
     "launched_at": 1703896590,
     "tags": [
-      "AI"
+      "Data Engineering",
+      "AI",
+      "ML"
     ],
     "tags_highlighted": [],
     "top_company": false,
@@ -18487,9 +18489,7 @@
     ],
     "regions": [
       "United States of America",
-      "America / Canada",
-      "Remote",
-      "Partly Remote"
+      "America / Canada"
     ],
     "stage": "Early",
     "partners": "Jared",
@@ -27087,25 +27087,26 @@
   },
   {
     "id": 33738,
-    "name": "CoArena",
-    "slug": "coarena",
+    "name": "OffWire",
+    "slug": "offwire",
     "former_names": [
-      "Coasty"
+      "Coasty",
+      "CoArena"
     ],
-    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/1543623e6506eaf893b1c43e614688a6b2a32bda.png",
-    "website": "http://coarena.ai",
+    "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/a7ac275b4d9fbe72ef0371da0bf978873705d9d7.png",
+    "website": "https://offwire.ai",
     "all_locations": "San Francisco, CA, USA",
-    "long_description": "CoArena is a live arena where anyone can use the world's top computer-use models racing two of them on the same real computer task and judging which one did it better. Every battle becomes something the AI labs can't build themselves, an honest test of their agents on real work, and the data to make them better.",
-    "one_liner": "The biggest crowdsourced benchmark for Computer-Use",
+    "long_description": "OffWire lets developers run uncensored versions of GLM, DeepSeek, Kimi and Qwen through one API. We don’t add a topic filter. On routes with zero data retention, we process prompts and replies in memory and never save them or use them for training.\r\n\r\nUse the OpenAI or Anthropic SDK, or connect tools like Claude Code, Codex and Cline. Pay per token with no subscription required.",
+    "one_liner": "Private inference API for uncensored open models",
     "team_size": 2,
     "industry": "B2B",
     "subindustry": "B2B -> Engineering, Product and Design",
     "launched_at": 1782294083,
     "tags": [
-      "AIOps",
+      "Developer Tools",
       "Machine Learning",
-      "Reinforcement Learning",
-      "Data Labeling",
+      "API",
+      "Infrastructure",
       "AI"
     ],
     "tags_highlighted": [],
@@ -27127,9 +27128,9 @@
     "app_video_public": false,
     "demo_day_video_public": false,
     "app_answers": null,
-    "question_answers": false,
-    "url": "https://www.ycombinator.com/companies/coarena",
-    "api": "https://yc-oss.github.io/api/batches/summer-2026/coarena.json"
+    "question_answers": true,
+    "url": "https://www.ycombinator.com/companies/offwire",
+    "api": "https://yc-oss.github.io/api/batches/summer-2026/offwire.json"
   },
   {
     "id": 33838,
